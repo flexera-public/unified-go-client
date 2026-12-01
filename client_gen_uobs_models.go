@@ -185,6 +185,19 @@ type UobsOnboardingUpdateRequest struct {
 	AdditionalProperties map[string]interface{} `json:"-"`
 }
 
+// UobsOnboardingValidationRequest defines model for Uobs_OnboardingValidationRequest.
+type UobsOnboardingValidationRequest struct {
+	// ConnectorName Optional display name; not used or persisted by connection validation.
+	ConnectorName *string `json:"connectorName,omitempty"`
+
+	// Credentials Write-only secrets for the provider. Never returned on read.
+	Credentials *map[string]interface{} `json:"credentials,omitempty"`
+
+	// Provider Connector provider discriminator (e.g. n8n).
+	Provider             string                 `json:"provider"`
+	AdditionalProperties map[string]interface{} `json:"-"`
+}
+
 // UobsSaasConnectorRead defines model for Uobs_SaasConnectorRead.
 type UobsSaasConnectorRead struct {
 	// Config Non-secret, per-provider allow-listed configuration (e.g. instanceUrl, baseUrl, adminSubject, primaryDomain, clientId).
@@ -477,6 +490,102 @@ func (a *UobsOnboardingUpdateRequest) UnmarshalJSON(b []byte) error {
 
 // Override default JSON handling for UobsOnboardingUpdateRequest to handle AdditionalProperties
 func (a UobsOnboardingUpdateRequest) MarshalJSON() ([]byte, error) {
+	var err error
+	object := make(map[string]json.RawMessage)
+
+	if a.ConnectorName != nil {
+		object["connectorName"], err = json.Marshal(a.ConnectorName)
+		if err != nil {
+			return nil, fmt.Errorf("error marshaling 'connectorName': %w", err)
+		}
+	}
+
+	if a.Credentials != nil {
+		object["credentials"], err = json.Marshal(a.Credentials)
+		if err != nil {
+			return nil, fmt.Errorf("error marshaling 'credentials': %w", err)
+		}
+	}
+
+	object["provider"], err = json.Marshal(a.Provider)
+	if err != nil {
+		return nil, fmt.Errorf("error marshaling 'provider': %w", err)
+	}
+
+	for fieldName, field := range a.AdditionalProperties {
+		object[fieldName], err = json.Marshal(field)
+		if err != nil {
+			return nil, fmt.Errorf("error marshaling '%s': %w", fieldName, err)
+		}
+	}
+	return json.Marshal(object)
+}
+
+// Getter for additional properties for UobsOnboardingValidationRequest. Returns the specified
+// element and whether it was found
+func (a UobsOnboardingValidationRequest) Get(fieldName string) (value interface{}, found bool) {
+	if a.AdditionalProperties != nil {
+		value, found = a.AdditionalProperties[fieldName]
+	}
+	return
+}
+
+// Setter for additional properties for UobsOnboardingValidationRequest
+func (a *UobsOnboardingValidationRequest) Set(fieldName string, value interface{}) {
+	if a.AdditionalProperties == nil {
+		a.AdditionalProperties = make(map[string]interface{})
+	}
+	a.AdditionalProperties[fieldName] = value
+}
+
+// Override default JSON handling for UobsOnboardingValidationRequest to handle AdditionalProperties
+func (a *UobsOnboardingValidationRequest) UnmarshalJSON(b []byte) error {
+	object := make(map[string]json.RawMessage)
+	err := json.Unmarshal(b, &object)
+	if err != nil {
+		return err
+	}
+
+	if raw, found := object["connectorName"]; found {
+		err = json.Unmarshal(raw, &a.ConnectorName)
+		if err != nil {
+			return fmt.Errorf("error reading 'connectorName': %w", err)
+		}
+		delete(object, "connectorName")
+	}
+
+	if raw, found := object["credentials"]; found {
+		err = json.Unmarshal(raw, &a.Credentials)
+		if err != nil {
+			return fmt.Errorf("error reading 'credentials': %w", err)
+		}
+		delete(object, "credentials")
+	}
+
+	if raw, found := object["provider"]; found {
+		err = json.Unmarshal(raw, &a.Provider)
+		if err != nil {
+			return fmt.Errorf("error reading 'provider': %w", err)
+		}
+		delete(object, "provider")
+	}
+
+	if len(object) != 0 {
+		a.AdditionalProperties = make(map[string]interface{})
+		for fieldName, fieldBuf := range object {
+			var fieldVal interface{}
+			err := json.Unmarshal(fieldBuf, &fieldVal)
+			if err != nil {
+				return fmt.Errorf("error unmarshaling field %s: %w", fieldName, err)
+			}
+			a.AdditionalProperties[fieldName] = fieldVal
+		}
+	}
+	return nil
+}
+
+// Override default JSON handling for UobsOnboardingValidationRequest to handle AdditionalProperties
+func (a UobsOnboardingValidationRequest) MarshalJSON() ([]byte, error) {
 	var err error
 	object := make(map[string]json.RawMessage)
 
