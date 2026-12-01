@@ -98,7 +98,7 @@ type UobsListConnectorsUobsV1OrgsOrgIdSaasConnectorsGetParams struct {
 	// | Field            | Operators | Description |
 	// |------------------|-----------|-------------|
 	// | connectorName    | eq, co    | Exact or contains match on connector name |
-	// | provider         | in        | n8n, anthropic, openAi, cursor, salesforceAgentforce, googleWorkspace, microsoftCopilot, githubCopilot |
+	// | provider         | in        | salesforceAgentforce, n8n, googleWorkspace, anthropic, openAi, cursor, microsoftCopilot, githubCopilot, figma |
 	// | status           | in        | enrollment status: enabled, failed, deleted, in-progress |
 	// | executionStatus  | in        | last-run status: COMPLETED, FAILED, RUNNING, QUEUED |
 	//
@@ -149,7 +149,7 @@ type UobsValidateSnowflakeUobsV1OrgsOrgIdCloudSnowflakeValidatePostJSONRequestBo
 type UobsCreateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingPostJSONRequestBody = UobsOnboardingCreateRequest
 
 // UobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboardingValidatePostJSONRequestBody defines body for UobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboardingValidatePost for application/json ContentType.
-type UobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboardingValidatePostJSONRequestBody = UobsOnboardingCreateRequest
+type UobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboardingValidatePostJSONRequestBody = UobsOnboardingValidationRequest
 
 // UobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdPutJSONRequestBody defines body for UobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdPut for application/json ContentType.
 type UobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdPutJSONRequestBody = UobsOnboardingUpdateRequest

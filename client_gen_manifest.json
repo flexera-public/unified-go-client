@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "source": "unified-openapi/openapi3.json",
-  "sourceSha256": "982d0658e334e782ee06d026e65ae958dbe87bab6fbe8454868d825ad76980b2",
+  "sourceSha256": "9981b36e522df704a2582c7881ead710e8aa3b53d2c071164c25e5110b4c11a0",
   "generator": "github.com/oapi-codegen/oapi-codegen/v2 version v2.7.1",
   "package": "flexera",
   "files": [
@@ -11510,19 +11510,23 @@
     },
     {
       "path": "client_gen_uobs_models.go",
-      "sha256": "90781f43195bddd185f5511b41a09e0be964f9911ebdc8a8312d6efbb6cbd747",
+      "sha256": "2c7b8027f5938156867ad44894661c94af7f4c9829794ba8c7287b19455a11f6",
       "namespace": "Uobs",
       "sourceSpecId": "flexera-unified-onboarding-v1",
       "concern": "models",
-      "lines": 509,
-      "bytes": 18390,
+      "lines": 618,
+      "bytes": 21879,
       "declarations": [
         "Get",
         "Get",
+        "Get",
+        "MarshalJSON",
         "MarshalJSON",
         "MarshalJSON",
         "Set",
         "Set",
+        "Set",
+        "UnmarshalJSON",
         "UnmarshalJSON",
         "UnmarshalJSON",
         "UobsDatabricksOnboardingCreateRequest",
@@ -11540,6 +11544,7 @@
         "UobsGcpOnboardingUpdateRequestIncludeCostAndUsageTrue",
         "UobsOnboardingCreateRequest",
         "UobsOnboardingUpdateRequest",
+        "UobsOnboardingValidationRequest",
         "UobsSaasConnectorRead",
         "UobsSnowflakeOnboardingCreateRequest",
         "UobsSnowflakeOnboardingUpdateRequest",
@@ -11548,16 +11553,16 @@
         "Valid",
         "Valid"
       ],
-      "declarationCount": 30
+      "declarationCount": 35
     },
     {
       "path": "client_gen_uobs_operations.go",
-      "sha256": "e999c7101a0c77eaf59675cb4cd8b8d7ef6a2d8196160ccece02fff6db7b71cc",
+      "sha256": "a708de9511d576fbc28083bc102d48abbd197743a2029376718f448cbd6d653c",
       "namespace": "Uobs",
       "sourceSpecId": "flexera-unified-onboarding-v1",
       "concern": "operations",
       "lines": 1754,
-      "bytes": 71136,
+      "bytes": 71147,
       "declarations": [
         "NewUobsCollectSaasConnectorUobsV1OrgsOrgIdSaasOnboardingConnectorIdCollectPostRequest",
         "NewUobsCreateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingPostRequest",
@@ -11989,7 +11994,7 @@
     }
   ],
   "totalFiles": 61,
-  "totalLines": 152081,
-  "totalBytes": 6099208,
-  "totalDeclarations": 11254
+  "totalLines": 152190,
+  "totalBytes": 6102708,
+  "totalDeclarations": 11259
 }
