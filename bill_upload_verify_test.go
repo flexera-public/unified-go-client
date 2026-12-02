@@ -97,6 +97,20 @@ func TestVerifyCBIBillUploadCSVInvalidUsageStartTime(t *testing.T) {
 	}
 }
 
+func TestVerifyCBIBillUploadCSVUsageStartTimeMustBeUTC(t *testing.T) {
+	csvData := `UsageAmount,UsageUnit,Cost,UsageStartTime,InvoiceYearMonth
+10,hours,1.23,2024-01-01T00:00:00-05:00,202401
+`
+	result, err := VerifyCBIBillUploadCSV(strings.NewReader(csvData))
+	if err != nil {
+		t.Fatalf("unexpected error: %v", err)
+	}
+	if result.Valid || len(result.Errors) != 1 || result.Errors[0].Header != "UsageStartTime" ||
+		!strings.Contains(result.Errors[0].Message, "UTC RFC3339") {
+		t.Fatalf("expected UTC RFC3339 error, got: %+v", result.Errors)
+	}
+}
+
 func TestVerifyCBIBillUploadCSVInvalidInvoiceYearMonth(t *testing.T) {
 	csvData := `UsageAmount,UsageUnit,Cost,UsageStartTime,InvoiceYearMonth
 10,hours,1.23,2024-01-01T00:00:00Z,2024-01
@@ -113,6 +127,35 @@ func TestVerifyCBIBillUploadCSVInvalidInvoiceYearMonth(t *testing.T) {
 	}
 }
 
+func TestVerifyCBIBillUploadCSVCurrencyCode(t *testing.T) {
+	for _, tt := range []struct {
+		value string
+		valid bool
+	}{
+		{value: "", valid: true},
+		{value: "USD", valid: true},
+		{value: "usd", valid: true},
+		{value: "US", valid: false},
+		{value: "USDD", valid: false},
+		{value: "U$D", valid: false},
+	} {
+		t.Run(tt.value, func(t *testing.T) {
+			csvData := "UsageAmount,UsageUnit,Cost,CurrencyCode,UsageStartTime,InvoiceYearMonth\n" +
+				"10,hours,1.23," + tt.value + ",2024-01-01T00:00:00Z,202401\n"
+			result, err := VerifyCBIBillUploadCSV(strings.NewReader(csvData))
+			if err != nil {
+				t.Fatalf("unexpected error: %v", err)
+			}
+			if result.Valid != tt.valid {
+				t.Fatalf("expected valid=%t, got errors: %+v", tt.valid, result.Errors)
+			}
+			if !tt.valid && (len(result.Errors) != 1 || result.Errors[0].Header != "CurrencyCode") {
+				t.Fatalf("expected CurrencyCode error, got: %+v", result.Errors)
+			}
+		})
+	}
+}
+
 func TestVerifyCBIBillUploadCSVCostWithComma(t *testing.T) {
 	csvData := `UsageAmount,UsageUnit,Cost,UsageStartTime,InvoiceYearMonth
 10,hours,"1,234.56",2024-01-01T00:00:00Z,202401
@@ -126,6 +169,44 @@ func TestVerifyCBIBillUploadCSVCostWithComma(t *testing.T) {
 	}
 	if len(result.Errors) != 1 || !strings.Contains(result.Errors[0].Message, "remove the comma") {
 		t.Fatalf("expected comma-in-Cost error, got: %+v", result.Errors)
+	}
+}
+
+func TestVerifyCBIBillUploadCSVInvalidNumericFields(t *testing.T) {
+	for _, tt := range []struct {
+		name   string
+		header string
+		value  string
+	}{
+		{name: "usage amount NaN", header: "UsageAmount", value: "NaN"},
+		{name: "usage amount infinity", header: "UsageAmount", value: "+Inf"},
+		{name: "usage amount text", header: "UsageAmount", value: "not-a-number"},
+		{name: "cost NaN", header: "Cost", value: "NaN"},
+		{name: "cost negative infinity", header: "Cost", value: "-Inf"},
+		{name: "cost text", header: "Cost", value: "not-a-number"},
+	} {
+		t.Run(tt.name, func(t *testing.T) {
+			usageAmount, cost := "10", "1.23"
+			if tt.header == "UsageAmount" {
+				usageAmount = tt.value
+			} else {
+				cost = tt.value
+			}
+			csvData := "UsageAmount,UsageUnit,Cost,UsageStartTime,InvoiceYearMonth\n" +
+				usageAmount + ",hours," + cost + ",2024-01-01T00:00:00Z,202401\n"
+
+			result, err := VerifyCBIBillUploadCSV(strings.NewReader(csvData))
+			if err != nil {
+				t.Fatalf("unexpected error: %v", err)
+			}
+			if result.Valid {
+				t.Fatalf("expected invalid result for %s=%q", tt.header, tt.value)
+			}
+			if len(result.Errors) != 1 || result.Errors[0].Header != tt.header ||
+				result.Errors[0].Line != 2 || !strings.Contains(result.Errors[0].Message, "finite number") {
+				t.Fatalf("expected finite-number error for %s, got: %+v", tt.header, result.Errors)
+			}
+		})
 	}
 }
 

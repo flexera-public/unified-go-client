@@ -4,6 +4,7 @@ import (
 	"encoding/csv"
 	"fmt"
 	"io"
+	"math"
 	"net/url"
 	"os"
 	"strconv"
@@ -93,8 +94,9 @@ func VerifyCBIBillUploadCSVFile(path string) (BillUploadVerifyResult, error) {
 // file read from r. It checks that all required headers are present, that no
 // unexpected headers are present, that every required field has a value, and
 // that several commonly-misformatted fields (UsageStartTime,
-// InvoiceYearMonth, CloudVendorAccountID, Cost) are well-formed. It never
-// makes network calls; this is purely a local, offline check.
+// InvoiceYearMonth, CloudVendorAccountID, UsageAmount, Cost, CurrencyCode)
+// are well-formed. It never makes network calls; this is purely a local,
+// offline check.
 //
 // A non-nil error is only returned for structural problems reading the CSV
 // itself (for example malformed quoting or inconsistent field counts).
@@ -184,10 +186,12 @@ func verifyBillUploadData(rows [][]string, headers []string) (warnings, errs []B
 
 			switch header {
 			case "UsageStartTime":
-				if _, err := time.Parse(time.RFC3339, field); err != nil {
+				parsed, err := time.Parse(time.RFC3339, field)
+				_, offset := parsed.Zone()
+				if err != nil || offset != 0 {
 					errs = append(errs, BillUploadVerifyIssue{
 						Line: line, Header: header,
-						Message: fmt.Sprintf("invalid UsageStartTime: %q is not a valid RFC3339 date format", field),
+						Message: fmt.Sprintf("invalid UsageStartTime: %q is not a valid UTC RFC3339 date format", field),
 					})
 				}
 			case "InvoiceYearMonth":
@@ -199,11 +203,23 @@ func verifyBillUploadData(rows [][]string, headers []string) (warnings, errs []B
 				}
 			case "CloudVendorAccountID":
 				warnings = append(warnings, verifyBillUploadCloudVendorAccountID(line, field)...)
-			case "Cost":
-				if strings.Contains(field, ",") {
+			case "CurrencyCode":
+				if !isThreeLetterCurrencyCode(field) {
+					errs = append(errs, BillUploadVerifyIssue{
+						Line: line, Header: header,
+						Message: fmt.Sprintf("invalid CurrencyCode: %q must be a three-letter code", field),
+					})
+				}
+			case "UsageAmount", "Cost":
+				if header == "Cost" && strings.Contains(field, ",") {
 					errs = append(errs, BillUploadVerifyIssue{
 						Line: line, Header: header,
 						Message: fmt.Sprintf("invalid Cost: %q is not a valid number format -- please remove the comma", field),
+					})
+				} else if !isFiniteNumber(field) {
+					errs = append(errs, BillUploadVerifyIssue{
+						Line: line, Header: header,
+						Message: fmt.Sprintf("invalid %s: %q is not a valid finite number", header, field),
 					})
 				}
 			}
@@ -211,6 +227,23 @@ func verifyBillUploadData(rows [][]string, headers []string) (warnings, errs []B
 	}
 
 	return warnings, errs
+}
+
+func isFiniteNumber(field string) bool {
+	value, err := strconv.ParseFloat(field, 64)
+	return err == nil && !math.IsNaN(value) && !math.IsInf(value, 0)
+}
+
+func isThreeLetterCurrencyCode(field string) bool {
+	if len(field) != 3 {
+		return false
+	}
+	for i := 0; i < len(field); i++ {
+		if !('A' <= field[i] && field[i] <= 'Z') && !('a' <= field[i] && field[i] <= 'z') {
+			return false
+		}
+	}
+	return true
 }
 
 func verifyBillUploadCloudVendorAccountID(line int, field string) []BillUploadVerifyIssue {
