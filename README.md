@@ -43,6 +43,8 @@ if err != nil {
 _ = client
 ```
 
+
+
 ## FNMS report workflows and streaming downloads
 
 Hand-written `ClientWithResponses` helpers complement the generated FNMS methods:
@@ -187,6 +189,10 @@ Its `PIN` file records the upstream `main` commit and the snapshot SHA-256;
 the adjacent `specs.yaml` preserves the namespace metadata needed for client
 generation.
 
+`FinopsOnboardingEnterpriseIndexResponse.UpdatedAt` is a string rather than a
+`time.Time`: the API can return either an RFC 3339 timestamp or an empty string.
+This is a breaking type change for callers of the processing-history index.
+
 To regenerate after the snapshot changes:
 
 ```sh
@@ -327,6 +333,14 @@ Whenever you add, rename, or remove an exported root-package declaration
 in a hand-written file, run `make generate-client` and commit the resulting
 diff to `client_extensions_manifest.json` along with your change.
 
+Generation uses the pinned oapi-codegen's upstream templates. The
+`cmd/client-docs` post-processor adds documentation from the pinned OpenAPI
+snapshot before splitting; it verifies that the generated Go AST is unchanged.
+Operation name mapping is checked during regeneration so generator naming
+changes fail instead of silently attaching documentation to the wrong API.
+
 ## License
 
-See [LICENSE](LICENSE).
+Copyright 2024-2026 Flexera Software LLC.
+
+Licensed under the [Apache License 2.0](LICENSE).
