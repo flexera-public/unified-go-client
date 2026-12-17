@@ -154,6 +154,11 @@ type UobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboardingValidatePostJSONRequ
 // UobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdPutJSONRequestBody defines body for UobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdPut for application/json ContentType.
 type UobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdPutJSONRequestBody = UobsOnboardingUpdateRequest
 
+// UobsListConnectorsUobsV1OrgsOrgIdCloudConnectorsGet List connectors for cloud Accounts in the Organization
+//
+// OpenAPI documentation:
+//
+// List all connectors for the organization with optional filtering
 func (c *Client) UobsListConnectorsUobsV1OrgsOrgIdCloudConnectorsGet(ctx context.Context, orgId string, params *UobsListConnectorsUobsV1OrgsOrgIdCloudConnectorsGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewUobsListConnectorsUobsV1OrgsOrgIdCloudConnectorsGetRequest(c.Server, orgId, params)
 	if err != nil {
@@ -166,6 +171,11 @@ func (c *Client) UobsListConnectorsUobsV1OrgsOrgIdCloudConnectorsGet(ctx context
 	return c.Client.Do(req)
 }
 
+// UobsGetConnectorsCountUobsV1OrgsOrgIdCloudConnectorsCountGet Get connectors count by provider
+//
+// OpenAPI documentation:
+//
+// Get count of connectors grouped by provider for the organization
 func (c *Client) UobsGetConnectorsCountUobsV1OrgsOrgIdCloudConnectorsCountGet(ctx context.Context, orgId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewUobsGetConnectorsCountUobsV1OrgsOrgIdCloudConnectorsCountGetRequest(c.Server, orgId)
 	if err != nil {
@@ -178,6 +188,11 @@ func (c *Client) UobsGetConnectorsCountUobsV1OrgsOrgIdCloudConnectorsCountGet(ct
 	return c.Client.Do(req)
 }
 
+// UobsGetConnectorStatusUobsV1OrgsOrgIdCloudConnectorsStatusGet Get status for all enabled products for a given connector
+//
+// OpenAPI documentation:
+//
+// Get status for all enabled products for a given connector along with errors, if any.
 func (c *Client) UobsGetConnectorStatusUobsV1OrgsOrgIdCloudConnectorsStatusGet(ctx context.Context, orgId string, params *UobsGetConnectorStatusUobsV1OrgsOrgIdCloudConnectorsStatusGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewUobsGetConnectorStatusUobsV1OrgsOrgIdCloudConnectorsStatusGetRequest(c.Server, orgId, params)
 	if err != nil {
@@ -190,6 +205,11 @@ func (c *Client) UobsGetConnectorStatusUobsV1OrgsOrgIdCloudConnectorsStatusGet(c
 	return c.Client.Do(req)
 }
 
+// UobsGetConnectorUobsV1OrgsOrgIdCloudConnectorsIdentifierGet Get information about a onboarded connector
+//
+// OpenAPI documentation:
+//
+// Retrieve a connector by its identifier
 func (c *Client) UobsGetConnectorUobsV1OrgsOrgIdCloudConnectorsIdentifierGet(ctx context.Context, orgId string, identifier string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewUobsGetConnectorUobsV1OrgsOrgIdCloudConnectorsIdentifierGetRequest(c.Server, orgId, identifier)
 	if err != nil {
@@ -202,6 +222,11 @@ func (c *Client) UobsGetConnectorUobsV1OrgsOrgIdCloudConnectorsIdentifierGet(ctx
 	return c.Client.Do(req)
 }
 
+// UobsValidateDatabricksUobsV1OrgsOrgIdCloudDatabricksValidatePostWithBody Databricks Onboarding: Validate connection
+//
+// OpenAPI documentation:
+//
+// Synchronously test **submitted** Databricks credentials and configuration. Returns HTTP 200 for every outcome: `success:true` when Databricks accepts them, otherwise `success:false` with the vendor HTTP `code` (or 502 unreachable / 504 timeout), a normalized `reason` and a specific `detail`. A malformed body is a 422.
 func (c *Client) UobsValidateDatabricksUobsV1OrgsOrgIdCloudDatabricksValidatePostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewUobsValidateDatabricksUobsV1OrgsOrgIdCloudDatabricksValidatePostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -214,6 +239,11 @@ func (c *Client) UobsValidateDatabricksUobsV1OrgsOrgIdCloudDatabricksValidatePos
 	return c.Client.Do(req)
 }
 
+// UobsValidateDatabricksUobsV1OrgsOrgIdCloudDatabricksValidatePost Databricks Onboarding: Validate connection
+//
+// OpenAPI documentation:
+//
+// Synchronously test **submitted** Databricks credentials and configuration. Returns HTTP 200 for every outcome: `success:true` when Databricks accepts them, otherwise `success:false` with the vendor HTTP `code` (or 502 unreachable / 504 timeout), a normalized `reason` and a specific `detail`. A malformed body is a 422.
 func (c *Client) UobsValidateDatabricksUobsV1OrgsOrgIdCloudDatabricksValidatePost(ctx context.Context, orgId string, body UobsValidateDatabricksUobsV1OrgsOrgIdCloudDatabricksValidatePostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewUobsValidateDatabricksUobsV1OrgsOrgIdCloudDatabricksValidatePostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -226,6 +256,11 @@ func (c *Client) UobsValidateDatabricksUobsV1OrgsOrgIdCloudDatabricksValidatePos
 	return c.Client.Do(req)
 }
 
+// UobsTriggerOnboardingDeleteUobsV1OrgsOrgIdCloudOnboardingDelete Onboarding: Delete
+//
+// OpenAPI documentation:
+//
+// Remove an existing cloud connector for AWS, Azure, GCP, Snowflake, or Databricks.
 func (c *Client) UobsTriggerOnboardingDeleteUobsV1OrgsOrgIdCloudOnboardingDelete(ctx context.Context, orgId string, params *UobsTriggerOnboardingDeleteUobsV1OrgsOrgIdCloudOnboardingDeleteParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewUobsTriggerOnboardingDeleteUobsV1OrgsOrgIdCloudOnboardingDeleteRequest(c.Server, orgId, params)
 	if err != nil {
@@ -238,6 +273,11 @@ func (c *Client) UobsTriggerOnboardingDeleteUobsV1OrgsOrgIdCloudOnboardingDelete
 	return c.Client.Do(req)
 }
 
+// UobsTriggerOnboardingPostDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksPostWithBody Onboarding Databricks: Create
+//
+// OpenAPI documentation:
+//
+// Onboard a new Databricks connector. The service principal client secret is stored by the subscriber and never echoed back.
 func (c *Client) UobsTriggerOnboardingPostDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksPostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewUobsTriggerOnboardingPostDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksPostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -250,6 +290,11 @@ func (c *Client) UobsTriggerOnboardingPostDatabricksUobsV1OrgsOrgIdCloudOnboardi
 	return c.Client.Do(req)
 }
 
+// UobsTriggerOnboardingPostDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksPost Onboarding Databricks: Create
+//
+// OpenAPI documentation:
+//
+// Onboard a new Databricks connector. The service principal client secret is stored by the subscriber and never echoed back.
 func (c *Client) UobsTriggerOnboardingPostDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksPost(ctx context.Context, orgId string, body UobsTriggerOnboardingPostDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewUobsTriggerOnboardingPostDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksPostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -262,6 +307,11 @@ func (c *Client) UobsTriggerOnboardingPostDatabricksUobsV1OrgsOrgIdCloudOnboardi
 	return c.Client.Do(req)
 }
 
+// UobsTriggerOnboardingPutDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksConnectorIdPutWithBody Onboarding Databricks: Update
+//
+// OpenAPI documentation:
+//
+// Update an existing Databricks connector. Supply `ClientId` and `ClientSecret` together to rotate the stored credential. `AccountId` cannot be changed.
 func (c *Client) UobsTriggerOnboardingPutDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksConnectorIdPutWithBody(ctx context.Context, orgId string, connectorId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewUobsTriggerOnboardingPutDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksConnectorIdPutRequestWithBody(c.Server, orgId, connectorId, contentType, body)
 	if err != nil {
@@ -274,6 +324,11 @@ func (c *Client) UobsTriggerOnboardingPutDatabricksUobsV1OrgsOrgIdCloudOnboardin
 	return c.Client.Do(req)
 }
 
+// UobsTriggerOnboardingPutDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksConnectorIdPut Onboarding Databricks: Update
+//
+// OpenAPI documentation:
+//
+// Update an existing Databricks connector. Supply `ClientId` and `ClientSecret` together to rotate the stored credential. `AccountId` cannot be changed.
 func (c *Client) UobsTriggerOnboardingPutDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksConnectorIdPut(ctx context.Context, orgId string, connectorId string, body UobsTriggerOnboardingPutDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksConnectorIdPutJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewUobsTriggerOnboardingPutDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksConnectorIdPutRequest(c.Server, orgId, connectorId, body)
 	if err != nil {
@@ -286,6 +341,11 @@ func (c *Client) UobsTriggerOnboardingPutDatabricksUobsV1OrgsOrgIdCloudOnboardin
 	return c.Client.Do(req)
 }
 
+// UobsTriggerOnboardingPostGcpUobsV1OrgsOrgIdCloudOnboardingGcpPostWithBody Onboarding GCP: Create
+//
+// OpenAPI documentation:
+//
+// Onboard a new GCP bill connect connector.
 func (c *Client) UobsTriggerOnboardingPostGcpUobsV1OrgsOrgIdCloudOnboardingGcpPostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewUobsTriggerOnboardingPostGcpUobsV1OrgsOrgIdCloudOnboardingGcpPostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -298,6 +358,11 @@ func (c *Client) UobsTriggerOnboardingPostGcpUobsV1OrgsOrgIdCloudOnboardingGcpPo
 	return c.Client.Do(req)
 }
 
+// UobsTriggerOnboardingPostGcpUobsV1OrgsOrgIdCloudOnboardingGcpPost Onboarding GCP: Create
+//
+// OpenAPI documentation:
+//
+// Onboard a new GCP bill connect connector.
 func (c *Client) UobsTriggerOnboardingPostGcpUobsV1OrgsOrgIdCloudOnboardingGcpPost(ctx context.Context, orgId string, body UobsTriggerOnboardingPostGcpUobsV1OrgsOrgIdCloudOnboardingGcpPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewUobsTriggerOnboardingPostGcpUobsV1OrgsOrgIdCloudOnboardingGcpPostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -310,6 +375,11 @@ func (c *Client) UobsTriggerOnboardingPostGcpUobsV1OrgsOrgIdCloudOnboardingGcpPo
 	return c.Client.Do(req)
 }
 
+// UobsTriggerOnboardingPutGcpUobsV1OrgsOrgIdCloudOnboardingGcpConnectorIdPutWithBody Onboarding GCP: Update
+//
+// OpenAPI documentation:
+//
+// Update an existing GCP bill connect connector.
 func (c *Client) UobsTriggerOnboardingPutGcpUobsV1OrgsOrgIdCloudOnboardingGcpConnectorIdPutWithBody(ctx context.Context, orgId string, connectorId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewUobsTriggerOnboardingPutGcpUobsV1OrgsOrgIdCloudOnboardingGcpConnectorIdPutRequestWithBody(c.Server, orgId, connectorId, contentType, body)
 	if err != nil {
@@ -322,6 +392,11 @@ func (c *Client) UobsTriggerOnboardingPutGcpUobsV1OrgsOrgIdCloudOnboardingGcpCon
 	return c.Client.Do(req)
 }
 
+// UobsTriggerOnboardingPutGcpUobsV1OrgsOrgIdCloudOnboardingGcpConnectorIdPut Onboarding GCP: Update
+//
+// OpenAPI documentation:
+//
+// Update an existing GCP bill connect connector.
 func (c *Client) UobsTriggerOnboardingPutGcpUobsV1OrgsOrgIdCloudOnboardingGcpConnectorIdPut(ctx context.Context, orgId string, connectorId string, body UobsTriggerOnboardingPutGcpUobsV1OrgsOrgIdCloudOnboardingGcpConnectorIdPutJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewUobsTriggerOnboardingPutGcpUobsV1OrgsOrgIdCloudOnboardingGcpConnectorIdPutRequest(c.Server, orgId, connectorId, body)
 	if err != nil {
@@ -334,6 +409,11 @@ func (c *Client) UobsTriggerOnboardingPutGcpUobsV1OrgsOrgIdCloudOnboardingGcpCon
 	return c.Client.Do(req)
 }
 
+// UobsTriggerOnboardingPostSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakePostWithBody Onboarding Snowflake: Create
+//
+// OpenAPI documentation:
+//
+// Onboard a new Snowflake connector. The programmatic access token is stored by the subscriber and never echoed back.
 func (c *Client) UobsTriggerOnboardingPostSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakePostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewUobsTriggerOnboardingPostSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakePostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -346,6 +426,11 @@ func (c *Client) UobsTriggerOnboardingPostSnowflakeUobsV1OrgsOrgIdCloudOnboardin
 	return c.Client.Do(req)
 }
 
+// UobsTriggerOnboardingPostSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakePost Onboarding Snowflake: Create
+//
+// OpenAPI documentation:
+//
+// Onboard a new Snowflake connector. The programmatic access token is stored by the subscriber and never echoed back.
 func (c *Client) UobsTriggerOnboardingPostSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakePost(ctx context.Context, orgId string, body UobsTriggerOnboardingPostSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakePostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewUobsTriggerOnboardingPostSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakePostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -358,6 +443,11 @@ func (c *Client) UobsTriggerOnboardingPostSnowflakeUobsV1OrgsOrgIdCloudOnboardin
 	return c.Client.Do(req)
 }
 
+// UobsTriggerOnboardingPutSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdPutWithBody Onboarding Snowflake: Update
+//
+// OpenAPI documentation:
+//
+// Update an existing Snowflake connector. Supply `ProgrammaticAccessToken` to rotate the stored credential. `AccountId` cannot be changed.
 func (c *Client) UobsTriggerOnboardingPutSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdPutWithBody(ctx context.Context, orgId string, connectorId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewUobsTriggerOnboardingPutSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdPutRequestWithBody(c.Server, orgId, connectorId, contentType, body)
 	if err != nil {
@@ -370,6 +460,11 @@ func (c *Client) UobsTriggerOnboardingPutSnowflakeUobsV1OrgsOrgIdCloudOnboarding
 	return c.Client.Do(req)
 }
 
+// UobsTriggerOnboardingPutSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdPut Onboarding Snowflake: Update
+//
+// OpenAPI documentation:
+//
+// Update an existing Snowflake connector. Supply `ProgrammaticAccessToken` to rotate the stored credential. `AccountId` cannot be changed.
 func (c *Client) UobsTriggerOnboardingPutSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdPut(ctx context.Context, orgId string, connectorId string, body UobsTriggerOnboardingPutSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdPutJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewUobsTriggerOnboardingPutSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdPutRequest(c.Server, orgId, connectorId, body)
 	if err != nil {
@@ -382,6 +477,11 @@ func (c *Client) UobsTriggerOnboardingPutSnowflakeUobsV1OrgsOrgIdCloudOnboarding
 	return c.Client.Do(req)
 }
 
+// UobsTriggerCollectSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdCollectPost Onboarding Snowflake: Collect now
+//
+// OpenAPI documentation:
+//
+// Trigger an on-demand data collection for an existing Snowflake connector. Async acceptance; id-only (no credentials).
 func (c *Client) UobsTriggerCollectSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdCollectPost(ctx context.Context, orgId string, connectorId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewUobsTriggerCollectSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdCollectPostRequest(c.Server, orgId, connectorId)
 	if err != nil {
@@ -394,6 +494,11 @@ func (c *Client) UobsTriggerCollectSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowfl
 	return c.Client.Do(req)
 }
 
+// UobsValidateSnowflakeUobsV1OrgsOrgIdCloudSnowflakeValidatePostWithBody Snowflake Onboarding: Validate connection
+//
+// OpenAPI documentation:
+//
+// Synchronously test **submitted** Snowflake credentials. Returns HTTP 200 for every outcome: `success:true` when Snowflake accepts them, otherwise `success:false` with the vendor HTTP `code` (or 502 unreachable / 504 timeout), a normalized `reason` and a specific `detail`. A malformed body is a 422.
 func (c *Client) UobsValidateSnowflakeUobsV1OrgsOrgIdCloudSnowflakeValidatePostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewUobsValidateSnowflakeUobsV1OrgsOrgIdCloudSnowflakeValidatePostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -406,6 +511,11 @@ func (c *Client) UobsValidateSnowflakeUobsV1OrgsOrgIdCloudSnowflakeValidatePostW
 	return c.Client.Do(req)
 }
 
+// UobsValidateSnowflakeUobsV1OrgsOrgIdCloudSnowflakeValidatePost Snowflake Onboarding: Validate connection
+//
+// OpenAPI documentation:
+//
+// Synchronously test **submitted** Snowflake credentials. Returns HTTP 200 for every outcome: `success:true` when Snowflake accepts them, otherwise `success:false` with the vendor HTTP `code` (or 502 unreachable / 504 timeout), a normalized `reason` and a specific `detail`. A malformed body is a 422.
 func (c *Client) UobsValidateSnowflakeUobsV1OrgsOrgIdCloudSnowflakeValidatePost(ctx context.Context, orgId string, body UobsValidateSnowflakeUobsV1OrgsOrgIdCloudSnowflakeValidatePostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewUobsValidateSnowflakeUobsV1OrgsOrgIdCloudSnowflakeValidatePostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -418,6 +528,11 @@ func (c *Client) UobsValidateSnowflakeUobsV1OrgsOrgIdCloudSnowflakeValidatePost(
 	return c.Client.Do(req)
 }
 
+// UobsListConnectorsUobsV1OrgsOrgIdSaasConnectorsGet List AICM (SaaS) connectors for the Organization
+//
+// OpenAPI documentation:
+//
+// List all AICM connectors for the organization with optional filtering.
 func (c *Client) UobsListConnectorsUobsV1OrgsOrgIdSaasConnectorsGet(ctx context.Context, orgId string, params *UobsListConnectorsUobsV1OrgsOrgIdSaasConnectorsGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewUobsListConnectorsUobsV1OrgsOrgIdSaasConnectorsGetRequest(c.Server, orgId, params)
 	if err != nil {
@@ -430,6 +545,11 @@ func (c *Client) UobsListConnectorsUobsV1OrgsOrgIdSaasConnectorsGet(ctx context.
 	return c.Client.Do(req)
 }
 
+// UobsGetConnectorsCountUobsV1OrgsOrgIdSaasConnectorsCountGet Get AICM (SaaS) connector counts by provider
+//
+// OpenAPI documentation:
+//
+// Count of AICM connectors grouped by provider for the organization.
 func (c *Client) UobsGetConnectorsCountUobsV1OrgsOrgIdSaasConnectorsCountGet(ctx context.Context, orgId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewUobsGetConnectorsCountUobsV1OrgsOrgIdSaasConnectorsCountGetRequest(c.Server, orgId)
 	if err != nil {
@@ -442,6 +562,11 @@ func (c *Client) UobsGetConnectorsCountUobsV1OrgsOrgIdSaasConnectorsCountGet(ctx
 	return c.Client.Do(req)
 }
 
+// UobsGetConnectorStatusUobsV1OrgsOrgIdSaasConnectorsStatusGet Get status for all products of an AICM (SaaS) connector
+//
+// OpenAPI documentation:
+//
+// Get status for all products of a given AICM connector, with errors if any.
 func (c *Client) UobsGetConnectorStatusUobsV1OrgsOrgIdSaasConnectorsStatusGet(ctx context.Context, orgId string, params *UobsGetConnectorStatusUobsV1OrgsOrgIdSaasConnectorsStatusGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewUobsGetConnectorStatusUobsV1OrgsOrgIdSaasConnectorsStatusGetRequest(c.Server, orgId, params)
 	if err != nil {
@@ -454,6 +579,11 @@ func (c *Client) UobsGetConnectorStatusUobsV1OrgsOrgIdSaasConnectorsStatusGet(ct
 	return c.Client.Do(req)
 }
 
+// UobsGetConnectorUobsV1OrgsOrgIdSaasConnectorsIdentifierGet Get an AICM (SaaS) connector by id
+//
+// OpenAPI documentation:
+//
+// Retrieve an AICM connector by its identifier.
 func (c *Client) UobsGetConnectorUobsV1OrgsOrgIdSaasConnectorsIdentifierGet(ctx context.Context, orgId string, identifier string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewUobsGetConnectorUobsV1OrgsOrgIdSaasConnectorsIdentifierGetRequest(c.Server, orgId, identifier)
 	if err != nil {
@@ -466,6 +596,11 @@ func (c *Client) UobsGetConnectorUobsV1OrgsOrgIdSaasConnectorsIdentifierGet(ctx 
 	return c.Client.Do(req)
 }
 
+// UobsCreateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingPostWithBody SaaS Onboarding: Create
+//
+// OpenAPI documentation:
+//
+// Create a new SaaS connector. Async: stores the credential, emits the onboarding event and returns an acceptance. Generic request keyed on `provider`; the provider-specific fields are validated against the connector.
 func (c *Client) UobsCreateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingPostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewUobsCreateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingPostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -478,6 +613,11 @@ func (c *Client) UobsCreateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingPostWithBo
 	return c.Client.Do(req)
 }
 
+// UobsCreateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingPost SaaS Onboarding: Create
+//
+// OpenAPI documentation:
+//
+// Create a new SaaS connector. Async: stores the credential, emits the onboarding event and returns an acceptance. Generic request keyed on `provider`; the provider-specific fields are validated against the connector.
 func (c *Client) UobsCreateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingPost(ctx context.Context, orgId string, body UobsCreateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewUobsCreateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingPostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -490,6 +630,11 @@ func (c *Client) UobsCreateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingPost(ctx c
 	return c.Client.Do(req)
 }
 
+// UobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboardingValidatePostWithBody SaaS Onboarding: Validate connection
+//
+// OpenAPI documentation:
+//
+// Synchronously test a SaaS connector's **submitted** credentials against the vendor. Unlike create/update this is not fire-and-forget: it returns a verdict at HTTP 200 for every outcome — `success:true` when the vendor accepts the credentials, otherwise `success:false` with the vendor's HTTP `code` (or 502 unreachable / 504 timeout), a normalized `reason` and a specific `detail`. When the credentials work but a vendor account setting blocks the connector, `code` is absent and `detail` names the setting. A malformed/missing body is a 422. Keyed on `provider`; tests submitted values only (no stored-credential testing). `connectorName` is optional and is not used or persisted by validation.
 func (c *Client) UobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboardingValidatePostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewUobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboardingValidatePostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -502,6 +647,11 @@ func (c *Client) UobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboardingValidate
 	return c.Client.Do(req)
 }
 
+// UobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboardingValidatePost SaaS Onboarding: Validate connection
+//
+// OpenAPI documentation:
+//
+// Synchronously test a SaaS connector's **submitted** credentials against the vendor. Unlike create/update this is not fire-and-forget: it returns a verdict at HTTP 200 for every outcome — `success:true` when the vendor accepts the credentials, otherwise `success:false` with the vendor's HTTP `code` (or 502 unreachable / 504 timeout), a normalized `reason` and a specific `detail`. When the credentials work but a vendor account setting blocks the connector, `code` is absent and `detail` names the setting. A malformed/missing body is a 422. Keyed on `provider`; tests submitted values only (no stored-credential testing). `connectorName` is optional and is not used or persisted by validation.
 func (c *Client) UobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboardingValidatePost(ctx context.Context, orgId string, body UobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboardingValidatePostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewUobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboardingValidatePostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -514,6 +664,11 @@ func (c *Client) UobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboardingValidate
 	return c.Client.Do(req)
 }
 
+// UobsDeleteSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdDelete SaaS Onboarding: Delete
+//
+// OpenAPI documentation:
+//
+// Delete a SaaS connector and its stored credential(s). Async acceptance; id-only (the subscriber reads the provider + credential ids from the connector record).
 func (c *Client) UobsDeleteSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdDelete(ctx context.Context, orgId string, connectorId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewUobsDeleteSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdDeleteRequest(c.Server, orgId, connectorId)
 	if err != nil {
@@ -526,6 +681,11 @@ func (c *Client) UobsDeleteSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorI
 	return c.Client.Do(req)
 }
 
+// UobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdPutWithBody SaaS Onboarding: Update
+//
+// OpenAPI documentation:
+//
+// Update an existing SaaS connector (partial). Supply `credentials` to rotate the stored secret. Async acceptance. Generic request keyed on `provider`.
 func (c *Client) UobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdPutWithBody(ctx context.Context, orgId string, connectorId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewUobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdPutRequestWithBody(c.Server, orgId, connectorId, contentType, body)
 	if err != nil {
@@ -538,6 +698,11 @@ func (c *Client) UobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorI
 	return c.Client.Do(req)
 }
 
+// UobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdPut SaaS Onboarding: Update
+//
+// OpenAPI documentation:
+//
+// Update an existing SaaS connector (partial). Supply `credentials` to rotate the stored secret. Async acceptance. Generic request keyed on `provider`.
 func (c *Client) UobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdPut(ctx context.Context, orgId string, connectorId string, body UobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdPutJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewUobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdPutRequest(c.Server, orgId, connectorId, body)
 	if err != nil {
@@ -550,6 +715,11 @@ func (c *Client) UobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorI
 	return c.Client.Do(req)
 }
 
+// UobsCollectSaasConnectorUobsV1OrgsOrgIdSaasOnboardingConnectorIdCollectPost SaaS Onboarding: Collect now
+//
+// OpenAPI documentation:
+//
+// Trigger an on-demand data collection for an existing SaaS connector. Async acceptance; id-only (no credentials). The subscriber republishes a Collect event and data-inventory runs a one-off collection — the result surfaces via the connector status (lastRunStatus/executionStatus), not this response.
 func (c *Client) UobsCollectSaasConnectorUobsV1OrgsOrgIdSaasOnboardingConnectorIdCollectPost(ctx context.Context, orgId string, connectorId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewUobsCollectSaasConnectorUobsV1OrgsOrgIdSaasOnboardingConnectorIdCollectPostRequest(c.Server, orgId, connectorId)
 	if err != nil {
@@ -563,6 +733,12 @@ func (c *Client) UobsCollectSaasConnectorUobsV1OrgsOrgIdSaasOnboardingConnectorI
 }
 
 // NewUobsListConnectorsUobsV1OrgsOrgIdCloudConnectorsGetRequest generates requests for UobsListConnectorsUobsV1OrgsOrgIdCloudConnectorsGet
+//
+// # NewUobsListConnectorsUobsV1OrgsOrgIdCloudConnectorsGetRequest List connectors for cloud Accounts in the Organization
+//
+// OpenAPI documentation:
+//
+// List all connectors for the organization with optional filtering
 func NewUobsListConnectorsUobsV1OrgsOrgIdCloudConnectorsGetRequest(server string, orgId string, params *UobsListConnectorsUobsV1OrgsOrgIdCloudConnectorsGetParams) (*http.Request, error) {
 	var err error
 
@@ -648,6 +824,12 @@ func NewUobsListConnectorsUobsV1OrgsOrgIdCloudConnectorsGetRequest(server string
 }
 
 // NewUobsGetConnectorsCountUobsV1OrgsOrgIdCloudConnectorsCountGetRequest generates requests for UobsGetConnectorsCountUobsV1OrgsOrgIdCloudConnectorsCountGet
+//
+// # NewUobsGetConnectorsCountUobsV1OrgsOrgIdCloudConnectorsCountGetRequest Get connectors count by provider
+//
+// OpenAPI documentation:
+//
+// Get count of connectors grouped by provider for the organization
 func NewUobsGetConnectorsCountUobsV1OrgsOrgIdCloudConnectorsCountGetRequest(server string, orgId string) (*http.Request, error) {
 	var err error
 
@@ -682,6 +864,12 @@ func NewUobsGetConnectorsCountUobsV1OrgsOrgIdCloudConnectorsCountGetRequest(serv
 }
 
 // NewUobsGetConnectorStatusUobsV1OrgsOrgIdCloudConnectorsStatusGetRequest generates requests for UobsGetConnectorStatusUobsV1OrgsOrgIdCloudConnectorsStatusGet
+//
+// # NewUobsGetConnectorStatusUobsV1OrgsOrgIdCloudConnectorsStatusGetRequest Get status for all enabled products for a given connector
+//
+// OpenAPI documentation:
+//
+// Get status for all enabled products for a given connector along with errors, if any.
 func NewUobsGetConnectorStatusUobsV1OrgsOrgIdCloudConnectorsStatusGetRequest(server string, orgId string, params *UobsGetConnectorStatusUobsV1OrgsOrgIdCloudConnectorsStatusGetParams) (*http.Request, error) {
 	var err error
 
@@ -751,6 +939,12 @@ func NewUobsGetConnectorStatusUobsV1OrgsOrgIdCloudConnectorsStatusGetRequest(ser
 }
 
 // NewUobsGetConnectorUobsV1OrgsOrgIdCloudConnectorsIdentifierGetRequest generates requests for UobsGetConnectorUobsV1OrgsOrgIdCloudConnectorsIdentifierGet
+//
+// # NewUobsGetConnectorUobsV1OrgsOrgIdCloudConnectorsIdentifierGetRequest Get information about a onboarded connector
+//
+// OpenAPI documentation:
+//
+// Retrieve a connector by its identifier
 func NewUobsGetConnectorUobsV1OrgsOrgIdCloudConnectorsIdentifierGetRequest(server string, orgId string, identifier string) (*http.Request, error) {
 	var err error
 
@@ -792,6 +986,12 @@ func NewUobsGetConnectorUobsV1OrgsOrgIdCloudConnectorsIdentifierGetRequest(serve
 }
 
 // NewUobsValidateDatabricksUobsV1OrgsOrgIdCloudDatabricksValidatePostRequest calls the generic UobsValidateDatabricksUobsV1OrgsOrgIdCloudDatabricksValidatePost builder with application/json body
+//
+// NewUobsValidateDatabricksUobsV1OrgsOrgIdCloudDatabricksValidatePostRequest Databricks Onboarding: Validate connection
+//
+// OpenAPI documentation:
+//
+// Synchronously test **submitted** Databricks credentials and configuration. Returns HTTP 200 for every outcome: `success:true` when Databricks accepts them, otherwise `success:false` with the vendor HTTP `code` (or 502 unreachable / 504 timeout), a normalized `reason` and a specific `detail`. A malformed body is a 422.
 func NewUobsValidateDatabricksUobsV1OrgsOrgIdCloudDatabricksValidatePostRequest(server string, orgId string, body UobsValidateDatabricksUobsV1OrgsOrgIdCloudDatabricksValidatePostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -803,6 +1003,12 @@ func NewUobsValidateDatabricksUobsV1OrgsOrgIdCloudDatabricksValidatePostRequest(
 }
 
 // NewUobsValidateDatabricksUobsV1OrgsOrgIdCloudDatabricksValidatePostRequestWithBody generates requests for UobsValidateDatabricksUobsV1OrgsOrgIdCloudDatabricksValidatePost with any type of body
+//
+// NewUobsValidateDatabricksUobsV1OrgsOrgIdCloudDatabricksValidatePostRequestWithBody Databricks Onboarding: Validate connection
+//
+// OpenAPI documentation:
+//
+// Synchronously test **submitted** Databricks credentials and configuration. Returns HTTP 200 for every outcome: `success:true` when Databricks accepts them, otherwise `success:false` with the vendor HTTP `code` (or 502 unreachable / 504 timeout), a normalized `reason` and a specific `detail`. A malformed body is a 422.
 func NewUobsValidateDatabricksUobsV1OrgsOrgIdCloudDatabricksValidatePostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -839,6 +1045,12 @@ func NewUobsValidateDatabricksUobsV1OrgsOrgIdCloudDatabricksValidatePostRequestW
 }
 
 // NewUobsTriggerOnboardingDeleteUobsV1OrgsOrgIdCloudOnboardingDeleteRequest generates requests for UobsTriggerOnboardingDeleteUobsV1OrgsOrgIdCloudOnboardingDelete
+//
+// NewUobsTriggerOnboardingDeleteUobsV1OrgsOrgIdCloudOnboardingDeleteRequest Onboarding: Delete
+//
+// OpenAPI documentation:
+//
+// Remove an existing cloud connector for AWS, Azure, GCP, Snowflake, or Databricks.
 func NewUobsTriggerOnboardingDeleteUobsV1OrgsOrgIdCloudOnboardingDeleteRequest(server string, orgId string, params *UobsTriggerOnboardingDeleteUobsV1OrgsOrgIdCloudOnboardingDeleteParams) (*http.Request, error) {
 	var err error
 
@@ -904,6 +1116,12 @@ func NewUobsTriggerOnboardingDeleteUobsV1OrgsOrgIdCloudOnboardingDeleteRequest(s
 }
 
 // NewUobsTriggerOnboardingPostDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksPostRequest calls the generic UobsTriggerOnboardingPostDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksPost builder with application/json body
+//
+// NewUobsTriggerOnboardingPostDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksPostRequest Onboarding Databricks: Create
+//
+// OpenAPI documentation:
+//
+// Onboard a new Databricks connector. The service principal client secret is stored by the subscriber and never echoed back.
 func NewUobsTriggerOnboardingPostDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksPostRequest(server string, orgId string, body UobsTriggerOnboardingPostDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksPostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -915,6 +1133,12 @@ func NewUobsTriggerOnboardingPostDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabri
 }
 
 // NewUobsTriggerOnboardingPostDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksPostRequestWithBody generates requests for UobsTriggerOnboardingPostDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksPost with any type of body
+//
+// NewUobsTriggerOnboardingPostDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksPostRequestWithBody Onboarding Databricks: Create
+//
+// OpenAPI documentation:
+//
+// Onboard a new Databricks connector. The service principal client secret is stored by the subscriber and never echoed back.
 func NewUobsTriggerOnboardingPostDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksPostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -951,6 +1175,12 @@ func NewUobsTriggerOnboardingPostDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabri
 }
 
 // NewUobsTriggerOnboardingPutDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksConnectorIdPutRequest calls the generic UobsTriggerOnboardingPutDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksConnectorIdPut builder with application/json body
+//
+// NewUobsTriggerOnboardingPutDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksConnectorIdPutRequest Onboarding Databricks: Update
+//
+// OpenAPI documentation:
+//
+// Update an existing Databricks connector. Supply `ClientId` and `ClientSecret` together to rotate the stored credential. `AccountId` cannot be changed.
 func NewUobsTriggerOnboardingPutDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksConnectorIdPutRequest(server string, orgId string, connectorId string, body UobsTriggerOnboardingPutDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksConnectorIdPutJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -962,6 +1192,12 @@ func NewUobsTriggerOnboardingPutDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabric
 }
 
 // NewUobsTriggerOnboardingPutDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksConnectorIdPutRequestWithBody generates requests for UobsTriggerOnboardingPutDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksConnectorIdPut with any type of body
+//
+// NewUobsTriggerOnboardingPutDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksConnectorIdPutRequestWithBody Onboarding Databricks: Update
+//
+// OpenAPI documentation:
+//
+// Update an existing Databricks connector. Supply `ClientId` and `ClientSecret` together to rotate the stored credential. `AccountId` cannot be changed.
 func NewUobsTriggerOnboardingPutDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksConnectorIdPutRequestWithBody(server string, orgId string, connectorId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1005,6 +1241,12 @@ func NewUobsTriggerOnboardingPutDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabric
 }
 
 // NewUobsTriggerOnboardingPostGcpUobsV1OrgsOrgIdCloudOnboardingGcpPostRequest calls the generic UobsTriggerOnboardingPostGcpUobsV1OrgsOrgIdCloudOnboardingGcpPost builder with application/json body
+//
+// NewUobsTriggerOnboardingPostGcpUobsV1OrgsOrgIdCloudOnboardingGcpPostRequest Onboarding GCP: Create
+//
+// OpenAPI documentation:
+//
+// Onboard a new GCP bill connect connector.
 func NewUobsTriggerOnboardingPostGcpUobsV1OrgsOrgIdCloudOnboardingGcpPostRequest(server string, orgId string, body UobsTriggerOnboardingPostGcpUobsV1OrgsOrgIdCloudOnboardingGcpPostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -1016,6 +1258,12 @@ func NewUobsTriggerOnboardingPostGcpUobsV1OrgsOrgIdCloudOnboardingGcpPostRequest
 }
 
 // NewUobsTriggerOnboardingPostGcpUobsV1OrgsOrgIdCloudOnboardingGcpPostRequestWithBody generates requests for UobsTriggerOnboardingPostGcpUobsV1OrgsOrgIdCloudOnboardingGcpPost with any type of body
+//
+// NewUobsTriggerOnboardingPostGcpUobsV1OrgsOrgIdCloudOnboardingGcpPostRequestWithBody Onboarding GCP: Create
+//
+// OpenAPI documentation:
+//
+// Onboard a new GCP bill connect connector.
 func NewUobsTriggerOnboardingPostGcpUobsV1OrgsOrgIdCloudOnboardingGcpPostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1052,6 +1300,12 @@ func NewUobsTriggerOnboardingPostGcpUobsV1OrgsOrgIdCloudOnboardingGcpPostRequest
 }
 
 // NewUobsTriggerOnboardingPutGcpUobsV1OrgsOrgIdCloudOnboardingGcpConnectorIdPutRequest calls the generic UobsTriggerOnboardingPutGcpUobsV1OrgsOrgIdCloudOnboardingGcpConnectorIdPut builder with application/json body
+//
+// NewUobsTriggerOnboardingPutGcpUobsV1OrgsOrgIdCloudOnboardingGcpConnectorIdPutRequest Onboarding GCP: Update
+//
+// OpenAPI documentation:
+//
+// Update an existing GCP bill connect connector.
 func NewUobsTriggerOnboardingPutGcpUobsV1OrgsOrgIdCloudOnboardingGcpConnectorIdPutRequest(server string, orgId string, connectorId string, body UobsTriggerOnboardingPutGcpUobsV1OrgsOrgIdCloudOnboardingGcpConnectorIdPutJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -1063,6 +1317,12 @@ func NewUobsTriggerOnboardingPutGcpUobsV1OrgsOrgIdCloudOnboardingGcpConnectorIdP
 }
 
 // NewUobsTriggerOnboardingPutGcpUobsV1OrgsOrgIdCloudOnboardingGcpConnectorIdPutRequestWithBody generates requests for UobsTriggerOnboardingPutGcpUobsV1OrgsOrgIdCloudOnboardingGcpConnectorIdPut with any type of body
+//
+// NewUobsTriggerOnboardingPutGcpUobsV1OrgsOrgIdCloudOnboardingGcpConnectorIdPutRequestWithBody Onboarding GCP: Update
+//
+// OpenAPI documentation:
+//
+// Update an existing GCP bill connect connector.
 func NewUobsTriggerOnboardingPutGcpUobsV1OrgsOrgIdCloudOnboardingGcpConnectorIdPutRequestWithBody(server string, orgId string, connectorId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1106,6 +1366,12 @@ func NewUobsTriggerOnboardingPutGcpUobsV1OrgsOrgIdCloudOnboardingGcpConnectorIdP
 }
 
 // NewUobsTriggerOnboardingPostSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakePostRequest calls the generic UobsTriggerOnboardingPostSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakePost builder with application/json body
+//
+// NewUobsTriggerOnboardingPostSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakePostRequest Onboarding Snowflake: Create
+//
+// OpenAPI documentation:
+//
+// Onboard a new Snowflake connector. The programmatic access token is stored by the subscriber and never echoed back.
 func NewUobsTriggerOnboardingPostSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakePostRequest(server string, orgId string, body UobsTriggerOnboardingPostSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakePostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -1117,6 +1383,12 @@ func NewUobsTriggerOnboardingPostSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflak
 }
 
 // NewUobsTriggerOnboardingPostSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakePostRequestWithBody generates requests for UobsTriggerOnboardingPostSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakePost with any type of body
+//
+// NewUobsTriggerOnboardingPostSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakePostRequestWithBody Onboarding Snowflake: Create
+//
+// OpenAPI documentation:
+//
+// Onboard a new Snowflake connector. The programmatic access token is stored by the subscriber and never echoed back.
 func NewUobsTriggerOnboardingPostSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakePostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1153,6 +1425,12 @@ func NewUobsTriggerOnboardingPostSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflak
 }
 
 // NewUobsTriggerOnboardingPutSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdPutRequest calls the generic UobsTriggerOnboardingPutSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdPut builder with application/json body
+//
+// NewUobsTriggerOnboardingPutSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdPutRequest Onboarding Snowflake: Update
+//
+// OpenAPI documentation:
+//
+// Update an existing Snowflake connector. Supply `ProgrammaticAccessToken` to rotate the stored credential. `AccountId` cannot be changed.
 func NewUobsTriggerOnboardingPutSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdPutRequest(server string, orgId string, connectorId string, body UobsTriggerOnboardingPutSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdPutJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -1164,6 +1442,12 @@ func NewUobsTriggerOnboardingPutSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflake
 }
 
 // NewUobsTriggerOnboardingPutSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdPutRequestWithBody generates requests for UobsTriggerOnboardingPutSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdPut with any type of body
+//
+// NewUobsTriggerOnboardingPutSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdPutRequestWithBody Onboarding Snowflake: Update
+//
+// OpenAPI documentation:
+//
+// Update an existing Snowflake connector. Supply `ProgrammaticAccessToken` to rotate the stored credential. `AccountId` cannot be changed.
 func NewUobsTriggerOnboardingPutSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdPutRequestWithBody(server string, orgId string, connectorId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1207,6 +1491,12 @@ func NewUobsTriggerOnboardingPutSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflake
 }
 
 // NewUobsTriggerCollectSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdCollectPostRequest generates requests for UobsTriggerCollectSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdCollectPost
+//
+// NewUobsTriggerCollectSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdCollectPostRequest Onboarding Snowflake: Collect now
+//
+// OpenAPI documentation:
+//
+// Trigger an on-demand data collection for an existing Snowflake connector. Async acceptance; id-only (no credentials).
 func NewUobsTriggerCollectSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdCollectPostRequest(server string, orgId string, connectorId string) (*http.Request, error) {
 	var err error
 
@@ -1248,6 +1538,12 @@ func NewUobsTriggerCollectSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnec
 }
 
 // NewUobsValidateSnowflakeUobsV1OrgsOrgIdCloudSnowflakeValidatePostRequest calls the generic UobsValidateSnowflakeUobsV1OrgsOrgIdCloudSnowflakeValidatePost builder with application/json body
+//
+// NewUobsValidateSnowflakeUobsV1OrgsOrgIdCloudSnowflakeValidatePostRequest Snowflake Onboarding: Validate connection
+//
+// OpenAPI documentation:
+//
+// Synchronously test **submitted** Snowflake credentials. Returns HTTP 200 for every outcome: `success:true` when Snowflake accepts them, otherwise `success:false` with the vendor HTTP `code` (or 502 unreachable / 504 timeout), a normalized `reason` and a specific `detail`. A malformed body is a 422.
 func NewUobsValidateSnowflakeUobsV1OrgsOrgIdCloudSnowflakeValidatePostRequest(server string, orgId string, body UobsValidateSnowflakeUobsV1OrgsOrgIdCloudSnowflakeValidatePostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -1259,6 +1555,12 @@ func NewUobsValidateSnowflakeUobsV1OrgsOrgIdCloudSnowflakeValidatePostRequest(se
 }
 
 // NewUobsValidateSnowflakeUobsV1OrgsOrgIdCloudSnowflakeValidatePostRequestWithBody generates requests for UobsValidateSnowflakeUobsV1OrgsOrgIdCloudSnowflakeValidatePost with any type of body
+//
+// NewUobsValidateSnowflakeUobsV1OrgsOrgIdCloudSnowflakeValidatePostRequestWithBody Snowflake Onboarding: Validate connection
+//
+// OpenAPI documentation:
+//
+// Synchronously test **submitted** Snowflake credentials. Returns HTTP 200 for every outcome: `success:true` when Snowflake accepts them, otherwise `success:false` with the vendor HTTP `code` (or 502 unreachable / 504 timeout), a normalized `reason` and a specific `detail`. A malformed body is a 422.
 func NewUobsValidateSnowflakeUobsV1OrgsOrgIdCloudSnowflakeValidatePostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1295,6 +1597,12 @@ func NewUobsValidateSnowflakeUobsV1OrgsOrgIdCloudSnowflakeValidatePostRequestWit
 }
 
 // NewUobsListConnectorsUobsV1OrgsOrgIdSaasConnectorsGetRequest generates requests for UobsListConnectorsUobsV1OrgsOrgIdSaasConnectorsGet
+//
+// # NewUobsListConnectorsUobsV1OrgsOrgIdSaasConnectorsGetRequest List AICM (SaaS) connectors for the Organization
+//
+// OpenAPI documentation:
+//
+// List all AICM connectors for the organization with optional filtering.
 func NewUobsListConnectorsUobsV1OrgsOrgIdSaasConnectorsGetRequest(server string, orgId string, params *UobsListConnectorsUobsV1OrgsOrgIdSaasConnectorsGetParams) (*http.Request, error) {
 	var err error
 
@@ -1392,6 +1700,12 @@ func NewUobsListConnectorsUobsV1OrgsOrgIdSaasConnectorsGetRequest(server string,
 }
 
 // NewUobsGetConnectorsCountUobsV1OrgsOrgIdSaasConnectorsCountGetRequest generates requests for UobsGetConnectorsCountUobsV1OrgsOrgIdSaasConnectorsCountGet
+//
+// # NewUobsGetConnectorsCountUobsV1OrgsOrgIdSaasConnectorsCountGetRequest Get AICM (SaaS) connector counts by provider
+//
+// OpenAPI documentation:
+//
+// Count of AICM connectors grouped by provider for the organization.
 func NewUobsGetConnectorsCountUobsV1OrgsOrgIdSaasConnectorsCountGetRequest(server string, orgId string) (*http.Request, error) {
 	var err error
 
@@ -1426,6 +1740,12 @@ func NewUobsGetConnectorsCountUobsV1OrgsOrgIdSaasConnectorsCountGetRequest(serve
 }
 
 // NewUobsGetConnectorStatusUobsV1OrgsOrgIdSaasConnectorsStatusGetRequest generates requests for UobsGetConnectorStatusUobsV1OrgsOrgIdSaasConnectorsStatusGet
+//
+// # NewUobsGetConnectorStatusUobsV1OrgsOrgIdSaasConnectorsStatusGetRequest Get status for all products of an AICM (SaaS) connector
+//
+// OpenAPI documentation:
+//
+// Get status for all products of a given AICM connector, with errors if any.
 func NewUobsGetConnectorStatusUobsV1OrgsOrgIdSaasConnectorsStatusGetRequest(server string, orgId string, params *UobsGetConnectorStatusUobsV1OrgsOrgIdSaasConnectorsStatusGetParams) (*http.Request, error) {
 	var err error
 
@@ -1483,6 +1803,12 @@ func NewUobsGetConnectorStatusUobsV1OrgsOrgIdSaasConnectorsStatusGetRequest(serv
 }
 
 // NewUobsGetConnectorUobsV1OrgsOrgIdSaasConnectorsIdentifierGetRequest generates requests for UobsGetConnectorUobsV1OrgsOrgIdSaasConnectorsIdentifierGet
+//
+// # NewUobsGetConnectorUobsV1OrgsOrgIdSaasConnectorsIdentifierGetRequest Get an AICM (SaaS) connector by id
+//
+// OpenAPI documentation:
+//
+// Retrieve an AICM connector by its identifier.
 func NewUobsGetConnectorUobsV1OrgsOrgIdSaasConnectorsIdentifierGetRequest(server string, orgId string, identifier string) (*http.Request, error) {
 	var err error
 
@@ -1524,6 +1850,12 @@ func NewUobsGetConnectorUobsV1OrgsOrgIdSaasConnectorsIdentifierGetRequest(server
 }
 
 // NewUobsCreateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingPostRequest calls the generic UobsCreateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingPost builder with application/json body
+//
+// NewUobsCreateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingPostRequest SaaS Onboarding: Create
+//
+// OpenAPI documentation:
+//
+// Create a new SaaS connector. Async: stores the credential, emits the onboarding event and returns an acceptance. Generic request keyed on `provider`; the provider-specific fields are validated against the connector.
 func NewUobsCreateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingPostRequest(server string, orgId string, body UobsCreateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingPostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -1535,6 +1867,12 @@ func NewUobsCreateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingPostRequest(server 
 }
 
 // NewUobsCreateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingPostRequestWithBody generates requests for UobsCreateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingPost with any type of body
+//
+// NewUobsCreateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingPostRequestWithBody SaaS Onboarding: Create
+//
+// OpenAPI documentation:
+//
+// Create a new SaaS connector. Async: stores the credential, emits the onboarding event and returns an acceptance. Generic request keyed on `provider`; the provider-specific fields are validated against the connector.
 func NewUobsCreateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingPostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1571,6 +1909,12 @@ func NewUobsCreateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingPostRequestWithBody
 }
 
 // NewUobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboardingValidatePostRequest calls the generic UobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboardingValidatePost builder with application/json body
+//
+// NewUobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboardingValidatePostRequest SaaS Onboarding: Validate connection
+//
+// OpenAPI documentation:
+//
+// Synchronously test a SaaS connector's **submitted** credentials against the vendor. Unlike create/update this is not fire-and-forget: it returns a verdict at HTTP 200 for every outcome — `success:true` when the vendor accepts the credentials, otherwise `success:false` with the vendor's HTTP `code` (or 502 unreachable / 504 timeout), a normalized `reason` and a specific `detail`. When the credentials work but a vendor account setting blocks the connector, `code` is absent and `detail` names the setting. A malformed/missing body is a 422. Keyed on `provider`; tests submitted values only (no stored-credential testing). `connectorName` is optional and is not used or persisted by validation.
 func NewUobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboardingValidatePostRequest(server string, orgId string, body UobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboardingValidatePostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -1582,6 +1926,12 @@ func NewUobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboardingValidatePostReque
 }
 
 // NewUobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboardingValidatePostRequestWithBody generates requests for UobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboardingValidatePost with any type of body
+//
+// NewUobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboardingValidatePostRequestWithBody SaaS Onboarding: Validate connection
+//
+// OpenAPI documentation:
+//
+// Synchronously test a SaaS connector's **submitted** credentials against the vendor. Unlike create/update this is not fire-and-forget: it returns a verdict at HTTP 200 for every outcome — `success:true` when the vendor accepts the credentials, otherwise `success:false` with the vendor's HTTP `code` (or 502 unreachable / 504 timeout), a normalized `reason` and a specific `detail`. When the credentials work but a vendor account setting blocks the connector, `code` is absent and `detail` names the setting. A malformed/missing body is a 422. Keyed on `provider`; tests submitted values only (no stored-credential testing). `connectorName` is optional and is not used or persisted by validation.
 func NewUobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboardingValidatePostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1618,6 +1968,12 @@ func NewUobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboardingValidatePostReque
 }
 
 // NewUobsDeleteSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdDeleteRequest generates requests for UobsDeleteSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdDelete
+//
+// NewUobsDeleteSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdDeleteRequest SaaS Onboarding: Delete
+//
+// OpenAPI documentation:
+//
+// Delete a SaaS connector and its stored credential(s). Async acceptance; id-only (the subscriber reads the provider + credential ids from the connector record).
 func NewUobsDeleteSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdDeleteRequest(server string, orgId string, connectorId string) (*http.Request, error) {
 	var err error
 
@@ -1659,6 +2015,12 @@ func NewUobsDeleteSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdDeleteRe
 }
 
 // NewUobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdPutRequest calls the generic UobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdPut builder with application/json body
+//
+// NewUobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdPutRequest SaaS Onboarding: Update
+//
+// OpenAPI documentation:
+//
+// Update an existing SaaS connector (partial). Supply `credentials` to rotate the stored secret. Async acceptance. Generic request keyed on `provider`.
 func NewUobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdPutRequest(server string, orgId string, connectorId string, body UobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdPutJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -1670,6 +2032,12 @@ func NewUobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdPutReque
 }
 
 // NewUobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdPutRequestWithBody generates requests for UobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdPut with any type of body
+//
+// NewUobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdPutRequestWithBody SaaS Onboarding: Update
+//
+// OpenAPI documentation:
+//
+// Update an existing SaaS connector (partial). Supply `credentials` to rotate the stored secret. Async acceptance. Generic request keyed on `provider`.
 func NewUobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdPutRequestWithBody(server string, orgId string, connectorId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1713,6 +2081,12 @@ func NewUobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdPutReque
 }
 
 // NewUobsCollectSaasConnectorUobsV1OrgsOrgIdSaasOnboardingConnectorIdCollectPostRequest generates requests for UobsCollectSaasConnectorUobsV1OrgsOrgIdSaasOnboardingConnectorIdCollectPost
+//
+// NewUobsCollectSaasConnectorUobsV1OrgsOrgIdSaasOnboardingConnectorIdCollectPostRequest SaaS Onboarding: Collect now
+//
+// OpenAPI documentation:
+//
+// Trigger an on-demand data collection for an existing SaaS connector. Async acceptance; id-only (no credentials). The subscriber republishes a Collect event and data-inventory runs a one-off collection — the result surfaces via the connector status (lastRunStatus/executionStatus), not this response.
 func NewUobsCollectSaasConnectorUobsV1OrgsOrgIdSaasOnboardingConnectorIdCollectPostRequest(server string, orgId string, connectorId string) (*http.Request, error) {
 	var err error
 

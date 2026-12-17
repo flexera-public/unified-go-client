@@ -786,6 +786,11 @@ type CredOracleCredentialUpdateProjectJSONRequestBody = CredUpdateOrgRequestBody
 // CredOracleCredentialCreateProjectJSONRequestBody defines body for CredOracleCredentialCreateProject for application/json ContentType.
 type CredOracleCredentialCreateProjectJSONRequestBody = CredCreateOrgRequestBody6
 
+// CredCredentialIndexOrg Index a list of Credentials
+//
+// OpenAPI documentation:
+//
+// Index a list of Credentials using optional filters.
 func (c *Client) CredCredentialIndexOrg(ctx context.Context, orgId int64, params *CredCredentialIndexOrgParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredCredentialIndexOrgRequest(c.Server, orgId, params)
 	if err != nil {
@@ -798,6 +803,11 @@ func (c *Client) CredCredentialIndexOrg(ctx context.Context, orgId int64, params
 	return c.Client.Do(req)
 }
 
+// CredAPIKeyCredentialShowOrg Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'API Key' scheme.
 func (c *Client) CredAPIKeyCredentialShowOrg(ctx context.Context, orgId int64, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredAPIKeyCredentialShowOrgRequest(c.Server, orgId, id)
 	if err != nil {
@@ -810,6 +820,11 @@ func (c *Client) CredAPIKeyCredentialShowOrg(ctx context.Context, orgId int64, i
 	return c.Client.Do(req)
 }
 
+// CredAPIKeyCredentialUpdateOrgWithBody Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'API Key' scheme.
 func (c *Client) CredAPIKeyCredentialUpdateOrgWithBody(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredAPIKeyCredentialUpdateOrgRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -822,6 +837,11 @@ func (c *Client) CredAPIKeyCredentialUpdateOrgWithBody(ctx context.Context, orgI
 	return c.Client.Do(req)
 }
 
+// CredAPIKeyCredentialUpdateOrg Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'API Key' scheme.
 func (c *Client) CredAPIKeyCredentialUpdateOrg(ctx context.Context, orgId int64, id string, body CredAPIKeyCredentialUpdateOrgJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredAPIKeyCredentialUpdateOrgRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -834,6 +854,11 @@ func (c *Client) CredAPIKeyCredentialUpdateOrg(ctx context.Context, orgId int64,
 	return c.Client.Do(req)
 }
 
+// CredAPIKeyCredentialCreateOrgWithBody Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'API Key' scheme.
 func (c *Client) CredAPIKeyCredentialCreateOrgWithBody(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredAPIKeyCredentialCreateOrgRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -846,6 +871,11 @@ func (c *Client) CredAPIKeyCredentialCreateOrgWithBody(ctx context.Context, orgI
 	return c.Client.Do(req)
 }
 
+// CredAPIKeyCredentialCreateOrg Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'API Key' scheme.
 func (c *Client) CredAPIKeyCredentialCreateOrg(ctx context.Context, orgId int64, id string, body CredAPIKeyCredentialCreateOrgJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredAPIKeyCredentialCreateOrgRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -858,6 +888,11 @@ func (c *Client) CredAPIKeyCredentialCreateOrg(ctx context.Context, orgId int64,
 	return c.Client.Do(req)
 }
 
+// CredAWSSTSCredentialShowOrg Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'AWS STS' scheme.
 func (c *Client) CredAWSSTSCredentialShowOrg(ctx context.Context, orgId int64, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredAWSSTSCredentialShowOrgRequest(c.Server, orgId, id)
 	if err != nil {
@@ -870,6 +905,11 @@ func (c *Client) CredAWSSTSCredentialShowOrg(ctx context.Context, orgId int64, i
 	return c.Client.Do(req)
 }
 
+// CredAWSSTSCredentialUpdateOrgWithBody Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'AWS STS' scheme.
 func (c *Client) CredAWSSTSCredentialUpdateOrgWithBody(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredAWSSTSCredentialUpdateOrgRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -882,6 +922,11 @@ func (c *Client) CredAWSSTSCredentialUpdateOrgWithBody(ctx context.Context, orgI
 	return c.Client.Do(req)
 }
 
+// CredAWSSTSCredentialUpdateOrg Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'AWS STS' scheme.
 func (c *Client) CredAWSSTSCredentialUpdateOrg(ctx context.Context, orgId int64, id string, body CredAWSSTSCredentialUpdateOrgJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredAWSSTSCredentialUpdateOrgRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -894,6 +939,11 @@ func (c *Client) CredAWSSTSCredentialUpdateOrg(ctx context.Context, orgId int64,
 	return c.Client.Do(req)
 }
 
+// CredAWSSTSCredentialCreateOrgWithBody Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'AWS STS' scheme.
 func (c *Client) CredAWSSTSCredentialCreateOrgWithBody(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredAWSSTSCredentialCreateOrgRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -906,6 +956,11 @@ func (c *Client) CredAWSSTSCredentialCreateOrgWithBody(ctx context.Context, orgI
 	return c.Client.Do(req)
 }
 
+// CredAWSSTSCredentialCreateOrg Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'AWS STS' scheme.
 func (c *Client) CredAWSSTSCredentialCreateOrg(ctx context.Context, orgId int64, id string, body CredAWSSTSCredentialCreateOrgJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredAWSSTSCredentialCreateOrgRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -918,6 +973,11 @@ func (c *Client) CredAWSSTSCredentialCreateOrg(ctx context.Context, orgId int64,
 	return c.Client.Do(req)
 }
 
+// CredAWSCredentialShowOrg Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'AWS' scheme.
 func (c *Client) CredAWSCredentialShowOrg(ctx context.Context, orgId int64, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredAWSCredentialShowOrgRequest(c.Server, orgId, id)
 	if err != nil {
@@ -930,6 +990,11 @@ func (c *Client) CredAWSCredentialShowOrg(ctx context.Context, orgId int64, id s
 	return c.Client.Do(req)
 }
 
+// CredAWSCredentialUpdateOrgWithBody Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'AWS' scheme.
 func (c *Client) CredAWSCredentialUpdateOrgWithBody(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredAWSCredentialUpdateOrgRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -942,6 +1007,11 @@ func (c *Client) CredAWSCredentialUpdateOrgWithBody(ctx context.Context, orgId i
 	return c.Client.Do(req)
 }
 
+// CredAWSCredentialUpdateOrg Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'AWS' scheme.
 func (c *Client) CredAWSCredentialUpdateOrg(ctx context.Context, orgId int64, id string, body CredAWSCredentialUpdateOrgJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredAWSCredentialUpdateOrgRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -954,6 +1024,11 @@ func (c *Client) CredAWSCredentialUpdateOrg(ctx context.Context, orgId int64, id
 	return c.Client.Do(req)
 }
 
+// CredAWSCredentialCreateOrgWithBody Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'AWS' scheme.
 func (c *Client) CredAWSCredentialCreateOrgWithBody(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredAWSCredentialCreateOrgRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -966,6 +1041,11 @@ func (c *Client) CredAWSCredentialCreateOrgWithBody(ctx context.Context, orgId i
 	return c.Client.Do(req)
 }
 
+// CredAWSCredentialCreateOrg Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'AWS' scheme.
 func (c *Client) CredAWSCredentialCreateOrg(ctx context.Context, orgId int64, id string, body CredAWSCredentialCreateOrgJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredAWSCredentialCreateOrgRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -978,6 +1058,11 @@ func (c *Client) CredAWSCredentialCreateOrg(ctx context.Context, orgId int64, id
 	return c.Client.Do(req)
 }
 
+// CredBasicCredentialShowOrg Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'Basic' scheme.
 func (c *Client) CredBasicCredentialShowOrg(ctx context.Context, orgId int64, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredBasicCredentialShowOrgRequest(c.Server, orgId, id)
 	if err != nil {
@@ -990,6 +1075,11 @@ func (c *Client) CredBasicCredentialShowOrg(ctx context.Context, orgId int64, id
 	return c.Client.Do(req)
 }
 
+// CredBasicCredentialUpdateOrgWithBody Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'Basic' scheme.
 func (c *Client) CredBasicCredentialUpdateOrgWithBody(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredBasicCredentialUpdateOrgRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -1002,6 +1092,11 @@ func (c *Client) CredBasicCredentialUpdateOrgWithBody(ctx context.Context, orgId
 	return c.Client.Do(req)
 }
 
+// CredBasicCredentialUpdateOrg Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'Basic' scheme.
 func (c *Client) CredBasicCredentialUpdateOrg(ctx context.Context, orgId int64, id string, body CredBasicCredentialUpdateOrgJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredBasicCredentialUpdateOrgRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -1014,6 +1109,11 @@ func (c *Client) CredBasicCredentialUpdateOrg(ctx context.Context, orgId int64, 
 	return c.Client.Do(req)
 }
 
+// CredBasicCredentialCreateOrgWithBody Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'Basic' scheme.
 func (c *Client) CredBasicCredentialCreateOrgWithBody(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredBasicCredentialCreateOrgRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -1026,6 +1126,11 @@ func (c *Client) CredBasicCredentialCreateOrgWithBody(ctx context.Context, orgId
 	return c.Client.Do(req)
 }
 
+// CredBasicCredentialCreateOrg Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'Basic' scheme.
 func (c *Client) CredBasicCredentialCreateOrg(ctx context.Context, orgId int64, id string, body CredBasicCredentialCreateOrgJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredBasicCredentialCreateOrgRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -1038,6 +1143,11 @@ func (c *Client) CredBasicCredentialCreateOrg(ctx context.Context, orgId int64, 
 	return c.Client.Do(req)
 }
 
+// CredDigestCredentialShowOrg Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'Digest' scheme.
 func (c *Client) CredDigestCredentialShowOrg(ctx context.Context, orgId int64, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredDigestCredentialShowOrgRequest(c.Server, orgId, id)
 	if err != nil {
@@ -1050,6 +1160,11 @@ func (c *Client) CredDigestCredentialShowOrg(ctx context.Context, orgId int64, i
 	return c.Client.Do(req)
 }
 
+// CredDigestCredentialUpdateOrgWithBody Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'Digest' scheme.
 func (c *Client) CredDigestCredentialUpdateOrgWithBody(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredDigestCredentialUpdateOrgRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -1062,6 +1177,11 @@ func (c *Client) CredDigestCredentialUpdateOrgWithBody(ctx context.Context, orgI
 	return c.Client.Do(req)
 }
 
+// CredDigestCredentialUpdateOrg Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'Digest' scheme.
 func (c *Client) CredDigestCredentialUpdateOrg(ctx context.Context, orgId int64, id string, body CredDigestCredentialUpdateOrgJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredDigestCredentialUpdateOrgRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -1074,6 +1194,11 @@ func (c *Client) CredDigestCredentialUpdateOrg(ctx context.Context, orgId int64,
 	return c.Client.Do(req)
 }
 
+// CredDigestCredentialCreateOrgWithBody Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'Digest' scheme.
 func (c *Client) CredDigestCredentialCreateOrgWithBody(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredDigestCredentialCreateOrgRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -1086,6 +1211,11 @@ func (c *Client) CredDigestCredentialCreateOrgWithBody(ctx context.Context, orgI
 	return c.Client.Do(req)
 }
 
+// CredDigestCredentialCreateOrg Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'Digest' scheme.
 func (c *Client) CredDigestCredentialCreateOrg(ctx context.Context, orgId int64, id string, body CredDigestCredentialCreateOrgJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredDigestCredentialCreateOrgRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -1098,6 +1228,11 @@ func (c *Client) CredDigestCredentialCreateOrg(ctx context.Context, orgId int64,
 	return c.Client.Do(req)
 }
 
+// CredNTLMCredentialShowOrg Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'NTLM' scheme.
 func (c *Client) CredNTLMCredentialShowOrg(ctx context.Context, orgId int64, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredNTLMCredentialShowOrgRequest(c.Server, orgId, id)
 	if err != nil {
@@ -1110,6 +1245,11 @@ func (c *Client) CredNTLMCredentialShowOrg(ctx context.Context, orgId int64, id 
 	return c.Client.Do(req)
 }
 
+// CredNTLMCredentialUpdateOrgWithBody Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'NTLM' scheme.
 func (c *Client) CredNTLMCredentialUpdateOrgWithBody(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredNTLMCredentialUpdateOrgRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -1122,6 +1262,11 @@ func (c *Client) CredNTLMCredentialUpdateOrgWithBody(ctx context.Context, orgId 
 	return c.Client.Do(req)
 }
 
+// CredNTLMCredentialUpdateOrg Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'NTLM' scheme.
 func (c *Client) CredNTLMCredentialUpdateOrg(ctx context.Context, orgId int64, id string, body CredNTLMCredentialUpdateOrgJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredNTLMCredentialUpdateOrgRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -1134,6 +1279,11 @@ func (c *Client) CredNTLMCredentialUpdateOrg(ctx context.Context, orgId int64, i
 	return c.Client.Do(req)
 }
 
+// CredNTLMCredentialCreateOrgWithBody Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'NTLM' scheme.
 func (c *Client) CredNTLMCredentialCreateOrgWithBody(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredNTLMCredentialCreateOrgRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -1146,6 +1296,11 @@ func (c *Client) CredNTLMCredentialCreateOrgWithBody(ctx context.Context, orgId 
 	return c.Client.Do(req)
 }
 
+// CredNTLMCredentialCreateOrg Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'NTLM' scheme.
 func (c *Client) CredNTLMCredentialCreateOrg(ctx context.Context, orgId int64, id string, body CredNTLMCredentialCreateOrgJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredNTLMCredentialCreateOrgRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -1158,6 +1313,11 @@ func (c *Client) CredNTLMCredentialCreateOrg(ctx context.Context, orgId int64, i
 	return c.Client.Do(req)
 }
 
+// CredOAuth2CredentialShowOrg Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'OAuth2' scheme.
 func (c *Client) CredOAuth2CredentialShowOrg(ctx context.Context, orgId int64, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredOAuth2CredentialShowOrgRequest(c.Server, orgId, id)
 	if err != nil {
@@ -1170,6 +1330,11 @@ func (c *Client) CredOAuth2CredentialShowOrg(ctx context.Context, orgId int64, i
 	return c.Client.Do(req)
 }
 
+// CredOAuth2CredentialUpdateOrgWithBody Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'OAuth2' scheme.
 func (c *Client) CredOAuth2CredentialUpdateOrgWithBody(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredOAuth2CredentialUpdateOrgRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -1182,6 +1347,11 @@ func (c *Client) CredOAuth2CredentialUpdateOrgWithBody(ctx context.Context, orgI
 	return c.Client.Do(req)
 }
 
+// CredOAuth2CredentialUpdateOrg Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'OAuth2' scheme.
 func (c *Client) CredOAuth2CredentialUpdateOrg(ctx context.Context, orgId int64, id string, body CredOAuth2CredentialUpdateOrgJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredOAuth2CredentialUpdateOrgRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -1194,6 +1364,11 @@ func (c *Client) CredOAuth2CredentialUpdateOrg(ctx context.Context, orgId int64,
 	return c.Client.Do(req)
 }
 
+// CredOAuth2CredentialCreateOrgWithBody Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'OAuth2' scheme.
 func (c *Client) CredOAuth2CredentialCreateOrgWithBody(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredOAuth2CredentialCreateOrgRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -1206,6 +1381,11 @@ func (c *Client) CredOAuth2CredentialCreateOrgWithBody(ctx context.Context, orgI
 	return c.Client.Do(req)
 }
 
+// CredOAuth2CredentialCreateOrg Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'OAuth2' scheme.
 func (c *Client) CredOAuth2CredentialCreateOrg(ctx context.Context, orgId int64, id string, body CredOAuth2CredentialCreateOrgJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredOAuth2CredentialCreateOrgRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -1218,6 +1398,11 @@ func (c *Client) CredOAuth2CredentialCreateOrg(ctx context.Context, orgId int64,
 	return c.Client.Do(req)
 }
 
+// CredOracleCredentialShowOrg Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'Oracle' scheme.
 func (c *Client) CredOracleCredentialShowOrg(ctx context.Context, orgId int64, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredOracleCredentialShowOrgRequest(c.Server, orgId, id)
 	if err != nil {
@@ -1230,6 +1415,11 @@ func (c *Client) CredOracleCredentialShowOrg(ctx context.Context, orgId int64, i
 	return c.Client.Do(req)
 }
 
+// CredOracleCredentialUpdateOrgWithBody Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'Oracle' scheme.
 func (c *Client) CredOracleCredentialUpdateOrgWithBody(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredOracleCredentialUpdateOrgRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -1242,6 +1432,11 @@ func (c *Client) CredOracleCredentialUpdateOrgWithBody(ctx context.Context, orgI
 	return c.Client.Do(req)
 }
 
+// CredOracleCredentialUpdateOrg Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'Oracle' scheme.
 func (c *Client) CredOracleCredentialUpdateOrg(ctx context.Context, orgId int64, id string, body CredOracleCredentialUpdateOrgJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredOracleCredentialUpdateOrgRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -1254,6 +1449,11 @@ func (c *Client) CredOracleCredentialUpdateOrg(ctx context.Context, orgId int64,
 	return c.Client.Do(req)
 }
 
+// CredOracleCredentialCreateOrgWithBody Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'Oracle' scheme.
 func (c *Client) CredOracleCredentialCreateOrgWithBody(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredOracleCredentialCreateOrgRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -1266,6 +1466,11 @@ func (c *Client) CredOracleCredentialCreateOrgWithBody(ctx context.Context, orgI
 	return c.Client.Do(req)
 }
 
+// CredOracleCredentialCreateOrg Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'Oracle' scheme.
 func (c *Client) CredOracleCredentialCreateOrg(ctx context.Context, orgId int64, id string, body CredOracleCredentialCreateOrgJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredOracleCredentialCreateOrgRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -1278,6 +1483,12 @@ func (c *Client) CredOracleCredentialCreateOrg(ctx context.Context, orgId int64,
 	return c.Client.Do(req)
 }
 
+// CredCredentialDeleteOrg Delete a Credential
+//
+// OpenAPI documentation:
+//
+// Delete a Credential that uses the given scheme.
+// If the scheme is incorrect then the API will return not found.
 func (c *Client) CredCredentialDeleteOrg(ctx context.Context, orgId int64, scheme CredCredentialDeleteOrgParamsScheme, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredCredentialDeleteOrgRequest(c.Server, orgId, scheme, id)
 	if err != nil {
@@ -1290,6 +1501,11 @@ func (c *Client) CredCredentialDeleteOrg(ctx context.Context, orgId int64, schem
 	return c.Client.Do(req)
 }
 
+// CredCredentialIndexProject Index a list of Credentials
+//
+// OpenAPI documentation:
+//
+// Index a list of Credentials using optional filters.
 func (c *Client) CredCredentialIndexProject(ctx context.Context, projectId int64, params *CredCredentialIndexProjectParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredCredentialIndexProjectRequest(c.Server, projectId, params)
 	if err != nil {
@@ -1302,6 +1518,11 @@ func (c *Client) CredCredentialIndexProject(ctx context.Context, projectId int64
 	return c.Client.Do(req)
 }
 
+// CredAPIKeyCredentialShowProject Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'API Key' scheme.
 func (c *Client) CredAPIKeyCredentialShowProject(ctx context.Context, projectId int64, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredAPIKeyCredentialShowProjectRequest(c.Server, projectId, id)
 	if err != nil {
@@ -1314,6 +1535,11 @@ func (c *Client) CredAPIKeyCredentialShowProject(ctx context.Context, projectId 
 	return c.Client.Do(req)
 }
 
+// CredAPIKeyCredentialUpdateProjectWithBody Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'API Key' scheme.
 func (c *Client) CredAPIKeyCredentialUpdateProjectWithBody(ctx context.Context, projectId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredAPIKeyCredentialUpdateProjectRequestWithBody(c.Server, projectId, id, contentType, body)
 	if err != nil {
@@ -1326,6 +1552,11 @@ func (c *Client) CredAPIKeyCredentialUpdateProjectWithBody(ctx context.Context, 
 	return c.Client.Do(req)
 }
 
+// CredAPIKeyCredentialUpdateProject Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'API Key' scheme.
 func (c *Client) CredAPIKeyCredentialUpdateProject(ctx context.Context, projectId int64, id string, body CredAPIKeyCredentialUpdateProjectJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredAPIKeyCredentialUpdateProjectRequest(c.Server, projectId, id, body)
 	if err != nil {
@@ -1338,6 +1569,11 @@ func (c *Client) CredAPIKeyCredentialUpdateProject(ctx context.Context, projectI
 	return c.Client.Do(req)
 }
 
+// CredAPIKeyCredentialCreateProjectWithBody Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'API Key' scheme.
 func (c *Client) CredAPIKeyCredentialCreateProjectWithBody(ctx context.Context, projectId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredAPIKeyCredentialCreateProjectRequestWithBody(c.Server, projectId, id, contentType, body)
 	if err != nil {
@@ -1350,6 +1586,11 @@ func (c *Client) CredAPIKeyCredentialCreateProjectWithBody(ctx context.Context, 
 	return c.Client.Do(req)
 }
 
+// CredAPIKeyCredentialCreateProject Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'API Key' scheme.
 func (c *Client) CredAPIKeyCredentialCreateProject(ctx context.Context, projectId int64, id string, body CredAPIKeyCredentialCreateProjectJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredAPIKeyCredentialCreateProjectRequest(c.Server, projectId, id, body)
 	if err != nil {
@@ -1362,6 +1603,11 @@ func (c *Client) CredAPIKeyCredentialCreateProject(ctx context.Context, projectI
 	return c.Client.Do(req)
 }
 
+// CredAWSSTSCredentialShowProject Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'AWS STS' scheme.
 func (c *Client) CredAWSSTSCredentialShowProject(ctx context.Context, projectId int64, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredAWSSTSCredentialShowProjectRequest(c.Server, projectId, id)
 	if err != nil {
@@ -1374,6 +1620,11 @@ func (c *Client) CredAWSSTSCredentialShowProject(ctx context.Context, projectId 
 	return c.Client.Do(req)
 }
 
+// CredAWSSTSCredentialUpdateProjectWithBody Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'AWS STS' scheme.
 func (c *Client) CredAWSSTSCredentialUpdateProjectWithBody(ctx context.Context, projectId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredAWSSTSCredentialUpdateProjectRequestWithBody(c.Server, projectId, id, contentType, body)
 	if err != nil {
@@ -1386,6 +1637,11 @@ func (c *Client) CredAWSSTSCredentialUpdateProjectWithBody(ctx context.Context, 
 	return c.Client.Do(req)
 }
 
+// CredAWSSTSCredentialUpdateProject Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'AWS STS' scheme.
 func (c *Client) CredAWSSTSCredentialUpdateProject(ctx context.Context, projectId int64, id string, body CredAWSSTSCredentialUpdateProjectJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredAWSSTSCredentialUpdateProjectRequest(c.Server, projectId, id, body)
 	if err != nil {
@@ -1398,6 +1654,11 @@ func (c *Client) CredAWSSTSCredentialUpdateProject(ctx context.Context, projectI
 	return c.Client.Do(req)
 }
 
+// CredAWSSTSCredentialCreateProjectWithBody Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'AWS STS' scheme.
 func (c *Client) CredAWSSTSCredentialCreateProjectWithBody(ctx context.Context, projectId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredAWSSTSCredentialCreateProjectRequestWithBody(c.Server, projectId, id, contentType, body)
 	if err != nil {
@@ -1410,6 +1671,11 @@ func (c *Client) CredAWSSTSCredentialCreateProjectWithBody(ctx context.Context, 
 	return c.Client.Do(req)
 }
 
+// CredAWSSTSCredentialCreateProject Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'AWS STS' scheme.
 func (c *Client) CredAWSSTSCredentialCreateProject(ctx context.Context, projectId int64, id string, body CredAWSSTSCredentialCreateProjectJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredAWSSTSCredentialCreateProjectRequest(c.Server, projectId, id, body)
 	if err != nil {
@@ -1422,6 +1688,11 @@ func (c *Client) CredAWSSTSCredentialCreateProject(ctx context.Context, projectI
 	return c.Client.Do(req)
 }
 
+// CredAWSCredentialShowProject Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'AWS' scheme.
 func (c *Client) CredAWSCredentialShowProject(ctx context.Context, projectId int64, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredAWSCredentialShowProjectRequest(c.Server, projectId, id)
 	if err != nil {
@@ -1434,6 +1705,11 @@ func (c *Client) CredAWSCredentialShowProject(ctx context.Context, projectId int
 	return c.Client.Do(req)
 }
 
+// CredAWSCredentialUpdateProjectWithBody Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'AWS' scheme.
 func (c *Client) CredAWSCredentialUpdateProjectWithBody(ctx context.Context, projectId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredAWSCredentialUpdateProjectRequestWithBody(c.Server, projectId, id, contentType, body)
 	if err != nil {
@@ -1446,6 +1722,11 @@ func (c *Client) CredAWSCredentialUpdateProjectWithBody(ctx context.Context, pro
 	return c.Client.Do(req)
 }
 
+// CredAWSCredentialUpdateProject Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'AWS' scheme.
 func (c *Client) CredAWSCredentialUpdateProject(ctx context.Context, projectId int64, id string, body CredAWSCredentialUpdateProjectJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredAWSCredentialUpdateProjectRequest(c.Server, projectId, id, body)
 	if err != nil {
@@ -1458,6 +1739,11 @@ func (c *Client) CredAWSCredentialUpdateProject(ctx context.Context, projectId i
 	return c.Client.Do(req)
 }
 
+// CredAWSCredentialCreateProjectWithBody Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'AWS' scheme.
 func (c *Client) CredAWSCredentialCreateProjectWithBody(ctx context.Context, projectId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredAWSCredentialCreateProjectRequestWithBody(c.Server, projectId, id, contentType, body)
 	if err != nil {
@@ -1470,6 +1756,11 @@ func (c *Client) CredAWSCredentialCreateProjectWithBody(ctx context.Context, pro
 	return c.Client.Do(req)
 }
 
+// CredAWSCredentialCreateProject Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'AWS' scheme.
 func (c *Client) CredAWSCredentialCreateProject(ctx context.Context, projectId int64, id string, body CredAWSCredentialCreateProjectJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredAWSCredentialCreateProjectRequest(c.Server, projectId, id, body)
 	if err != nil {
@@ -1482,6 +1773,11 @@ func (c *Client) CredAWSCredentialCreateProject(ctx context.Context, projectId i
 	return c.Client.Do(req)
 }
 
+// CredBasicCredentialShowProject Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'Basic' scheme.
 func (c *Client) CredBasicCredentialShowProject(ctx context.Context, projectId int64, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredBasicCredentialShowProjectRequest(c.Server, projectId, id)
 	if err != nil {
@@ -1494,6 +1790,11 @@ func (c *Client) CredBasicCredentialShowProject(ctx context.Context, projectId i
 	return c.Client.Do(req)
 }
 
+// CredBasicCredentialUpdateProjectWithBody Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'Basic' scheme.
 func (c *Client) CredBasicCredentialUpdateProjectWithBody(ctx context.Context, projectId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredBasicCredentialUpdateProjectRequestWithBody(c.Server, projectId, id, contentType, body)
 	if err != nil {
@@ -1506,6 +1807,11 @@ func (c *Client) CredBasicCredentialUpdateProjectWithBody(ctx context.Context, p
 	return c.Client.Do(req)
 }
 
+// CredBasicCredentialUpdateProject Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'Basic' scheme.
 func (c *Client) CredBasicCredentialUpdateProject(ctx context.Context, projectId int64, id string, body CredBasicCredentialUpdateProjectJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredBasicCredentialUpdateProjectRequest(c.Server, projectId, id, body)
 	if err != nil {
@@ -1518,6 +1824,11 @@ func (c *Client) CredBasicCredentialUpdateProject(ctx context.Context, projectId
 	return c.Client.Do(req)
 }
 
+// CredBasicCredentialCreateProjectWithBody Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'Basic' scheme.
 func (c *Client) CredBasicCredentialCreateProjectWithBody(ctx context.Context, projectId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredBasicCredentialCreateProjectRequestWithBody(c.Server, projectId, id, contentType, body)
 	if err != nil {
@@ -1530,6 +1841,11 @@ func (c *Client) CredBasicCredentialCreateProjectWithBody(ctx context.Context, p
 	return c.Client.Do(req)
 }
 
+// CredBasicCredentialCreateProject Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'Basic' scheme.
 func (c *Client) CredBasicCredentialCreateProject(ctx context.Context, projectId int64, id string, body CredBasicCredentialCreateProjectJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredBasicCredentialCreateProjectRequest(c.Server, projectId, id, body)
 	if err != nil {
@@ -1542,6 +1858,11 @@ func (c *Client) CredBasicCredentialCreateProject(ctx context.Context, projectId
 	return c.Client.Do(req)
 }
 
+// CredDigestCredentialShowProject Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'Digest' scheme.
 func (c *Client) CredDigestCredentialShowProject(ctx context.Context, projectId int64, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredDigestCredentialShowProjectRequest(c.Server, projectId, id)
 	if err != nil {
@@ -1554,6 +1875,11 @@ func (c *Client) CredDigestCredentialShowProject(ctx context.Context, projectId 
 	return c.Client.Do(req)
 }
 
+// CredDigestCredentialUpdateProjectWithBody Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'Digest' scheme.
 func (c *Client) CredDigestCredentialUpdateProjectWithBody(ctx context.Context, projectId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredDigestCredentialUpdateProjectRequestWithBody(c.Server, projectId, id, contentType, body)
 	if err != nil {
@@ -1566,6 +1892,11 @@ func (c *Client) CredDigestCredentialUpdateProjectWithBody(ctx context.Context, 
 	return c.Client.Do(req)
 }
 
+// CredDigestCredentialUpdateProject Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'Digest' scheme.
 func (c *Client) CredDigestCredentialUpdateProject(ctx context.Context, projectId int64, id string, body CredDigestCredentialUpdateProjectJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredDigestCredentialUpdateProjectRequest(c.Server, projectId, id, body)
 	if err != nil {
@@ -1578,6 +1909,11 @@ func (c *Client) CredDigestCredentialUpdateProject(ctx context.Context, projectI
 	return c.Client.Do(req)
 }
 
+// CredDigestCredentialCreateProjectWithBody Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'Digest' scheme.
 func (c *Client) CredDigestCredentialCreateProjectWithBody(ctx context.Context, projectId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredDigestCredentialCreateProjectRequestWithBody(c.Server, projectId, id, contentType, body)
 	if err != nil {
@@ -1590,6 +1926,11 @@ func (c *Client) CredDigestCredentialCreateProjectWithBody(ctx context.Context, 
 	return c.Client.Do(req)
 }
 
+// CredDigestCredentialCreateProject Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'Digest' scheme.
 func (c *Client) CredDigestCredentialCreateProject(ctx context.Context, projectId int64, id string, body CredDigestCredentialCreateProjectJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredDigestCredentialCreateProjectRequest(c.Server, projectId, id, body)
 	if err != nil {
@@ -1602,6 +1943,11 @@ func (c *Client) CredDigestCredentialCreateProject(ctx context.Context, projectI
 	return c.Client.Do(req)
 }
 
+// CredNTLMCredentialShowProject Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'NTLM' scheme.
 func (c *Client) CredNTLMCredentialShowProject(ctx context.Context, projectId int64, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredNTLMCredentialShowProjectRequest(c.Server, projectId, id)
 	if err != nil {
@@ -1614,6 +1960,11 @@ func (c *Client) CredNTLMCredentialShowProject(ctx context.Context, projectId in
 	return c.Client.Do(req)
 }
 
+// CredNTLMCredentialUpdateProjectWithBody Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'NTLM' scheme.
 func (c *Client) CredNTLMCredentialUpdateProjectWithBody(ctx context.Context, projectId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredNTLMCredentialUpdateProjectRequestWithBody(c.Server, projectId, id, contentType, body)
 	if err != nil {
@@ -1626,6 +1977,11 @@ func (c *Client) CredNTLMCredentialUpdateProjectWithBody(ctx context.Context, pr
 	return c.Client.Do(req)
 }
 
+// CredNTLMCredentialUpdateProject Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'NTLM' scheme.
 func (c *Client) CredNTLMCredentialUpdateProject(ctx context.Context, projectId int64, id string, body CredNTLMCredentialUpdateProjectJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredNTLMCredentialUpdateProjectRequest(c.Server, projectId, id, body)
 	if err != nil {
@@ -1638,6 +1994,11 @@ func (c *Client) CredNTLMCredentialUpdateProject(ctx context.Context, projectId 
 	return c.Client.Do(req)
 }
 
+// CredNTLMCredentialCreateProjectWithBody Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'NTLM' scheme.
 func (c *Client) CredNTLMCredentialCreateProjectWithBody(ctx context.Context, projectId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredNTLMCredentialCreateProjectRequestWithBody(c.Server, projectId, id, contentType, body)
 	if err != nil {
@@ -1650,6 +2011,11 @@ func (c *Client) CredNTLMCredentialCreateProjectWithBody(ctx context.Context, pr
 	return c.Client.Do(req)
 }
 
+// CredNTLMCredentialCreateProject Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'NTLM' scheme.
 func (c *Client) CredNTLMCredentialCreateProject(ctx context.Context, projectId int64, id string, body CredNTLMCredentialCreateProjectJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredNTLMCredentialCreateProjectRequest(c.Server, projectId, id, body)
 	if err != nil {
@@ -1662,6 +2028,11 @@ func (c *Client) CredNTLMCredentialCreateProject(ctx context.Context, projectId 
 	return c.Client.Do(req)
 }
 
+// CredOAuth2CredentialShowProject Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'OAuth2' scheme.
 func (c *Client) CredOAuth2CredentialShowProject(ctx context.Context, projectId int64, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredOAuth2CredentialShowProjectRequest(c.Server, projectId, id)
 	if err != nil {
@@ -1674,6 +2045,11 @@ func (c *Client) CredOAuth2CredentialShowProject(ctx context.Context, projectId 
 	return c.Client.Do(req)
 }
 
+// CredOAuth2CredentialUpdateProjectWithBody Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'OAuth2' scheme.
 func (c *Client) CredOAuth2CredentialUpdateProjectWithBody(ctx context.Context, projectId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredOAuth2CredentialUpdateProjectRequestWithBody(c.Server, projectId, id, contentType, body)
 	if err != nil {
@@ -1686,6 +2062,11 @@ func (c *Client) CredOAuth2CredentialUpdateProjectWithBody(ctx context.Context, 
 	return c.Client.Do(req)
 }
 
+// CredOAuth2CredentialUpdateProject Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'OAuth2' scheme.
 func (c *Client) CredOAuth2CredentialUpdateProject(ctx context.Context, projectId int64, id string, body CredOAuth2CredentialUpdateProjectJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredOAuth2CredentialUpdateProjectRequest(c.Server, projectId, id, body)
 	if err != nil {
@@ -1698,6 +2079,11 @@ func (c *Client) CredOAuth2CredentialUpdateProject(ctx context.Context, projectI
 	return c.Client.Do(req)
 }
 
+// CredOAuth2CredentialCreateProjectWithBody Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'OAuth2' scheme.
 func (c *Client) CredOAuth2CredentialCreateProjectWithBody(ctx context.Context, projectId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredOAuth2CredentialCreateProjectRequestWithBody(c.Server, projectId, id, contentType, body)
 	if err != nil {
@@ -1710,6 +2096,11 @@ func (c *Client) CredOAuth2CredentialCreateProjectWithBody(ctx context.Context, 
 	return c.Client.Do(req)
 }
 
+// CredOAuth2CredentialCreateProject Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'OAuth2' scheme.
 func (c *Client) CredOAuth2CredentialCreateProject(ctx context.Context, projectId int64, id string, body CredOAuth2CredentialCreateProjectJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredOAuth2CredentialCreateProjectRequest(c.Server, projectId, id, body)
 	if err != nil {
@@ -1722,6 +2113,11 @@ func (c *Client) CredOAuth2CredentialCreateProject(ctx context.Context, projectI
 	return c.Client.Do(req)
 }
 
+// CredOracleCredentialShowProject Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'Oracle' scheme.
 func (c *Client) CredOracleCredentialShowProject(ctx context.Context, projectId int64, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredOracleCredentialShowProjectRequest(c.Server, projectId, id)
 	if err != nil {
@@ -1734,6 +2130,11 @@ func (c *Client) CredOracleCredentialShowProject(ctx context.Context, projectId 
 	return c.Client.Do(req)
 }
 
+// CredOracleCredentialUpdateProjectWithBody Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'Oracle' scheme.
 func (c *Client) CredOracleCredentialUpdateProjectWithBody(ctx context.Context, projectId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredOracleCredentialUpdateProjectRequestWithBody(c.Server, projectId, id, contentType, body)
 	if err != nil {
@@ -1746,6 +2147,11 @@ func (c *Client) CredOracleCredentialUpdateProjectWithBody(ctx context.Context, 
 	return c.Client.Do(req)
 }
 
+// CredOracleCredentialUpdateProject Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'Oracle' scheme.
 func (c *Client) CredOracleCredentialUpdateProject(ctx context.Context, projectId int64, id string, body CredOracleCredentialUpdateProjectJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredOracleCredentialUpdateProjectRequest(c.Server, projectId, id, body)
 	if err != nil {
@@ -1758,6 +2164,11 @@ func (c *Client) CredOracleCredentialUpdateProject(ctx context.Context, projectI
 	return c.Client.Do(req)
 }
 
+// CredOracleCredentialCreateProjectWithBody Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'Oracle' scheme.
 func (c *Client) CredOracleCredentialCreateProjectWithBody(ctx context.Context, projectId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredOracleCredentialCreateProjectRequestWithBody(c.Server, projectId, id, contentType, body)
 	if err != nil {
@@ -1770,6 +2181,11 @@ func (c *Client) CredOracleCredentialCreateProjectWithBody(ctx context.Context, 
 	return c.Client.Do(req)
 }
 
+// CredOracleCredentialCreateProject Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'Oracle' scheme.
 func (c *Client) CredOracleCredentialCreateProject(ctx context.Context, projectId int64, id string, body CredOracleCredentialCreateProjectJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredOracleCredentialCreateProjectRequest(c.Server, projectId, id, body)
 	if err != nil {
@@ -1782,6 +2198,12 @@ func (c *Client) CredOracleCredentialCreateProject(ctx context.Context, projectI
 	return c.Client.Do(req)
 }
 
+// CredCredentialDeleteProject Delete a Credential
+//
+// OpenAPI documentation:
+//
+// Delete a Credential that uses the given scheme.
+// If the scheme is incorrect then the API will return not found.
 func (c *Client) CredCredentialDeleteProject(ctx context.Context, projectId int64, scheme CredCredentialDeleteProjectParamsScheme, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCredCredentialDeleteProjectRequest(c.Server, projectId, scheme, id)
 	if err != nil {
@@ -1795,6 +2217,12 @@ func (c *Client) CredCredentialDeleteProject(ctx context.Context, projectId int6
 }
 
 // NewCredCredentialIndexOrgRequest generates requests for CredCredentialIndexOrg
+//
+// # NewCredCredentialIndexOrgRequest Index a list of Credentials
+//
+// OpenAPI documentation:
+//
+// Index a list of Credentials using optional filters.
 func NewCredCredentialIndexOrgRequest(server string, orgId int64, params *CredCredentialIndexOrgParams) (*http.Request, error) {
 	var err error
 
@@ -1871,6 +2299,12 @@ func NewCredCredentialIndexOrgRequest(server string, orgId int64, params *CredCr
 }
 
 // NewCredAPIKeyCredentialShowOrgRequest generates requests for CredAPIKeyCredentialShowOrg
+//
+// # NewCredAPIKeyCredentialShowOrgRequest Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'API Key' scheme.
 func NewCredAPIKeyCredentialShowOrgRequest(server string, orgId int64, id string) (*http.Request, error) {
 	var err error
 
@@ -1912,6 +2346,12 @@ func NewCredAPIKeyCredentialShowOrgRequest(server string, orgId int64, id string
 }
 
 // NewCredAPIKeyCredentialUpdateOrgRequest calls the generic CredAPIKeyCredentialUpdateOrg builder with application/json body
+//
+// # NewCredAPIKeyCredentialUpdateOrgRequest Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'API Key' scheme.
 func NewCredAPIKeyCredentialUpdateOrgRequest(server string, orgId int64, id string, body CredAPIKeyCredentialUpdateOrgJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -1923,6 +2363,12 @@ func NewCredAPIKeyCredentialUpdateOrgRequest(server string, orgId int64, id stri
 }
 
 // NewCredAPIKeyCredentialUpdateOrgRequestWithBody generates requests for CredAPIKeyCredentialUpdateOrg with any type of body
+//
+// # NewCredAPIKeyCredentialUpdateOrgRequestWithBody Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'API Key' scheme.
 func NewCredAPIKeyCredentialUpdateOrgRequestWithBody(server string, orgId int64, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1966,6 +2412,12 @@ func NewCredAPIKeyCredentialUpdateOrgRequestWithBody(server string, orgId int64,
 }
 
 // NewCredAPIKeyCredentialCreateOrgRequest calls the generic CredAPIKeyCredentialCreateOrg builder with application/json body
+//
+// # NewCredAPIKeyCredentialCreateOrgRequest Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'API Key' scheme.
 func NewCredAPIKeyCredentialCreateOrgRequest(server string, orgId int64, id string, body CredAPIKeyCredentialCreateOrgJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -1977,6 +2429,12 @@ func NewCredAPIKeyCredentialCreateOrgRequest(server string, orgId int64, id stri
 }
 
 // NewCredAPIKeyCredentialCreateOrgRequestWithBody generates requests for CredAPIKeyCredentialCreateOrg with any type of body
+//
+// # NewCredAPIKeyCredentialCreateOrgRequestWithBody Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'API Key' scheme.
 func NewCredAPIKeyCredentialCreateOrgRequestWithBody(server string, orgId int64, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2020,6 +2478,12 @@ func NewCredAPIKeyCredentialCreateOrgRequestWithBody(server string, orgId int64,
 }
 
 // NewCredAWSSTSCredentialShowOrgRequest generates requests for CredAWSSTSCredentialShowOrg
+//
+// # NewCredAWSSTSCredentialShowOrgRequest Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'AWS STS' scheme.
 func NewCredAWSSTSCredentialShowOrgRequest(server string, orgId int64, id string) (*http.Request, error) {
 	var err error
 
@@ -2061,6 +2525,12 @@ func NewCredAWSSTSCredentialShowOrgRequest(server string, orgId int64, id string
 }
 
 // NewCredAWSSTSCredentialUpdateOrgRequest calls the generic CredAWSSTSCredentialUpdateOrg builder with application/json body
+//
+// # NewCredAWSSTSCredentialUpdateOrgRequest Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'AWS STS' scheme.
 func NewCredAWSSTSCredentialUpdateOrgRequest(server string, orgId int64, id string, body CredAWSSTSCredentialUpdateOrgJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2072,6 +2542,12 @@ func NewCredAWSSTSCredentialUpdateOrgRequest(server string, orgId int64, id stri
 }
 
 // NewCredAWSSTSCredentialUpdateOrgRequestWithBody generates requests for CredAWSSTSCredentialUpdateOrg with any type of body
+//
+// # NewCredAWSSTSCredentialUpdateOrgRequestWithBody Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'AWS STS' scheme.
 func NewCredAWSSTSCredentialUpdateOrgRequestWithBody(server string, orgId int64, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2115,6 +2591,12 @@ func NewCredAWSSTSCredentialUpdateOrgRequestWithBody(server string, orgId int64,
 }
 
 // NewCredAWSSTSCredentialCreateOrgRequest calls the generic CredAWSSTSCredentialCreateOrg builder with application/json body
+//
+// # NewCredAWSSTSCredentialCreateOrgRequest Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'AWS STS' scheme.
 func NewCredAWSSTSCredentialCreateOrgRequest(server string, orgId int64, id string, body CredAWSSTSCredentialCreateOrgJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2126,6 +2608,12 @@ func NewCredAWSSTSCredentialCreateOrgRequest(server string, orgId int64, id stri
 }
 
 // NewCredAWSSTSCredentialCreateOrgRequestWithBody generates requests for CredAWSSTSCredentialCreateOrg with any type of body
+//
+// # NewCredAWSSTSCredentialCreateOrgRequestWithBody Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'AWS STS' scheme.
 func NewCredAWSSTSCredentialCreateOrgRequestWithBody(server string, orgId int64, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2169,6 +2657,12 @@ func NewCredAWSSTSCredentialCreateOrgRequestWithBody(server string, orgId int64,
 }
 
 // NewCredAWSCredentialShowOrgRequest generates requests for CredAWSCredentialShowOrg
+//
+// # NewCredAWSCredentialShowOrgRequest Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'AWS' scheme.
 func NewCredAWSCredentialShowOrgRequest(server string, orgId int64, id string) (*http.Request, error) {
 	var err error
 
@@ -2210,6 +2704,12 @@ func NewCredAWSCredentialShowOrgRequest(server string, orgId int64, id string) (
 }
 
 // NewCredAWSCredentialUpdateOrgRequest calls the generic CredAWSCredentialUpdateOrg builder with application/json body
+//
+// # NewCredAWSCredentialUpdateOrgRequest Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'AWS' scheme.
 func NewCredAWSCredentialUpdateOrgRequest(server string, orgId int64, id string, body CredAWSCredentialUpdateOrgJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2221,6 +2721,12 @@ func NewCredAWSCredentialUpdateOrgRequest(server string, orgId int64, id string,
 }
 
 // NewCredAWSCredentialUpdateOrgRequestWithBody generates requests for CredAWSCredentialUpdateOrg with any type of body
+//
+// # NewCredAWSCredentialUpdateOrgRequestWithBody Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'AWS' scheme.
 func NewCredAWSCredentialUpdateOrgRequestWithBody(server string, orgId int64, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2264,6 +2770,12 @@ func NewCredAWSCredentialUpdateOrgRequestWithBody(server string, orgId int64, id
 }
 
 // NewCredAWSCredentialCreateOrgRequest calls the generic CredAWSCredentialCreateOrg builder with application/json body
+//
+// # NewCredAWSCredentialCreateOrgRequest Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'AWS' scheme.
 func NewCredAWSCredentialCreateOrgRequest(server string, orgId int64, id string, body CredAWSCredentialCreateOrgJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2275,6 +2787,12 @@ func NewCredAWSCredentialCreateOrgRequest(server string, orgId int64, id string,
 }
 
 // NewCredAWSCredentialCreateOrgRequestWithBody generates requests for CredAWSCredentialCreateOrg with any type of body
+//
+// # NewCredAWSCredentialCreateOrgRequestWithBody Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'AWS' scheme.
 func NewCredAWSCredentialCreateOrgRequestWithBody(server string, orgId int64, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2318,6 +2836,12 @@ func NewCredAWSCredentialCreateOrgRequestWithBody(server string, orgId int64, id
 }
 
 // NewCredBasicCredentialShowOrgRequest generates requests for CredBasicCredentialShowOrg
+//
+// # NewCredBasicCredentialShowOrgRequest Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'Basic' scheme.
 func NewCredBasicCredentialShowOrgRequest(server string, orgId int64, id string) (*http.Request, error) {
 	var err error
 
@@ -2359,6 +2883,12 @@ func NewCredBasicCredentialShowOrgRequest(server string, orgId int64, id string)
 }
 
 // NewCredBasicCredentialUpdateOrgRequest calls the generic CredBasicCredentialUpdateOrg builder with application/json body
+//
+// # NewCredBasicCredentialUpdateOrgRequest Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'Basic' scheme.
 func NewCredBasicCredentialUpdateOrgRequest(server string, orgId int64, id string, body CredBasicCredentialUpdateOrgJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2370,6 +2900,12 @@ func NewCredBasicCredentialUpdateOrgRequest(server string, orgId int64, id strin
 }
 
 // NewCredBasicCredentialUpdateOrgRequestWithBody generates requests for CredBasicCredentialUpdateOrg with any type of body
+//
+// # NewCredBasicCredentialUpdateOrgRequestWithBody Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'Basic' scheme.
 func NewCredBasicCredentialUpdateOrgRequestWithBody(server string, orgId int64, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2413,6 +2949,12 @@ func NewCredBasicCredentialUpdateOrgRequestWithBody(server string, orgId int64, 
 }
 
 // NewCredBasicCredentialCreateOrgRequest calls the generic CredBasicCredentialCreateOrg builder with application/json body
+//
+// # NewCredBasicCredentialCreateOrgRequest Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'Basic' scheme.
 func NewCredBasicCredentialCreateOrgRequest(server string, orgId int64, id string, body CredBasicCredentialCreateOrgJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2424,6 +2966,12 @@ func NewCredBasicCredentialCreateOrgRequest(server string, orgId int64, id strin
 }
 
 // NewCredBasicCredentialCreateOrgRequestWithBody generates requests for CredBasicCredentialCreateOrg with any type of body
+//
+// # NewCredBasicCredentialCreateOrgRequestWithBody Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'Basic' scheme.
 func NewCredBasicCredentialCreateOrgRequestWithBody(server string, orgId int64, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2467,6 +3015,12 @@ func NewCredBasicCredentialCreateOrgRequestWithBody(server string, orgId int64, 
 }
 
 // NewCredDigestCredentialShowOrgRequest generates requests for CredDigestCredentialShowOrg
+//
+// # NewCredDigestCredentialShowOrgRequest Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'Digest' scheme.
 func NewCredDigestCredentialShowOrgRequest(server string, orgId int64, id string) (*http.Request, error) {
 	var err error
 
@@ -2508,6 +3062,12 @@ func NewCredDigestCredentialShowOrgRequest(server string, orgId int64, id string
 }
 
 // NewCredDigestCredentialUpdateOrgRequest calls the generic CredDigestCredentialUpdateOrg builder with application/json body
+//
+// # NewCredDigestCredentialUpdateOrgRequest Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'Digest' scheme.
 func NewCredDigestCredentialUpdateOrgRequest(server string, orgId int64, id string, body CredDigestCredentialUpdateOrgJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2519,6 +3079,12 @@ func NewCredDigestCredentialUpdateOrgRequest(server string, orgId int64, id stri
 }
 
 // NewCredDigestCredentialUpdateOrgRequestWithBody generates requests for CredDigestCredentialUpdateOrg with any type of body
+//
+// # NewCredDigestCredentialUpdateOrgRequestWithBody Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'Digest' scheme.
 func NewCredDigestCredentialUpdateOrgRequestWithBody(server string, orgId int64, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2562,6 +3128,12 @@ func NewCredDigestCredentialUpdateOrgRequestWithBody(server string, orgId int64,
 }
 
 // NewCredDigestCredentialCreateOrgRequest calls the generic CredDigestCredentialCreateOrg builder with application/json body
+//
+// # NewCredDigestCredentialCreateOrgRequest Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'Digest' scheme.
 func NewCredDigestCredentialCreateOrgRequest(server string, orgId int64, id string, body CredDigestCredentialCreateOrgJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2573,6 +3145,12 @@ func NewCredDigestCredentialCreateOrgRequest(server string, orgId int64, id stri
 }
 
 // NewCredDigestCredentialCreateOrgRequestWithBody generates requests for CredDigestCredentialCreateOrg with any type of body
+//
+// # NewCredDigestCredentialCreateOrgRequestWithBody Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'Digest' scheme.
 func NewCredDigestCredentialCreateOrgRequestWithBody(server string, orgId int64, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2616,6 +3194,12 @@ func NewCredDigestCredentialCreateOrgRequestWithBody(server string, orgId int64,
 }
 
 // NewCredNTLMCredentialShowOrgRequest generates requests for CredNTLMCredentialShowOrg
+//
+// # NewCredNTLMCredentialShowOrgRequest Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'NTLM' scheme.
 func NewCredNTLMCredentialShowOrgRequest(server string, orgId int64, id string) (*http.Request, error) {
 	var err error
 
@@ -2657,6 +3241,12 @@ func NewCredNTLMCredentialShowOrgRequest(server string, orgId int64, id string) 
 }
 
 // NewCredNTLMCredentialUpdateOrgRequest calls the generic CredNTLMCredentialUpdateOrg builder with application/json body
+//
+// # NewCredNTLMCredentialUpdateOrgRequest Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'NTLM' scheme.
 func NewCredNTLMCredentialUpdateOrgRequest(server string, orgId int64, id string, body CredNTLMCredentialUpdateOrgJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2668,6 +3258,12 @@ func NewCredNTLMCredentialUpdateOrgRequest(server string, orgId int64, id string
 }
 
 // NewCredNTLMCredentialUpdateOrgRequestWithBody generates requests for CredNTLMCredentialUpdateOrg with any type of body
+//
+// # NewCredNTLMCredentialUpdateOrgRequestWithBody Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'NTLM' scheme.
 func NewCredNTLMCredentialUpdateOrgRequestWithBody(server string, orgId int64, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2711,6 +3307,12 @@ func NewCredNTLMCredentialUpdateOrgRequestWithBody(server string, orgId int64, i
 }
 
 // NewCredNTLMCredentialCreateOrgRequest calls the generic CredNTLMCredentialCreateOrg builder with application/json body
+//
+// # NewCredNTLMCredentialCreateOrgRequest Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'NTLM' scheme.
 func NewCredNTLMCredentialCreateOrgRequest(server string, orgId int64, id string, body CredNTLMCredentialCreateOrgJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2722,6 +3324,12 @@ func NewCredNTLMCredentialCreateOrgRequest(server string, orgId int64, id string
 }
 
 // NewCredNTLMCredentialCreateOrgRequestWithBody generates requests for CredNTLMCredentialCreateOrg with any type of body
+//
+// # NewCredNTLMCredentialCreateOrgRequestWithBody Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'NTLM' scheme.
 func NewCredNTLMCredentialCreateOrgRequestWithBody(server string, orgId int64, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2765,6 +3373,12 @@ func NewCredNTLMCredentialCreateOrgRequestWithBody(server string, orgId int64, i
 }
 
 // NewCredOAuth2CredentialShowOrgRequest generates requests for CredOAuth2CredentialShowOrg
+//
+// # NewCredOAuth2CredentialShowOrgRequest Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'OAuth2' scheme.
 func NewCredOAuth2CredentialShowOrgRequest(server string, orgId int64, id string) (*http.Request, error) {
 	var err error
 
@@ -2806,6 +3420,12 @@ func NewCredOAuth2CredentialShowOrgRequest(server string, orgId int64, id string
 }
 
 // NewCredOAuth2CredentialUpdateOrgRequest calls the generic CredOAuth2CredentialUpdateOrg builder with application/json body
+//
+// # NewCredOAuth2CredentialUpdateOrgRequest Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'OAuth2' scheme.
 func NewCredOAuth2CredentialUpdateOrgRequest(server string, orgId int64, id string, body CredOAuth2CredentialUpdateOrgJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2817,6 +3437,12 @@ func NewCredOAuth2CredentialUpdateOrgRequest(server string, orgId int64, id stri
 }
 
 // NewCredOAuth2CredentialUpdateOrgRequestWithBody generates requests for CredOAuth2CredentialUpdateOrg with any type of body
+//
+// # NewCredOAuth2CredentialUpdateOrgRequestWithBody Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'OAuth2' scheme.
 func NewCredOAuth2CredentialUpdateOrgRequestWithBody(server string, orgId int64, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2860,6 +3486,12 @@ func NewCredOAuth2CredentialUpdateOrgRequestWithBody(server string, orgId int64,
 }
 
 // NewCredOAuth2CredentialCreateOrgRequest calls the generic CredOAuth2CredentialCreateOrg builder with application/json body
+//
+// # NewCredOAuth2CredentialCreateOrgRequest Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'OAuth2' scheme.
 func NewCredOAuth2CredentialCreateOrgRequest(server string, orgId int64, id string, body CredOAuth2CredentialCreateOrgJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2871,6 +3503,12 @@ func NewCredOAuth2CredentialCreateOrgRequest(server string, orgId int64, id stri
 }
 
 // NewCredOAuth2CredentialCreateOrgRequestWithBody generates requests for CredOAuth2CredentialCreateOrg with any type of body
+//
+// # NewCredOAuth2CredentialCreateOrgRequestWithBody Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'OAuth2' scheme.
 func NewCredOAuth2CredentialCreateOrgRequestWithBody(server string, orgId int64, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2914,6 +3552,12 @@ func NewCredOAuth2CredentialCreateOrgRequestWithBody(server string, orgId int64,
 }
 
 // NewCredOracleCredentialShowOrgRequest generates requests for CredOracleCredentialShowOrg
+//
+// # NewCredOracleCredentialShowOrgRequest Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'Oracle' scheme.
 func NewCredOracleCredentialShowOrgRequest(server string, orgId int64, id string) (*http.Request, error) {
 	var err error
 
@@ -2955,6 +3599,12 @@ func NewCredOracleCredentialShowOrgRequest(server string, orgId int64, id string
 }
 
 // NewCredOracleCredentialUpdateOrgRequest calls the generic CredOracleCredentialUpdateOrg builder with application/json body
+//
+// # NewCredOracleCredentialUpdateOrgRequest Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'Oracle' scheme.
 func NewCredOracleCredentialUpdateOrgRequest(server string, orgId int64, id string, body CredOracleCredentialUpdateOrgJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2966,6 +3616,12 @@ func NewCredOracleCredentialUpdateOrgRequest(server string, orgId int64, id stri
 }
 
 // NewCredOracleCredentialUpdateOrgRequestWithBody generates requests for CredOracleCredentialUpdateOrg with any type of body
+//
+// # NewCredOracleCredentialUpdateOrgRequestWithBody Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'Oracle' scheme.
 func NewCredOracleCredentialUpdateOrgRequestWithBody(server string, orgId int64, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3009,6 +3665,12 @@ func NewCredOracleCredentialUpdateOrgRequestWithBody(server string, orgId int64,
 }
 
 // NewCredOracleCredentialCreateOrgRequest calls the generic CredOracleCredentialCreateOrg builder with application/json body
+//
+// # NewCredOracleCredentialCreateOrgRequest Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'Oracle' scheme.
 func NewCredOracleCredentialCreateOrgRequest(server string, orgId int64, id string, body CredOracleCredentialCreateOrgJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3020,6 +3682,12 @@ func NewCredOracleCredentialCreateOrgRequest(server string, orgId int64, id stri
 }
 
 // NewCredOracleCredentialCreateOrgRequestWithBody generates requests for CredOracleCredentialCreateOrg with any type of body
+//
+// # NewCredOracleCredentialCreateOrgRequestWithBody Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'Oracle' scheme.
 func NewCredOracleCredentialCreateOrgRequestWithBody(server string, orgId int64, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3063,6 +3731,13 @@ func NewCredOracleCredentialCreateOrgRequestWithBody(server string, orgId int64,
 }
 
 // NewCredCredentialDeleteOrgRequest generates requests for CredCredentialDeleteOrg
+//
+// # NewCredCredentialDeleteOrgRequest Delete a Credential
+//
+// OpenAPI documentation:
+//
+// Delete a Credential that uses the given scheme.
+// If the scheme is incorrect then the API will return not found.
 func NewCredCredentialDeleteOrgRequest(server string, orgId int64, scheme CredCredentialDeleteOrgParamsScheme, id string) (*http.Request, error) {
 	var err error
 
@@ -3111,6 +3786,12 @@ func NewCredCredentialDeleteOrgRequest(server string, orgId int64, scheme CredCr
 }
 
 // NewCredCredentialIndexProjectRequest generates requests for CredCredentialIndexProject
+//
+// # NewCredCredentialIndexProjectRequest Index a list of Credentials
+//
+// OpenAPI documentation:
+//
+// Index a list of Credentials using optional filters.
 func NewCredCredentialIndexProjectRequest(server string, projectId int64, params *CredCredentialIndexProjectParams) (*http.Request, error) {
 	var err error
 
@@ -3187,6 +3868,12 @@ func NewCredCredentialIndexProjectRequest(server string, projectId int64, params
 }
 
 // NewCredAPIKeyCredentialShowProjectRequest generates requests for CredAPIKeyCredentialShowProject
+//
+// # NewCredAPIKeyCredentialShowProjectRequest Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'API Key' scheme.
 func NewCredAPIKeyCredentialShowProjectRequest(server string, projectId int64, id string) (*http.Request, error) {
 	var err error
 
@@ -3228,6 +3915,12 @@ func NewCredAPIKeyCredentialShowProjectRequest(server string, projectId int64, i
 }
 
 // NewCredAPIKeyCredentialUpdateProjectRequest calls the generic CredAPIKeyCredentialUpdateProject builder with application/json body
+//
+// # NewCredAPIKeyCredentialUpdateProjectRequest Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'API Key' scheme.
 func NewCredAPIKeyCredentialUpdateProjectRequest(server string, projectId int64, id string, body CredAPIKeyCredentialUpdateProjectJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3239,6 +3932,12 @@ func NewCredAPIKeyCredentialUpdateProjectRequest(server string, projectId int64,
 }
 
 // NewCredAPIKeyCredentialUpdateProjectRequestWithBody generates requests for CredAPIKeyCredentialUpdateProject with any type of body
+//
+// # NewCredAPIKeyCredentialUpdateProjectRequestWithBody Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'API Key' scheme.
 func NewCredAPIKeyCredentialUpdateProjectRequestWithBody(server string, projectId int64, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3282,6 +3981,12 @@ func NewCredAPIKeyCredentialUpdateProjectRequestWithBody(server string, projectI
 }
 
 // NewCredAPIKeyCredentialCreateProjectRequest calls the generic CredAPIKeyCredentialCreateProject builder with application/json body
+//
+// # NewCredAPIKeyCredentialCreateProjectRequest Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'API Key' scheme.
 func NewCredAPIKeyCredentialCreateProjectRequest(server string, projectId int64, id string, body CredAPIKeyCredentialCreateProjectJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3293,6 +3998,12 @@ func NewCredAPIKeyCredentialCreateProjectRequest(server string, projectId int64,
 }
 
 // NewCredAPIKeyCredentialCreateProjectRequestWithBody generates requests for CredAPIKeyCredentialCreateProject with any type of body
+//
+// # NewCredAPIKeyCredentialCreateProjectRequestWithBody Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'API Key' scheme.
 func NewCredAPIKeyCredentialCreateProjectRequestWithBody(server string, projectId int64, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3336,6 +4047,12 @@ func NewCredAPIKeyCredentialCreateProjectRequestWithBody(server string, projectI
 }
 
 // NewCredAWSSTSCredentialShowProjectRequest generates requests for CredAWSSTSCredentialShowProject
+//
+// # NewCredAWSSTSCredentialShowProjectRequest Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'AWS STS' scheme.
 func NewCredAWSSTSCredentialShowProjectRequest(server string, projectId int64, id string) (*http.Request, error) {
 	var err error
 
@@ -3377,6 +4094,12 @@ func NewCredAWSSTSCredentialShowProjectRequest(server string, projectId int64, i
 }
 
 // NewCredAWSSTSCredentialUpdateProjectRequest calls the generic CredAWSSTSCredentialUpdateProject builder with application/json body
+//
+// # NewCredAWSSTSCredentialUpdateProjectRequest Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'AWS STS' scheme.
 func NewCredAWSSTSCredentialUpdateProjectRequest(server string, projectId int64, id string, body CredAWSSTSCredentialUpdateProjectJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3388,6 +4111,12 @@ func NewCredAWSSTSCredentialUpdateProjectRequest(server string, projectId int64,
 }
 
 // NewCredAWSSTSCredentialUpdateProjectRequestWithBody generates requests for CredAWSSTSCredentialUpdateProject with any type of body
+//
+// # NewCredAWSSTSCredentialUpdateProjectRequestWithBody Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'AWS STS' scheme.
 func NewCredAWSSTSCredentialUpdateProjectRequestWithBody(server string, projectId int64, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3431,6 +4160,12 @@ func NewCredAWSSTSCredentialUpdateProjectRequestWithBody(server string, projectI
 }
 
 // NewCredAWSSTSCredentialCreateProjectRequest calls the generic CredAWSSTSCredentialCreateProject builder with application/json body
+//
+// # NewCredAWSSTSCredentialCreateProjectRequest Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'AWS STS' scheme.
 func NewCredAWSSTSCredentialCreateProjectRequest(server string, projectId int64, id string, body CredAWSSTSCredentialCreateProjectJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3442,6 +4177,12 @@ func NewCredAWSSTSCredentialCreateProjectRequest(server string, projectId int64,
 }
 
 // NewCredAWSSTSCredentialCreateProjectRequestWithBody generates requests for CredAWSSTSCredentialCreateProject with any type of body
+//
+// # NewCredAWSSTSCredentialCreateProjectRequestWithBody Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'AWS STS' scheme.
 func NewCredAWSSTSCredentialCreateProjectRequestWithBody(server string, projectId int64, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3485,6 +4226,12 @@ func NewCredAWSSTSCredentialCreateProjectRequestWithBody(server string, projectI
 }
 
 // NewCredAWSCredentialShowProjectRequest generates requests for CredAWSCredentialShowProject
+//
+// # NewCredAWSCredentialShowProjectRequest Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'AWS' scheme.
 func NewCredAWSCredentialShowProjectRequest(server string, projectId int64, id string) (*http.Request, error) {
 	var err error
 
@@ -3526,6 +4273,12 @@ func NewCredAWSCredentialShowProjectRequest(server string, projectId int64, id s
 }
 
 // NewCredAWSCredentialUpdateProjectRequest calls the generic CredAWSCredentialUpdateProject builder with application/json body
+//
+// # NewCredAWSCredentialUpdateProjectRequest Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'AWS' scheme.
 func NewCredAWSCredentialUpdateProjectRequest(server string, projectId int64, id string, body CredAWSCredentialUpdateProjectJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3537,6 +4290,12 @@ func NewCredAWSCredentialUpdateProjectRequest(server string, projectId int64, id
 }
 
 // NewCredAWSCredentialUpdateProjectRequestWithBody generates requests for CredAWSCredentialUpdateProject with any type of body
+//
+// # NewCredAWSCredentialUpdateProjectRequestWithBody Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'AWS' scheme.
 func NewCredAWSCredentialUpdateProjectRequestWithBody(server string, projectId int64, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3580,6 +4339,12 @@ func NewCredAWSCredentialUpdateProjectRequestWithBody(server string, projectId i
 }
 
 // NewCredAWSCredentialCreateProjectRequest calls the generic CredAWSCredentialCreateProject builder with application/json body
+//
+// # NewCredAWSCredentialCreateProjectRequest Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'AWS' scheme.
 func NewCredAWSCredentialCreateProjectRequest(server string, projectId int64, id string, body CredAWSCredentialCreateProjectJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3591,6 +4356,12 @@ func NewCredAWSCredentialCreateProjectRequest(server string, projectId int64, id
 }
 
 // NewCredAWSCredentialCreateProjectRequestWithBody generates requests for CredAWSCredentialCreateProject with any type of body
+//
+// # NewCredAWSCredentialCreateProjectRequestWithBody Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'AWS' scheme.
 func NewCredAWSCredentialCreateProjectRequestWithBody(server string, projectId int64, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3634,6 +4405,12 @@ func NewCredAWSCredentialCreateProjectRequestWithBody(server string, projectId i
 }
 
 // NewCredBasicCredentialShowProjectRequest generates requests for CredBasicCredentialShowProject
+//
+// # NewCredBasicCredentialShowProjectRequest Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'Basic' scheme.
 func NewCredBasicCredentialShowProjectRequest(server string, projectId int64, id string) (*http.Request, error) {
 	var err error
 
@@ -3675,6 +4452,12 @@ func NewCredBasicCredentialShowProjectRequest(server string, projectId int64, id
 }
 
 // NewCredBasicCredentialUpdateProjectRequest calls the generic CredBasicCredentialUpdateProject builder with application/json body
+//
+// # NewCredBasicCredentialUpdateProjectRequest Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'Basic' scheme.
 func NewCredBasicCredentialUpdateProjectRequest(server string, projectId int64, id string, body CredBasicCredentialUpdateProjectJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3686,6 +4469,12 @@ func NewCredBasicCredentialUpdateProjectRequest(server string, projectId int64, 
 }
 
 // NewCredBasicCredentialUpdateProjectRequestWithBody generates requests for CredBasicCredentialUpdateProject with any type of body
+//
+// # NewCredBasicCredentialUpdateProjectRequestWithBody Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'Basic' scheme.
 func NewCredBasicCredentialUpdateProjectRequestWithBody(server string, projectId int64, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3729,6 +4518,12 @@ func NewCredBasicCredentialUpdateProjectRequestWithBody(server string, projectId
 }
 
 // NewCredBasicCredentialCreateProjectRequest calls the generic CredBasicCredentialCreateProject builder with application/json body
+//
+// # NewCredBasicCredentialCreateProjectRequest Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'Basic' scheme.
 func NewCredBasicCredentialCreateProjectRequest(server string, projectId int64, id string, body CredBasicCredentialCreateProjectJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3740,6 +4535,12 @@ func NewCredBasicCredentialCreateProjectRequest(server string, projectId int64, 
 }
 
 // NewCredBasicCredentialCreateProjectRequestWithBody generates requests for CredBasicCredentialCreateProject with any type of body
+//
+// # NewCredBasicCredentialCreateProjectRequestWithBody Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'Basic' scheme.
 func NewCredBasicCredentialCreateProjectRequestWithBody(server string, projectId int64, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3783,6 +4584,12 @@ func NewCredBasicCredentialCreateProjectRequestWithBody(server string, projectId
 }
 
 // NewCredDigestCredentialShowProjectRequest generates requests for CredDigestCredentialShowProject
+//
+// # NewCredDigestCredentialShowProjectRequest Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'Digest' scheme.
 func NewCredDigestCredentialShowProjectRequest(server string, projectId int64, id string) (*http.Request, error) {
 	var err error
 
@@ -3824,6 +4631,12 @@ func NewCredDigestCredentialShowProjectRequest(server string, projectId int64, i
 }
 
 // NewCredDigestCredentialUpdateProjectRequest calls the generic CredDigestCredentialUpdateProject builder with application/json body
+//
+// # NewCredDigestCredentialUpdateProjectRequest Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'Digest' scheme.
 func NewCredDigestCredentialUpdateProjectRequest(server string, projectId int64, id string, body CredDigestCredentialUpdateProjectJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3835,6 +4648,12 @@ func NewCredDigestCredentialUpdateProjectRequest(server string, projectId int64,
 }
 
 // NewCredDigestCredentialUpdateProjectRequestWithBody generates requests for CredDigestCredentialUpdateProject with any type of body
+//
+// # NewCredDigestCredentialUpdateProjectRequestWithBody Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'Digest' scheme.
 func NewCredDigestCredentialUpdateProjectRequestWithBody(server string, projectId int64, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3878,6 +4697,12 @@ func NewCredDigestCredentialUpdateProjectRequestWithBody(server string, projectI
 }
 
 // NewCredDigestCredentialCreateProjectRequest calls the generic CredDigestCredentialCreateProject builder with application/json body
+//
+// # NewCredDigestCredentialCreateProjectRequest Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'Digest' scheme.
 func NewCredDigestCredentialCreateProjectRequest(server string, projectId int64, id string, body CredDigestCredentialCreateProjectJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3889,6 +4714,12 @@ func NewCredDigestCredentialCreateProjectRequest(server string, projectId int64,
 }
 
 // NewCredDigestCredentialCreateProjectRequestWithBody generates requests for CredDigestCredentialCreateProject with any type of body
+//
+// # NewCredDigestCredentialCreateProjectRequestWithBody Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'Digest' scheme.
 func NewCredDigestCredentialCreateProjectRequestWithBody(server string, projectId int64, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3932,6 +4763,12 @@ func NewCredDigestCredentialCreateProjectRequestWithBody(server string, projectI
 }
 
 // NewCredNTLMCredentialShowProjectRequest generates requests for CredNTLMCredentialShowProject
+//
+// # NewCredNTLMCredentialShowProjectRequest Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'NTLM' scheme.
 func NewCredNTLMCredentialShowProjectRequest(server string, projectId int64, id string) (*http.Request, error) {
 	var err error
 
@@ -3973,6 +4810,12 @@ func NewCredNTLMCredentialShowProjectRequest(server string, projectId int64, id 
 }
 
 // NewCredNTLMCredentialUpdateProjectRequest calls the generic CredNTLMCredentialUpdateProject builder with application/json body
+//
+// # NewCredNTLMCredentialUpdateProjectRequest Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'NTLM' scheme.
 func NewCredNTLMCredentialUpdateProjectRequest(server string, projectId int64, id string, body CredNTLMCredentialUpdateProjectJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3984,6 +4827,12 @@ func NewCredNTLMCredentialUpdateProjectRequest(server string, projectId int64, i
 }
 
 // NewCredNTLMCredentialUpdateProjectRequestWithBody generates requests for CredNTLMCredentialUpdateProject with any type of body
+//
+// # NewCredNTLMCredentialUpdateProjectRequestWithBody Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'NTLM' scheme.
 func NewCredNTLMCredentialUpdateProjectRequestWithBody(server string, projectId int64, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -4027,6 +4876,12 @@ func NewCredNTLMCredentialUpdateProjectRequestWithBody(server string, projectId 
 }
 
 // NewCredNTLMCredentialCreateProjectRequest calls the generic CredNTLMCredentialCreateProject builder with application/json body
+//
+// # NewCredNTLMCredentialCreateProjectRequest Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'NTLM' scheme.
 func NewCredNTLMCredentialCreateProjectRequest(server string, projectId int64, id string, body CredNTLMCredentialCreateProjectJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -4038,6 +4893,12 @@ func NewCredNTLMCredentialCreateProjectRequest(server string, projectId int64, i
 }
 
 // NewCredNTLMCredentialCreateProjectRequestWithBody generates requests for CredNTLMCredentialCreateProject with any type of body
+//
+// # NewCredNTLMCredentialCreateProjectRequestWithBody Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'NTLM' scheme.
 func NewCredNTLMCredentialCreateProjectRequestWithBody(server string, projectId int64, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -4081,6 +4942,12 @@ func NewCredNTLMCredentialCreateProjectRequestWithBody(server string, projectId 
 }
 
 // NewCredOAuth2CredentialShowProjectRequest generates requests for CredOAuth2CredentialShowProject
+//
+// # NewCredOAuth2CredentialShowProjectRequest Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'OAuth2' scheme.
 func NewCredOAuth2CredentialShowProjectRequest(server string, projectId int64, id string) (*http.Request, error) {
 	var err error
 
@@ -4122,6 +4989,12 @@ func NewCredOAuth2CredentialShowProjectRequest(server string, projectId int64, i
 }
 
 // NewCredOAuth2CredentialUpdateProjectRequest calls the generic CredOAuth2CredentialUpdateProject builder with application/json body
+//
+// # NewCredOAuth2CredentialUpdateProjectRequest Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'OAuth2' scheme.
 func NewCredOAuth2CredentialUpdateProjectRequest(server string, projectId int64, id string, body CredOAuth2CredentialUpdateProjectJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -4133,6 +5006,12 @@ func NewCredOAuth2CredentialUpdateProjectRequest(server string, projectId int64,
 }
 
 // NewCredOAuth2CredentialUpdateProjectRequestWithBody generates requests for CredOAuth2CredentialUpdateProject with any type of body
+//
+// # NewCredOAuth2CredentialUpdateProjectRequestWithBody Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'OAuth2' scheme.
 func NewCredOAuth2CredentialUpdateProjectRequestWithBody(server string, projectId int64, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -4176,6 +5055,12 @@ func NewCredOAuth2CredentialUpdateProjectRequestWithBody(server string, projectI
 }
 
 // NewCredOAuth2CredentialCreateProjectRequest calls the generic CredOAuth2CredentialCreateProject builder with application/json body
+//
+// # NewCredOAuth2CredentialCreateProjectRequest Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'OAuth2' scheme.
 func NewCredOAuth2CredentialCreateProjectRequest(server string, projectId int64, id string, body CredOAuth2CredentialCreateProjectJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -4187,6 +5072,12 @@ func NewCredOAuth2CredentialCreateProjectRequest(server string, projectId int64,
 }
 
 // NewCredOAuth2CredentialCreateProjectRequestWithBody generates requests for CredOAuth2CredentialCreateProject with any type of body
+//
+// # NewCredOAuth2CredentialCreateProjectRequestWithBody Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'OAuth2' scheme.
 func NewCredOAuth2CredentialCreateProjectRequestWithBody(server string, projectId int64, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -4230,6 +5121,12 @@ func NewCredOAuth2CredentialCreateProjectRequestWithBody(server string, projectI
 }
 
 // NewCredOracleCredentialShowProjectRequest generates requests for CredOracleCredentialShowProject
+//
+// # NewCredOracleCredentialShowProjectRequest Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'Oracle' scheme.
 func NewCredOracleCredentialShowProjectRequest(server string, projectId int64, id string) (*http.Request, error) {
 	var err error
 
@@ -4271,6 +5168,12 @@ func NewCredOracleCredentialShowProjectRequest(server string, projectId int64, i
 }
 
 // NewCredOracleCredentialUpdateProjectRequest calls the generic CredOracleCredentialUpdateProject builder with application/json body
+//
+// # NewCredOracleCredentialUpdateProjectRequest Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'Oracle' scheme.
 func NewCredOracleCredentialUpdateProjectRequest(server string, projectId int64, id string, body CredOracleCredentialUpdateProjectJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -4282,6 +5185,12 @@ func NewCredOracleCredentialUpdateProjectRequest(server string, projectId int64,
 }
 
 // NewCredOracleCredentialUpdateProjectRequestWithBody generates requests for CredOracleCredentialUpdateProject with any type of body
+//
+// # NewCredOracleCredentialUpdateProjectRequestWithBody Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'Oracle' scheme.
 func NewCredOracleCredentialUpdateProjectRequestWithBody(server string, projectId int64, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -4325,6 +5234,12 @@ func NewCredOracleCredentialUpdateProjectRequestWithBody(server string, projectI
 }
 
 // NewCredOracleCredentialCreateProjectRequest calls the generic CredOracleCredentialCreateProject builder with application/json body
+//
+// # NewCredOracleCredentialCreateProjectRequest Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'Oracle' scheme.
 func NewCredOracleCredentialCreateProjectRequest(server string, projectId int64, id string, body CredOracleCredentialCreateProjectJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -4336,6 +5251,12 @@ func NewCredOracleCredentialCreateProjectRequest(server string, projectId int64,
 }
 
 // NewCredOracleCredentialCreateProjectRequestWithBody generates requests for CredOracleCredentialCreateProject with any type of body
+//
+// # NewCredOracleCredentialCreateProjectRequestWithBody Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'Oracle' scheme.
 func NewCredOracleCredentialCreateProjectRequestWithBody(server string, projectId int64, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -4379,6 +5300,13 @@ func NewCredOracleCredentialCreateProjectRequestWithBody(server string, projectI
 }
 
 // NewCredCredentialDeleteProjectRequest generates requests for CredCredentialDeleteProject
+//
+// # NewCredCredentialDeleteProjectRequest Delete a Credential
+//
+// OpenAPI documentation:
+//
+// Delete a Credential that uses the given scheme.
+// If the scheme is incorrect then the API will return not found.
 func NewCredCredentialDeleteProjectRequest(server string, projectId int64, scheme CredCredentialDeleteProjectParamsScheme, id string) (*http.Request, error) {
 	var err error
 

@@ -32,6 +32,11 @@ type DivntTriggerOnboardingPostDataInventoryV1OrgsOrgIdOnboardingPostJSONRequest
 // DivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPutJSONRequestBody defines body for DivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPut for application/json ContentType.
 type DivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPutJSONRequestBody = DivntOnboardingUpdateRequest
 
+// DivntTriggerOnboardingPostDataInventoryV1OrgsOrgIdOnboardingPostWithBody Onboarding: Create
+//
+// OpenAPI documentation:
+//
+// Onboard a new cloud connector.
 func (c *Client) DivntTriggerOnboardingPostDataInventoryV1OrgsOrgIdOnboardingPostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewDivntTriggerOnboardingPostDataInventoryV1OrgsOrgIdOnboardingPostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -44,6 +49,11 @@ func (c *Client) DivntTriggerOnboardingPostDataInventoryV1OrgsOrgIdOnboardingPos
 	return c.Client.Do(req)
 }
 
+// DivntTriggerOnboardingPostDataInventoryV1OrgsOrgIdOnboardingPost Onboarding: Create
+//
+// OpenAPI documentation:
+//
+// Onboard a new cloud connector.
 func (c *Client) DivntTriggerOnboardingPostDataInventoryV1OrgsOrgIdOnboardingPost(ctx context.Context, orgId string, body DivntTriggerOnboardingPostDataInventoryV1OrgsOrgIdOnboardingPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewDivntTriggerOnboardingPostDataInventoryV1OrgsOrgIdOnboardingPostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -56,6 +66,11 @@ func (c *Client) DivntTriggerOnboardingPostDataInventoryV1OrgsOrgIdOnboardingPos
 	return c.Client.Do(req)
 }
 
+// DivntTriggerOnboardingDeleteDataInventoryV1OrgsOrgIdOnboardingConnectorIdDelete Onboarding: Delete
+//
+// OpenAPI documentation:
+//
+// Remove an existing cloud connector.
 func (c *Client) DivntTriggerOnboardingDeleteDataInventoryV1OrgsOrgIdOnboardingConnectorIdDelete(ctx context.Context, orgId string, connectorId string, params *DivntTriggerOnboardingDeleteDataInventoryV1OrgsOrgIdOnboardingConnectorIdDeleteParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewDivntTriggerOnboardingDeleteDataInventoryV1OrgsOrgIdOnboardingConnectorIdDeleteRequest(c.Server, orgId, connectorId, params)
 	if err != nil {
@@ -68,6 +83,11 @@ func (c *Client) DivntTriggerOnboardingDeleteDataInventoryV1OrgsOrgIdOnboardingC
 	return c.Client.Do(req)
 }
 
+// DivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPutWithBody Onboarding: Update
+//
+// OpenAPI documentation:
+//
+// Update an existing cloud connector.
 func (c *Client) DivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPutWithBody(ctx context.Context, orgId string, connectorId string, params *DivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPutParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewDivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPutRequestWithBody(c.Server, orgId, connectorId, params, contentType, body)
 	if err != nil {
@@ -80,6 +100,11 @@ func (c *Client) DivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConn
 	return c.Client.Do(req)
 }
 
+// DivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPut Onboarding: Update
+//
+// OpenAPI documentation:
+//
+// Update an existing cloud connector.
 func (c *Client) DivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPut(ctx context.Context, orgId string, connectorId string, params *DivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPutParams, body DivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPutJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewDivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPutRequest(c.Server, orgId, connectorId, params, body)
 	if err != nil {
@@ -93,6 +118,12 @@ func (c *Client) DivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConn
 }
 
 // NewDivntTriggerOnboardingPostDataInventoryV1OrgsOrgIdOnboardingPostRequest calls the generic DivntTriggerOnboardingPostDataInventoryV1OrgsOrgIdOnboardingPost builder with application/json body
+//
+// NewDivntTriggerOnboardingPostDataInventoryV1OrgsOrgIdOnboardingPostRequest Onboarding: Create
+//
+// OpenAPI documentation:
+//
+// Onboard a new cloud connector.
 func NewDivntTriggerOnboardingPostDataInventoryV1OrgsOrgIdOnboardingPostRequest(server string, orgId string, body DivntTriggerOnboardingPostDataInventoryV1OrgsOrgIdOnboardingPostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -104,6 +135,12 @@ func NewDivntTriggerOnboardingPostDataInventoryV1OrgsOrgIdOnboardingPostRequest(
 }
 
 // NewDivntTriggerOnboardingPostDataInventoryV1OrgsOrgIdOnboardingPostRequestWithBody generates requests for DivntTriggerOnboardingPostDataInventoryV1OrgsOrgIdOnboardingPost with any type of body
+//
+// NewDivntTriggerOnboardingPostDataInventoryV1OrgsOrgIdOnboardingPostRequestWithBody Onboarding: Create
+//
+// OpenAPI documentation:
+//
+// Onboard a new cloud connector.
 func NewDivntTriggerOnboardingPostDataInventoryV1OrgsOrgIdOnboardingPostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -140,6 +177,12 @@ func NewDivntTriggerOnboardingPostDataInventoryV1OrgsOrgIdOnboardingPostRequestW
 }
 
 // NewDivntTriggerOnboardingDeleteDataInventoryV1OrgsOrgIdOnboardingConnectorIdDeleteRequest generates requests for DivntTriggerOnboardingDeleteDataInventoryV1OrgsOrgIdOnboardingConnectorIdDelete
+//
+// NewDivntTriggerOnboardingDeleteDataInventoryV1OrgsOrgIdOnboardingConnectorIdDeleteRequest Onboarding: Delete
+//
+// OpenAPI documentation:
+//
+// Remove an existing cloud connector.
 func NewDivntTriggerOnboardingDeleteDataInventoryV1OrgsOrgIdOnboardingConnectorIdDeleteRequest(server string, orgId string, connectorId string, params *DivntTriggerOnboardingDeleteDataInventoryV1OrgsOrgIdOnboardingConnectorIdDeleteParams) (*http.Request, error) {
 	var err error
 
@@ -204,6 +247,12 @@ func NewDivntTriggerOnboardingDeleteDataInventoryV1OrgsOrgIdOnboardingConnectorI
 }
 
 // NewDivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPutRequest calls the generic DivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPut builder with application/json body
+//
+// NewDivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPutRequest Onboarding: Update
+//
+// OpenAPI documentation:
+//
+// Update an existing cloud connector.
 func NewDivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPutRequest(server string, orgId string, connectorId string, params *DivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPutParams, body DivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPutJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -215,6 +264,12 @@ func NewDivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPu
 }
 
 // NewDivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPutRequestWithBody generates requests for DivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPut with any type of body
+//
+// NewDivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPutRequestWithBody Onboarding: Update
+//
+// OpenAPI documentation:
+//
+// Update an existing cloud connector.
 func NewDivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPutRequestWithBody(server string, orgId string, connectorId string, params *DivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPutParams, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 

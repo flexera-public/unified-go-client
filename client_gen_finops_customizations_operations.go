@@ -381,6 +381,11 @@ type FinopsCustomizationsTagDimensionCreateJSONRequestBody = FinopsCustomization
 // FinopsCustomizationsTagDimensionUpdateJSONRequestBody defines body for FinopsCustomizationsTagDimensionUpdate for application/json ContentType.
 type FinopsCustomizationsTagDimensionUpdateJSONRequestBody = FinopsCustomizationsCreateRequestBody3
 
+// FinopsCustomizationsCurrencyShow Show currency customizations
+//
+// OpenAPI documentation:
+//
+// Returns the organization's currency customizations. If currency conversion has not been configured, it is returned as disabled.
 func (c *Client) FinopsCustomizationsCurrencyShow(ctx context.Context, orgId int, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsCustomizationsCurrencyShowRequest(c.Server, orgId)
 	if err != nil {
@@ -393,6 +398,11 @@ func (c *Client) FinopsCustomizationsCurrencyShow(ctx context.Context, orgId int
 	return c.Client.Do(req)
 }
 
+// FinopsCustomizationsCurrencyUpdateWithBody Update currency customizations
+//
+// OpenAPI documentation:
+//
+// Enables or disables currency conversion.
 func (c *Client) FinopsCustomizationsCurrencyUpdateWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsCustomizationsCurrencyUpdateRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -405,6 +415,11 @@ func (c *Client) FinopsCustomizationsCurrencyUpdateWithBody(ctx context.Context,
 	return c.Client.Do(req)
 }
 
+// FinopsCustomizationsCurrencyUpdate Update currency customizations
+//
+// OpenAPI documentation:
+//
+// Enables or disables currency conversion.
 func (c *Client) FinopsCustomizationsCurrencyUpdate(ctx context.Context, orgId int, body FinopsCustomizationsCurrencyUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsCustomizationsCurrencyUpdateRequest(c.Server, orgId, body)
 	if err != nil {
@@ -417,6 +432,11 @@ func (c *Client) FinopsCustomizationsCurrencyUpdate(ctx context.Context, orgId i
 	return c.Client.Do(req)
 }
 
+// FinopsCustomizationsReportSubscriptionsIndex Index report subscriptions
+//
+// OpenAPI documentation:
+//
+// Lists shared report subscriptions and the caller's own private subscriptions, newest first. Organization administrators (org_owner) see all subscriptions in the organization.
 func (c *Client) FinopsCustomizationsReportSubscriptionsIndex(ctx context.Context, orgId int, params *FinopsCustomizationsReportSubscriptionsIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsCustomizationsReportSubscriptionsIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -429,6 +449,11 @@ func (c *Client) FinopsCustomizationsReportSubscriptionsIndex(ctx context.Contex
 	return c.Client.Do(req)
 }
 
+// FinopsCustomizationsReportSubscriptionsCreateWithBody Create a report subscription
+//
+// OpenAPI documentation:
+//
+// Creates a report subscription in the organization. The owner is derived from the JWT subject claim; the caller becomes the owner.
 func (c *Client) FinopsCustomizationsReportSubscriptionsCreateWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsCustomizationsReportSubscriptionsCreateRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -441,6 +466,11 @@ func (c *Client) FinopsCustomizationsReportSubscriptionsCreateWithBody(ctx conte
 	return c.Client.Do(req)
 }
 
+// FinopsCustomizationsReportSubscriptionsCreate Create a report subscription
+//
+// OpenAPI documentation:
+//
+// Creates a report subscription in the organization. The owner is derived from the JWT subject claim; the caller becomes the owner.
 func (c *Client) FinopsCustomizationsReportSubscriptionsCreate(ctx context.Context, orgId int, body FinopsCustomizationsReportSubscriptionsCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsCustomizationsReportSubscriptionsCreateRequest(c.Server, orgId, body)
 	if err != nil {
@@ -453,6 +483,11 @@ func (c *Client) FinopsCustomizationsReportSubscriptionsCreate(ctx context.Conte
 	return c.Client.Do(req)
 }
 
+// FinopsCustomizationsReportSubscriptionsDelete Delete a report subscription
+//
+// OpenAPI documentation:
+//
+// Deletes a report subscription in the organization (owner only). Supports optimistic locking through If-Match.
 func (c *Client) FinopsCustomizationsReportSubscriptionsDelete(ctx context.Context, orgId int, id openapi_types.UUID, params *FinopsCustomizationsReportSubscriptionsDeleteParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsCustomizationsReportSubscriptionsDeleteRequest(c.Server, orgId, id, params)
 	if err != nil {
@@ -465,6 +500,11 @@ func (c *Client) FinopsCustomizationsReportSubscriptionsDelete(ctx context.Conte
 	return c.Client.Do(req)
 }
 
+// FinopsCustomizationsReportSubscriptionsShow Show a report subscription
+//
+// OpenAPI documentation:
+//
+// Shows a specified report subscription in the organization. Private subscriptions are visible only to their owner and organization administrators (org_owner); other callers receive 404 Not Found.
 func (c *Client) FinopsCustomizationsReportSubscriptionsShow(ctx context.Context, orgId int, id openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsCustomizationsReportSubscriptionsShowRequest(c.Server, orgId, id)
 	if err != nil {
@@ -477,6 +517,11 @@ func (c *Client) FinopsCustomizationsReportSubscriptionsShow(ctx context.Context
 	return c.Client.Do(req)
 }
 
+// FinopsCustomizationsReportSubscriptionsUpdateWithBody Update a report subscription
+//
+// OpenAPI documentation:
+//
+// Partially updates a report subscription (owner only) using JSON Merge Patch (RFC 7396) semantics: only fields present in the request body are changed and omitted fields remain unchanged. The subscription id is taken from the path and cannot be modified. Supports optimistic locking through If-Match.
 func (c *Client) FinopsCustomizationsReportSubscriptionsUpdateWithBody(ctx context.Context, orgId int, id openapi_types.UUID, params *FinopsCustomizationsReportSubscriptionsUpdateParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsCustomizationsReportSubscriptionsUpdateRequestWithBody(c.Server, orgId, id, params, contentType, body)
 	if err != nil {
@@ -489,6 +534,11 @@ func (c *Client) FinopsCustomizationsReportSubscriptionsUpdateWithBody(ctx conte
 	return c.Client.Do(req)
 }
 
+// FinopsCustomizationsReportSubscriptionsUpdate Update a report subscription
+//
+// OpenAPI documentation:
+//
+// Partially updates a report subscription (owner only) using JSON Merge Patch (RFC 7396) semantics: only fields present in the request body are changed and omitted fields remain unchanged. The subscription id is taken from the path and cannot be modified. Supports optimistic locking through If-Match.
 func (c *Client) FinopsCustomizationsReportSubscriptionsUpdate(ctx context.Context, orgId int, id openapi_types.UUID, params *FinopsCustomizationsReportSubscriptionsUpdateParams, body FinopsCustomizationsReportSubscriptionsUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsCustomizationsReportSubscriptionsUpdateRequest(c.Server, orgId, id, params, body)
 	if err != nil {
@@ -501,6 +551,17 @@ func (c *Client) FinopsCustomizationsReportSubscriptionsUpdate(ctx context.Conte
 	return c.Client.Do(req)
 }
 
+// FinopsCustomizationsReportSubscriptionsStatusUpdateWithBody Update report subscription status
+//
+// OpenAPI documentation:
+//
+// Updates a report subscription's global enabled flag or the authenticated user's personal notification preference.
+// This method requires the scheduled report update privilege, the same privilege used by the report subscription configuration update method. Before applying any action, the service must check that the subscription is visible to the caller under the same rules as the list endpoint: callers can see all shared subscriptions and their own private subscriptions; organization administrators (org_owner) can also see all private subscriptions in the organization.
+// - Callers without the org_owner role can "pause" or "resume" subscriptions they own and "mute" or "unmute" shared subscriptions they do not own. Recipient membership is not required.
+// - Organization administrators (org_owner) can perform all four actions on shared subscriptions but only "pause" or "resume" on private subscriptions in the organization.
+// "Pause" and "resume" affect all recipients. "Mute" and "unmute" change only the authenticated user's preference, including for organization administrators, and do not modify the recipient list.
+// A missing or non-visible subscription returns 404 Not Found. An action not allowed on a visible subscription returns 403 Forbidden. A successful response returns the full subscription and must apply the same field-level read restrictions as the subscription read endpoints.
+// Unmuting does not enable a paused subscription; resuming preserves personal mutes.
 func (c *Client) FinopsCustomizationsReportSubscriptionsStatusUpdateWithBody(ctx context.Context, orgId int, id openapi_types.UUID, params *FinopsCustomizationsReportSubscriptionsStatusUpdateParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsCustomizationsReportSubscriptionsStatusUpdateRequestWithBody(c.Server, orgId, id, params, contentType, body)
 	if err != nil {
@@ -513,6 +574,17 @@ func (c *Client) FinopsCustomizationsReportSubscriptionsStatusUpdateWithBody(ctx
 	return c.Client.Do(req)
 }
 
+// FinopsCustomizationsReportSubscriptionsStatusUpdate Update report subscription status
+//
+// OpenAPI documentation:
+//
+// Updates a report subscription's global enabled flag or the authenticated user's personal notification preference.
+// This method requires the scheduled report update privilege, the same privilege used by the report subscription configuration update method. Before applying any action, the service must check that the subscription is visible to the caller under the same rules as the list endpoint: callers can see all shared subscriptions and their own private subscriptions; organization administrators (org_owner) can also see all private subscriptions in the organization.
+// - Callers without the org_owner role can "pause" or "resume" subscriptions they own and "mute" or "unmute" shared subscriptions they do not own. Recipient membership is not required.
+// - Organization administrators (org_owner) can perform all four actions on shared subscriptions but only "pause" or "resume" on private subscriptions in the organization.
+// "Pause" and "resume" affect all recipients. "Mute" and "unmute" change only the authenticated user's preference, including for organization administrators, and do not modify the recipient list.
+// A missing or non-visible subscription returns 404 Not Found. An action not allowed on a visible subscription returns 403 Forbidden. A successful response returns the full subscription and must apply the same field-level read restrictions as the subscription read endpoints.
+// Unmuting does not enable a paused subscription; resuming preserves personal mutes.
 func (c *Client) FinopsCustomizationsReportSubscriptionsStatusUpdate(ctx context.Context, orgId int, id openapi_types.UUID, params *FinopsCustomizationsReportSubscriptionsStatusUpdateParams, body FinopsCustomizationsReportSubscriptionsStatusUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsCustomizationsReportSubscriptionsStatusUpdateRequest(c.Server, orgId, id, params, body)
 	if err != nil {
@@ -525,6 +597,11 @@ func (c *Client) FinopsCustomizationsReportSubscriptionsStatusUpdate(ctx context
 	return c.Client.Do(req)
 }
 
+// FinopsCustomizationsRuleBasedDimensionIndex Index rule-based dimensions
+//
+// OpenAPI documentation:
+//
+// Returns a list of rule-based dimensions defined in the organization.
 func (c *Client) FinopsCustomizationsRuleBasedDimensionIndex(ctx context.Context, orgId int, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsCustomizationsRuleBasedDimensionIndexRequest(c.Server, orgId)
 	if err != nil {
@@ -537,6 +614,11 @@ func (c *Client) FinopsCustomizationsRuleBasedDimensionIndex(ctx context.Context
 	return c.Client.Do(req)
 }
 
+// FinopsCustomizationsRuleBasedDimensionRuleBasedDimensionDelete Delete a rule-based dimension
+//
+// OpenAPI documentation:
+//
+// Deletes the rule-based dimension with the given ID.
 func (c *Client) FinopsCustomizationsRuleBasedDimensionRuleBasedDimensionDelete(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsCustomizationsRuleBasedDimensionRuleBasedDimensionDeleteRequest(c.Server, orgId, id)
 	if err != nil {
@@ -549,6 +631,11 @@ func (c *Client) FinopsCustomizationsRuleBasedDimensionRuleBasedDimensionDelete(
 	return c.Client.Do(req)
 }
 
+// FinopsCustomizationsRuleBasedDimensionRuleBasedDimensionShow Shows a rule-based dimension
+//
+// OpenAPI documentation:
+//
+// Shows a rule-based dimension
 func (c *Client) FinopsCustomizationsRuleBasedDimensionRuleBasedDimensionShow(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsCustomizationsRuleBasedDimensionRuleBasedDimensionShowRequest(c.Server, orgId, id)
 	if err != nil {
@@ -561,6 +648,11 @@ func (c *Client) FinopsCustomizationsRuleBasedDimensionRuleBasedDimensionShow(ct
 	return c.Client.Do(req)
 }
 
+// FinopsCustomizationsRuleBasedDimensionRuleBasedDimensionUpdateWithBody Updates a rule-based dimension
+//
+// OpenAPI documentation:
+//
+// Updates the rule-based dimension with the given ID.
 func (c *Client) FinopsCustomizationsRuleBasedDimensionRuleBasedDimensionUpdateWithBody(ctx context.Context, orgId int, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsCustomizationsRuleBasedDimensionRuleBasedDimensionUpdateRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -573,6 +665,11 @@ func (c *Client) FinopsCustomizationsRuleBasedDimensionRuleBasedDimensionUpdateW
 	return c.Client.Do(req)
 }
 
+// FinopsCustomizationsRuleBasedDimensionRuleBasedDimensionUpdate Updates a rule-based dimension
+//
+// OpenAPI documentation:
+//
+// Updates the rule-based dimension with the given ID.
 func (c *Client) FinopsCustomizationsRuleBasedDimensionRuleBasedDimensionUpdate(ctx context.Context, orgId int, id string, body FinopsCustomizationsRuleBasedDimensionRuleBasedDimensionUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsCustomizationsRuleBasedDimensionRuleBasedDimensionUpdateRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -585,6 +682,11 @@ func (c *Client) FinopsCustomizationsRuleBasedDimensionRuleBasedDimensionUpdate(
 	return c.Client.Do(req)
 }
 
+// FinopsCustomizationsRuleBasedDimensionRuleBasedDimensionCreateWithBody Creates a rule-based dimension
+//
+// OpenAPI documentation:
+//
+// Creates a rule-based dimension using the ID provided in the path.
 func (c *Client) FinopsCustomizationsRuleBasedDimensionRuleBasedDimensionCreateWithBody(ctx context.Context, orgId int, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsCustomizationsRuleBasedDimensionRuleBasedDimensionCreateRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -597,6 +699,11 @@ func (c *Client) FinopsCustomizationsRuleBasedDimensionRuleBasedDimensionCreateW
 	return c.Client.Do(req)
 }
 
+// FinopsCustomizationsRuleBasedDimensionRuleBasedDimensionCreate Creates a rule-based dimension
+//
+// OpenAPI documentation:
+//
+// Creates a rule-based dimension using the ID provided in the path.
 func (c *Client) FinopsCustomizationsRuleBasedDimensionRuleBasedDimensionCreate(ctx context.Context, orgId int, id string, body FinopsCustomizationsRuleBasedDimensionRuleBasedDimensionCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsCustomizationsRuleBasedDimensionRuleBasedDimensionCreateRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -609,6 +716,11 @@ func (c *Client) FinopsCustomizationsRuleBasedDimensionRuleBasedDimensionCreate(
 	return c.Client.Do(req)
 }
 
+// FinopsCustomizationsRuleBasedDimensionRulesListDelete Deletes the rules list
+//
+// OpenAPI documentation:
+//
+// Delete the rules list for the given rule-based dimension and effectiveAt date.
 func (c *Client) FinopsCustomizationsRuleBasedDimensionRulesListDelete(ctx context.Context, orgId int, id string, effectiveAt string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsCustomizationsRuleBasedDimensionRulesListDeleteRequest(c.Server, orgId, id, effectiveAt)
 	if err != nil {
@@ -621,6 +733,11 @@ func (c *Client) FinopsCustomizationsRuleBasedDimensionRulesListDelete(ctx conte
 	return c.Client.Do(req)
 }
 
+// FinopsCustomizationsRuleBasedDimensionRulesListShow Shows the rules list
+//
+// OpenAPI documentation:
+//
+// Show the rules list for the given rule-based dimension and effectiveAt date.
 func (c *Client) FinopsCustomizationsRuleBasedDimensionRulesListShow(ctx context.Context, orgId int, id string, effectiveAt string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsCustomizationsRuleBasedDimensionRulesListShowRequest(c.Server, orgId, id, effectiveAt)
 	if err != nil {
@@ -633,6 +750,11 @@ func (c *Client) FinopsCustomizationsRuleBasedDimensionRulesListShow(ctx context
 	return c.Client.Do(req)
 }
 
+// FinopsCustomizationsRuleBasedDimensionRulesListReplaceWithBody Creates/Replace a rules list
+//
+// OpenAPI documentation:
+//
+// Create or replace a single rules list for the given rule-based dimension and effectiveAt date.
 func (c *Client) FinopsCustomizationsRuleBasedDimensionRulesListReplaceWithBody(ctx context.Context, orgId int, id string, effectiveAt string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsCustomizationsRuleBasedDimensionRulesListReplaceRequestWithBody(c.Server, orgId, id, effectiveAt, contentType, body)
 	if err != nil {
@@ -645,6 +767,11 @@ func (c *Client) FinopsCustomizationsRuleBasedDimensionRulesListReplaceWithBody(
 	return c.Client.Do(req)
 }
 
+// FinopsCustomizationsRuleBasedDimensionRulesListReplace Creates/Replace a rules list
+//
+// OpenAPI documentation:
+//
+// Create or replace a single rules list for the given rule-based dimension and effectiveAt date.
 func (c *Client) FinopsCustomizationsRuleBasedDimensionRulesListReplace(ctx context.Context, orgId int, id string, effectiveAt string, body FinopsCustomizationsRuleBasedDimensionRulesListReplaceJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsCustomizationsRuleBasedDimensionRulesListReplaceRequest(c.Server, orgId, id, effectiveAt, body)
 	if err != nil {
@@ -657,6 +784,11 @@ func (c *Client) FinopsCustomizationsRuleBasedDimensionRulesListReplace(ctx cont
 	return c.Client.Do(req)
 }
 
+// FinopsCustomizationsRuleBasedDimensionRuleBasedDimensionSummaryShow Show a rule-based dimension summary
+//
+// OpenAPI documentation:
+//
+// Returns a summary with all distinct values used in rules and links to available rule lists.
 func (c *Client) FinopsCustomizationsRuleBasedDimensionRuleBasedDimensionSummaryShow(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsCustomizationsRuleBasedDimensionRuleBasedDimensionSummaryShowRequest(c.Server, orgId, id)
 	if err != nil {
@@ -669,6 +801,11 @@ func (c *Client) FinopsCustomizationsRuleBasedDimensionRuleBasedDimensionSummary
 	return c.Client.Do(req)
 }
 
+// FinopsCustomizationsSavedFiltersIndex Index saved filters
+//
+// OpenAPI documentation:
+//
+// Lists all saved filters in the organization. Returns the caller's private filters and all organization-shared filters (visibility = "shared"). Billing Center entitlement is applied to every item: Billing Center group-by dimensions are omitted when the caller has no accessible Billing Center, and filterExpressionCount and groupByExpressionCount count only what the caller is entitled to see. Nothing in the response indicates that values were omitted. The request fails if the caller's Billing Center entitlement cannot be verified.
 func (c *Client) FinopsCustomizationsSavedFiltersIndex(ctx context.Context, orgId int, params *FinopsCustomizationsSavedFiltersIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsCustomizationsSavedFiltersIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -681,6 +818,11 @@ func (c *Client) FinopsCustomizationsSavedFiltersIndex(ctx context.Context, orgI
 	return c.Client.Do(req)
 }
 
+// FinopsCustomizationsSavedFiltersCreateWithBody Creates a saved filter
+//
+// OpenAPI documentation:
+//
+// Creates a saved filter in the organization. Owner user ID is derived from the JWT subject claim. Billing Center IDs the caller is not entitled to see are dropped silently, from both billingCenterIds and Billing Center Level filter values. The request fails if the caller's Billing Center entitlement cannot be verified.
 func (c *Client) FinopsCustomizationsSavedFiltersCreateWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsCustomizationsSavedFiltersCreateRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -693,6 +835,11 @@ func (c *Client) FinopsCustomizationsSavedFiltersCreateWithBody(ctx context.Cont
 	return c.Client.Do(req)
 }
 
+// FinopsCustomizationsSavedFiltersCreate Creates a saved filter
+//
+// OpenAPI documentation:
+//
+// Creates a saved filter in the organization. Owner user ID is derived from the JWT subject claim. Billing Center IDs the caller is not entitled to see are dropped silently, from both billingCenterIds and Billing Center Level filter values. The request fails if the caller's Billing Center entitlement cannot be verified.
 func (c *Client) FinopsCustomizationsSavedFiltersCreate(ctx context.Context, orgId int, body FinopsCustomizationsSavedFiltersCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsCustomizationsSavedFiltersCreateRequest(c.Server, orgId, body)
 	if err != nil {
@@ -705,6 +852,11 @@ func (c *Client) FinopsCustomizationsSavedFiltersCreate(ctx context.Context, org
 	return c.Client.Do(req)
 }
 
+// FinopsCustomizationsSavedFiltersDelete Delete a saved filter
+//
+// OpenAPI documentation:
+//
+// Soft-deletes a saved filter in the organization. The service enforces the caller's saved-filter delete privilege through IAM before deleting the record. The record is purged after 90 days.
 func (c *Client) FinopsCustomizationsSavedFiltersDelete(ctx context.Context, orgId int, id openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsCustomizationsSavedFiltersDeleteRequest(c.Server, orgId, id)
 	if err != nil {
@@ -717,6 +869,11 @@ func (c *Client) FinopsCustomizationsSavedFiltersDelete(ctx context.Context, org
 	return c.Client.Do(req)
 }
 
+// FinopsCustomizationsSavedFiltersShow Show a saved filter
+//
+// OpenAPI documentation:
+//
+// Shows a specified saved filter in the organization. Billing Center entitlement is applied before the filter is returned: billingCenterIds contains only Billing Centers the caller is entitled to see, Billing Center Level filter values the caller cannot see are removed from filter, and Billing Center group-by dimensions are omitted when the caller has no accessible Billing Center. Nothing in the response indicates that values were omitted. The request fails if the caller's Billing Center entitlement cannot be verified.
 func (c *Client) FinopsCustomizationsSavedFiltersShow(ctx context.Context, orgId int, id openapi_types.UUID, params *FinopsCustomizationsSavedFiltersShowParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsCustomizationsSavedFiltersShowRequest(c.Server, orgId, id, params)
 	if err != nil {
@@ -729,6 +886,11 @@ func (c *Client) FinopsCustomizationsSavedFiltersShow(ctx context.Context, orgId
 	return c.Client.Do(req)
 }
 
+// FinopsCustomizationsSavedFiltersPatchWithBody Partially update a saved filter
+//
+// OpenAPI documentation:
+//
+// Partially updates a saved filter using RFC 7396 JSON Merge Patch semantics. Only fields present in the request body change; fields omitted from the request body remain unchanged. Null handling is field-specific and documented on each field. Supports optimistic locking through If-Match. Billing Center IDs the caller is not entitled to see are dropped from the submitted billingCenterIds and Billing Center Level filter values, while stored Billing Center IDs the caller cannot see are preserved. The update is rejected with 403 when the requested replacement would drop Billing Center Level filter values the caller cannot see, and with 422 when the resulting billingCenterIds, including preserved Billing Centers the caller cannot see, would exceed 100 entries. The request fails if the caller's Billing Center entitlement cannot be verified.
 func (c *Client) FinopsCustomizationsSavedFiltersPatchWithBody(ctx context.Context, orgId int, id openapi_types.UUID, params *FinopsCustomizationsSavedFiltersPatchParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsCustomizationsSavedFiltersPatchRequestWithBody(c.Server, orgId, id, params, contentType, body)
 	if err != nil {
@@ -741,6 +903,11 @@ func (c *Client) FinopsCustomizationsSavedFiltersPatchWithBody(ctx context.Conte
 	return c.Client.Do(req)
 }
 
+// FinopsCustomizationsSavedFiltersPatch Partially update a saved filter
+//
+// OpenAPI documentation:
+//
+// Partially updates a saved filter using RFC 7396 JSON Merge Patch semantics. Only fields present in the request body change; fields omitted from the request body remain unchanged. Null handling is field-specific and documented on each field. Supports optimistic locking through If-Match. Billing Center IDs the caller is not entitled to see are dropped from the submitted billingCenterIds and Billing Center Level filter values, while stored Billing Center IDs the caller cannot see are preserved. The update is rejected with 403 when the requested replacement would drop Billing Center Level filter values the caller cannot see, and with 422 when the resulting billingCenterIds, including preserved Billing Centers the caller cannot see, would exceed 100 entries. The request fails if the caller's Billing Center entitlement cannot be verified.
 func (c *Client) FinopsCustomizationsSavedFiltersPatch(ctx context.Context, orgId int, id openapi_types.UUID, params *FinopsCustomizationsSavedFiltersPatchParams, body FinopsCustomizationsSavedFiltersPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsCustomizationsSavedFiltersPatchRequest(c.Server, orgId, id, params, body)
 	if err != nil {
@@ -753,6 +920,11 @@ func (c *Client) FinopsCustomizationsSavedFiltersPatch(ctx context.Context, orgI
 	return c.Client.Do(req)
 }
 
+// FinopsCustomizationsSavedFiltersUpdateWithBody Updates a saved filter
+//
+// OpenAPI documentation:
+//
+// Updates a saved filter in the organization. Authorization is determined by the caller's privileges and the filter's ownership/visibility. Supports optimistic locking through If-Match. Billing Center IDs the caller is not entitled to see are dropped from the submitted billingCenterIds and Billing Center Level filter values, while stored Billing Center IDs the caller cannot see are preserved. The update is rejected with 403 when the requested replacement would drop Billing Center Level filter values the caller cannot see, and with 422 when the resulting billingCenterIds, including preserved Billing Centers the caller cannot see, would exceed 100 entries. The request fails if the caller's Billing Center entitlement cannot be verified.
 func (c *Client) FinopsCustomizationsSavedFiltersUpdateWithBody(ctx context.Context, orgId int, id openapi_types.UUID, params *FinopsCustomizationsSavedFiltersUpdateParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsCustomizationsSavedFiltersUpdateRequestWithBody(c.Server, orgId, id, params, contentType, body)
 	if err != nil {
@@ -765,6 +937,11 @@ func (c *Client) FinopsCustomizationsSavedFiltersUpdateWithBody(ctx context.Cont
 	return c.Client.Do(req)
 }
 
+// FinopsCustomizationsSavedFiltersUpdate Updates a saved filter
+//
+// OpenAPI documentation:
+//
+// Updates a saved filter in the organization. Authorization is determined by the caller's privileges and the filter's ownership/visibility. Supports optimistic locking through If-Match. Billing Center IDs the caller is not entitled to see are dropped from the submitted billingCenterIds and Billing Center Level filter values, while stored Billing Center IDs the caller cannot see are preserved. The update is rejected with 403 when the requested replacement would drop Billing Center Level filter values the caller cannot see, and with 422 when the resulting billingCenterIds, including preserved Billing Centers the caller cannot see, would exceed 100 entries. The request fails if the caller's Billing Center entitlement cannot be verified.
 func (c *Client) FinopsCustomizationsSavedFiltersUpdate(ctx context.Context, orgId int, id openapi_types.UUID, params *FinopsCustomizationsSavedFiltersUpdateParams, body FinopsCustomizationsSavedFiltersUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsCustomizationsSavedFiltersUpdateRequest(c.Server, orgId, id, params, body)
 	if err != nil {
@@ -777,6 +954,11 @@ func (c *Client) FinopsCustomizationsSavedFiltersUpdate(ctx context.Context, org
 	return c.Client.Do(req)
 }
 
+// FinopsCustomizationsTagDimensionIndex Index tag dimensions
+//
+// OpenAPI documentation:
+//
+// Lists all tag dimensions in the organization.
 func (c *Client) FinopsCustomizationsTagDimensionIndex(ctx context.Context, orgId int, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsCustomizationsTagDimensionIndexRequest(c.Server, orgId)
 	if err != nil {
@@ -789,6 +971,11 @@ func (c *Client) FinopsCustomizationsTagDimensionIndex(ctx context.Context, orgI
 	return c.Client.Do(req)
 }
 
+// FinopsCustomizationsTagDimensionCreateWithBody Creates a tag dimension
+//
+// OpenAPI documentation:
+//
+// Creates a tag dimension in the organization.
 func (c *Client) FinopsCustomizationsTagDimensionCreateWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsCustomizationsTagDimensionCreateRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -801,6 +988,11 @@ func (c *Client) FinopsCustomizationsTagDimensionCreateWithBody(ctx context.Cont
 	return c.Client.Do(req)
 }
 
+// FinopsCustomizationsTagDimensionCreate Creates a tag dimension
+//
+// OpenAPI documentation:
+//
+// Creates a tag dimension in the organization.
 func (c *Client) FinopsCustomizationsTagDimensionCreate(ctx context.Context, orgId int, body FinopsCustomizationsTagDimensionCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsCustomizationsTagDimensionCreateRequest(c.Server, orgId, body)
 	if err != nil {
@@ -813,6 +1005,11 @@ func (c *Client) FinopsCustomizationsTagDimensionCreate(ctx context.Context, org
 	return c.Client.Do(req)
 }
 
+// FinopsCustomizationsTagDimensionDelete Delete a tag dimension
+//
+// OpenAPI documentation:
+//
+// Delete a tag dimension in the organization.
 func (c *Client) FinopsCustomizationsTagDimensionDelete(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsCustomizationsTagDimensionDeleteRequest(c.Server, orgId, id)
 	if err != nil {
@@ -825,6 +1022,11 @@ func (c *Client) FinopsCustomizationsTagDimensionDelete(ctx context.Context, org
 	return c.Client.Do(req)
 }
 
+// FinopsCustomizationsTagDimensionShow Show a tag dimension
+//
+// OpenAPI documentation:
+//
+// Shows a specified tag dimension in the organization.
 func (c *Client) FinopsCustomizationsTagDimensionShow(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsCustomizationsTagDimensionShowRequest(c.Server, orgId, id)
 	if err != nil {
@@ -837,6 +1039,13 @@ func (c *Client) FinopsCustomizationsTagDimensionShow(ctx context.Context, orgId
 	return c.Client.Do(req)
 }
 
+// FinopsCustomizationsTagDimensionUpdateWithBody Updates a tag dimension
+//
+// OpenAPI documentation:
+//
+// Updates a tag dimension in the organization.
+//
+// Note, the `id` is derived from the `name`. Therefore, changing the `name` could also change the `id`, which will be provided in the response.
 func (c *Client) FinopsCustomizationsTagDimensionUpdateWithBody(ctx context.Context, orgId int, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsCustomizationsTagDimensionUpdateRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -849,6 +1058,13 @@ func (c *Client) FinopsCustomizationsTagDimensionUpdateWithBody(ctx context.Cont
 	return c.Client.Do(req)
 }
 
+// FinopsCustomizationsTagDimensionUpdate Updates a tag dimension
+//
+// OpenAPI documentation:
+//
+// Updates a tag dimension in the organization.
+//
+// Note, the `id` is derived from the `name`. Therefore, changing the `name` could also change the `id`, which will be provided in the response.
 func (c *Client) FinopsCustomizationsTagDimensionUpdate(ctx context.Context, orgId int, id string, body FinopsCustomizationsTagDimensionUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsCustomizationsTagDimensionUpdateRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -861,6 +1077,11 @@ func (c *Client) FinopsCustomizationsTagDimensionUpdate(ctx context.Context, org
 	return c.Client.Do(req)
 }
 
+// FinopsCustomizationsTagObservationIndex List tag observations
+//
+// OpenAPI documentation:
+//
+// Lists observed tag keys, optionally filtered by provider, source type, or tag-key fields using the filter query parameter. Returns a snapshot-consistent page of matching observations.
 func (c *Client) FinopsCustomizationsTagObservationIndex(ctx context.Context, orgId int, params *FinopsCustomizationsTagObservationIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsCustomizationsTagObservationIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -874,6 +1095,12 @@ func (c *Client) FinopsCustomizationsTagObservationIndex(ctx context.Context, or
 }
 
 // NewFinopsCustomizationsCurrencyShowRequest generates requests for FinopsCustomizationsCurrencyShow
+//
+// # NewFinopsCustomizationsCurrencyShowRequest Show currency customizations
+//
+// OpenAPI documentation:
+//
+// Returns the organization's currency customizations. If currency conversion has not been configured, it is returned as disabled.
 func NewFinopsCustomizationsCurrencyShowRequest(server string, orgId int) (*http.Request, error) {
 	var err error
 
@@ -908,6 +1135,12 @@ func NewFinopsCustomizationsCurrencyShowRequest(server string, orgId int) (*http
 }
 
 // NewFinopsCustomizationsCurrencyUpdateRequest calls the generic FinopsCustomizationsCurrencyUpdate builder with application/json body
+//
+// # NewFinopsCustomizationsCurrencyUpdateRequest Update currency customizations
+//
+// OpenAPI documentation:
+//
+// Enables or disables currency conversion.
 func NewFinopsCustomizationsCurrencyUpdateRequest(server string, orgId int, body FinopsCustomizationsCurrencyUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -919,6 +1152,12 @@ func NewFinopsCustomizationsCurrencyUpdateRequest(server string, orgId int, body
 }
 
 // NewFinopsCustomizationsCurrencyUpdateRequestWithBody generates requests for FinopsCustomizationsCurrencyUpdate with any type of body
+//
+// # NewFinopsCustomizationsCurrencyUpdateRequestWithBody Update currency customizations
+//
+// OpenAPI documentation:
+//
+// Enables or disables currency conversion.
 func NewFinopsCustomizationsCurrencyUpdateRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -955,6 +1194,12 @@ func NewFinopsCustomizationsCurrencyUpdateRequestWithBody(server string, orgId i
 }
 
 // NewFinopsCustomizationsReportSubscriptionsIndexRequest generates requests for FinopsCustomizationsReportSubscriptionsIndex
+//
+// # NewFinopsCustomizationsReportSubscriptionsIndexRequest Index report subscriptions
+//
+// OpenAPI documentation:
+//
+// Lists shared report subscriptions and the caller's own private subscriptions, newest first. Organization administrators (org_owner) see all subscriptions in the organization.
 func NewFinopsCustomizationsReportSubscriptionsIndexRequest(server string, orgId int, params *FinopsCustomizationsReportSubscriptionsIndexParams) (*http.Request, error) {
 	var err error
 
@@ -1040,6 +1285,12 @@ func NewFinopsCustomizationsReportSubscriptionsIndexRequest(server string, orgId
 }
 
 // NewFinopsCustomizationsReportSubscriptionsCreateRequest calls the generic FinopsCustomizationsReportSubscriptionsCreate builder with application/json body
+//
+// # NewFinopsCustomizationsReportSubscriptionsCreateRequest Create a report subscription
+//
+// OpenAPI documentation:
+//
+// Creates a report subscription in the organization. The owner is derived from the JWT subject claim; the caller becomes the owner.
 func NewFinopsCustomizationsReportSubscriptionsCreateRequest(server string, orgId int, body FinopsCustomizationsReportSubscriptionsCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -1051,6 +1302,12 @@ func NewFinopsCustomizationsReportSubscriptionsCreateRequest(server string, orgI
 }
 
 // NewFinopsCustomizationsReportSubscriptionsCreateRequestWithBody generates requests for FinopsCustomizationsReportSubscriptionsCreate with any type of body
+//
+// # NewFinopsCustomizationsReportSubscriptionsCreateRequestWithBody Create a report subscription
+//
+// OpenAPI documentation:
+//
+// Creates a report subscription in the organization. The owner is derived from the JWT subject claim; the caller becomes the owner.
 func NewFinopsCustomizationsReportSubscriptionsCreateRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1087,6 +1344,12 @@ func NewFinopsCustomizationsReportSubscriptionsCreateRequestWithBody(server stri
 }
 
 // NewFinopsCustomizationsReportSubscriptionsDeleteRequest generates requests for FinopsCustomizationsReportSubscriptionsDelete
+//
+// # NewFinopsCustomizationsReportSubscriptionsDeleteRequest Delete a report subscription
+//
+// OpenAPI documentation:
+//
+// Deletes a report subscription in the organization (owner only). Supports optimistic locking through If-Match.
 func NewFinopsCustomizationsReportSubscriptionsDeleteRequest(server string, orgId int, id openapi_types.UUID, params *FinopsCustomizationsReportSubscriptionsDeleteParams) (*http.Request, error) {
 	var err error
 
@@ -1143,6 +1406,12 @@ func NewFinopsCustomizationsReportSubscriptionsDeleteRequest(server string, orgI
 }
 
 // NewFinopsCustomizationsReportSubscriptionsShowRequest generates requests for FinopsCustomizationsReportSubscriptionsShow
+//
+// # NewFinopsCustomizationsReportSubscriptionsShowRequest Show a report subscription
+//
+// OpenAPI documentation:
+//
+// Shows a specified report subscription in the organization. Private subscriptions are visible only to their owner and organization administrators (org_owner); other callers receive 404 Not Found.
 func NewFinopsCustomizationsReportSubscriptionsShowRequest(server string, orgId int, id openapi_types.UUID) (*http.Request, error) {
 	var err error
 
@@ -1184,6 +1453,12 @@ func NewFinopsCustomizationsReportSubscriptionsShowRequest(server string, orgId 
 }
 
 // NewFinopsCustomizationsReportSubscriptionsUpdateRequest calls the generic FinopsCustomizationsReportSubscriptionsUpdate builder with application/json body
+//
+// # NewFinopsCustomizationsReportSubscriptionsUpdateRequest Update a report subscription
+//
+// OpenAPI documentation:
+//
+// Partially updates a report subscription (owner only) using JSON Merge Patch (RFC 7396) semantics: only fields present in the request body are changed and omitted fields remain unchanged. The subscription id is taken from the path and cannot be modified. Supports optimistic locking through If-Match.
 func NewFinopsCustomizationsReportSubscriptionsUpdateRequest(server string, orgId int, id openapi_types.UUID, params *FinopsCustomizationsReportSubscriptionsUpdateParams, body FinopsCustomizationsReportSubscriptionsUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -1195,6 +1470,12 @@ func NewFinopsCustomizationsReportSubscriptionsUpdateRequest(server string, orgI
 }
 
 // NewFinopsCustomizationsReportSubscriptionsUpdateRequestWithBody generates requests for FinopsCustomizationsReportSubscriptionsUpdate with any type of body
+//
+// # NewFinopsCustomizationsReportSubscriptionsUpdateRequestWithBody Update a report subscription
+//
+// OpenAPI documentation:
+//
+// Partially updates a report subscription (owner only) using JSON Merge Patch (RFC 7396) semantics: only fields present in the request body are changed and omitted fields remain unchanged. The subscription id is taken from the path and cannot be modified. Supports optimistic locking through If-Match.
 func NewFinopsCustomizationsReportSubscriptionsUpdateRequestWithBody(server string, orgId int, id openapi_types.UUID, params *FinopsCustomizationsReportSubscriptionsUpdateParams, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1253,6 +1534,18 @@ func NewFinopsCustomizationsReportSubscriptionsUpdateRequestWithBody(server stri
 }
 
 // NewFinopsCustomizationsReportSubscriptionsStatusUpdateRequest calls the generic FinopsCustomizationsReportSubscriptionsStatusUpdate builder with application/json body
+//
+// # NewFinopsCustomizationsReportSubscriptionsStatusUpdateRequest Update report subscription status
+//
+// OpenAPI documentation:
+//
+// Updates a report subscription's global enabled flag or the authenticated user's personal notification preference.
+// This method requires the scheduled report update privilege, the same privilege used by the report subscription configuration update method. Before applying any action, the service must check that the subscription is visible to the caller under the same rules as the list endpoint: callers can see all shared subscriptions and their own private subscriptions; organization administrators (org_owner) can also see all private subscriptions in the organization.
+// - Callers without the org_owner role can "pause" or "resume" subscriptions they own and "mute" or "unmute" shared subscriptions they do not own. Recipient membership is not required.
+// - Organization administrators (org_owner) can perform all four actions on shared subscriptions but only "pause" or "resume" on private subscriptions in the organization.
+// "Pause" and "resume" affect all recipients. "Mute" and "unmute" change only the authenticated user's preference, including for organization administrators, and do not modify the recipient list.
+// A missing or non-visible subscription returns 404 Not Found. An action not allowed on a visible subscription returns 403 Forbidden. A successful response returns the full subscription and must apply the same field-level read restrictions as the subscription read endpoints.
+// Unmuting does not enable a paused subscription; resuming preserves personal mutes.
 func NewFinopsCustomizationsReportSubscriptionsStatusUpdateRequest(server string, orgId int, id openapi_types.UUID, params *FinopsCustomizationsReportSubscriptionsStatusUpdateParams, body FinopsCustomizationsReportSubscriptionsStatusUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -1264,6 +1557,18 @@ func NewFinopsCustomizationsReportSubscriptionsStatusUpdateRequest(server string
 }
 
 // NewFinopsCustomizationsReportSubscriptionsStatusUpdateRequestWithBody generates requests for FinopsCustomizationsReportSubscriptionsStatusUpdate with any type of body
+//
+// # NewFinopsCustomizationsReportSubscriptionsStatusUpdateRequestWithBody Update report subscription status
+//
+// OpenAPI documentation:
+//
+// Updates a report subscription's global enabled flag or the authenticated user's personal notification preference.
+// This method requires the scheduled report update privilege, the same privilege used by the report subscription configuration update method. Before applying any action, the service must check that the subscription is visible to the caller under the same rules as the list endpoint: callers can see all shared subscriptions and their own private subscriptions; organization administrators (org_owner) can also see all private subscriptions in the organization.
+// - Callers without the org_owner role can "pause" or "resume" subscriptions they own and "mute" or "unmute" shared subscriptions they do not own. Recipient membership is not required.
+// - Organization administrators (org_owner) can perform all four actions on shared subscriptions but only "pause" or "resume" on private subscriptions in the organization.
+// "Pause" and "resume" affect all recipients. "Mute" and "unmute" change only the authenticated user's preference, including for organization administrators, and do not modify the recipient list.
+// A missing or non-visible subscription returns 404 Not Found. An action not allowed on a visible subscription returns 403 Forbidden. A successful response returns the full subscription and must apply the same field-level read restrictions as the subscription read endpoints.
+// Unmuting does not enable a paused subscription; resuming preserves personal mutes.
 func NewFinopsCustomizationsReportSubscriptionsStatusUpdateRequestWithBody(server string, orgId int, id openapi_types.UUID, params *FinopsCustomizationsReportSubscriptionsStatusUpdateParams, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1322,6 +1627,12 @@ func NewFinopsCustomizationsReportSubscriptionsStatusUpdateRequestWithBody(serve
 }
 
 // NewFinopsCustomizationsRuleBasedDimensionIndexRequest generates requests for FinopsCustomizationsRuleBasedDimensionIndex
+//
+// # NewFinopsCustomizationsRuleBasedDimensionIndexRequest Index rule-based dimensions
+//
+// OpenAPI documentation:
+//
+// Returns a list of rule-based dimensions defined in the organization.
 func NewFinopsCustomizationsRuleBasedDimensionIndexRequest(server string, orgId int) (*http.Request, error) {
 	var err error
 
@@ -1356,6 +1667,12 @@ func NewFinopsCustomizationsRuleBasedDimensionIndexRequest(server string, orgId 
 }
 
 // NewFinopsCustomizationsRuleBasedDimensionRuleBasedDimensionDeleteRequest generates requests for FinopsCustomizationsRuleBasedDimensionRuleBasedDimensionDelete
+//
+// # NewFinopsCustomizationsRuleBasedDimensionRuleBasedDimensionDeleteRequest Delete a rule-based dimension
+//
+// OpenAPI documentation:
+//
+// Deletes the rule-based dimension with the given ID.
 func NewFinopsCustomizationsRuleBasedDimensionRuleBasedDimensionDeleteRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -1397,6 +1714,12 @@ func NewFinopsCustomizationsRuleBasedDimensionRuleBasedDimensionDeleteRequest(se
 }
 
 // NewFinopsCustomizationsRuleBasedDimensionRuleBasedDimensionShowRequest generates requests for FinopsCustomizationsRuleBasedDimensionRuleBasedDimensionShow
+//
+// # NewFinopsCustomizationsRuleBasedDimensionRuleBasedDimensionShowRequest Shows a rule-based dimension
+//
+// OpenAPI documentation:
+//
+// Shows a rule-based dimension
 func NewFinopsCustomizationsRuleBasedDimensionRuleBasedDimensionShowRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -1438,6 +1761,12 @@ func NewFinopsCustomizationsRuleBasedDimensionRuleBasedDimensionShowRequest(serv
 }
 
 // NewFinopsCustomizationsRuleBasedDimensionRuleBasedDimensionUpdateRequest calls the generic FinopsCustomizationsRuleBasedDimensionRuleBasedDimensionUpdate builder with application/json body
+//
+// # NewFinopsCustomizationsRuleBasedDimensionRuleBasedDimensionUpdateRequest Updates a rule-based dimension
+//
+// OpenAPI documentation:
+//
+// Updates the rule-based dimension with the given ID.
 func NewFinopsCustomizationsRuleBasedDimensionRuleBasedDimensionUpdateRequest(server string, orgId int, id string, body FinopsCustomizationsRuleBasedDimensionRuleBasedDimensionUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -1449,6 +1778,12 @@ func NewFinopsCustomizationsRuleBasedDimensionRuleBasedDimensionUpdateRequest(se
 }
 
 // NewFinopsCustomizationsRuleBasedDimensionRuleBasedDimensionUpdateRequestWithBody generates requests for FinopsCustomizationsRuleBasedDimensionRuleBasedDimensionUpdate with any type of body
+//
+// # NewFinopsCustomizationsRuleBasedDimensionRuleBasedDimensionUpdateRequestWithBody Updates a rule-based dimension
+//
+// OpenAPI documentation:
+//
+// Updates the rule-based dimension with the given ID.
 func NewFinopsCustomizationsRuleBasedDimensionRuleBasedDimensionUpdateRequestWithBody(server string, orgId int, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1492,6 +1827,12 @@ func NewFinopsCustomizationsRuleBasedDimensionRuleBasedDimensionUpdateRequestWit
 }
 
 // NewFinopsCustomizationsRuleBasedDimensionRuleBasedDimensionCreateRequest calls the generic FinopsCustomizationsRuleBasedDimensionRuleBasedDimensionCreate builder with application/json body
+//
+// # NewFinopsCustomizationsRuleBasedDimensionRuleBasedDimensionCreateRequest Creates a rule-based dimension
+//
+// OpenAPI documentation:
+//
+// Creates a rule-based dimension using the ID provided in the path.
 func NewFinopsCustomizationsRuleBasedDimensionRuleBasedDimensionCreateRequest(server string, orgId int, id string, body FinopsCustomizationsRuleBasedDimensionRuleBasedDimensionCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -1503,6 +1844,12 @@ func NewFinopsCustomizationsRuleBasedDimensionRuleBasedDimensionCreateRequest(se
 }
 
 // NewFinopsCustomizationsRuleBasedDimensionRuleBasedDimensionCreateRequestWithBody generates requests for FinopsCustomizationsRuleBasedDimensionRuleBasedDimensionCreate with any type of body
+//
+// # NewFinopsCustomizationsRuleBasedDimensionRuleBasedDimensionCreateRequestWithBody Creates a rule-based dimension
+//
+// OpenAPI documentation:
+//
+// Creates a rule-based dimension using the ID provided in the path.
 func NewFinopsCustomizationsRuleBasedDimensionRuleBasedDimensionCreateRequestWithBody(server string, orgId int, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1546,6 +1893,12 @@ func NewFinopsCustomizationsRuleBasedDimensionRuleBasedDimensionCreateRequestWit
 }
 
 // NewFinopsCustomizationsRuleBasedDimensionRulesListDeleteRequest generates requests for FinopsCustomizationsRuleBasedDimensionRulesListDelete
+//
+// # NewFinopsCustomizationsRuleBasedDimensionRulesListDeleteRequest Deletes the rules list
+//
+// OpenAPI documentation:
+//
+// Delete the rules list for the given rule-based dimension and effectiveAt date.
 func NewFinopsCustomizationsRuleBasedDimensionRulesListDeleteRequest(server string, orgId int, id string, effectiveAt string) (*http.Request, error) {
 	var err error
 
@@ -1594,6 +1947,12 @@ func NewFinopsCustomizationsRuleBasedDimensionRulesListDeleteRequest(server stri
 }
 
 // NewFinopsCustomizationsRuleBasedDimensionRulesListShowRequest generates requests for FinopsCustomizationsRuleBasedDimensionRulesListShow
+//
+// # NewFinopsCustomizationsRuleBasedDimensionRulesListShowRequest Shows the rules list
+//
+// OpenAPI documentation:
+//
+// Show the rules list for the given rule-based dimension and effectiveAt date.
 func NewFinopsCustomizationsRuleBasedDimensionRulesListShowRequest(server string, orgId int, id string, effectiveAt string) (*http.Request, error) {
 	var err error
 
@@ -1642,6 +2001,12 @@ func NewFinopsCustomizationsRuleBasedDimensionRulesListShowRequest(server string
 }
 
 // NewFinopsCustomizationsRuleBasedDimensionRulesListReplaceRequest calls the generic FinopsCustomizationsRuleBasedDimensionRulesListReplace builder with application/json body
+//
+// NewFinopsCustomizationsRuleBasedDimensionRulesListReplaceRequest Creates/Replace a rules list
+//
+// OpenAPI documentation:
+//
+// Create or replace a single rules list for the given rule-based dimension and effectiveAt date.
 func NewFinopsCustomizationsRuleBasedDimensionRulesListReplaceRequest(server string, orgId int, id string, effectiveAt string, body FinopsCustomizationsRuleBasedDimensionRulesListReplaceJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -1653,6 +2018,12 @@ func NewFinopsCustomizationsRuleBasedDimensionRulesListReplaceRequest(server str
 }
 
 // NewFinopsCustomizationsRuleBasedDimensionRulesListReplaceRequestWithBody generates requests for FinopsCustomizationsRuleBasedDimensionRulesListReplace with any type of body
+//
+// NewFinopsCustomizationsRuleBasedDimensionRulesListReplaceRequestWithBody Creates/Replace a rules list
+//
+// OpenAPI documentation:
+//
+// Create or replace a single rules list for the given rule-based dimension and effectiveAt date.
 func NewFinopsCustomizationsRuleBasedDimensionRulesListReplaceRequestWithBody(server string, orgId int, id string, effectiveAt string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1703,6 +2074,12 @@ func NewFinopsCustomizationsRuleBasedDimensionRulesListReplaceRequestWithBody(se
 }
 
 // NewFinopsCustomizationsRuleBasedDimensionRuleBasedDimensionSummaryShowRequest generates requests for FinopsCustomizationsRuleBasedDimensionRuleBasedDimensionSummaryShow
+//
+// # NewFinopsCustomizationsRuleBasedDimensionRuleBasedDimensionSummaryShowRequest Show a rule-based dimension summary
+//
+// OpenAPI documentation:
+//
+// Returns a summary with all distinct values used in rules and links to available rule lists.
 func NewFinopsCustomizationsRuleBasedDimensionRuleBasedDimensionSummaryShowRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -1744,6 +2121,12 @@ func NewFinopsCustomizationsRuleBasedDimensionRuleBasedDimensionSummaryShowReque
 }
 
 // NewFinopsCustomizationsSavedFiltersIndexRequest generates requests for FinopsCustomizationsSavedFiltersIndex
+//
+// # NewFinopsCustomizationsSavedFiltersIndexRequest Index saved filters
+//
+// OpenAPI documentation:
+//
+// Lists all saved filters in the organization. Returns the caller's private filters and all organization-shared filters (visibility = "shared"). Billing Center entitlement is applied to every item: Billing Center group-by dimensions are omitted when the caller has no accessible Billing Center, and filterExpressionCount and groupByExpressionCount count only what the caller is entitled to see. Nothing in the response indicates that values were omitted. The request fails if the caller's Billing Center entitlement cannot be verified.
 func NewFinopsCustomizationsSavedFiltersIndexRequest(server string, orgId int, params *FinopsCustomizationsSavedFiltersIndexParams) (*http.Request, error) {
 	var err error
 
@@ -1865,6 +2248,12 @@ func NewFinopsCustomizationsSavedFiltersIndexRequest(server string, orgId int, p
 }
 
 // NewFinopsCustomizationsSavedFiltersCreateRequest calls the generic FinopsCustomizationsSavedFiltersCreate builder with application/json body
+//
+// # NewFinopsCustomizationsSavedFiltersCreateRequest Creates a saved filter
+//
+// OpenAPI documentation:
+//
+// Creates a saved filter in the organization. Owner user ID is derived from the JWT subject claim. Billing Center IDs the caller is not entitled to see are dropped silently, from both billingCenterIds and Billing Center Level filter values. The request fails if the caller's Billing Center entitlement cannot be verified.
 func NewFinopsCustomizationsSavedFiltersCreateRequest(server string, orgId int, body FinopsCustomizationsSavedFiltersCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -1876,6 +2265,12 @@ func NewFinopsCustomizationsSavedFiltersCreateRequest(server string, orgId int, 
 }
 
 // NewFinopsCustomizationsSavedFiltersCreateRequestWithBody generates requests for FinopsCustomizationsSavedFiltersCreate with any type of body
+//
+// # NewFinopsCustomizationsSavedFiltersCreateRequestWithBody Creates a saved filter
+//
+// OpenAPI documentation:
+//
+// Creates a saved filter in the organization. Owner user ID is derived from the JWT subject claim. Billing Center IDs the caller is not entitled to see are dropped silently, from both billingCenterIds and Billing Center Level filter values. The request fails if the caller's Billing Center entitlement cannot be verified.
 func NewFinopsCustomizationsSavedFiltersCreateRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1912,6 +2307,12 @@ func NewFinopsCustomizationsSavedFiltersCreateRequestWithBody(server string, org
 }
 
 // NewFinopsCustomizationsSavedFiltersDeleteRequest generates requests for FinopsCustomizationsSavedFiltersDelete
+//
+// # NewFinopsCustomizationsSavedFiltersDeleteRequest Delete a saved filter
+//
+// OpenAPI documentation:
+//
+// Soft-deletes a saved filter in the organization. The service enforces the caller's saved-filter delete privilege through IAM before deleting the record. The record is purged after 90 days.
 func NewFinopsCustomizationsSavedFiltersDeleteRequest(server string, orgId int, id openapi_types.UUID) (*http.Request, error) {
 	var err error
 
@@ -1953,6 +2354,12 @@ func NewFinopsCustomizationsSavedFiltersDeleteRequest(server string, orgId int, 
 }
 
 // NewFinopsCustomizationsSavedFiltersShowRequest generates requests for FinopsCustomizationsSavedFiltersShow
+//
+// # NewFinopsCustomizationsSavedFiltersShowRequest Show a saved filter
+//
+// OpenAPI documentation:
+//
+// Shows a specified saved filter in the organization. Billing Center entitlement is applied before the filter is returned: billingCenterIds contains only Billing Centers the caller is entitled to see, Billing Center Level filter values the caller cannot see are removed from filter, and Billing Center group-by dimensions are omitted when the caller has no accessible Billing Center. Nothing in the response indicates that values were omitted. The request fails if the caller's Billing Center entitlement cannot be verified.
 func NewFinopsCustomizationsSavedFiltersShowRequest(server string, orgId int, id openapi_types.UUID, params *FinopsCustomizationsSavedFiltersShowParams) (*http.Request, error) {
 	var err error
 
@@ -2009,6 +2416,12 @@ func NewFinopsCustomizationsSavedFiltersShowRequest(server string, orgId int, id
 }
 
 // NewFinopsCustomizationsSavedFiltersPatchRequest calls the generic FinopsCustomizationsSavedFiltersPatch builder with application/json body
+//
+// # NewFinopsCustomizationsSavedFiltersPatchRequest Partially update a saved filter
+//
+// OpenAPI documentation:
+//
+// Partially updates a saved filter using RFC 7396 JSON Merge Patch semantics. Only fields present in the request body change; fields omitted from the request body remain unchanged. Null handling is field-specific and documented on each field. Supports optimistic locking through If-Match. Billing Center IDs the caller is not entitled to see are dropped from the submitted billingCenterIds and Billing Center Level filter values, while stored Billing Center IDs the caller cannot see are preserved. The update is rejected with 403 when the requested replacement would drop Billing Center Level filter values the caller cannot see, and with 422 when the resulting billingCenterIds, including preserved Billing Centers the caller cannot see, would exceed 100 entries. The request fails if the caller's Billing Center entitlement cannot be verified.
 func NewFinopsCustomizationsSavedFiltersPatchRequest(server string, orgId int, id openapi_types.UUID, params *FinopsCustomizationsSavedFiltersPatchParams, body FinopsCustomizationsSavedFiltersPatchJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2020,6 +2433,12 @@ func NewFinopsCustomizationsSavedFiltersPatchRequest(server string, orgId int, i
 }
 
 // NewFinopsCustomizationsSavedFiltersPatchRequestWithBody generates requests for FinopsCustomizationsSavedFiltersPatch with any type of body
+//
+// # NewFinopsCustomizationsSavedFiltersPatchRequestWithBody Partially update a saved filter
+//
+// OpenAPI documentation:
+//
+// Partially updates a saved filter using RFC 7396 JSON Merge Patch semantics. Only fields present in the request body change; fields omitted from the request body remain unchanged. Null handling is field-specific and documented on each field. Supports optimistic locking through If-Match. Billing Center IDs the caller is not entitled to see are dropped from the submitted billingCenterIds and Billing Center Level filter values, while stored Billing Center IDs the caller cannot see are preserved. The update is rejected with 403 when the requested replacement would drop Billing Center Level filter values the caller cannot see, and with 422 when the resulting billingCenterIds, including preserved Billing Centers the caller cannot see, would exceed 100 entries. The request fails if the caller's Billing Center entitlement cannot be verified.
 func NewFinopsCustomizationsSavedFiltersPatchRequestWithBody(server string, orgId int, id openapi_types.UUID, params *FinopsCustomizationsSavedFiltersPatchParams, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2078,6 +2497,12 @@ func NewFinopsCustomizationsSavedFiltersPatchRequestWithBody(server string, orgI
 }
 
 // NewFinopsCustomizationsSavedFiltersUpdateRequest calls the generic FinopsCustomizationsSavedFiltersUpdate builder with application/json body
+//
+// # NewFinopsCustomizationsSavedFiltersUpdateRequest Updates a saved filter
+//
+// OpenAPI documentation:
+//
+// Updates a saved filter in the organization. Authorization is determined by the caller's privileges and the filter's ownership/visibility. Supports optimistic locking through If-Match. Billing Center IDs the caller is not entitled to see are dropped from the submitted billingCenterIds and Billing Center Level filter values, while stored Billing Center IDs the caller cannot see are preserved. The update is rejected with 403 when the requested replacement would drop Billing Center Level filter values the caller cannot see, and with 422 when the resulting billingCenterIds, including preserved Billing Centers the caller cannot see, would exceed 100 entries. The request fails if the caller's Billing Center entitlement cannot be verified.
 func NewFinopsCustomizationsSavedFiltersUpdateRequest(server string, orgId int, id openapi_types.UUID, params *FinopsCustomizationsSavedFiltersUpdateParams, body FinopsCustomizationsSavedFiltersUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2089,6 +2514,12 @@ func NewFinopsCustomizationsSavedFiltersUpdateRequest(server string, orgId int, 
 }
 
 // NewFinopsCustomizationsSavedFiltersUpdateRequestWithBody generates requests for FinopsCustomizationsSavedFiltersUpdate with any type of body
+//
+// # NewFinopsCustomizationsSavedFiltersUpdateRequestWithBody Updates a saved filter
+//
+// OpenAPI documentation:
+//
+// Updates a saved filter in the organization. Authorization is determined by the caller's privileges and the filter's ownership/visibility. Supports optimistic locking through If-Match. Billing Center IDs the caller is not entitled to see are dropped from the submitted billingCenterIds and Billing Center Level filter values, while stored Billing Center IDs the caller cannot see are preserved. The update is rejected with 403 when the requested replacement would drop Billing Center Level filter values the caller cannot see, and with 422 when the resulting billingCenterIds, including preserved Billing Centers the caller cannot see, would exceed 100 entries. The request fails if the caller's Billing Center entitlement cannot be verified.
 func NewFinopsCustomizationsSavedFiltersUpdateRequestWithBody(server string, orgId int, id openapi_types.UUID, params *FinopsCustomizationsSavedFiltersUpdateParams, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2147,6 +2578,12 @@ func NewFinopsCustomizationsSavedFiltersUpdateRequestWithBody(server string, org
 }
 
 // NewFinopsCustomizationsTagDimensionIndexRequest generates requests for FinopsCustomizationsTagDimensionIndex
+//
+// # NewFinopsCustomizationsTagDimensionIndexRequest Index tag dimensions
+//
+// OpenAPI documentation:
+//
+// Lists all tag dimensions in the organization.
 func NewFinopsCustomizationsTagDimensionIndexRequest(server string, orgId int) (*http.Request, error) {
 	var err error
 
@@ -2181,6 +2618,12 @@ func NewFinopsCustomizationsTagDimensionIndexRequest(server string, orgId int) (
 }
 
 // NewFinopsCustomizationsTagDimensionCreateRequest calls the generic FinopsCustomizationsTagDimensionCreate builder with application/json body
+//
+// # NewFinopsCustomizationsTagDimensionCreateRequest Creates a tag dimension
+//
+// OpenAPI documentation:
+//
+// Creates a tag dimension in the organization.
 func NewFinopsCustomizationsTagDimensionCreateRequest(server string, orgId int, body FinopsCustomizationsTagDimensionCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2192,6 +2635,12 @@ func NewFinopsCustomizationsTagDimensionCreateRequest(server string, orgId int, 
 }
 
 // NewFinopsCustomizationsTagDimensionCreateRequestWithBody generates requests for FinopsCustomizationsTagDimensionCreate with any type of body
+//
+// # NewFinopsCustomizationsTagDimensionCreateRequestWithBody Creates a tag dimension
+//
+// OpenAPI documentation:
+//
+// Creates a tag dimension in the organization.
 func NewFinopsCustomizationsTagDimensionCreateRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2228,6 +2677,12 @@ func NewFinopsCustomizationsTagDimensionCreateRequestWithBody(server string, org
 }
 
 // NewFinopsCustomizationsTagDimensionDeleteRequest generates requests for FinopsCustomizationsTagDimensionDelete
+//
+// # NewFinopsCustomizationsTagDimensionDeleteRequest Delete a tag dimension
+//
+// OpenAPI documentation:
+//
+// Delete a tag dimension in the organization.
 func NewFinopsCustomizationsTagDimensionDeleteRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -2269,6 +2724,12 @@ func NewFinopsCustomizationsTagDimensionDeleteRequest(server string, orgId int, 
 }
 
 // NewFinopsCustomizationsTagDimensionShowRequest generates requests for FinopsCustomizationsTagDimensionShow
+//
+// # NewFinopsCustomizationsTagDimensionShowRequest Show a tag dimension
+//
+// OpenAPI documentation:
+//
+// Shows a specified tag dimension in the organization.
 func NewFinopsCustomizationsTagDimensionShowRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -2310,6 +2771,14 @@ func NewFinopsCustomizationsTagDimensionShowRequest(server string, orgId int, id
 }
 
 // NewFinopsCustomizationsTagDimensionUpdateRequest calls the generic FinopsCustomizationsTagDimensionUpdate builder with application/json body
+//
+// # NewFinopsCustomizationsTagDimensionUpdateRequest Updates a tag dimension
+//
+// OpenAPI documentation:
+//
+// Updates a tag dimension in the organization.
+//
+// Note, the `id` is derived from the `name`. Therefore, changing the `name` could also change the `id`, which will be provided in the response.
 func NewFinopsCustomizationsTagDimensionUpdateRequest(server string, orgId int, id string, body FinopsCustomizationsTagDimensionUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2321,6 +2790,14 @@ func NewFinopsCustomizationsTagDimensionUpdateRequest(server string, orgId int, 
 }
 
 // NewFinopsCustomizationsTagDimensionUpdateRequestWithBody generates requests for FinopsCustomizationsTagDimensionUpdate with any type of body
+//
+// # NewFinopsCustomizationsTagDimensionUpdateRequestWithBody Updates a tag dimension
+//
+// OpenAPI documentation:
+//
+// Updates a tag dimension in the organization.
+//
+// Note, the `id` is derived from the `name`. Therefore, changing the `name` could also change the `id`, which will be provided in the response.
 func NewFinopsCustomizationsTagDimensionUpdateRequestWithBody(server string, orgId int, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2364,6 +2841,12 @@ func NewFinopsCustomizationsTagDimensionUpdateRequestWithBody(server string, org
 }
 
 // NewFinopsCustomizationsTagObservationIndexRequest generates requests for FinopsCustomizationsTagObservationIndex
+//
+// # NewFinopsCustomizationsTagObservationIndexRequest List tag observations
+//
+// OpenAPI documentation:
+//
+// Lists observed tag keys, optionally filtered by provider, source type, or tag-key fields using the filter query parameter. Returns a snapshot-consistent page of matching observations.
 func NewFinopsCustomizationsTagObservationIndexRequest(server string, orgId int, params *FinopsCustomizationsTagObservationIndexParams) (*http.Request, error) {
 	var err error
 

@@ -1235,6 +1235,14 @@ type PolicyPublishedTemplateCreateJSONRequestBody = PolicyCreatePublishedTemplat
 // PolicyPublishedTemplateUpdateJSONRequestBody defines body for PolicyPublishedTemplateUpdate for application/json ContentType.
 type PolicyPublishedTemplateUpdateJSONRequestBody = PolicyCreatePublishedTemplateRequestBody
 
+// PolicyCustomCatalogIndex Index published templates with applied custom catalog settings
+//
+// OpenAPI documentation:
+//
+// Index returns a list of published templates which can be filtered by the catalogSource parameter.
+// The default setting only includes templates made available to all MSP child orgs.
+// Using different catalogSource value enables users to preview what templates will be available to their child orgs with other "policy-catalog-reference-org" settings.
+// This setting can be changed at the [Customization Value](https://developer.flexera.com/docs/api/policy/v1#/Customization%20Value) endpoint.
 func (c *Client) PolicyCustomCatalogIndex(ctx context.Context, orgId int64, params *PolicyCustomCatalogIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyCustomCatalogIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -1247,6 +1255,13 @@ func (c *Client) PolicyCustomCatalogIndex(ctx context.Context, orgId int64, para
 	return c.Client.Do(req)
 }
 
+// PolicyCustomCatalogShowTag Retrieve custom catalog tags for a published template in an organization
+//
+// OpenAPI documentation:
+//
+// ShowTag allows an MSP parent organization to retrieve the custom catalog tags associated with a published template.
+// These settings determine how the template is managed and whether child organizations can access it.
+// The response includes all relevant custom catalog metadata configured by the MSP parent.
 func (c *Client) PolicyCustomCatalogShowTag(ctx context.Context, orgId int64, publishedTemplateId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyCustomCatalogShowTagRequest(c.Server, orgId, publishedTemplateId)
 	if err != nil {
@@ -1259,6 +1274,13 @@ func (c *Client) PolicyCustomCatalogShowTag(ctx context.Context, orgId int64, pu
 	return c.Client.Do(req)
 }
 
+// PolicyCustomCatalogUpsertTagWithBody Create or update custom catalog tags for a published template under an MSP parent organization
+//
+// OpenAPI documentation:
+//
+// Upsert enables an MSP parent organization to create or update custom catalog tags for a published template.
+// Custom catalog tags help define template visibility for child organizations, allowing MSP parents to control whether the templates are accessible to child organizations or restricted to the MSP parent itself.
+// Templates tagged as visible will only show up to child MSP organizations if the "policy-catalog-reference-org" settings for [Customization Value](https://developer.flexera.com/docs/api/policy/v1#/Customization%20Value) is set to "msp-parent" or "msp-parent|flexera-default"
 func (c *Client) PolicyCustomCatalogUpsertTagWithBody(ctx context.Context, orgId int64, publishedTemplateId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyCustomCatalogUpsertTagRequestWithBody(c.Server, orgId, publishedTemplateId, contentType, body)
 	if err != nil {
@@ -1271,6 +1293,13 @@ func (c *Client) PolicyCustomCatalogUpsertTagWithBody(ctx context.Context, orgId
 	return c.Client.Do(req)
 }
 
+// PolicyCustomCatalogUpsertTag Create or update custom catalog tags for a published template under an MSP parent organization
+//
+// OpenAPI documentation:
+//
+// Upsert enables an MSP parent organization to create or update custom catalog tags for a published template.
+// Custom catalog tags help define template visibility for child organizations, allowing MSP parents to control whether the templates are accessible to child organizations or restricted to the MSP parent itself.
+// Templates tagged as visible will only show up to child MSP organizations if the "policy-catalog-reference-org" settings for [Customization Value](https://developer.flexera.com/docs/api/policy/v1#/Customization%20Value) is set to "msp-parent" or "msp-parent|flexera-default"
 func (c *Client) PolicyCustomCatalogUpsertTag(ctx context.Context, orgId int64, publishedTemplateId string, body PolicyCustomCatalogUpsertTagJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyCustomCatalogUpsertTagRequest(c.Server, orgId, publishedTemplateId, body)
 	if err != nil {
@@ -1283,6 +1312,11 @@ func (c *Client) PolicyCustomCatalogUpsertTag(ctx context.Context, orgId int64, 
 	return c.Client.Do(req)
 }
 
+// PolicyCustomizationTypeIndex Retrieves a collection of customization types
+//
+// OpenAPI documentation:
+//
+// Retrieves a collection of customization types in an org.
 func (c *Client) PolicyCustomizationTypeIndex(ctx context.Context, orgId int64, params *PolicyCustomizationTypeIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyCustomizationTypeIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -1295,6 +1329,11 @@ func (c *Client) PolicyCustomizationTypeIndex(ctx context.Context, orgId int64, 
 	return c.Client.Do(req)
 }
 
+// PolicyCustomizationTypeShow Retrieves a customization type
+//
+// OpenAPI documentation:
+//
+// Retrieves a customization type identified by id.
 func (c *Client) PolicyCustomizationTypeShow(ctx context.Context, orgId int64, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyCustomizationTypeShowRequest(c.Server, orgId, id)
 	if err != nil {
@@ -1307,6 +1346,11 @@ func (c *Client) PolicyCustomizationTypeShow(ctx context.Context, orgId int64, i
 	return c.Client.Do(req)
 }
 
+// PolicyCustomizationValueIndex Retrieves a collection of customization values
+//
+// OpenAPI documentation:
+//
+// Retrieves a collection of customization values in an org.
 func (c *Client) PolicyCustomizationValueIndex(ctx context.Context, orgId int64, params *PolicyCustomizationValueIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyCustomizationValueIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -1319,6 +1363,11 @@ func (c *Client) PolicyCustomizationValueIndex(ctx context.Context, orgId int64,
 	return c.Client.Do(req)
 }
 
+// PolicyCustomizationValueDelete Deletes a customization value
+//
+// OpenAPI documentation:
+//
+// Deletes a customization value. After deletion, the value will be removed and cannot be retrieved via Show and Index calls. Places that had previously used the custom value will revert to using the default value.
 func (c *Client) PolicyCustomizationValueDelete(ctx context.Context, orgId int64, customizationTypeId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyCustomizationValueDeleteRequest(c.Server, orgId, customizationTypeId)
 	if err != nil {
@@ -1331,6 +1380,11 @@ func (c *Client) PolicyCustomizationValueDelete(ctx context.Context, orgId int64
 	return c.Client.Do(req)
 }
 
+// PolicyCustomizationValueShow Retrieves a customization value
+//
+// OpenAPI documentation:
+//
+// Retrieves a customization value identified by customization type ID
 func (c *Client) PolicyCustomizationValueShow(ctx context.Context, orgId int64, customizationTypeId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyCustomizationValueShowRequest(c.Server, orgId, customizationTypeId)
 	if err != nil {
@@ -1343,6 +1397,11 @@ func (c *Client) PolicyCustomizationValueShow(ctx context.Context, orgId int64, 
 	return c.Client.Do(req)
 }
 
+// PolicyCustomizationValueUpsertWithBody Creates or updates a customization value
+//
+// OpenAPI documentation:
+//
+// Creates or updates a customization value identified by customization type ID. The applied changes will take effect immediately. Some changes, such as those to the emails, will not affect existing assets, but will be applied to all items created after the fact.
 func (c *Client) PolicyCustomizationValueUpsertWithBody(ctx context.Context, orgId int64, customizationTypeId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyCustomizationValueUpsertRequestWithBody(c.Server, orgId, customizationTypeId, contentType, body)
 	if err != nil {
@@ -1355,6 +1414,11 @@ func (c *Client) PolicyCustomizationValueUpsertWithBody(ctx context.Context, org
 	return c.Client.Do(req)
 }
 
+// PolicyCustomizationValueUpsert Creates or updates a customization value
+//
+// OpenAPI documentation:
+//
+// Creates or updates a customization value identified by customization type ID. The applied changes will take effect immediately. Some changes, such as those to the emails, will not affect existing assets, but will be applied to all items created after the fact.
 func (c *Client) PolicyCustomizationValueUpsert(ctx context.Context, orgId int64, customizationTypeId string, body PolicyCustomizationValueUpsertJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyCustomizationValueUpsertRequest(c.Server, orgId, customizationTypeId, body)
 	if err != nil {
@@ -1367,6 +1431,11 @@ func (c *Client) PolicyCustomizationValueUpsert(ctx context.Context, orgId int64
 	return c.Client.Do(req)
 }
 
+// PolicyIncidentAggregateIndex Index incident aggregates.
+//
+// OpenAPI documentation:
+//
+// Index retrieves the list of incident aggregates in an organization.
 func (c *Client) PolicyIncidentAggregateIndex(ctx context.Context, orgId int64, params *PolicyIncidentAggregateIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyIncidentAggregateIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -1379,6 +1448,11 @@ func (c *Client) PolicyIncidentAggregateIndex(ctx context.Context, orgId int64, 
 	return c.Client.Do(req)
 }
 
+// PolicyIncidentAggregateShow Show an incident aggregate.
+//
+// OpenAPI documentation:
+//
+// Show retrieves the details of an incident aggregate.
 func (c *Client) PolicyIncidentAggregateShow(ctx context.Context, orgId int64, incidentAggregateId string, params *PolicyIncidentAggregateShowParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyIncidentAggregateShowRequest(c.Server, orgId, incidentAggregateId, params)
 	if err != nil {
@@ -1391,6 +1465,11 @@ func (c *Client) PolicyIncidentAggregateShow(ctx context.Context, orgId int64, i
 	return c.Client.Do(req)
 }
 
+// PolicyPolicyAggregateIndex Index policy aggregates
+//
+// OpenAPI documentation:
+//
+// Index retrieves the list of policy aggregates in an org.
 func (c *Client) PolicyPolicyAggregateIndex(ctx context.Context, orgId int64, params *PolicyPolicyAggregateIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyPolicyAggregateIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -1403,6 +1482,16 @@ func (c *Client) PolicyPolicyAggregateIndex(ctx context.Context, orgId int64, pa
 	return c.Client.Do(req)
 }
 
+// PolicyPolicyAggregateCreateWithBody Create a policy aggregate
+//
+// OpenAPI documentation:
+//
+// Creates a policy aggregate for an org which will create and manage an applied policy in each project included.
+//
+//	Changes to the list of projects will result in policies being created or terminated.
+//	The aggregate will continue to run until terminated or all projects are removed.
+//	If terminated while it is managing one or more applied policies, the aggregate will enter a "stopping" state and ensure all
+//	managed applied policies are terminated before deleting itself.
 func (c *Client) PolicyPolicyAggregateCreateWithBody(ctx context.Context, orgId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyPolicyAggregateCreateRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1415,6 +1504,16 @@ func (c *Client) PolicyPolicyAggregateCreateWithBody(ctx context.Context, orgId 
 	return c.Client.Do(req)
 }
 
+// PolicyPolicyAggregateCreate Create a policy aggregate
+//
+// OpenAPI documentation:
+//
+// Creates a policy aggregate for an org which will create and manage an applied policy in each project included.
+//
+//	Changes to the list of projects will result in policies being created or terminated.
+//	The aggregate will continue to run until terminated or all projects are removed.
+//	If terminated while it is managing one or more applied policies, the aggregate will enter a "stopping" state and ensure all
+//	managed applied policies are terminated before deleting itself.
 func (c *Client) PolicyPolicyAggregateCreate(ctx context.Context, orgId int64, body PolicyPolicyAggregateCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyPolicyAggregateCreateRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1427,6 +1526,14 @@ func (c *Client) PolicyPolicyAggregateCreate(ctx context.Context, orgId int64, b
 	return c.Client.Do(req)
 }
 
+// PolicyPolicyAggregateDelete Delete a policy aggregate
+//
+// OpenAPI documentation:
+//
+// Delete asynchronously stops and deletes a policy aggregate. The aggregate will first go into a "stopping" state.
+//
+//	Then all individual applied policies in the aggregate will be terminated.
+//	Once all of the applied polices are terminated the aggregate will terminate and be deleted.
 func (c *Client) PolicyPolicyAggregateDelete(ctx context.Context, orgId int64, policyAggregateId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyPolicyAggregateDeleteRequest(c.Server, orgId, policyAggregateId)
 	if err != nil {
@@ -1439,6 +1546,11 @@ func (c *Client) PolicyPolicyAggregateDelete(ctx context.Context, orgId int64, p
 	return c.Client.Do(req)
 }
 
+// PolicyPolicyAggregateShow Show a policy aggregate
+//
+// OpenAPI documentation:
+//
+// Show retrieves the details of a policy aggregate.
 func (c *Client) PolicyPolicyAggregateShow(ctx context.Context, orgId int64, policyAggregateId string, params *PolicyPolicyAggregateShowParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyPolicyAggregateShowRequest(c.Server, orgId, policyAggregateId, params)
 	if err != nil {
@@ -1451,6 +1563,15 @@ func (c *Client) PolicyPolicyAggregateShow(ctx context.Context, orgId int64, pol
 	return c.Client.Do(req)
 }
 
+// PolicyPolicyAggregateUpdateWithBody Update a policy aggregate
+//
+// OpenAPI documentation:
+//
+// Update enables users to change attributes of the managed applied policies and to add or remove projects to manage
+//
+//	applied policies in. Changes to the list of projects will result in policies being created or terminated. Changes to configuration
+//	options will result in all managed policies being updated. This will happen asynchronously. Changes to the the schedule will result in
+//	applied policies being rescheduled.
 func (c *Client) PolicyPolicyAggregateUpdateWithBody(ctx context.Context, orgId int64, policyAggregateId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyPolicyAggregateUpdateRequestWithBody(c.Server, orgId, policyAggregateId, contentType, body)
 	if err != nil {
@@ -1463,6 +1584,15 @@ func (c *Client) PolicyPolicyAggregateUpdateWithBody(ctx context.Context, orgId 
 	return c.Client.Do(req)
 }
 
+// PolicyPolicyAggregateUpdate Update a policy aggregate
+//
+// OpenAPI documentation:
+//
+// Update enables users to change attributes of the managed applied policies and to add or remove projects to manage
+//
+//	applied policies in. Changes to the list of projects will result in policies being created or terminated. Changes to configuration
+//	options will result in all managed policies being updated. This will happen asynchronously. Changes to the the schedule will result in
+//	applied policies being rescheduled.
 func (c *Client) PolicyPolicyAggregateUpdate(ctx context.Context, orgId int64, policyAggregateId string, body PolicyPolicyAggregateUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyPolicyAggregateUpdateRequest(c.Server, orgId, policyAggregateId, body)
 	if err != nil {
@@ -1475,6 +1605,11 @@ func (c *Client) PolicyPolicyAggregateUpdate(ctx context.Context, orgId int64, p
 	return c.Client.Do(req)
 }
 
+// PolicyPolicyManagerIndex List policy managers
+//
+// OpenAPI documentation:
+//
+// Lists all policy managers for the given organization.
 func (c *Client) PolicyPolicyManagerIndex(ctx context.Context, orgId int64, params *PolicyPolicyManagerIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyPolicyManagerIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -1487,6 +1622,11 @@ func (c *Client) PolicyPolicyManagerIndex(ctx context.Context, orgId int64, para
 	return c.Client.Do(req)
 }
 
+// PolicyPolicyManagerCreateWithBody Create a Policy Manager
+//
+// OpenAPI documentation:
+//
+// Creates a Policy Manager. After the manager is created an asynchronous process will start and discover which child orgs the manager will manage applied policies in. It will then create applied policies in them. The operation is asynchronous, and will continue in the background after the request is accepted. It may take some time to start. The status of the managed applied policies can be accessed by viewing the [summary](#/Policy%20Manager/Policy%20Manager%23summary) of the policy manager. This will also include information about applied policies the manager was unable to create and what the error was. An example might be the creator of the manager does not have the needed permissions in the child org to create an applied policy there.
 func (c *Client) PolicyPolicyManagerCreateWithBody(ctx context.Context, orgId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyPolicyManagerCreateRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1499,6 +1639,11 @@ func (c *Client) PolicyPolicyManagerCreateWithBody(ctx context.Context, orgId in
 	return c.Client.Do(req)
 }
 
+// PolicyPolicyManagerCreate Create a Policy Manager
+//
+// OpenAPI documentation:
+//
+// Creates a Policy Manager. After the manager is created an asynchronous process will start and discover which child orgs the manager will manage applied policies in. It will then create applied policies in them. The operation is asynchronous, and will continue in the background after the request is accepted. It may take some time to start. The status of the managed applied policies can be accessed by viewing the [summary](#/Policy%20Manager/Policy%20Manager%23summary) of the policy manager. This will also include information about applied policies the manager was unable to create and what the error was. An example might be the creator of the manager does not have the needed permissions in the child org to create an applied policy there.
 func (c *Client) PolicyPolicyManagerCreate(ctx context.Context, orgId int64, body PolicyPolicyManagerCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyPolicyManagerCreateRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1511,6 +1656,11 @@ func (c *Client) PolicyPolicyManagerCreate(ctx context.Context, orgId int64, bod
 	return c.Client.Do(req)
 }
 
+// PolicyPolicyManagerDelete Delete a policy manager
+//
+// OpenAPI documentation:
+//
+// Starts the process to delete a specific policy manager. The policy manager will enter a "terminating" after the delete request and will be fully deleted and no longer accessible after every applied policy it is managing is deleted.
 func (c *Client) PolicyPolicyManagerDelete(ctx context.Context, orgId int64, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyPolicyManagerDeleteRequest(c.Server, orgId, id)
 	if err != nil {
@@ -1523,6 +1673,11 @@ func (c *Client) PolicyPolicyManagerDelete(ctx context.Context, orgId int64, id 
 	return c.Client.Do(req)
 }
 
+// PolicyPolicyManagerShow Get a policy manager
+//
+// OpenAPI documentation:
+//
+// Retrieves a specific policy manager.
 func (c *Client) PolicyPolicyManagerShow(ctx context.Context, orgId int64, id string, params *PolicyPolicyManagerShowParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyPolicyManagerShowRequest(c.Server, orgId, id, params)
 	if err != nil {
@@ -1535,6 +1690,11 @@ func (c *Client) PolicyPolicyManagerShow(ctx context.Context, orgId int64, id st
 	return c.Client.Do(req)
 }
 
+// PolicyPolicyManagerUpdateWithBody Update a policy manager
+//
+// OpenAPI documentation:
+//
+// Updates the properties of the managed applied policies or the criteria used to determine which child orgs should have a managed applied policy running in them. These changes will be applied to manager immediately and adjustments will be made at the child org level asynchronously.
 func (c *Client) PolicyPolicyManagerUpdateWithBody(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyPolicyManagerUpdateRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -1547,6 +1707,11 @@ func (c *Client) PolicyPolicyManagerUpdateWithBody(ctx context.Context, orgId in
 	return c.Client.Do(req)
 }
 
+// PolicyPolicyManagerUpdate Update a policy manager
+//
+// OpenAPI documentation:
+//
+// Updates the properties of the managed applied policies or the criteria used to determine which child orgs should have a managed applied policy running in them. These changes will be applied to manager immediately and adjustments will be made at the child org level asynchronously.
 func (c *Client) PolicyPolicyManagerUpdate(ctx context.Context, orgId int64, id string, body PolicyPolicyManagerUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyPolicyManagerUpdateRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -1559,6 +1724,11 @@ func (c *Client) PolicyPolicyManagerUpdate(ctx context.Context, orgId int64, id 
 	return c.Client.Do(req)
 }
 
+// PolicyPolicyManagerSummary Retrieve Summary by Organization
+//
+// OpenAPI documentation:
+//
+// Retrieves summary of policy error status by organization.
 func (c *Client) PolicyPolicyManagerSummary(ctx context.Context, orgId int64, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyPolicyManagerSummaryRequest(c.Server, orgId, id)
 	if err != nil {
@@ -1571,6 +1741,11 @@ func (c *Client) PolicyPolicyManagerSummary(ctx context.Context, orgId int64, id
 	return c.Client.Do(req)
 }
 
+// PolicyPolicyManagerUpdateTemplateWithBody Update policy manager to reference the latest published template version
+//
+// OpenAPI documentation:
+//
+// Updates the policy manager to use the latest version of its associated published template. The request can also include configuration updates such as schedule, log level, dry-run mode, severity, approval behavior, credentials, and options, with only the provided fields being updated while others remain unchanged. Updates to the options and credentials may be required if the newer version of the template introduces changes that make the previous configurations incompatible. The policy manager switches to the latest template immediately, but changes are gradually rolled out to child organizations, so updates may take some time to fully apply everywhere. If the policy manager is already using the latest template version, no changes are applied and a success response is returned.
 func (c *Client) PolicyPolicyManagerUpdateTemplateWithBody(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyPolicyManagerUpdateTemplateRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -1583,6 +1758,11 @@ func (c *Client) PolicyPolicyManagerUpdateTemplateWithBody(ctx context.Context, 
 	return c.Client.Do(req)
 }
 
+// PolicyPolicyManagerUpdateTemplate Update policy manager to reference the latest published template version
+//
+// OpenAPI documentation:
+//
+// Updates the policy manager to use the latest version of its associated published template. The request can also include configuration updates such as schedule, log level, dry-run mode, severity, approval behavior, credentials, and options, with only the provided fields being updated while others remain unchanged. Updates to the options and credentials may be required if the newer version of the template introduces changes that make the previous configurations incompatible. The policy manager switches to the latest template immediately, but changes are gradually rolled out to child organizations, so updates may take some time to fully apply everywhere. If the policy manager is already using the latest template version, no changes are applied and a success response is returned.
 func (c *Client) PolicyPolicyManagerUpdateTemplate(ctx context.Context, orgId int64, id string, body PolicyPolicyManagerUpdateTemplateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyPolicyManagerUpdateTemplateRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -1595,6 +1775,11 @@ func (c *Client) PolicyPolicyManagerUpdateTemplate(ctx context.Context, orgId in
 	return c.Client.Do(req)
 }
 
+// PolicyActionStatusIndex Index action statuses.
+//
+// OpenAPI documentation:
+//
+// Index retrieves a list of action statuses in a project.
 func (c *Client) PolicyActionStatusIndex(ctx context.Context, orgId int64, projectId int64, params *PolicyActionStatusIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyActionStatusIndexRequest(c.Server, orgId, projectId, params)
 	if err != nil {
@@ -1607,6 +1792,11 @@ func (c *Client) PolicyActionStatusIndex(ctx context.Context, orgId int64, proje
 	return c.Client.Do(req)
 }
 
+// PolicyActionStatusShow Show a single action status.
+//
+// OpenAPI documentation:
+//
+// Show retrieves the details of an action status.
 func (c *Client) PolicyActionStatusShow(ctx context.Context, orgId int64, projectId int64, actionStatusId string, params *PolicyActionStatusShowParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyActionStatusShowRequest(c.Server, orgId, projectId, actionStatusId, params)
 	if err != nil {
@@ -1619,6 +1809,11 @@ func (c *Client) PolicyActionStatusShow(ctx context.Context, orgId int64, projec
 	return c.Client.Do(req)
 }
 
+// PolicyAppliedPolicyIndex Index applied policies
+//
+// OpenAPI documentation:
+//
+// Index retrieves the list of applied policies in a project.
 func (c *Client) PolicyAppliedPolicyIndex(ctx context.Context, orgId int64, projectId int64, params *PolicyAppliedPolicyIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyAppliedPolicyIndexRequest(c.Server, orgId, projectId, params)
 	if err != nil {
@@ -1631,6 +1826,11 @@ func (c *Client) PolicyAppliedPolicyIndex(ctx context.Context, orgId int64, proj
 	return c.Client.Do(req)
 }
 
+// PolicyAppliedPolicyCreateWithBody Create an applied policy
+//
+// OpenAPI documentation:
+//
+// Create applies a policy template to a given project. The applied policy will continually run until deleted.
 func (c *Client) PolicyAppliedPolicyCreateWithBody(ctx context.Context, orgId int64, projectId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyAppliedPolicyCreateRequestWithBody(c.Server, orgId, projectId, contentType, body)
 	if err != nil {
@@ -1643,6 +1843,11 @@ func (c *Client) PolicyAppliedPolicyCreateWithBody(ctx context.Context, orgId in
 	return c.Client.Do(req)
 }
 
+// PolicyAppliedPolicyCreate Create an applied policy
+//
+// OpenAPI documentation:
+//
+// Create applies a policy template to a given project. The applied policy will continually run until deleted.
 func (c *Client) PolicyAppliedPolicyCreate(ctx context.Context, orgId int64, projectId int64, body PolicyAppliedPolicyCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyAppliedPolicyCreateRequest(c.Server, orgId, projectId, body)
 	if err != nil {
@@ -1655,6 +1860,11 @@ func (c *Client) PolicyAppliedPolicyCreate(ctx context.Context, orgId int64, pro
 	return c.Client.Do(req)
 }
 
+// PolicyAppliedPolicyDelete Delete an applied policy
+//
+// OpenAPI documentation:
+//
+// Delete stops and deletes an applied policy.
 func (c *Client) PolicyAppliedPolicyDelete(ctx context.Context, orgId int64, projectId int64, appliedPolicyId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyAppliedPolicyDeleteRequest(c.Server, orgId, projectId, appliedPolicyId)
 	if err != nil {
@@ -1667,6 +1877,11 @@ func (c *Client) PolicyAppliedPolicyDelete(ctx context.Context, orgId int64, pro
 	return c.Client.Do(req)
 }
 
+// PolicyAppliedPolicyShow Show an applied policy
+//
+// OpenAPI documentation:
+//
+// Show retrieves the details of an applied policy.
 func (c *Client) PolicyAppliedPolicyShow(ctx context.Context, orgId int64, projectId int64, appliedPolicyId string, params *PolicyAppliedPolicyShowParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyAppliedPolicyShowRequest(c.Server, orgId, projectId, appliedPolicyId, params)
 	if err != nil {
@@ -1679,6 +1894,11 @@ func (c *Client) PolicyAppliedPolicyShow(ctx context.Context, orgId int64, proje
 	return c.Client.Do(req)
 }
 
+// PolicyAppliedPolicyUpdateWithBody Updates an applied policy and evaluates it
+//
+// OpenAPI documentation:
+//
+// Updates attributes of an applied policy and immediately evaluates it. It only affects the normal execution schedule, if the frequency changes
 func (c *Client) PolicyAppliedPolicyUpdateWithBody(ctx context.Context, orgId int64, projectId int64, appliedPolicyId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyAppliedPolicyUpdateRequestWithBody(c.Server, orgId, projectId, appliedPolicyId, contentType, body)
 	if err != nil {
@@ -1691,6 +1911,11 @@ func (c *Client) PolicyAppliedPolicyUpdateWithBody(ctx context.Context, orgId in
 	return c.Client.Do(req)
 }
 
+// PolicyAppliedPolicyUpdate Updates an applied policy and evaluates it
+//
+// OpenAPI documentation:
+//
+// Updates attributes of an applied policy and immediately evaluates it. It only affects the normal execution schedule, if the frequency changes
 func (c *Client) PolicyAppliedPolicyUpdate(ctx context.Context, orgId int64, projectId int64, appliedPolicyId string, body PolicyAppliedPolicyUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyAppliedPolicyUpdateRequest(c.Server, orgId, projectId, appliedPolicyId, body)
 	if err != nil {
@@ -1703,6 +1928,11 @@ func (c *Client) PolicyAppliedPolicyUpdate(ctx context.Context, orgId int64, pro
 	return c.Client.Do(req)
 }
 
+// PolicyAppliedPolicyEvaluate Evaluate an applied policy
+//
+// OpenAPI documentation:
+//
+// Evaluate executes an applied policy evaluation on demand. It does not affect the normal execution schedule.
 func (c *Client) PolicyAppliedPolicyEvaluate(ctx context.Context, orgId int64, projectId int64, appliedPolicyId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyAppliedPolicyEvaluateRequest(c.Server, orgId, projectId, appliedPolicyId)
 	if err != nil {
@@ -1715,6 +1945,11 @@ func (c *Client) PolicyAppliedPolicyEvaluate(ctx context.Context, orgId int64, p
 	return c.Client.Do(req)
 }
 
+// PolicyAppliedPolicyShowLog Show the last evaluation log of an applied policy
+//
+// OpenAPI documentation:
+//
+// Retrieves the last evaluation log of an applied policy. *The content type is "text/markdown"*.
 func (c *Client) PolicyAppliedPolicyShowLog(ctx context.Context, orgId int64, projectId int64, appliedPolicyId string, params *PolicyAppliedPolicyShowLogParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyAppliedPolicyShowLogRequest(c.Server, orgId, projectId, appliedPolicyId, params)
 	if err != nil {
@@ -1727,6 +1962,11 @@ func (c *Client) PolicyAppliedPolicyShowLog(ctx context.Context, orgId int64, pr
 	return c.Client.Do(req)
 }
 
+// PolicyAppliedPolicyShowStatus Show the evaluation status of an applied policy
+//
+// OpenAPI documentation:
+//
+// ShowStatus retrieves the evaluation status details of an applied policy.
 func (c *Client) PolicyAppliedPolicyShowStatus(ctx context.Context, orgId int64, projectId int64, appliedPolicyId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyAppliedPolicyShowStatusRequest(c.Server, orgId, projectId, appliedPolicyId)
 	if err != nil {
@@ -1739,6 +1979,11 @@ func (c *Client) PolicyAppliedPolicyShowStatus(ctx context.Context, orgId int64,
 	return c.Client.Do(req)
 }
 
+// PolicyArchivedIncidentIndex Index archived incidents.
+//
+// OpenAPI documentation:
+//
+// Index retrieves a list of archived incidents in a project.
 func (c *Client) PolicyArchivedIncidentIndex(ctx context.Context, orgId int64, projectId int64, params *PolicyArchivedIncidentIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyArchivedIncidentIndexRequest(c.Server, orgId, projectId, params)
 	if err != nil {
@@ -1751,6 +1996,11 @@ func (c *Client) PolicyArchivedIncidentIndex(ctx context.Context, orgId int64, p
 	return c.Client.Do(req)
 }
 
+// PolicyArchivedIncidentShow Show a single archived incident.
+//
+// OpenAPI documentation:
+//
+// Show retrieves the details of an archived incident.
 func (c *Client) PolicyArchivedIncidentShow(ctx context.Context, orgId int64, projectId int64, archivedIncidentId string, params *PolicyArchivedIncidentShowParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyArchivedIncidentShowRequest(c.Server, orgId, projectId, archivedIncidentId, params)
 	if err != nil {
@@ -1763,6 +2013,11 @@ func (c *Client) PolicyArchivedIncidentShow(ctx context.Context, orgId int64, pr
 	return c.Client.Do(req)
 }
 
+// PolicyPolicyTemplateIndex Index policy templates
+//
+// OpenAPI documentation:
+//
+// Index retrieves the list of policy templates in a project.
 func (c *Client) PolicyPolicyTemplateIndex(ctx context.Context, orgId int64, projectId int64, params *PolicyPolicyTemplateIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyPolicyTemplateIndexRequest(c.Server, orgId, projectId, params)
 	if err != nil {
@@ -1775,6 +2030,13 @@ func (c *Client) PolicyPolicyTemplateIndex(ctx context.Context, orgId int64, pro
 	return c.Client.Do(req)
 }
 
+// PolicyPolicyTemplateCreateWithBody Create a policy template
+//
+// OpenAPI documentation:
+//
+// Creates a policy template for a project, first compiling it. On failure, an array of syntax errors will be returned.
+//
+//	The created policy template can be applied or published in the automation catalog.
 func (c *Client) PolicyPolicyTemplateCreateWithBody(ctx context.Context, orgId int64, projectId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyPolicyTemplateCreateRequestWithBody(c.Server, orgId, projectId, contentType, body)
 	if err != nil {
@@ -1787,6 +2049,13 @@ func (c *Client) PolicyPolicyTemplateCreateWithBody(ctx context.Context, orgId i
 	return c.Client.Do(req)
 }
 
+// PolicyPolicyTemplateCreate Create a policy template
+//
+// OpenAPI documentation:
+//
+// Creates a policy template for a project, first compiling it. On failure, an array of syntax errors will be returned.
+//
+//	The created policy template can be applied or published in the automation catalog.
 func (c *Client) PolicyPolicyTemplateCreate(ctx context.Context, orgId int64, projectId int64, body PolicyPolicyTemplateCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyPolicyTemplateCreateRequest(c.Server, orgId, projectId, body)
 	if err != nil {
@@ -1799,6 +2068,11 @@ func (c *Client) PolicyPolicyTemplateCreate(ctx context.Context, orgId int64, pr
 	return c.Client.Do(req)
 }
 
+// PolicyPolicyTemplateValidateWithBody Validate a policy template
+//
+// OpenAPI documentation:
+//
+// Validates a policy template for a project. This is only to be used for checking the syntax of a policy template; the results are not stored.
 func (c *Client) PolicyPolicyTemplateValidateWithBody(ctx context.Context, orgId int64, projectId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyPolicyTemplateValidateRequestWithBody(c.Server, orgId, projectId, contentType, body)
 	if err != nil {
@@ -1811,6 +2085,11 @@ func (c *Client) PolicyPolicyTemplateValidateWithBody(ctx context.Context, orgId
 	return c.Client.Do(req)
 }
 
+// PolicyPolicyTemplateValidate Validate a policy template
+//
+// OpenAPI documentation:
+//
+// Validates a policy template for a project. This is only to be used for checking the syntax of a policy template; the results are not stored.
 func (c *Client) PolicyPolicyTemplateValidate(ctx context.Context, orgId int64, projectId int64, body PolicyPolicyTemplateValidateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyPolicyTemplateValidateRequest(c.Server, orgId, projectId, body)
 	if err != nil {
@@ -1823,6 +2102,13 @@ func (c *Client) PolicyPolicyTemplateValidate(ctx context.Context, orgId int64, 
 	return c.Client.Do(req)
 }
 
+// PolicyPolicyTemplateDelete Delete a policy template
+//
+// OpenAPI documentation:
+//
+// Delete removes a policy template from a project. Deleting a policy template will not delete any applied policies created from the template,
+//
+//	they must be stopped explicitly.
 func (c *Client) PolicyPolicyTemplateDelete(ctx context.Context, orgId int64, projectId int64, policyTemplateId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyPolicyTemplateDeleteRequest(c.Server, orgId, projectId, policyTemplateId)
 	if err != nil {
@@ -1835,6 +2121,11 @@ func (c *Client) PolicyPolicyTemplateDelete(ctx context.Context, orgId int64, pr
 	return c.Client.Do(req)
 }
 
+// PolicyPolicyTemplateShow Show a policy template
+//
+// OpenAPI documentation:
+//
+// Show retrieves the details of a policy template.
 func (c *Client) PolicyPolicyTemplateShow(ctx context.Context, orgId int64, projectId int64, policyTemplateId string, params *PolicyPolicyTemplateShowParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyPolicyTemplateShowRequest(c.Server, orgId, projectId, policyTemplateId, params)
 	if err != nil {
@@ -1847,6 +2138,14 @@ func (c *Client) PolicyPolicyTemplateShow(ctx context.Context, orgId int64, proj
 	return c.Client.Do(req)
 }
 
+// PolicyPolicyTemplateUpdateWithBody Update a policy template
+//
+// OpenAPI documentation:
+//
+// Update modifies a policy template by replacing it in place for a project. Updating a policy template will not change the
+//
+//	behavior of existing applied policies or policy aggregates. They will continue to run using the version of the template that existed when they were applied.
+//	To update existing applied policies to use the newer version, terminate and reapply.
 func (c *Client) PolicyPolicyTemplateUpdateWithBody(ctx context.Context, orgId int64, projectId int64, policyTemplateId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyPolicyTemplateUpdateRequestWithBody(c.Server, orgId, projectId, policyTemplateId, contentType, body)
 	if err != nil {
@@ -1859,6 +2158,14 @@ func (c *Client) PolicyPolicyTemplateUpdateWithBody(ctx context.Context, orgId i
 	return c.Client.Do(req)
 }
 
+// PolicyPolicyTemplateUpdate Update a policy template
+//
+// OpenAPI documentation:
+//
+// Update modifies a policy template by replacing it in place for a project. Updating a policy template will not change the
+//
+//	behavior of existing applied policies or policy aggregates. They will continue to run using the version of the template that existed when they were applied.
+//	To update existing applied policies to use the newer version, terminate and reapply.
 func (c *Client) PolicyPolicyTemplateUpdate(ctx context.Context, orgId int64, projectId int64, policyTemplateId string, body PolicyPolicyTemplateUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyPolicyTemplateUpdateRequest(c.Server, orgId, projectId, policyTemplateId, body)
 	if err != nil {
@@ -1871,6 +2178,13 @@ func (c *Client) PolicyPolicyTemplateUpdate(ctx context.Context, orgId int64, pr
 	return c.Client.Do(req)
 }
 
+// PolicyPolicyTemplateEvaluateWithBody Retrieves the result from evaluating datasources or resources from a policy template
+//
+// OpenAPI documentation:
+//
+// Evaluates the datasources or resources requested and returns the result. If the datasource or resource requires parameters or
+//
+//	credentials they must be also provided if there is no default value.
 func (c *Client) PolicyPolicyTemplateEvaluateWithBody(ctx context.Context, orgId int64, projectId int64, policyTemplateId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyPolicyTemplateEvaluateRequestWithBody(c.Server, orgId, projectId, policyTemplateId, contentType, body)
 	if err != nil {
@@ -1883,6 +2197,13 @@ func (c *Client) PolicyPolicyTemplateEvaluateWithBody(ctx context.Context, orgId
 	return c.Client.Do(req)
 }
 
+// PolicyPolicyTemplateEvaluate Retrieves the result from evaluating datasources or resources from a policy template
+//
+// OpenAPI documentation:
+//
+// Evaluates the datasources or resources requested and returns the result. If the datasource or resource requires parameters or
+//
+//	credentials they must be also provided if there is no default value.
 func (c *Client) PolicyPolicyTemplateEvaluate(ctx context.Context, orgId int64, projectId int64, policyTemplateId string, body PolicyPolicyTemplateEvaluateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyPolicyTemplateEvaluateRequest(c.Server, orgId, projectId, policyTemplateId, body)
 	if err != nil {
@@ -1895,6 +2216,11 @@ func (c *Client) PolicyPolicyTemplateEvaluate(ctx context.Context, orgId int64, 
 	return c.Client.Do(req)
 }
 
+// PolicyPublishedTemplateIndex Index published templates
+//
+// OpenAPI documentation:
+//
+// Index retrieves the list of published templates in an organization.
 func (c *Client) PolicyPublishedTemplateIndex(ctx context.Context, orgId int64, params *PolicyPublishedTemplateIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyPublishedTemplateIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -1907,6 +2233,11 @@ func (c *Client) PolicyPublishedTemplateIndex(ctx context.Context, orgId int64, 
 	return c.Client.Do(req)
 }
 
+// PolicyPublishedTemplateCreateWithBody Creates a published template
+//
+// OpenAPI documentation:
+//
+// Create creates an organization-scoped published template from a project-scoped policy template.
 func (c *Client) PolicyPublishedTemplateCreateWithBody(ctx context.Context, orgId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyPublishedTemplateCreateRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1919,6 +2250,11 @@ func (c *Client) PolicyPublishedTemplateCreateWithBody(ctx context.Context, orgI
 	return c.Client.Do(req)
 }
 
+// PolicyPublishedTemplateCreate Creates a published template
+//
+// OpenAPI documentation:
+//
+// Create creates an organization-scoped published template from a project-scoped policy template.
 func (c *Client) PolicyPublishedTemplateCreate(ctx context.Context, orgId int64, body PolicyPublishedTemplateCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyPublishedTemplateCreateRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1931,6 +2267,12 @@ func (c *Client) PolicyPublishedTemplateCreate(ctx context.Context, orgId int64,
 	return c.Client.Do(req)
 }
 
+// PolicyPublishedTemplateDelete Delete a published template
+//
+// OpenAPI documentation:
+//
+// Delete removes a published template from an organization. Deleting a published template will not delete any applied policies
+// created from the template.
 func (c *Client) PolicyPublishedTemplateDelete(ctx context.Context, orgId int64, publishedTemplateId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyPublishedTemplateDeleteRequest(c.Server, orgId, publishedTemplateId)
 	if err != nil {
@@ -1943,6 +2285,11 @@ func (c *Client) PolicyPublishedTemplateDelete(ctx context.Context, orgId int64,
 	return c.Client.Do(req)
 }
 
+// PolicyPublishedTemplateShow Show a published template
+//
+// OpenAPI documentation:
+//
+// Show retrieves the details of a published template.
 func (c *Client) PolicyPublishedTemplateShow(ctx context.Context, orgId int64, publishedTemplateId string, params *PolicyPublishedTemplateShowParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyPublishedTemplateShowRequest(c.Server, orgId, publishedTemplateId, params)
 	if err != nil {
@@ -1955,6 +2302,13 @@ func (c *Client) PolicyPublishedTemplateShow(ctx context.Context, orgId int64, p
 	return c.Client.Do(req)
 }
 
+// PolicyPublishedTemplateUpdateWithBody Update a published template
+//
+// OpenAPI documentation:
+//
+// Update modifies a published template by replacing it in place for an organization. Updating a published template will not change the
+// behavior of existing applied policies or policy aggregates. They will continue to run using the version of the template that existed when they were applied.
+// To update existing applied policies to use the newer version, terminate and reapply.
 func (c *Client) PolicyPublishedTemplateUpdateWithBody(ctx context.Context, orgId int64, publishedTemplateId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyPublishedTemplateUpdateRequestWithBody(c.Server, orgId, publishedTemplateId, contentType, body)
 	if err != nil {
@@ -1967,6 +2321,13 @@ func (c *Client) PolicyPublishedTemplateUpdateWithBody(ctx context.Context, orgI
 	return c.Client.Do(req)
 }
 
+// PolicyPublishedTemplateUpdate Update a published template
+//
+// OpenAPI documentation:
+//
+// Update modifies a published template by replacing it in place for an organization. Updating a published template will not change the
+// behavior of existing applied policies or policy aggregates. They will continue to run using the version of the template that existed when they were applied.
+// To update existing applied policies to use the newer version, terminate and reapply.
 func (c *Client) PolicyPublishedTemplateUpdate(ctx context.Context, orgId int64, publishedTemplateId string, body PolicyPublishedTemplateUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyPublishedTemplateUpdateRequest(c.Server, orgId, publishedTemplateId, body)
 	if err != nil {
@@ -1979,6 +2340,12 @@ func (c *Client) PolicyPublishedTemplateUpdate(ctx context.Context, orgId int64,
 	return c.Client.Do(req)
 }
 
+// PolicyPublishedTemplateHide Hide a published template
+//
+// OpenAPI documentation:
+//
+// Hide removes a published template from appearing in default index calls. It also prevents new applied policies from being created from
+// the template.
 func (c *Client) PolicyPublishedTemplateHide(ctx context.Context, orgId int64, publishedTemplateId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyPublishedTemplateHideRequest(c.Server, orgId, publishedTemplateId)
 	if err != nil {
@@ -1991,6 +2358,11 @@ func (c *Client) PolicyPublishedTemplateHide(ctx context.Context, orgId int64, p
 	return c.Client.Do(req)
 }
 
+// PolicyPublishedTemplateUnhide Unhide a published template
+//
+// OpenAPI documentation:
+//
+// Unhide enables hidden published templates to be visible in default index calls and to be used to create new applied policies.
 func (c *Client) PolicyPublishedTemplateUnhide(ctx context.Context, orgId int64, publishedTemplateId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyPublishedTemplateUnhideRequest(c.Server, orgId, publishedTemplateId)
 	if err != nil {
@@ -2003,6 +2375,11 @@ func (c *Client) PolicyPublishedTemplateUnhide(ctx context.Context, orgId int64,
 	return c.Client.Do(req)
 }
 
+// PolicyUnmanagedIncidentsIndex Index unmanaged incidents.
+//
+// OpenAPI documentation:
+//
+// Index retrieves the list of unmanaged incidents in an organization.
 func (c *Client) PolicyUnmanagedIncidentsIndex(ctx context.Context, orgId int64, params *PolicyUnmanagedIncidentsIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyUnmanagedIncidentsIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -2015,6 +2392,15 @@ func (c *Client) PolicyUnmanagedIncidentsIndex(ctx context.Context, orgId int64,
 	return c.Client.Do(req)
 }
 
+// PolicyUnmanagedAppliedPoliciesIndex Index unmanaged applied policies
+//
+// OpenAPI documentation:
+//
+// Retrieves applied policies that are not part of a policy aggregate or meta child policies.
+//
+//	Only applied policies are applied from the project-scoped Template endpoint (as opposed to the org-wide Catalog) are part of this view.
+//	These template-based policies should largely be only used for development and testing purposes.
+//	Meta Child Policies (applied policies created by other policies passing their id as a reference) are also not included.
 func (c *Client) PolicyUnmanagedAppliedPoliciesIndex(ctx context.Context, orgId int64, params *PolicyUnmanagedAppliedPoliciesIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPolicyUnmanagedAppliedPoliciesIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -2028,6 +2414,15 @@ func (c *Client) PolicyUnmanagedAppliedPoliciesIndex(ctx context.Context, orgId 
 }
 
 // NewPolicyCustomCatalogIndexRequest generates requests for PolicyCustomCatalogIndex
+//
+// # NewPolicyCustomCatalogIndexRequest Index published templates with applied custom catalog settings
+//
+// OpenAPI documentation:
+//
+// Index returns a list of published templates which can be filtered by the catalogSource parameter.
+// The default setting only includes templates made available to all MSP child orgs.
+// Using different catalogSource value enables users to preview what templates will be available to their child orgs with other "policy-catalog-reference-org" settings.
+// This setting can be changed at the [Customization Value](https://developer.flexera.com/docs/api/policy/v1#/Customization%20Value) endpoint.
 func NewPolicyCustomCatalogIndexRequest(server string, orgId int64, params *PolicyCustomCatalogIndexParams) (*http.Request, error) {
 	var err error
 
@@ -2152,6 +2547,14 @@ func NewPolicyCustomCatalogIndexRequest(server string, orgId int64, params *Poli
 }
 
 // NewPolicyCustomCatalogShowTagRequest generates requests for PolicyCustomCatalogShowTag
+//
+// # NewPolicyCustomCatalogShowTagRequest Retrieve custom catalog tags for a published template in an organization
+//
+// OpenAPI documentation:
+//
+// ShowTag allows an MSP parent organization to retrieve the custom catalog tags associated with a published template.
+// These settings determine how the template is managed and whether child organizations can access it.
+// The response includes all relevant custom catalog metadata configured by the MSP parent.
 func NewPolicyCustomCatalogShowTagRequest(server string, orgId int64, publishedTemplateId string) (*http.Request, error) {
 	var err error
 
@@ -2193,6 +2596,14 @@ func NewPolicyCustomCatalogShowTagRequest(server string, orgId int64, publishedT
 }
 
 // NewPolicyCustomCatalogUpsertTagRequest calls the generic PolicyCustomCatalogUpsertTag builder with application/json body
+//
+// # NewPolicyCustomCatalogUpsertTagRequest Create or update custom catalog tags for a published template under an MSP parent organization
+//
+// OpenAPI documentation:
+//
+// Upsert enables an MSP parent organization to create or update custom catalog tags for a published template.
+// Custom catalog tags help define template visibility for child organizations, allowing MSP parents to control whether the templates are accessible to child organizations or restricted to the MSP parent itself.
+// Templates tagged as visible will only show up to child MSP organizations if the "policy-catalog-reference-org" settings for [Customization Value](https://developer.flexera.com/docs/api/policy/v1#/Customization%20Value) is set to "msp-parent" or "msp-parent|flexera-default"
 func NewPolicyCustomCatalogUpsertTagRequest(server string, orgId int64, publishedTemplateId string, body PolicyCustomCatalogUpsertTagJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2204,6 +2615,14 @@ func NewPolicyCustomCatalogUpsertTagRequest(server string, orgId int64, publishe
 }
 
 // NewPolicyCustomCatalogUpsertTagRequestWithBody generates requests for PolicyCustomCatalogUpsertTag with any type of body
+//
+// # NewPolicyCustomCatalogUpsertTagRequestWithBody Create or update custom catalog tags for a published template under an MSP parent organization
+//
+// OpenAPI documentation:
+//
+// Upsert enables an MSP parent organization to create or update custom catalog tags for a published template.
+// Custom catalog tags help define template visibility for child organizations, allowing MSP parents to control whether the templates are accessible to child organizations or restricted to the MSP parent itself.
+// Templates tagged as visible will only show up to child MSP organizations if the "policy-catalog-reference-org" settings for [Customization Value](https://developer.flexera.com/docs/api/policy/v1#/Customization%20Value) is set to "msp-parent" or "msp-parent|flexera-default"
 func NewPolicyCustomCatalogUpsertTagRequestWithBody(server string, orgId int64, publishedTemplateId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2247,6 +2666,12 @@ func NewPolicyCustomCatalogUpsertTagRequestWithBody(server string, orgId int64, 
 }
 
 // NewPolicyCustomizationTypeIndexRequest generates requests for PolicyCustomizationTypeIndex
+//
+// # NewPolicyCustomizationTypeIndexRequest Retrieves a collection of customization types
+//
+// OpenAPI documentation:
+//
+// Retrieves a collection of customization types in an org.
 func NewPolicyCustomizationTypeIndexRequest(server string, orgId int64, params *PolicyCustomizationTypeIndexParams) (*http.Request, error) {
 	var err error
 
@@ -2296,6 +2721,12 @@ func NewPolicyCustomizationTypeIndexRequest(server string, orgId int64, params *
 }
 
 // NewPolicyCustomizationTypeShowRequest generates requests for PolicyCustomizationTypeShow
+//
+// # NewPolicyCustomizationTypeShowRequest Retrieves a customization type
+//
+// OpenAPI documentation:
+//
+// Retrieves a customization type identified by id.
 func NewPolicyCustomizationTypeShowRequest(server string, orgId int64, id string) (*http.Request, error) {
 	var err error
 
@@ -2337,6 +2768,12 @@ func NewPolicyCustomizationTypeShowRequest(server string, orgId int64, id string
 }
 
 // NewPolicyCustomizationValueIndexRequest generates requests for PolicyCustomizationValueIndex
+//
+// # NewPolicyCustomizationValueIndexRequest Retrieves a collection of customization values
+//
+// OpenAPI documentation:
+//
+// Retrieves a collection of customization values in an org.
 func NewPolicyCustomizationValueIndexRequest(server string, orgId int64, params *PolicyCustomizationValueIndexParams) (*http.Request, error) {
 	var err error
 
@@ -2386,6 +2823,12 @@ func NewPolicyCustomizationValueIndexRequest(server string, orgId int64, params 
 }
 
 // NewPolicyCustomizationValueDeleteRequest generates requests for PolicyCustomizationValueDelete
+//
+// # NewPolicyCustomizationValueDeleteRequest Deletes a customization value
+//
+// OpenAPI documentation:
+//
+// Deletes a customization value. After deletion, the value will be removed and cannot be retrieved via Show and Index calls. Places that had previously used the custom value will revert to using the default value.
 func NewPolicyCustomizationValueDeleteRequest(server string, orgId int64, customizationTypeId string) (*http.Request, error) {
 	var err error
 
@@ -2427,6 +2870,12 @@ func NewPolicyCustomizationValueDeleteRequest(server string, orgId int64, custom
 }
 
 // NewPolicyCustomizationValueShowRequest generates requests for PolicyCustomizationValueShow
+//
+// # NewPolicyCustomizationValueShowRequest Retrieves a customization value
+//
+// OpenAPI documentation:
+//
+// Retrieves a customization value identified by customization type ID
 func NewPolicyCustomizationValueShowRequest(server string, orgId int64, customizationTypeId string) (*http.Request, error) {
 	var err error
 
@@ -2468,6 +2917,12 @@ func NewPolicyCustomizationValueShowRequest(server string, orgId int64, customiz
 }
 
 // NewPolicyCustomizationValueUpsertRequest calls the generic PolicyCustomizationValueUpsert builder with application/json body
+//
+// # NewPolicyCustomizationValueUpsertRequest Creates or updates a customization value
+//
+// OpenAPI documentation:
+//
+// Creates or updates a customization value identified by customization type ID. The applied changes will take effect immediately. Some changes, such as those to the emails, will not affect existing assets, but will be applied to all items created after the fact.
 func NewPolicyCustomizationValueUpsertRequest(server string, orgId int64, customizationTypeId string, body PolicyCustomizationValueUpsertJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2479,6 +2934,12 @@ func NewPolicyCustomizationValueUpsertRequest(server string, orgId int64, custom
 }
 
 // NewPolicyCustomizationValueUpsertRequestWithBody generates requests for PolicyCustomizationValueUpsert with any type of body
+//
+// # NewPolicyCustomizationValueUpsertRequestWithBody Creates or updates a customization value
+//
+// OpenAPI documentation:
+//
+// Creates or updates a customization value identified by customization type ID. The applied changes will take effect immediately. Some changes, such as those to the emails, will not affect existing assets, but will be applied to all items created after the fact.
 func NewPolicyCustomizationValueUpsertRequestWithBody(server string, orgId int64, customizationTypeId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2522,6 +2983,12 @@ func NewPolicyCustomizationValueUpsertRequestWithBody(server string, orgId int64
 }
 
 // NewPolicyIncidentAggregateIndexRequest generates requests for PolicyIncidentAggregateIndex
+//
+// NewPolicyIncidentAggregateIndexRequest Index incident aggregates.
+//
+// OpenAPI documentation:
+//
+// Index retrieves the list of incident aggregates in an organization.
 func NewPolicyIncidentAggregateIndexRequest(server string, orgId int64, params *PolicyIncidentAggregateIndexParams) (*http.Request, error) {
 	var err error
 
@@ -2646,6 +3113,12 @@ func NewPolicyIncidentAggregateIndexRequest(server string, orgId int64, params *
 }
 
 // NewPolicyIncidentAggregateShowRequest generates requests for PolicyIncidentAggregateShow
+//
+// NewPolicyIncidentAggregateShowRequest Show an incident aggregate.
+//
+// OpenAPI documentation:
+//
+// Show retrieves the details of an incident aggregate.
 func NewPolicyIncidentAggregateShowRequest(server string, orgId int64, incidentAggregateId string, params *PolicyIncidentAggregateShowParams) (*http.Request, error) {
 	var err error
 
@@ -2729,6 +3202,12 @@ func NewPolicyIncidentAggregateShowRequest(server string, orgId int64, incidentA
 }
 
 // NewPolicyPolicyAggregateIndexRequest generates requests for PolicyPolicyAggregateIndex
+//
+// # NewPolicyPolicyAggregateIndexRequest Index policy aggregates
+//
+// OpenAPI documentation:
+//
+// Index retrieves the list of policy aggregates in an org.
 func NewPolicyPolicyAggregateIndexRequest(server string, orgId int64, params *PolicyPolicyAggregateIndexParams) (*http.Request, error) {
 	var err error
 
@@ -2841,6 +3320,17 @@ func NewPolicyPolicyAggregateIndexRequest(server string, orgId int64, params *Po
 }
 
 // NewPolicyPolicyAggregateCreateRequest calls the generic PolicyPolicyAggregateCreate builder with application/json body
+//
+// # NewPolicyPolicyAggregateCreateRequest Create a policy aggregate
+//
+// OpenAPI documentation:
+//
+// Creates a policy aggregate for an org which will create and manage an applied policy in each project included.
+//
+//	Changes to the list of projects will result in policies being created or terminated.
+//	The aggregate will continue to run until terminated or all projects are removed.
+//	If terminated while it is managing one or more applied policies, the aggregate will enter a "stopping" state and ensure all
+//	managed applied policies are terminated before deleting itself.
 func NewPolicyPolicyAggregateCreateRequest(server string, orgId int64, body PolicyPolicyAggregateCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2852,6 +3342,17 @@ func NewPolicyPolicyAggregateCreateRequest(server string, orgId int64, body Poli
 }
 
 // NewPolicyPolicyAggregateCreateRequestWithBody generates requests for PolicyPolicyAggregateCreate with any type of body
+//
+// # NewPolicyPolicyAggregateCreateRequestWithBody Create a policy aggregate
+//
+// OpenAPI documentation:
+//
+// Creates a policy aggregate for an org which will create and manage an applied policy in each project included.
+//
+//	Changes to the list of projects will result in policies being created or terminated.
+//	The aggregate will continue to run until terminated or all projects are removed.
+//	If terminated while it is managing one or more applied policies, the aggregate will enter a "stopping" state and ensure all
+//	managed applied policies are terminated before deleting itself.
 func NewPolicyPolicyAggregateCreateRequestWithBody(server string, orgId int64, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2888,6 +3389,15 @@ func NewPolicyPolicyAggregateCreateRequestWithBody(server string, orgId int64, c
 }
 
 // NewPolicyPolicyAggregateDeleteRequest generates requests for PolicyPolicyAggregateDelete
+//
+// # NewPolicyPolicyAggregateDeleteRequest Delete a policy aggregate
+//
+// OpenAPI documentation:
+//
+// Delete asynchronously stops and deletes a policy aggregate. The aggregate will first go into a "stopping" state.
+//
+//	Then all individual applied policies in the aggregate will be terminated.
+//	Once all of the applied polices are terminated the aggregate will terminate and be deleted.
 func NewPolicyPolicyAggregateDeleteRequest(server string, orgId int64, policyAggregateId string) (*http.Request, error) {
 	var err error
 
@@ -2929,6 +3439,12 @@ func NewPolicyPolicyAggregateDeleteRequest(server string, orgId int64, policyAgg
 }
 
 // NewPolicyPolicyAggregateShowRequest generates requests for PolicyPolicyAggregateShow
+//
+// # NewPolicyPolicyAggregateShowRequest Show a policy aggregate
+//
+// OpenAPI documentation:
+//
+// Show retrieves the details of a policy aggregate.
 func NewPolicyPolicyAggregateShowRequest(server string, orgId int64, policyAggregateId string, params *PolicyPolicyAggregateShowParams) (*http.Request, error) {
 	var err error
 
@@ -2997,6 +3513,16 @@ func NewPolicyPolicyAggregateShowRequest(server string, orgId int64, policyAggre
 }
 
 // NewPolicyPolicyAggregateUpdateRequest calls the generic PolicyPolicyAggregateUpdate builder with application/json body
+//
+// # NewPolicyPolicyAggregateUpdateRequest Update a policy aggregate
+//
+// OpenAPI documentation:
+//
+// Update enables users to change attributes of the managed applied policies and to add or remove projects to manage
+//
+//	applied policies in. Changes to the list of projects will result in policies being created or terminated. Changes to configuration
+//	options will result in all managed policies being updated. This will happen asynchronously. Changes to the the schedule will result in
+//	applied policies being rescheduled.
 func NewPolicyPolicyAggregateUpdateRequest(server string, orgId int64, policyAggregateId string, body PolicyPolicyAggregateUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3008,6 +3534,16 @@ func NewPolicyPolicyAggregateUpdateRequest(server string, orgId int64, policyAgg
 }
 
 // NewPolicyPolicyAggregateUpdateRequestWithBody generates requests for PolicyPolicyAggregateUpdate with any type of body
+//
+// # NewPolicyPolicyAggregateUpdateRequestWithBody Update a policy aggregate
+//
+// OpenAPI documentation:
+//
+// Update enables users to change attributes of the managed applied policies and to add or remove projects to manage
+//
+//	applied policies in. Changes to the list of projects will result in policies being created or terminated. Changes to configuration
+//	options will result in all managed policies being updated. This will happen asynchronously. Changes to the the schedule will result in
+//	applied policies being rescheduled.
 func NewPolicyPolicyAggregateUpdateRequestWithBody(server string, orgId int64, policyAggregateId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3051,6 +3587,12 @@ func NewPolicyPolicyAggregateUpdateRequestWithBody(server string, orgId int64, p
 }
 
 // NewPolicyPolicyManagerIndexRequest generates requests for PolicyPolicyManagerIndex
+//
+// # NewPolicyPolicyManagerIndexRequest List policy managers
+//
+// OpenAPI documentation:
+//
+// Lists all policy managers for the given organization.
 func NewPolicyPolicyManagerIndexRequest(server string, orgId int64, params *PolicyPolicyManagerIndexParams) (*http.Request, error) {
 	var err error
 
@@ -3175,6 +3717,12 @@ func NewPolicyPolicyManagerIndexRequest(server string, orgId int64, params *Poli
 }
 
 // NewPolicyPolicyManagerCreateRequest calls the generic PolicyPolicyManagerCreate builder with application/json body
+//
+// # NewPolicyPolicyManagerCreateRequest Create a Policy Manager
+//
+// OpenAPI documentation:
+//
+// Creates a Policy Manager. After the manager is created an asynchronous process will start and discover which child orgs the manager will manage applied policies in. It will then create applied policies in them. The operation is asynchronous, and will continue in the background after the request is accepted. It may take some time to start. The status of the managed applied policies can be accessed by viewing the [summary](#/Policy%20Manager/Policy%20Manager%23summary) of the policy manager. This will also include information about applied policies the manager was unable to create and what the error was. An example might be the creator of the manager does not have the needed permissions in the child org to create an applied policy there.
 func NewPolicyPolicyManagerCreateRequest(server string, orgId int64, body PolicyPolicyManagerCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3186,6 +3734,12 @@ func NewPolicyPolicyManagerCreateRequest(server string, orgId int64, body Policy
 }
 
 // NewPolicyPolicyManagerCreateRequestWithBody generates requests for PolicyPolicyManagerCreate with any type of body
+//
+// # NewPolicyPolicyManagerCreateRequestWithBody Create a Policy Manager
+//
+// OpenAPI documentation:
+//
+// Creates a Policy Manager. After the manager is created an asynchronous process will start and discover which child orgs the manager will manage applied policies in. It will then create applied policies in them. The operation is asynchronous, and will continue in the background after the request is accepted. It may take some time to start. The status of the managed applied policies can be accessed by viewing the [summary](#/Policy%20Manager/Policy%20Manager%23summary) of the policy manager. This will also include information about applied policies the manager was unable to create and what the error was. An example might be the creator of the manager does not have the needed permissions in the child org to create an applied policy there.
 func NewPolicyPolicyManagerCreateRequestWithBody(server string, orgId int64, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3222,6 +3776,12 @@ func NewPolicyPolicyManagerCreateRequestWithBody(server string, orgId int64, con
 }
 
 // NewPolicyPolicyManagerDeleteRequest generates requests for PolicyPolicyManagerDelete
+//
+// # NewPolicyPolicyManagerDeleteRequest Delete a policy manager
+//
+// OpenAPI documentation:
+//
+// Starts the process to delete a specific policy manager. The policy manager will enter a "terminating" after the delete request and will be fully deleted and no longer accessible after every applied policy it is managing is deleted.
 func NewPolicyPolicyManagerDeleteRequest(server string, orgId int64, id string) (*http.Request, error) {
 	var err error
 
@@ -3263,6 +3823,12 @@ func NewPolicyPolicyManagerDeleteRequest(server string, orgId int64, id string) 
 }
 
 // NewPolicyPolicyManagerShowRequest generates requests for PolicyPolicyManagerShow
+//
+// # NewPolicyPolicyManagerShowRequest Get a policy manager
+//
+// OpenAPI documentation:
+//
+// Retrieves a specific policy manager.
 func NewPolicyPolicyManagerShowRequest(server string, orgId int64, id string, params *PolicyPolicyManagerShowParams) (*http.Request, error) {
 	var err error
 
@@ -3331,6 +3897,12 @@ func NewPolicyPolicyManagerShowRequest(server string, orgId int64, id string, pa
 }
 
 // NewPolicyPolicyManagerUpdateRequest calls the generic PolicyPolicyManagerUpdate builder with application/json body
+//
+// # NewPolicyPolicyManagerUpdateRequest Update a policy manager
+//
+// OpenAPI documentation:
+//
+// Updates the properties of the managed applied policies or the criteria used to determine which child orgs should have a managed applied policy running in them. These changes will be applied to manager immediately and adjustments will be made at the child org level asynchronously.
 func NewPolicyPolicyManagerUpdateRequest(server string, orgId int64, id string, body PolicyPolicyManagerUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3342,6 +3914,12 @@ func NewPolicyPolicyManagerUpdateRequest(server string, orgId int64, id string, 
 }
 
 // NewPolicyPolicyManagerUpdateRequestWithBody generates requests for PolicyPolicyManagerUpdate with any type of body
+//
+// # NewPolicyPolicyManagerUpdateRequestWithBody Update a policy manager
+//
+// OpenAPI documentation:
+//
+// Updates the properties of the managed applied policies or the criteria used to determine which child orgs should have a managed applied policy running in them. These changes will be applied to manager immediately and adjustments will be made at the child org level asynchronously.
 func NewPolicyPolicyManagerUpdateRequestWithBody(server string, orgId int64, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3385,6 +3963,12 @@ func NewPolicyPolicyManagerUpdateRequestWithBody(server string, orgId int64, id 
 }
 
 // NewPolicyPolicyManagerSummaryRequest generates requests for PolicyPolicyManagerSummary
+//
+// # NewPolicyPolicyManagerSummaryRequest Retrieve Summary by Organization
+//
+// OpenAPI documentation:
+//
+// Retrieves summary of policy error status by organization.
 func NewPolicyPolicyManagerSummaryRequest(server string, orgId int64, id string) (*http.Request, error) {
 	var err error
 
@@ -3426,6 +4010,12 @@ func NewPolicyPolicyManagerSummaryRequest(server string, orgId int64, id string)
 }
 
 // NewPolicyPolicyManagerUpdateTemplateRequest calls the generic PolicyPolicyManagerUpdateTemplate builder with application/json body
+//
+// # NewPolicyPolicyManagerUpdateTemplateRequest Update policy manager to reference the latest published template version
+//
+// OpenAPI documentation:
+//
+// Updates the policy manager to use the latest version of its associated published template. The request can also include configuration updates such as schedule, log level, dry-run mode, severity, approval behavior, credentials, and options, with only the provided fields being updated while others remain unchanged. Updates to the options and credentials may be required if the newer version of the template introduces changes that make the previous configurations incompatible. The policy manager switches to the latest template immediately, but changes are gradually rolled out to child organizations, so updates may take some time to fully apply everywhere. If the policy manager is already using the latest template version, no changes are applied and a success response is returned.
 func NewPolicyPolicyManagerUpdateTemplateRequest(server string, orgId int64, id string, body PolicyPolicyManagerUpdateTemplateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3437,6 +4027,12 @@ func NewPolicyPolicyManagerUpdateTemplateRequest(server string, orgId int64, id 
 }
 
 // NewPolicyPolicyManagerUpdateTemplateRequestWithBody generates requests for PolicyPolicyManagerUpdateTemplate with any type of body
+//
+// # NewPolicyPolicyManagerUpdateTemplateRequestWithBody Update policy manager to reference the latest published template version
+//
+// OpenAPI documentation:
+//
+// Updates the policy manager to use the latest version of its associated published template. The request can also include configuration updates such as schedule, log level, dry-run mode, severity, approval behavior, credentials, and options, with only the provided fields being updated while others remain unchanged. Updates to the options and credentials may be required if the newer version of the template introduces changes that make the previous configurations incompatible. The policy manager switches to the latest template immediately, but changes are gradually rolled out to child organizations, so updates may take some time to fully apply everywhere. If the policy manager is already using the latest template version, no changes are applied and a success response is returned.
 func NewPolicyPolicyManagerUpdateTemplateRequestWithBody(server string, orgId int64, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3480,6 +4076,12 @@ func NewPolicyPolicyManagerUpdateTemplateRequestWithBody(server string, orgId in
 }
 
 // NewPolicyActionStatusIndexRequest generates requests for PolicyActionStatusIndex
+//
+// NewPolicyActionStatusIndexRequest Index action statuses.
+//
+// OpenAPI documentation:
+//
+// Index retrieves a list of action statuses in a project.
 func NewPolicyActionStatusIndexRequest(server string, orgId int64, projectId int64, params *PolicyActionStatusIndexParams) (*http.Request, error) {
 	var err error
 
@@ -3611,6 +4213,12 @@ func NewPolicyActionStatusIndexRequest(server string, orgId int64, projectId int
 }
 
 // NewPolicyActionStatusShowRequest generates requests for PolicyActionStatusShow
+//
+// NewPolicyActionStatusShowRequest Show a single action status.
+//
+// OpenAPI documentation:
+//
+// Show retrieves the details of an action status.
 func NewPolicyActionStatusShowRequest(server string, orgId int64, projectId int64, actionStatusId string, params *PolicyActionStatusShowParams) (*http.Request, error) {
 	var err error
 
@@ -3686,6 +4294,12 @@ func NewPolicyActionStatusShowRequest(server string, orgId int64, projectId int6
 }
 
 // NewPolicyAppliedPolicyIndexRequest generates requests for PolicyAppliedPolicyIndex
+//
+// # NewPolicyAppliedPolicyIndexRequest Index applied policies
+//
+// OpenAPI documentation:
+//
+// Index retrieves the list of applied policies in a project.
 func NewPolicyAppliedPolicyIndexRequest(server string, orgId int64, projectId int64, params *PolicyAppliedPolicyIndexParams) (*http.Request, error) {
 	var err error
 
@@ -3805,6 +4419,12 @@ func NewPolicyAppliedPolicyIndexRequest(server string, orgId int64, projectId in
 }
 
 // NewPolicyAppliedPolicyCreateRequest calls the generic PolicyAppliedPolicyCreate builder with application/json body
+//
+// # NewPolicyAppliedPolicyCreateRequest Create an applied policy
+//
+// OpenAPI documentation:
+//
+// Create applies a policy template to a given project. The applied policy will continually run until deleted.
 func NewPolicyAppliedPolicyCreateRequest(server string, orgId int64, projectId int64, body PolicyAppliedPolicyCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3816,6 +4436,12 @@ func NewPolicyAppliedPolicyCreateRequest(server string, orgId int64, projectId i
 }
 
 // NewPolicyAppliedPolicyCreateRequestWithBody generates requests for PolicyAppliedPolicyCreate with any type of body
+//
+// # NewPolicyAppliedPolicyCreateRequestWithBody Create an applied policy
+//
+// OpenAPI documentation:
+//
+// Create applies a policy template to a given project. The applied policy will continually run until deleted.
 func NewPolicyAppliedPolicyCreateRequestWithBody(server string, orgId int64, projectId int64, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3859,6 +4485,12 @@ func NewPolicyAppliedPolicyCreateRequestWithBody(server string, orgId int64, pro
 }
 
 // NewPolicyAppliedPolicyDeleteRequest generates requests for PolicyAppliedPolicyDelete
+//
+// # NewPolicyAppliedPolicyDeleteRequest Delete an applied policy
+//
+// OpenAPI documentation:
+//
+// Delete stops and deletes an applied policy.
 func NewPolicyAppliedPolicyDeleteRequest(server string, orgId int64, projectId int64, appliedPolicyId string) (*http.Request, error) {
 	var err error
 
@@ -3907,6 +4539,12 @@ func NewPolicyAppliedPolicyDeleteRequest(server string, orgId int64, projectId i
 }
 
 // NewPolicyAppliedPolicyShowRequest generates requests for PolicyAppliedPolicyShow
+//
+// # NewPolicyAppliedPolicyShowRequest Show an applied policy
+//
+// OpenAPI documentation:
+//
+// Show retrieves the details of an applied policy.
 func NewPolicyAppliedPolicyShowRequest(server string, orgId int64, projectId int64, appliedPolicyId string, params *PolicyAppliedPolicyShowParams) (*http.Request, error) {
 	var err error
 
@@ -3982,6 +4620,12 @@ func NewPolicyAppliedPolicyShowRequest(server string, orgId int64, projectId int
 }
 
 // NewPolicyAppliedPolicyUpdateRequest calls the generic PolicyAppliedPolicyUpdate builder with application/json body
+//
+// # NewPolicyAppliedPolicyUpdateRequest Updates an applied policy and evaluates it
+//
+// OpenAPI documentation:
+//
+// Updates attributes of an applied policy and immediately evaluates it. It only affects the normal execution schedule, if the frequency changes
 func NewPolicyAppliedPolicyUpdateRequest(server string, orgId int64, projectId int64, appliedPolicyId string, body PolicyAppliedPolicyUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3993,6 +4637,12 @@ func NewPolicyAppliedPolicyUpdateRequest(server string, orgId int64, projectId i
 }
 
 // NewPolicyAppliedPolicyUpdateRequestWithBody generates requests for PolicyAppliedPolicyUpdate with any type of body
+//
+// # NewPolicyAppliedPolicyUpdateRequestWithBody Updates an applied policy and evaluates it
+//
+// OpenAPI documentation:
+//
+// Updates attributes of an applied policy and immediately evaluates it. It only affects the normal execution schedule, if the frequency changes
 func NewPolicyAppliedPolicyUpdateRequestWithBody(server string, orgId int64, projectId int64, appliedPolicyId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -4043,6 +4693,12 @@ func NewPolicyAppliedPolicyUpdateRequestWithBody(server string, orgId int64, pro
 }
 
 // NewPolicyAppliedPolicyEvaluateRequest generates requests for PolicyAppliedPolicyEvaluate
+//
+// # NewPolicyAppliedPolicyEvaluateRequest Evaluate an applied policy
+//
+// OpenAPI documentation:
+//
+// Evaluate executes an applied policy evaluation on demand. It does not affect the normal execution schedule.
 func NewPolicyAppliedPolicyEvaluateRequest(server string, orgId int64, projectId int64, appliedPolicyId string) (*http.Request, error) {
 	var err error
 
@@ -4091,6 +4747,12 @@ func NewPolicyAppliedPolicyEvaluateRequest(server string, orgId int64, projectId
 }
 
 // NewPolicyAppliedPolicyShowLogRequest generates requests for PolicyAppliedPolicyShowLog
+//
+// # NewPolicyAppliedPolicyShowLogRequest Show the last evaluation log of an applied policy
+//
+// OpenAPI documentation:
+//
+// Retrieves the last evaluation log of an applied policy. *The content type is "text/markdown"*.
 func NewPolicyAppliedPolicyShowLogRequest(server string, orgId int64, projectId int64, appliedPolicyId string, params *PolicyAppliedPolicyShowLogParams) (*http.Request, error) {
 	var err error
 
@@ -4154,6 +4816,12 @@ func NewPolicyAppliedPolicyShowLogRequest(server string, orgId int64, projectId 
 }
 
 // NewPolicyAppliedPolicyShowStatusRequest generates requests for PolicyAppliedPolicyShowStatus
+//
+// # NewPolicyAppliedPolicyShowStatusRequest Show the evaluation status of an applied policy
+//
+// OpenAPI documentation:
+//
+// ShowStatus retrieves the evaluation status details of an applied policy.
 func NewPolicyAppliedPolicyShowStatusRequest(server string, orgId int64, projectId int64, appliedPolicyId string) (*http.Request, error) {
 	var err error
 
@@ -4202,6 +4870,12 @@ func NewPolicyAppliedPolicyShowStatusRequest(server string, orgId int64, project
 }
 
 // NewPolicyArchivedIncidentIndexRequest generates requests for PolicyArchivedIncidentIndex
+//
+// NewPolicyArchivedIncidentIndexRequest Index archived incidents.
+//
+// OpenAPI documentation:
+//
+// Index retrieves a list of archived incidents in a project.
 func NewPolicyArchivedIncidentIndexRequest(server string, orgId int64, projectId int64, params *PolicyArchivedIncidentIndexParams) (*http.Request, error) {
 	var err error
 
@@ -4333,6 +5007,12 @@ func NewPolicyArchivedIncidentIndexRequest(server string, orgId int64, projectId
 }
 
 // NewPolicyArchivedIncidentShowRequest generates requests for PolicyArchivedIncidentShow
+//
+// NewPolicyArchivedIncidentShowRequest Show a single archived incident.
+//
+// OpenAPI documentation:
+//
+// Show retrieves the details of an archived incident.
 func NewPolicyArchivedIncidentShowRequest(server string, orgId int64, projectId int64, archivedIncidentId string, params *PolicyArchivedIncidentShowParams) (*http.Request, error) {
 	var err error
 
@@ -4423,6 +5103,12 @@ func NewPolicyArchivedIncidentShowRequest(server string, orgId int64, projectId 
 }
 
 // NewPolicyPolicyTemplateIndexRequest generates requests for PolicyPolicyTemplateIndex
+//
+// # NewPolicyPolicyTemplateIndexRequest Index policy templates
+//
+// OpenAPI documentation:
+//
+// Index retrieves the list of policy templates in a project.
 func NewPolicyPolicyTemplateIndexRequest(server string, orgId int64, projectId int64, params *PolicyPolicyTemplateIndexParams) (*http.Request, error) {
 	var err error
 
@@ -4554,6 +5240,14 @@ func NewPolicyPolicyTemplateIndexRequest(server string, orgId int64, projectId i
 }
 
 // NewPolicyPolicyTemplateCreateRequest calls the generic PolicyPolicyTemplateCreate builder with application/json body
+//
+// # NewPolicyPolicyTemplateCreateRequest Create a policy template
+//
+// OpenAPI documentation:
+//
+// Creates a policy template for a project, first compiling it. On failure, an array of syntax errors will be returned.
+//
+//	The created policy template can be applied or published in the automation catalog.
 func NewPolicyPolicyTemplateCreateRequest(server string, orgId int64, projectId int64, body PolicyPolicyTemplateCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -4565,6 +5259,14 @@ func NewPolicyPolicyTemplateCreateRequest(server string, orgId int64, projectId 
 }
 
 // NewPolicyPolicyTemplateCreateRequestWithBody generates requests for PolicyPolicyTemplateCreate with any type of body
+//
+// # NewPolicyPolicyTemplateCreateRequestWithBody Create a policy template
+//
+// OpenAPI documentation:
+//
+// Creates a policy template for a project, first compiling it. On failure, an array of syntax errors will be returned.
+//
+//	The created policy template can be applied or published in the automation catalog.
 func NewPolicyPolicyTemplateCreateRequestWithBody(server string, orgId int64, projectId int64, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -4608,6 +5310,12 @@ func NewPolicyPolicyTemplateCreateRequestWithBody(server string, orgId int64, pr
 }
 
 // NewPolicyPolicyTemplateValidateRequest calls the generic PolicyPolicyTemplateValidate builder with application/json body
+//
+// # NewPolicyPolicyTemplateValidateRequest Validate a policy template
+//
+// OpenAPI documentation:
+//
+// Validates a policy template for a project. This is only to be used for checking the syntax of a policy template; the results are not stored.
 func NewPolicyPolicyTemplateValidateRequest(server string, orgId int64, projectId int64, body PolicyPolicyTemplateValidateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -4619,6 +5327,12 @@ func NewPolicyPolicyTemplateValidateRequest(server string, orgId int64, projectI
 }
 
 // NewPolicyPolicyTemplateValidateRequestWithBody generates requests for PolicyPolicyTemplateValidate with any type of body
+//
+// # NewPolicyPolicyTemplateValidateRequestWithBody Validate a policy template
+//
+// OpenAPI documentation:
+//
+// Validates a policy template for a project. This is only to be used for checking the syntax of a policy template; the results are not stored.
 func NewPolicyPolicyTemplateValidateRequestWithBody(server string, orgId int64, projectId int64, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -4662,6 +5376,14 @@ func NewPolicyPolicyTemplateValidateRequestWithBody(server string, orgId int64, 
 }
 
 // NewPolicyPolicyTemplateDeleteRequest generates requests for PolicyPolicyTemplateDelete
+//
+// # NewPolicyPolicyTemplateDeleteRequest Delete a policy template
+//
+// OpenAPI documentation:
+//
+// Delete removes a policy template from a project. Deleting a policy template will not delete any applied policies created from the template,
+//
+//	they must be stopped explicitly.
 func NewPolicyPolicyTemplateDeleteRequest(server string, orgId int64, projectId int64, policyTemplateId string) (*http.Request, error) {
 	var err error
 
@@ -4710,6 +5432,12 @@ func NewPolicyPolicyTemplateDeleteRequest(server string, orgId int64, projectId 
 }
 
 // NewPolicyPolicyTemplateShowRequest generates requests for PolicyPolicyTemplateShow
+//
+// # NewPolicyPolicyTemplateShowRequest Show a policy template
+//
+// OpenAPI documentation:
+//
+// Show retrieves the details of a policy template.
 func NewPolicyPolicyTemplateShowRequest(server string, orgId int64, projectId int64, policyTemplateId string, params *PolicyPolicyTemplateShowParams) (*http.Request, error) {
 	var err error
 
@@ -4785,6 +5513,15 @@ func NewPolicyPolicyTemplateShowRequest(server string, orgId int64, projectId in
 }
 
 // NewPolicyPolicyTemplateUpdateRequest calls the generic PolicyPolicyTemplateUpdate builder with application/json body
+//
+// # NewPolicyPolicyTemplateUpdateRequest Update a policy template
+//
+// OpenAPI documentation:
+//
+// Update modifies a policy template by replacing it in place for a project. Updating a policy template will not change the
+//
+//	behavior of existing applied policies or policy aggregates. They will continue to run using the version of the template that existed when they were applied.
+//	To update existing applied policies to use the newer version, terminate and reapply.
 func NewPolicyPolicyTemplateUpdateRequest(server string, orgId int64, projectId int64, policyTemplateId string, body PolicyPolicyTemplateUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -4796,6 +5533,15 @@ func NewPolicyPolicyTemplateUpdateRequest(server string, orgId int64, projectId 
 }
 
 // NewPolicyPolicyTemplateUpdateRequestWithBody generates requests for PolicyPolicyTemplateUpdate with any type of body
+//
+// # NewPolicyPolicyTemplateUpdateRequestWithBody Update a policy template
+//
+// OpenAPI documentation:
+//
+// Update modifies a policy template by replacing it in place for a project. Updating a policy template will not change the
+//
+//	behavior of existing applied policies or policy aggregates. They will continue to run using the version of the template that existed when they were applied.
+//	To update existing applied policies to use the newer version, terminate and reapply.
 func NewPolicyPolicyTemplateUpdateRequestWithBody(server string, orgId int64, projectId int64, policyTemplateId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -4846,6 +5592,14 @@ func NewPolicyPolicyTemplateUpdateRequestWithBody(server string, orgId int64, pr
 }
 
 // NewPolicyPolicyTemplateEvaluateRequest calls the generic PolicyPolicyTemplateEvaluate builder with application/json body
+//
+// # NewPolicyPolicyTemplateEvaluateRequest Retrieves the result from evaluating datasources or resources from a policy template
+//
+// OpenAPI documentation:
+//
+// Evaluates the datasources or resources requested and returns the result. If the datasource or resource requires parameters or
+//
+//	credentials they must be also provided if there is no default value.
 func NewPolicyPolicyTemplateEvaluateRequest(server string, orgId int64, projectId int64, policyTemplateId string, body PolicyPolicyTemplateEvaluateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -4857,6 +5611,14 @@ func NewPolicyPolicyTemplateEvaluateRequest(server string, orgId int64, projectI
 }
 
 // NewPolicyPolicyTemplateEvaluateRequestWithBody generates requests for PolicyPolicyTemplateEvaluate with any type of body
+//
+// # NewPolicyPolicyTemplateEvaluateRequestWithBody Retrieves the result from evaluating datasources or resources from a policy template
+//
+// OpenAPI documentation:
+//
+// Evaluates the datasources or resources requested and returns the result. If the datasource or resource requires parameters or
+//
+//	credentials they must be also provided if there is no default value.
 func NewPolicyPolicyTemplateEvaluateRequestWithBody(server string, orgId int64, projectId int64, policyTemplateId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -4907,6 +5669,12 @@ func NewPolicyPolicyTemplateEvaluateRequestWithBody(server string, orgId int64, 
 }
 
 // NewPolicyPublishedTemplateIndexRequest generates requests for PolicyPublishedTemplateIndex
+//
+// # NewPolicyPublishedTemplateIndexRequest Index published templates
+//
+// OpenAPI documentation:
+//
+// Index retrieves the list of published templates in an organization.
 func NewPolicyPublishedTemplateIndexRequest(server string, orgId int64, params *PolicyPublishedTemplateIndexParams) (*http.Request, error) {
 	var err error
 
@@ -5031,6 +5799,12 @@ func NewPolicyPublishedTemplateIndexRequest(server string, orgId int64, params *
 }
 
 // NewPolicyPublishedTemplateCreateRequest calls the generic PolicyPublishedTemplateCreate builder with application/json body
+//
+// # NewPolicyPublishedTemplateCreateRequest Creates a published template
+//
+// OpenAPI documentation:
+//
+// Create creates an organization-scoped published template from a project-scoped policy template.
 func NewPolicyPublishedTemplateCreateRequest(server string, orgId int64, body PolicyPublishedTemplateCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -5042,6 +5816,12 @@ func NewPolicyPublishedTemplateCreateRequest(server string, orgId int64, body Po
 }
 
 // NewPolicyPublishedTemplateCreateRequestWithBody generates requests for PolicyPublishedTemplateCreate with any type of body
+//
+// # NewPolicyPublishedTemplateCreateRequestWithBody Creates a published template
+//
+// OpenAPI documentation:
+//
+// Create creates an organization-scoped published template from a project-scoped policy template.
 func NewPolicyPublishedTemplateCreateRequestWithBody(server string, orgId int64, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -5078,6 +5858,13 @@ func NewPolicyPublishedTemplateCreateRequestWithBody(server string, orgId int64,
 }
 
 // NewPolicyPublishedTemplateDeleteRequest generates requests for PolicyPublishedTemplateDelete
+//
+// # NewPolicyPublishedTemplateDeleteRequest Delete a published template
+//
+// OpenAPI documentation:
+//
+// Delete removes a published template from an organization. Deleting a published template will not delete any applied policies
+// created from the template.
 func NewPolicyPublishedTemplateDeleteRequest(server string, orgId int64, publishedTemplateId string) (*http.Request, error) {
 	var err error
 
@@ -5119,6 +5906,12 @@ func NewPolicyPublishedTemplateDeleteRequest(server string, orgId int64, publish
 }
 
 // NewPolicyPublishedTemplateShowRequest generates requests for PolicyPublishedTemplateShow
+//
+// # NewPolicyPublishedTemplateShowRequest Show a published template
+//
+// OpenAPI documentation:
+//
+// Show retrieves the details of a published template.
 func NewPolicyPublishedTemplateShowRequest(server string, orgId int64, publishedTemplateId string, params *PolicyPublishedTemplateShowParams) (*http.Request, error) {
 	var err error
 
@@ -5187,6 +5980,14 @@ func NewPolicyPublishedTemplateShowRequest(server string, orgId int64, published
 }
 
 // NewPolicyPublishedTemplateUpdateRequest calls the generic PolicyPublishedTemplateUpdate builder with application/json body
+//
+// # NewPolicyPublishedTemplateUpdateRequest Update a published template
+//
+// OpenAPI documentation:
+//
+// Update modifies a published template by replacing it in place for an organization. Updating a published template will not change the
+// behavior of existing applied policies or policy aggregates. They will continue to run using the version of the template that existed when they were applied.
+// To update existing applied policies to use the newer version, terminate and reapply.
 func NewPolicyPublishedTemplateUpdateRequest(server string, orgId int64, publishedTemplateId string, body PolicyPublishedTemplateUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -5198,6 +5999,14 @@ func NewPolicyPublishedTemplateUpdateRequest(server string, orgId int64, publish
 }
 
 // NewPolicyPublishedTemplateUpdateRequestWithBody generates requests for PolicyPublishedTemplateUpdate with any type of body
+//
+// # NewPolicyPublishedTemplateUpdateRequestWithBody Update a published template
+//
+// OpenAPI documentation:
+//
+// Update modifies a published template by replacing it in place for an organization. Updating a published template will not change the
+// behavior of existing applied policies or policy aggregates. They will continue to run using the version of the template that existed when they were applied.
+// To update existing applied policies to use the newer version, terminate and reapply.
 func NewPolicyPublishedTemplateUpdateRequestWithBody(server string, orgId int64, publishedTemplateId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -5241,6 +6050,13 @@ func NewPolicyPublishedTemplateUpdateRequestWithBody(server string, orgId int64,
 }
 
 // NewPolicyPublishedTemplateHideRequest generates requests for PolicyPublishedTemplateHide
+//
+// # NewPolicyPublishedTemplateHideRequest Hide a published template
+//
+// OpenAPI documentation:
+//
+// Hide removes a published template from appearing in default index calls. It also prevents new applied policies from being created from
+// the template.
 func NewPolicyPublishedTemplateHideRequest(server string, orgId int64, publishedTemplateId string) (*http.Request, error) {
 	var err error
 
@@ -5282,6 +6098,12 @@ func NewPolicyPublishedTemplateHideRequest(server string, orgId int64, published
 }
 
 // NewPolicyPublishedTemplateUnhideRequest generates requests for PolicyPublishedTemplateUnhide
+//
+// # NewPolicyPublishedTemplateUnhideRequest Unhide a published template
+//
+// OpenAPI documentation:
+//
+// Unhide enables hidden published templates to be visible in default index calls and to be used to create new applied policies.
 func NewPolicyPublishedTemplateUnhideRequest(server string, orgId int64, publishedTemplateId string) (*http.Request, error) {
 	var err error
 
@@ -5323,6 +6145,12 @@ func NewPolicyPublishedTemplateUnhideRequest(server string, orgId int64, publish
 }
 
 // NewPolicyUnmanagedIncidentsIndexRequest generates requests for PolicyUnmanagedIncidentsIndex
+//
+// NewPolicyUnmanagedIncidentsIndexRequest Index unmanaged incidents.
+//
+// OpenAPI documentation:
+//
+// Index retrieves the list of unmanaged incidents in an organization.
 func NewPolicyUnmanagedIncidentsIndexRequest(server string, orgId int64, params *PolicyUnmanagedIncidentsIndexParams) (*http.Request, error) {
 	var err error
 
@@ -5447,6 +6275,16 @@ func NewPolicyUnmanagedIncidentsIndexRequest(server string, orgId int64, params 
 }
 
 // NewPolicyUnmanagedAppliedPoliciesIndexRequest generates requests for PolicyUnmanagedAppliedPoliciesIndex
+//
+// # NewPolicyUnmanagedAppliedPoliciesIndexRequest Index unmanaged applied policies
+//
+// OpenAPI documentation:
+//
+// Retrieves applied policies that are not part of a policy aggregate or meta child policies.
+//
+//	Only applied policies are applied from the project-scoped Template endpoint (as opposed to the org-wide Catalog) are part of this view.
+//	These template-based policies should largely be only used for development and testing purposes.
+//	Meta Child Policies (applied policies created by other policies passing their id as a reference) are also not included.
 func NewPolicyUnmanagedAppliedPoliciesIndexRequest(server string, orgId int64, params *PolicyUnmanagedAppliedPoliciesIndexParams) (*http.Request, error) {
 	var err error
 

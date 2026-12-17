@@ -155,6 +155,10 @@ specs:
       filename: "openapi.json"
     processing:
       - type: download
+    schema_format_removals:
+      - schema: FinopsOnboarding_EnterpriseIndexResponse
+        property: updatedAt
+        reason: "Responses may return an empty string instead of a date-time."
 
   - id: flexera-finops-billing-v1
     name: "Flexera FinOps Billing API"

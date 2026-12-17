@@ -925,6 +925,11 @@ type SaasUsageGroupCreateCostJSONRequestBody = SaasRequestSaaSUsageCost
 // SaasUsageGroupUpdateCostJSONRequestBody defines body for SaasUsageGroupUpdateCost for application/json ContentType.
 type SaasUsageGroupUpdateCostJSONRequestBody = SaasUpdateCostRequestBody
 
+// SaasManagedApplicationEventIndex List managed application events
+//
+// OpenAPI documentation:
+//
+// Retrieves a collection of managed application events.
 func (c *Client) SaasManagedApplicationEventIndex(ctx context.Context, orgId int, params *SaasManagedApplicationEventIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasManagedApplicationEventIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -937,6 +942,11 @@ func (c *Client) SaasManagedApplicationEventIndex(ctx context.Context, orgId int
 	return c.Client.Do(req)
 }
 
+// SaasManagedApplicationEventShow Show managed application event
+//
+// OpenAPI documentation:
+//
+// Retrieves a managed application event identified by Id
 func (c *Client) SaasManagedApplicationEventShow(ctx context.Context, orgId int, eventId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasManagedApplicationEventShowRequest(c.Server, orgId, eventId)
 	if err != nil {
@@ -949,6 +959,11 @@ func (c *Client) SaasManagedApplicationEventShow(ctx context.Context, orgId int,
 	return c.Client.Do(req)
 }
 
+// SaasManagedApplicationUserIndex List managed application users
+//
+// OpenAPI documentation:
+//
+// Retrieves a collection of managed application users.
 func (c *Client) SaasManagedApplicationUserIndex(ctx context.Context, orgId int, params *SaasManagedApplicationUserIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasManagedApplicationUserIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -961,6 +976,11 @@ func (c *Client) SaasManagedApplicationUserIndex(ctx context.Context, orgId int,
 	return c.Client.Do(req)
 }
 
+// SaasManagedApplicationUserShow Show managed application user
+//
+// OpenAPI documentation:
+//
+// Retrieves a managed application user identified by user ID.
 func (c *Client) SaasManagedApplicationUserShow(ctx context.Context, orgId int, userId string, params *SaasManagedApplicationUserShowParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasManagedApplicationUserShowRequest(c.Server, orgId, userId, params)
 	if err != nil {
@@ -973,6 +993,11 @@ func (c *Client) SaasManagedApplicationUserShow(ctx context.Context, orgId int, 
 	return c.Client.Do(req)
 }
 
+// SaasManagedApplicationUserIndexHistory List user's history
+//
+// OpenAPI documentation:
+//
+// Retrieves a managed application user's history identified by user ID.
 func (c *Client) SaasManagedApplicationUserIndexHistory(ctx context.Context, orgId int, userId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasManagedApplicationUserIndexHistoryRequest(c.Server, orgId, userId)
 	if err != nil {
@@ -985,6 +1010,15 @@ func (c *Client) SaasManagedApplicationUserIndexHistory(ctx context.Context, org
 	return c.Client.Do(req)
 }
 
+// SaasApplicationUserActivityCountIndexActivityCountByRangesWithBody List activity counts of the user
+//
+// OpenAPI documentation:
+//
+// Retrieves the activity counts of the user for all the ranges. Possible ranges are:
+//
+//	fifteen(0-15), thirty(16-30), fortyfive(31-45), sixty(46-60), ninety(61-90), onetwenty(91-120), onetwentyplus(121+)
+//
+//	The activity count is calculated by number of days past the current date.
 func (c *Client) SaasApplicationUserActivityCountIndexActivityCountByRangesWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasApplicationUserActivityCountIndexActivityCountByRangesRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -997,6 +1031,15 @@ func (c *Client) SaasApplicationUserActivityCountIndexActivityCountByRangesWithB
 	return c.Client.Do(req)
 }
 
+// SaasApplicationUserActivityCountIndexActivityCountByRanges List activity counts of the user
+//
+// OpenAPI documentation:
+//
+// Retrieves the activity counts of the user for all the ranges. Possible ranges are:
+//
+//	fifteen(0-15), thirty(16-30), fortyfive(31-45), sixty(46-60), ninety(61-90), onetwenty(91-120), onetwentyplus(121+)
+//
+//	The activity count is calculated by number of days past the current date.
 func (c *Client) SaasApplicationUserActivityCountIndexActivityCountByRanges(ctx context.Context, orgId int, body SaasApplicationUserActivityCountIndexActivityCountByRangesJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasApplicationUserActivityCountIndexActivityCountByRangesRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1009,6 +1052,11 @@ func (c *Client) SaasApplicationUserActivityCountIndexActivityCountByRanges(ctx 
 	return c.Client.Do(req)
 }
 
+// SaasCustomerGroupTypeIndex List customer group types
+//
+// OpenAPI documentation:
+//
+// Retrieves a collection of customer group types.
 func (c *Client) SaasCustomerGroupTypeIndex(ctx context.Context, orgId int, params *SaasCustomerGroupTypeIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasCustomerGroupTypeIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -1021,6 +1069,11 @@ func (c *Client) SaasCustomerGroupTypeIndex(ctx context.Context, orgId int, para
 	return c.Client.Do(req)
 }
 
+// SaasCustomerGroupTypeShow Show customer group type
+//
+// OpenAPI documentation:
+//
+// Retrieves a customer group type identified by a type Id.
 func (c *Client) SaasCustomerGroupTypeShow(ctx context.Context, orgId int, customerGroupTypeId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasCustomerGroupTypeShowRequest(c.Server, orgId, customerGroupTypeId)
 	if err != nil {
@@ -1033,6 +1086,11 @@ func (c *Client) SaasCustomerGroupTypeShow(ctx context.Context, orgId int, custo
 	return c.Client.Do(req)
 }
 
+// SaasCustomerGroupTypeSummary Retrieve summary of customer groups for a given group type.
+//
+// OpenAPI documentation:
+//
+// Retrieves user counts and total cost for all customer groups within a given group type.
 func (c *Client) SaasCustomerGroupTypeSummary(ctx context.Context, orgId int, customerGroupTypeId string, params *SaasCustomerGroupTypeSummaryParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasCustomerGroupTypeSummaryRequest(c.Server, orgId, customerGroupTypeId, params)
 	if err != nil {
@@ -1045,6 +1103,11 @@ func (c *Client) SaasCustomerGroupTypeSummary(ctx context.Context, orgId int, cu
 	return c.Client.Do(req)
 }
 
+// SaasCustomerGroupIndex List customer groups
+//
+// OpenAPI documentation:
+//
+// Retrieves a collection of customer groups.
 func (c *Client) SaasCustomerGroupIndex(ctx context.Context, orgId int, params *SaasCustomerGroupIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasCustomerGroupIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -1057,6 +1120,11 @@ func (c *Client) SaasCustomerGroupIndex(ctx context.Context, orgId int, params *
 	return c.Client.Do(req)
 }
 
+// SaasCustomerGroupShow Show customer group
+//
+// OpenAPI documentation:
+//
+// Retrieves a customer group identified by a group id.
 func (c *Client) SaasCustomerGroupShow(ctx context.Context, orgId int, customerGroupId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasCustomerGroupShowRequest(c.Server, orgId, customerGroupId)
 	if err != nil {
@@ -1069,6 +1137,11 @@ func (c *Client) SaasCustomerGroupShow(ctx context.Context, orgId int, customerG
 	return c.Client.Do(req)
 }
 
+// SaasDiscoveredApplicationUsage Retrieve summarized data around discovered application usage.
+//
+// OpenAPI documentation:
+//
+// Retrieve summarized data around discovered application usage.
 func (c *Client) SaasDiscoveredApplicationUsage(ctx context.Context, orgId int, params *SaasDiscoveredApplicationUsageParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasDiscoveredApplicationUsageRequest(c.Server, orgId, params)
 	if err != nil {
@@ -1081,6 +1154,11 @@ func (c *Client) SaasDiscoveredApplicationUsage(ctx context.Context, orgId int, 
 	return c.Client.Do(req)
 }
 
+// SaasImportJobIndex List import jobs
+//
+// OpenAPI documentation:
+//
+// This endpoint retrieves a list of import jobs. The import jobs may be filtered or ordered by their status.
 func (c *Client) SaasImportJobIndex(ctx context.Context, orgId int, params *SaasImportJobIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasImportJobIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -1093,6 +1171,11 @@ func (c *Client) SaasImportJobIndex(ctx context.Context, orgId int, params *Saas
 	return c.Client.Do(req)
 }
 
+// SaasImportJobCreateManagedAppImportJobWithBody Create import job
+//
+// OpenAPI documentation:
+//
+// This resource creates an import job for loading data into the managed application. SaaS data objects must be first created before an import job can be submitted.
 func (c *Client) SaasImportJobCreateManagedAppImportJobWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasImportJobCreateManagedAppImportJobRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1105,6 +1188,11 @@ func (c *Client) SaasImportJobCreateManagedAppImportJobWithBody(ctx context.Cont
 	return c.Client.Do(req)
 }
 
+// SaasImportJobCreateManagedAppImportJob Create import job
+//
+// OpenAPI documentation:
+//
+// This resource creates an import job for loading data into the managed application. SaaS data objects must be first created before an import job can be submitted.
 func (c *Client) SaasImportJobCreateManagedAppImportJob(ctx context.Context, orgId int, body SaasImportJobCreateManagedAppImportJobJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasImportJobCreateManagedAppImportJobRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1117,6 +1205,11 @@ func (c *Client) SaasImportJobCreateManagedAppImportJob(ctx context.Context, org
 	return c.Client.Do(req)
 }
 
+// SaasImportJobShow Show import job
+//
+// OpenAPI documentation:
+//
+// Retrieves import job identified by ID.
 func (c *Client) SaasImportJobShow(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasImportJobShowRequest(c.Server, orgId, id)
 	if err != nil {
@@ -1129,6 +1222,11 @@ func (c *Client) SaasImportJobShow(ctx context.Context, orgId int, id string, re
 	return c.Client.Do(req)
 }
 
+// SaasLicenseIndex List licenses
+//
+// OpenAPI documentation:
+//
+// Retrieves a collection of licenses.
 func (c *Client) SaasLicenseIndex(ctx context.Context, orgId int, params *SaasLicenseIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasLicenseIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -1141,6 +1239,11 @@ func (c *Client) SaasLicenseIndex(ctx context.Context, orgId int, params *SaasLi
 	return c.Client.Do(req)
 }
 
+// SaasLicenseCreateWithBody Create license
+//
+// OpenAPI documentation:
+//
+// Creates a license agreement.
 func (c *Client) SaasLicenseCreateWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasLicenseCreateRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1153,6 +1256,11 @@ func (c *Client) SaasLicenseCreateWithBody(ctx context.Context, orgId int, conte
 	return c.Client.Do(req)
 }
 
+// SaasLicenseCreate Create license
+//
+// OpenAPI documentation:
+//
+// Creates a license agreement.
 func (c *Client) SaasLicenseCreate(ctx context.Context, orgId int, body SaasLicenseCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasLicenseCreateRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1165,6 +1273,11 @@ func (c *Client) SaasLicenseCreate(ctx context.Context, orgId int, body SaasLice
 	return c.Client.Do(req)
 }
 
+// SaasLicenseDelete Delete license
+//
+// OpenAPI documentation:
+//
+// Deletes a license agreement.
 func (c *Client) SaasLicenseDelete(ctx context.Context, orgId int, licenseId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasLicenseDeleteRequest(c.Server, orgId, licenseId)
 	if err != nil {
@@ -1177,6 +1290,11 @@ func (c *Client) SaasLicenseDelete(ctx context.Context, orgId int, licenseId str
 	return c.Client.Do(req)
 }
 
+// SaasLicenseShow Show license
+//
+// OpenAPI documentation:
+//
+// Retrieves a license identified by ID.
 func (c *Client) SaasLicenseShow(ctx context.Context, orgId int, licenseId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasLicenseShowRequest(c.Server, orgId, licenseId)
 	if err != nil {
@@ -1189,6 +1307,11 @@ func (c *Client) SaasLicenseShow(ctx context.Context, orgId int, licenseId strin
 	return c.Client.Do(req)
 }
 
+// SaasLicenseUpdateWithBody Update license
+//
+// OpenAPI documentation:
+//
+// Updates a license agreement.
 func (c *Client) SaasLicenseUpdateWithBody(ctx context.Context, orgId int, licenseId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasLicenseUpdateRequestWithBody(c.Server, orgId, licenseId, contentType, body)
 	if err != nil {
@@ -1201,6 +1324,11 @@ func (c *Client) SaasLicenseUpdateWithBody(ctx context.Context, orgId int, licen
 	return c.Client.Do(req)
 }
 
+// SaasLicenseUpdate Update license
+//
+// OpenAPI documentation:
+//
+// Updates a license agreement.
 func (c *Client) SaasLicenseUpdate(ctx context.Context, orgId int, licenseId string, body SaasLicenseUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasLicenseUpdateRequest(c.Server, orgId, licenseId, body)
 	if err != nil {
@@ -1213,6 +1341,11 @@ func (c *Client) SaasLicenseUpdate(ctx context.Context, orgId int, licenseId str
 	return c.Client.Do(req)
 }
 
+// SaasLicenseFeeIndex List license agreement fees
+//
+// OpenAPI documentation:
+//
+// Retrieves a collection of license agreement fees
 func (c *Client) SaasLicenseFeeIndex(ctx context.Context, orgId int, licenseId string, params *SaasLicenseFeeIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasLicenseFeeIndexRequest(c.Server, orgId, licenseId, params)
 	if err != nil {
@@ -1225,6 +1358,11 @@ func (c *Client) SaasLicenseFeeIndex(ctx context.Context, orgId int, licenseId s
 	return c.Client.Do(req)
 }
 
+// SaasLicenseFeeCreateWithBody Create license agreement fee
+//
+// OpenAPI documentation:
+//
+// Creates a license fee associated with license agreement.
 func (c *Client) SaasLicenseFeeCreateWithBody(ctx context.Context, orgId int, licenseId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasLicenseFeeCreateRequestWithBody(c.Server, orgId, licenseId, contentType, body)
 	if err != nil {
@@ -1237,6 +1375,11 @@ func (c *Client) SaasLicenseFeeCreateWithBody(ctx context.Context, orgId int, li
 	return c.Client.Do(req)
 }
 
+// SaasLicenseFeeCreate Create license agreement fee
+//
+// OpenAPI documentation:
+//
+// Creates a license fee associated with license agreement.
 func (c *Client) SaasLicenseFeeCreate(ctx context.Context, orgId int, licenseId string, body SaasLicenseFeeCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasLicenseFeeCreateRequest(c.Server, orgId, licenseId, body)
 	if err != nil {
@@ -1249,6 +1392,11 @@ func (c *Client) SaasLicenseFeeCreate(ctx context.Context, orgId int, licenseId 
 	return c.Client.Do(req)
 }
 
+// SaasLicenseFeeDelete Delete license agreement fee
+//
+// OpenAPI documentation:
+//
+// Deletes a license fee associated with license agreement.
 func (c *Client) SaasLicenseFeeDelete(ctx context.Context, orgId int, licenseId string, feeId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasLicenseFeeDeleteRequest(c.Server, orgId, licenseId, feeId)
 	if err != nil {
@@ -1261,6 +1409,11 @@ func (c *Client) SaasLicenseFeeDelete(ctx context.Context, orgId int, licenseId 
 	return c.Client.Do(req)
 }
 
+// SaasLicenseFeeShow Show license agreement fees
+//
+// OpenAPI documentation:
+//
+// Retrieves a license agreement fee identified by ID
 func (c *Client) SaasLicenseFeeShow(ctx context.Context, orgId int, licenseId string, feeId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasLicenseFeeShowRequest(c.Server, orgId, licenseId, feeId)
 	if err != nil {
@@ -1273,6 +1426,11 @@ func (c *Client) SaasLicenseFeeShow(ctx context.Context, orgId int, licenseId st
 	return c.Client.Do(req)
 }
 
+// SaasLicenseFeeUpdateWithBody Update license agreement fee
+//
+// OpenAPI documentation:
+//
+// Updates a license fee associated with license agreement.
 func (c *Client) SaasLicenseFeeUpdateWithBody(ctx context.Context, orgId int, licenseId string, feeId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasLicenseFeeUpdateRequestWithBody(c.Server, orgId, licenseId, feeId, contentType, body)
 	if err != nil {
@@ -1285,6 +1443,11 @@ func (c *Client) SaasLicenseFeeUpdateWithBody(ctx context.Context, orgId int, li
 	return c.Client.Do(req)
 }
 
+// SaasLicenseFeeUpdate Update license agreement fee
+//
+// OpenAPI documentation:
+//
+// Updates a license fee associated with license agreement.
 func (c *Client) SaasLicenseFeeUpdate(ctx context.Context, orgId int, licenseId string, feeId string, body SaasLicenseFeeUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasLicenseFeeUpdateRequest(c.Server, orgId, licenseId, feeId, body)
 	if err != nil {
@@ -1297,6 +1460,11 @@ func (c *Client) SaasLicenseFeeUpdate(ctx context.Context, orgId int, licenseId 
 	return c.Client.Do(req)
 }
 
+// SaasLicenseNoteIndex List notes
+//
+// OpenAPI documentation:
+//
+// Retrieves list of notes.
 func (c *Client) SaasLicenseNoteIndex(ctx context.Context, orgId int, licenseId string, params *SaasLicenseNoteIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasLicenseNoteIndexRequest(c.Server, orgId, licenseId, params)
 	if err != nil {
@@ -1309,6 +1477,11 @@ func (c *Client) SaasLicenseNoteIndex(ctx context.Context, orgId int, licenseId 
 	return c.Client.Do(req)
 }
 
+// SaasLicenseNoteCreateWithBody Create note
+//
+// OpenAPI documentation:
+//
+// Creates a note associated to license.
 func (c *Client) SaasLicenseNoteCreateWithBody(ctx context.Context, orgId int, licenseId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasLicenseNoteCreateRequestWithBody(c.Server, orgId, licenseId, contentType, body)
 	if err != nil {
@@ -1321,6 +1494,11 @@ func (c *Client) SaasLicenseNoteCreateWithBody(ctx context.Context, orgId int, l
 	return c.Client.Do(req)
 }
 
+// SaasLicenseNoteCreate Create note
+//
+// OpenAPI documentation:
+//
+// Creates a note associated to license.
 func (c *Client) SaasLicenseNoteCreate(ctx context.Context, orgId int, licenseId string, body SaasLicenseNoteCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasLicenseNoteCreateRequest(c.Server, orgId, licenseId, body)
 	if err != nil {
@@ -1333,6 +1511,11 @@ func (c *Client) SaasLicenseNoteCreate(ctx context.Context, orgId int, licenseId
 	return c.Client.Do(req)
 }
 
+// SaasLicenseNoteDelete Delete note
+//
+// OpenAPI documentation:
+//
+// Deletes a note associated to resource.
 func (c *Client) SaasLicenseNoteDelete(ctx context.Context, orgId int, licenseId string, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasLicenseNoteDeleteRequest(c.Server, orgId, licenseId, id)
 	if err != nil {
@@ -1345,6 +1528,11 @@ func (c *Client) SaasLicenseNoteDelete(ctx context.Context, orgId int, licenseId
 	return c.Client.Do(req)
 }
 
+// SaasLicenseNoteShow Show note
+//
+// OpenAPI documentation:
+//
+// Retrieves a notes for given identifier.
 func (c *Client) SaasLicenseNoteShow(ctx context.Context, orgId int, licenseId string, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasLicenseNoteShowRequest(c.Server, orgId, licenseId, id)
 	if err != nil {
@@ -1357,6 +1545,11 @@ func (c *Client) SaasLicenseNoteShow(ctx context.Context, orgId int, licenseId s
 	return c.Client.Do(req)
 }
 
+// SaasLicenseNoteUpdateWithBody Update note
+//
+// OpenAPI documentation:
+//
+// Update the details of a note associated to resource.
 func (c *Client) SaasLicenseNoteUpdateWithBody(ctx context.Context, orgId int, licenseId string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasLicenseNoteUpdateRequestWithBody(c.Server, orgId, licenseId, id, contentType, body)
 	if err != nil {
@@ -1369,6 +1562,11 @@ func (c *Client) SaasLicenseNoteUpdateWithBody(ctx context.Context, orgId int, l
 	return c.Client.Do(req)
 }
 
+// SaasLicenseNoteUpdate Update note
+//
+// OpenAPI documentation:
+//
+// Update the details of a note associated to resource.
 func (c *Client) SaasLicenseNoteUpdate(ctx context.Context, orgId int, licenseId string, id string, body SaasLicenseNoteUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasLicenseNoteUpdateRequest(c.Server, orgId, licenseId, id, body)
 	if err != nil {
@@ -1381,6 +1579,11 @@ func (c *Client) SaasLicenseNoteUpdate(ctx context.Context, orgId int, licenseId
 	return c.Client.Do(req)
 }
 
+// SaasLicenseTermIndex List license terms
+//
+// OpenAPI documentation:
+//
+// Retrieves a collection of license term details.
 func (c *Client) SaasLicenseTermIndex(ctx context.Context, orgId int, licenseId string, params *SaasLicenseTermIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasLicenseTermIndexRequest(c.Server, orgId, licenseId, params)
 	if err != nil {
@@ -1393,6 +1596,11 @@ func (c *Client) SaasLicenseTermIndex(ctx context.Context, orgId int, licenseId 
 	return c.Client.Do(req)
 }
 
+// SaasLicenseTermCreateWithBody Create license term
+//
+// OpenAPI documentation:
+//
+// Creates a license term associated with license agreement.
 func (c *Client) SaasLicenseTermCreateWithBody(ctx context.Context, orgId int, licenseId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasLicenseTermCreateRequestWithBody(c.Server, orgId, licenseId, contentType, body)
 	if err != nil {
@@ -1405,6 +1613,11 @@ func (c *Client) SaasLicenseTermCreateWithBody(ctx context.Context, orgId int, l
 	return c.Client.Do(req)
 }
 
+// SaasLicenseTermCreate Create license term
+//
+// OpenAPI documentation:
+//
+// Creates a license term associated with license agreement.
 func (c *Client) SaasLicenseTermCreate(ctx context.Context, orgId int, licenseId string, body SaasLicenseTermCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasLicenseTermCreateRequest(c.Server, orgId, licenseId, body)
 	if err != nil {
@@ -1417,6 +1630,11 @@ func (c *Client) SaasLicenseTermCreate(ctx context.Context, orgId int, licenseId
 	return c.Client.Do(req)
 }
 
+// SaasLicenseTermDelete Delete license term
+//
+// OpenAPI documentation:
+//
+// Deletes a license term associated with license agreement.
 func (c *Client) SaasLicenseTermDelete(ctx context.Context, orgId int, licenseId string, termId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasLicenseTermDeleteRequest(c.Server, orgId, licenseId, termId)
 	if err != nil {
@@ -1429,6 +1647,11 @@ func (c *Client) SaasLicenseTermDelete(ctx context.Context, orgId int, licenseId
 	return c.Client.Do(req)
 }
 
+// SaasLicenseTermShow Show license term
+//
+// OpenAPI documentation:
+//
+// Retrieves a license term identified by ID
 func (c *Client) SaasLicenseTermShow(ctx context.Context, orgId int, licenseId string, termId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasLicenseTermShowRequest(c.Server, orgId, licenseId, termId)
 	if err != nil {
@@ -1441,6 +1664,11 @@ func (c *Client) SaasLicenseTermShow(ctx context.Context, orgId int, licenseId s
 	return c.Client.Do(req)
 }
 
+// SaasLicenseTermUpdateWithBody Update license term
+//
+// OpenAPI documentation:
+//
+// Updates a license term associated with license agreement.
 func (c *Client) SaasLicenseTermUpdateWithBody(ctx context.Context, orgId int, licenseId string, termId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasLicenseTermUpdateRequestWithBody(c.Server, orgId, licenseId, termId, contentType, body)
 	if err != nil {
@@ -1453,6 +1681,11 @@ func (c *Client) SaasLicenseTermUpdateWithBody(ctx context.Context, orgId int, l
 	return c.Client.Do(req)
 }
 
+// SaasLicenseTermUpdate Update license term
+//
+// OpenAPI documentation:
+//
+// Updates a license term associated with license agreement.
 func (c *Client) SaasLicenseTermUpdate(ctx context.Context, orgId int, licenseId string, termId string, body SaasLicenseTermUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasLicenseTermUpdateRequest(c.Server, orgId, licenseId, termId, body)
 	if err != nil {
@@ -1465,6 +1698,11 @@ func (c *Client) SaasLicenseTermUpdate(ctx context.Context, orgId int, licenseId
 	return c.Client.Do(req)
 }
 
+// SaasLicensePurchaseIndex List purchases
+//
+// OpenAPI documentation:
+//
+// Retrieves a collection of purchases associated on the license term.
 func (c *Client) SaasLicensePurchaseIndex(ctx context.Context, orgId int, licenseId string, termId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasLicensePurchaseIndexRequest(c.Server, orgId, licenseId, termId)
 	if err != nil {
@@ -1477,6 +1715,11 @@ func (c *Client) SaasLicensePurchaseIndex(ctx context.Context, orgId int, licens
 	return c.Client.Do(req)
 }
 
+// SaasLicensePurchaseCreateWithBody Create purchase
+//
+// OpenAPI documentation:
+//
+// Creates a purchase associated with license term.
 func (c *Client) SaasLicensePurchaseCreateWithBody(ctx context.Context, orgId int, licenseId string, termId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasLicensePurchaseCreateRequestWithBody(c.Server, orgId, licenseId, termId, contentType, body)
 	if err != nil {
@@ -1489,6 +1732,11 @@ func (c *Client) SaasLicensePurchaseCreateWithBody(ctx context.Context, orgId in
 	return c.Client.Do(req)
 }
 
+// SaasLicensePurchaseCreate Create purchase
+//
+// OpenAPI documentation:
+//
+// Creates a purchase associated with license term.
 func (c *Client) SaasLicensePurchaseCreate(ctx context.Context, orgId int, licenseId string, termId string, body SaasLicensePurchaseCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasLicensePurchaseCreateRequest(c.Server, orgId, licenseId, termId, body)
 	if err != nil {
@@ -1501,6 +1749,11 @@ func (c *Client) SaasLicensePurchaseCreate(ctx context.Context, orgId int, licen
 	return c.Client.Do(req)
 }
 
+// SaasLicensePurchaseDelete Delete purchase
+//
+// OpenAPI documentation:
+//
+// Deletes a purchase associated with license term.
 func (c *Client) SaasLicensePurchaseDelete(ctx context.Context, orgId int, licenseId string, termId string, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasLicensePurchaseDeleteRequest(c.Server, orgId, licenseId, termId, id)
 	if err != nil {
@@ -1513,6 +1766,11 @@ func (c *Client) SaasLicensePurchaseDelete(ctx context.Context, orgId int, licen
 	return c.Client.Do(req)
 }
 
+// SaasLicensePurchaseShow Show purchase
+//
+// OpenAPI documentation:
+//
+// Retrieves a purchase identified by ID
 func (c *Client) SaasLicensePurchaseShow(ctx context.Context, orgId int, licenseId string, termId string, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasLicensePurchaseShowRequest(c.Server, orgId, licenseId, termId, id)
 	if err != nil {
@@ -1525,6 +1783,11 @@ func (c *Client) SaasLicensePurchaseShow(ctx context.Context, orgId int, license
 	return c.Client.Do(req)
 }
 
+// SaasLicensePurchaseUpdateWithBody Update purchase
+//
+// OpenAPI documentation:
+//
+// Updates a purchase for given purchase ID.
 func (c *Client) SaasLicensePurchaseUpdateWithBody(ctx context.Context, orgId int, licenseId string, termId string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasLicensePurchaseUpdateRequestWithBody(c.Server, orgId, licenseId, termId, id, contentType, body)
 	if err != nil {
@@ -1537,6 +1800,11 @@ func (c *Client) SaasLicensePurchaseUpdateWithBody(ctx context.Context, orgId in
 	return c.Client.Do(req)
 }
 
+// SaasLicensePurchaseUpdate Update purchase
+//
+// OpenAPI documentation:
+//
+// Updates a purchase for given purchase ID.
 func (c *Client) SaasLicensePurchaseUpdate(ctx context.Context, orgId int, licenseId string, termId string, id string, body SaasLicensePurchaseUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasLicensePurchaseUpdateRequest(c.Server, orgId, licenseId, termId, id, body)
 	if err != nil {
@@ -1549,6 +1817,11 @@ func (c *Client) SaasLicensePurchaseUpdate(ctx context.Context, orgId int, licen
 	return c.Client.Do(req)
 }
 
+// SaasLicenseAllocationIndex List allocations
+//
+// OpenAPI documentation:
+//
+// Retrieves a list of allocations
 func (c *Client) SaasLicenseAllocationIndex(ctx context.Context, orgId int, licenseId string, termId string, purchaseId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasLicenseAllocationIndexRequest(c.Server, orgId, licenseId, termId, purchaseId)
 	if err != nil {
@@ -1561,6 +1834,11 @@ func (c *Client) SaasLicenseAllocationIndex(ctx context.Context, orgId int, lice
 	return c.Client.Do(req)
 }
 
+// SaasLicenseAllocationCreateWithBody Create allocation
+//
+// OpenAPI documentation:
+//
+// Creates a new allocation
 func (c *Client) SaasLicenseAllocationCreateWithBody(ctx context.Context, orgId int, licenseId string, termId string, purchaseId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasLicenseAllocationCreateRequestWithBody(c.Server, orgId, licenseId, termId, purchaseId, contentType, body)
 	if err != nil {
@@ -1573,6 +1851,11 @@ func (c *Client) SaasLicenseAllocationCreateWithBody(ctx context.Context, orgId 
 	return c.Client.Do(req)
 }
 
+// SaasLicenseAllocationCreate Create allocation
+//
+// OpenAPI documentation:
+//
+// Creates a new allocation
 func (c *Client) SaasLicenseAllocationCreate(ctx context.Context, orgId int, licenseId string, termId string, purchaseId string, body SaasLicenseAllocationCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasLicenseAllocationCreateRequest(c.Server, orgId, licenseId, termId, purchaseId, body)
 	if err != nil {
@@ -1585,6 +1868,11 @@ func (c *Client) SaasLicenseAllocationCreate(ctx context.Context, orgId int, lic
 	return c.Client.Do(req)
 }
 
+// SaasLicenseAllocationDelete Delete allocation
+//
+// OpenAPI documentation:
+//
+// Delete an existing allocation.
 func (c *Client) SaasLicenseAllocationDelete(ctx context.Context, orgId int, licenseId string, termId string, purchaseId string, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasLicenseAllocationDeleteRequest(c.Server, orgId, licenseId, termId, purchaseId, id)
 	if err != nil {
@@ -1597,6 +1885,11 @@ func (c *Client) SaasLicenseAllocationDelete(ctx context.Context, orgId int, lic
 	return c.Client.Do(req)
 }
 
+// SaasLicenseAllocationUpdateWithBody Update allocation
+//
+// OpenAPI documentation:
+//
+// Update an existing allocation.
 func (c *Client) SaasLicenseAllocationUpdateWithBody(ctx context.Context, orgId int, licenseId string, termId string, purchaseId string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasLicenseAllocationUpdateRequestWithBody(c.Server, orgId, licenseId, termId, purchaseId, id, contentType, body)
 	if err != nil {
@@ -1609,6 +1902,11 @@ func (c *Client) SaasLicenseAllocationUpdateWithBody(ctx context.Context, orgId 
 	return c.Client.Do(req)
 }
 
+// SaasLicenseAllocationUpdate Update allocation
+//
+// OpenAPI documentation:
+//
+// Update an existing allocation.
 func (c *Client) SaasLicenseAllocationUpdate(ctx context.Context, orgId int, licenseId string, termId string, purchaseId string, id string, body SaasLicenseAllocationUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasLicenseAllocationUpdateRequest(c.Server, orgId, licenseId, termId, purchaseId, id, body)
 	if err != nil {
@@ -1621,6 +1919,11 @@ func (c *Client) SaasLicenseAllocationUpdate(ctx context.Context, orgId int, lic
 	return c.Client.Do(req)
 }
 
+// SaasManagedApplicationIndex List managed applications
+//
+// OpenAPI documentation:
+//
+// Retrieves a collection of managed applications.
 func (c *Client) SaasManagedApplicationIndex(ctx context.Context, orgId int, params *SaasManagedApplicationIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasManagedApplicationIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -1633,6 +1936,11 @@ func (c *Client) SaasManagedApplicationIndex(ctx context.Context, orgId int, par
 	return c.Client.Do(req)
 }
 
+// SaasManagedApplicationDelete Delete managed application
+//
+// OpenAPI documentation:
+//
+// Deletes a managed application identified by ID.
 func (c *Client) SaasManagedApplicationDelete(ctx context.Context, orgId int, managedAppId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasManagedApplicationDeleteRequest(c.Server, orgId, managedAppId)
 	if err != nil {
@@ -1645,6 +1953,11 @@ func (c *Client) SaasManagedApplicationDelete(ctx context.Context, orgId int, ma
 	return c.Client.Do(req)
 }
 
+// SaasManagedApplicationShow Show managed application
+//
+// OpenAPI documentation:
+//
+// Retrieves a managed application identified by ID.
 func (c *Client) SaasManagedApplicationShow(ctx context.Context, orgId int, managedAppId string, params *SaasManagedApplicationShowParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasManagedApplicationShowRequest(c.Server, orgId, managedAppId, params)
 	if err != nil {
@@ -1657,6 +1970,11 @@ func (c *Client) SaasManagedApplicationShow(ctx context.Context, orgId int, mana
 	return c.Client.Do(req)
 }
 
+// SaasManagedApplicationUpdateWithBody Update managed application
+//
+// OpenAPI documentation:
+//
+// Updates a managed application identified by ID.
 func (c *Client) SaasManagedApplicationUpdateWithBody(ctx context.Context, orgId int, managedAppId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasManagedApplicationUpdateRequestWithBody(c.Server, orgId, managedAppId, contentType, body)
 	if err != nil {
@@ -1669,6 +1987,11 @@ func (c *Client) SaasManagedApplicationUpdateWithBody(ctx context.Context, orgId
 	return c.Client.Do(req)
 }
 
+// SaasManagedApplicationUpdate Update managed application
+//
+// OpenAPI documentation:
+//
+// Updates a managed application identified by ID.
 func (c *Client) SaasManagedApplicationUpdate(ctx context.Context, orgId int, managedAppId string, body SaasManagedApplicationUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasManagedApplicationUpdateRequest(c.Server, orgId, managedAppId, body)
 	if err != nil {
@@ -1681,6 +2004,11 @@ func (c *Client) SaasManagedApplicationUpdate(ctx context.Context, orgId int, ma
 	return c.Client.Do(req)
 }
 
+// SaasManagedApplicationIndexEvents List managed application's events
+//
+// OpenAPI documentation:
+//
+// Retrieves a managed application's events identified by managed application Id.
 func (c *Client) SaasManagedApplicationIndexEvents(ctx context.Context, orgId int, managedAppId string, params *SaasManagedApplicationIndexEventsParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasManagedApplicationIndexEventsRequest(c.Server, orgId, managedAppId, params)
 	if err != nil {
@@ -1693,6 +2021,11 @@ func (c *Client) SaasManagedApplicationIndexEvents(ctx context.Context, orgId in
 	return c.Client.Do(req)
 }
 
+// SaasManagedApplicationIndexUsers List managed application's users
+//
+// OpenAPI documentation:
+//
+// Retrieves a managed application's users identified by managed application Id.
 func (c *Client) SaasManagedApplicationIndexUsers(ctx context.Context, orgId int, managedAppId string, params *SaasManagedApplicationIndexUsersParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasManagedApplicationIndexUsersRequest(c.Server, orgId, managedAppId, params)
 	if err != nil {
@@ -1705,6 +2038,11 @@ func (c *Client) SaasManagedApplicationIndexUsers(ctx context.Context, orgId int
 	return c.Client.Do(req)
 }
 
+// SaasObjectDefinitionIndex List Object Definitions
+//
+// OpenAPI documentation:
+//
+// This endpoint retrieves a list of object definitions.
 func (c *Client) SaasObjectDefinitionIndex(ctx context.Context, orgId int, params *SaasObjectDefinitionIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasObjectDefinitionIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -1717,6 +2055,11 @@ func (c *Client) SaasObjectDefinitionIndex(ctx context.Context, orgId int, param
 	return c.Client.Do(req)
 }
 
+// SaasObjectDefinitionShow Show an object definition
+//
+// OpenAPI documentation:
+//
+// This endpoint retrieves a single object definition.
 func (c *Client) SaasObjectDefinitionShow(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasObjectDefinitionShowRequest(c.Server, orgId, id)
 	if err != nil {
@@ -1729,6 +2072,11 @@ func (c *Client) SaasObjectDefinitionShow(ctx context.Context, orgId int, id str
 	return c.Client.Do(req)
 }
 
+// SaasSaaSDataIndex List SaaS data
+//
+// OpenAPI documentation:
+//
+// This endpoint retrieves a list of saas data.
 func (c *Client) SaasSaaSDataIndex(ctx context.Context, orgId int, params *SaasSaaSDataIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasSaaSDataIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -1741,6 +2089,11 @@ func (c *Client) SaasSaaSDataIndex(ctx context.Context, orgId int, params *SaasS
 	return c.Client.Do(req)
 }
 
+// SaasSaaSDataCreateWithBody Create SaaS data entry
+//
+// OpenAPI documentation:
+//
+// Resource to create a SaaS data entry in order to load data files.
 func (c *Client) SaasSaaSDataCreateWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasSaaSDataCreateRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1753,6 +2106,11 @@ func (c *Client) SaasSaaSDataCreateWithBody(ctx context.Context, orgId int, cont
 	return c.Client.Do(req)
 }
 
+// SaasSaaSDataCreate Create SaaS data entry
+//
+// OpenAPI documentation:
+//
+// Resource to create a SaaS data entry in order to load data files.
 func (c *Client) SaasSaaSDataCreate(ctx context.Context, orgId int, body SaasSaaSDataCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasSaaSDataCreateRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1765,6 +2123,11 @@ func (c *Client) SaasSaaSDataCreate(ctx context.Context, orgId int, body SaasSaa
 	return c.Client.Do(req)
 }
 
+// SaasSaaSDataShow Show SaaS data
+//
+// OpenAPI documentation:
+//
+// This endpoint retrieves a single SaaS data entry.
 func (c *Client) SaasSaaSDataShow(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasSaaSDataShowRequest(c.Server, orgId, id)
 	if err != nil {
@@ -1777,6 +2140,11 @@ func (c *Client) SaasSaaSDataShow(ctx context.Context, orgId int, id string, req
 	return c.Client.Do(req)
 }
 
+// SaasSaaSDataUploadWithBody Upload data
+//
+// OpenAPI documentation:
+//
+// The upload action into a SaaS data entry. Once data is upload to the entity, this endpoint will not allow you to call this action again.
 func (c *Client) SaasSaaSDataUploadWithBody(ctx context.Context, orgId int, id string, params *SaasSaaSDataUploadParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasSaaSDataUploadRequestWithBody(c.Server, orgId, id, params, contentType, body)
 	if err != nil {
@@ -1789,6 +2157,11 @@ func (c *Client) SaasSaaSDataUploadWithBody(ctx context.Context, orgId int, id s
 	return c.Client.Do(req)
 }
 
+// SaasSaaSDataUpload Upload data
+//
+// OpenAPI documentation:
+//
+// The upload action into a SaaS data entry. Once data is upload to the entity, this endpoint will not allow you to call this action again.
 func (c *Client) SaasSaaSDataUpload(ctx context.Context, orgId int, id string, params *SaasSaaSDataUploadParams, body SaasSaaSDataUploadJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasSaaSDataUploadRequest(c.Server, orgId, id, params, body)
 	if err != nil {
@@ -1801,6 +2174,11 @@ func (c *Client) SaasSaaSDataUpload(ctx context.Context, orgId int, id string, p
 	return c.Client.Do(req)
 }
 
+// SaasMetricQueryEventCountsByType Event counts by type
+//
+// OpenAPI documentation:
+//
+// Retrieves the summarized total event counts for each action type in a sub application for a given managed application.
 func (c *Client) SaasMetricQueryEventCountsByType(ctx context.Context, orgId int, params *SaasMetricQueryEventCountsByTypeParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasMetricQueryEventCountsByTypeRequest(c.Server, orgId, params)
 	if err != nil {
@@ -1813,6 +2191,11 @@ func (c *Client) SaasMetricQueryEventCountsByType(ctx context.Context, orgId int
 	return c.Client.Do(req)
 }
 
+// SaasMetricQueryTotalEventCounts Total event counts
+//
+// OpenAPI documentation:
+//
+// Retrieves the event counts across all users and all action types for each sub application associated with a managed application.
 func (c *Client) SaasMetricQueryTotalEventCounts(ctx context.Context, orgId int, params *SaasMetricQueryTotalEventCountsParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasMetricQueryTotalEventCountsRequest(c.Server, orgId, params)
 	if err != nil {
@@ -1825,6 +2208,11 @@ func (c *Client) SaasMetricQueryTotalEventCounts(ctx context.Context, orgId int,
 	return c.Client.Do(req)
 }
 
+// SaasMetricQueryUserCountsByEventsPerformed User counts by events performed
+//
+// OpenAPI documentation:
+//
+// Retrieves the counts of users grouped into ranges by the number of events of each type they have performed against a given sub application on a managed application.
 func (c *Client) SaasMetricQueryUserCountsByEventsPerformed(ctx context.Context, orgId int, params *SaasMetricQueryUserCountsByEventsPerformedParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasMetricQueryUserCountsByEventsPerformedRequest(c.Server, orgId, params)
 	if err != nil {
@@ -1837,6 +2225,63 @@ func (c *Client) SaasMetricQueryUserCountsByEventsPerformed(ctx context.Context,
 	return c.Client.Do(req)
 }
 
+// SaasMetricQueryQueryWithBody Query metrics service
+//
+// OpenAPI documentation:
+//
+// The query endpoint takes in a metric query request, pulls the relevant raw data from the
+//
+//	metrics service and, marshals the result into a query result.
+//
+// ## Stored Queries
+//
+// Here is a description of each default stored query available.
+// | queryName                        | Description                                                                                                                            |
+// |---------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
+// | departmentSpend                  | The amount spent per department within the scope of the managed application. This query requires organizational data to be available.  |
+// | applicationUsage                 | The number of active/inactive/never active app users within the activity threshold.                                                    |
+// | applicationUsageOverTime         | The number of active/inactive/never active app users over a given time period.                                                         |
+// | daysSinceActiveRange             | The number of active/inactive/never application users within the given time range.                                                     |
+// | licenseUsage                     | The number of active/inactive/never application users per managed application per license.                                             |
+// | licenseUsageOverTime             | The number of active/inactive/never application users per managed application per license over a given time period .                   |
+// | totalNumberOfUsers             | The number of total app users within the activity threshold.                                                                           |
+// | totalNumberOfUsersOverTime        | The number of total app users over a given time period.                                                                                |
+// | orgInfo                          | The estimated amount spent, number of active managed apps, licenses and total inactive, never active users for entire org are returned.|
+// | orgGroupSpend                    | The amount spent per department for each department in the org, sorted by amount desc                                                  |
+// | orgApplicationUsage              | The number of active/inactive/never active app users within the activity threshold for all apps in the org, sorted by total users desc.|
+//
+// ## Dimensions
+// Dimensions that the query can be split upon.
+// | Dimensions     | Description                                                                                                                                                             |
+// |----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+// | resourceType   | If there is more than one resourceType can be a value such as appUser. If there are more resourceTypes available, they show up in the resourceType dimension construct. |
+// | group          | The groups as defined by the organizational data. For example, if department is available, the data will be split by department.                                        |
+// | resourceStatus | If the resource, such as AppUser has a status of active, never active, or inactive, the result will be split along those lines.                                            |
+//
+// ## Granularity
+// | Granularity  | Description                                                                  |
+// |--------------|------------------------------------------------------------------------------|
+// | day          | Each data point represents 24 hours in UTC.                                  |
+// | month        | Each data point represents an entire calendar month of data.                 |
+// | firstOfMonth | Each data point represents the first of the month of each month of the year. |
+//
+// ## Metrics
+// | Granularity  | Description                                                                  |
+// |--------------|------------------------------------------------------------------------------|
+// | day          | Each data point represents 24 hours in UTC.                                  |
+// | month        | Each data point represents an entire calendar month of data.                 |
+// | firstOfMonth | Each data point represents the first of the month of each month of the year. |
+//
+// ## Filter
+// | Filter       | Description                                                       |
+// |--------------|-------------------------------------------------------------------|
+// | managedAppId | The managed application id                                        |
+// | date         | A date in the format YYYY-MM-DD                                   |
+// | sku          | This value allows the filtering down to a particular license sku. |
+//
+// ## Currency
+//
+// The currency (default is USD) can be set globally in Administration -> SaaS Settings -> General within app.flexera.com.
 func (c *Client) SaasMetricQueryQueryWithBody(ctx context.Context, orgId string, queryName SaasMetricQueryQueryParamsQueryName, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasMetricQueryQueryRequestWithBody(c.Server, orgId, queryName, contentType, body)
 	if err != nil {
@@ -1849,6 +2294,63 @@ func (c *Client) SaasMetricQueryQueryWithBody(ctx context.Context, orgId string,
 	return c.Client.Do(req)
 }
 
+// SaasMetricQueryQuery Query metrics service
+//
+// OpenAPI documentation:
+//
+// The query endpoint takes in a metric query request, pulls the relevant raw data from the
+//
+//	metrics service and, marshals the result into a query result.
+//
+// ## Stored Queries
+//
+// Here is a description of each default stored query available.
+// | queryName                        | Description                                                                                                                            |
+// |---------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
+// | departmentSpend                  | The amount spent per department within the scope of the managed application. This query requires organizational data to be available.  |
+// | applicationUsage                 | The number of active/inactive/never active app users within the activity threshold.                                                    |
+// | applicationUsageOverTime         | The number of active/inactive/never active app users over a given time period.                                                         |
+// | daysSinceActiveRange             | The number of active/inactive/never application users within the given time range.                                                     |
+// | licenseUsage                     | The number of active/inactive/never application users per managed application per license.                                             |
+// | licenseUsageOverTime             | The number of active/inactive/never application users per managed application per license over a given time period .                   |
+// | totalNumberOfUsers             | The number of total app users within the activity threshold.                                                                           |
+// | totalNumberOfUsersOverTime        | The number of total app users over a given time period.                                                                                |
+// | orgInfo                          | The estimated amount spent, number of active managed apps, licenses and total inactive, never active users for entire org are returned.|
+// | orgGroupSpend                    | The amount spent per department for each department in the org, sorted by amount desc                                                  |
+// | orgApplicationUsage              | The number of active/inactive/never active app users within the activity threshold for all apps in the org, sorted by total users desc.|
+//
+// ## Dimensions
+// Dimensions that the query can be split upon.
+// | Dimensions     | Description                                                                                                                                                             |
+// |----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+// | resourceType   | If there is more than one resourceType can be a value such as appUser. If there are more resourceTypes available, they show up in the resourceType dimension construct. |
+// | group          | The groups as defined by the organizational data. For example, if department is available, the data will be split by department.                                        |
+// | resourceStatus | If the resource, such as AppUser has a status of active, never active, or inactive, the result will be split along those lines.                                            |
+//
+// ## Granularity
+// | Granularity  | Description                                                                  |
+// |--------------|------------------------------------------------------------------------------|
+// | day          | Each data point represents 24 hours in UTC.                                  |
+// | month        | Each data point represents an entire calendar month of data.                 |
+// | firstOfMonth | Each data point represents the first of the month of each month of the year. |
+//
+// ## Metrics
+// | Granularity  | Description                                                                  |
+// |--------------|------------------------------------------------------------------------------|
+// | day          | Each data point represents 24 hours in UTC.                                  |
+// | month        | Each data point represents an entire calendar month of data.                 |
+// | firstOfMonth | Each data point represents the first of the month of each month of the year. |
+//
+// ## Filter
+// | Filter       | Description                                                       |
+// |--------------|-------------------------------------------------------------------|
+// | managedAppId | The managed application id                                        |
+// | date         | A date in the format YYYY-MM-DD                                   |
+// | sku          | This value allows the filtering down to a particular license sku. |
+//
+// ## Currency
+//
+// The currency (default is USD) can be set globally in Administration -> SaaS Settings -> General within app.flexera.com.
 func (c *Client) SaasMetricQueryQuery(ctx context.Context, orgId string, queryName SaasMetricQueryQueryParamsQueryName, body SaasMetricQueryQueryJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasMetricQueryQueryRequest(c.Server, orgId, queryName, body)
 	if err != nil {
@@ -1861,6 +2363,11 @@ func (c *Client) SaasMetricQueryQuery(ctx context.Context, orgId string, queryNa
 	return c.Client.Do(req)
 }
 
+// SaasUsageGroupIndex Retrieves a collection of usage groups
+//
+// OpenAPI documentation:
+//
+// Retrieves a collection of usage groups.
 func (c *Client) SaasUsageGroupIndex(ctx context.Context, orgId int, params *SaasUsageGroupIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasUsageGroupIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -1873,6 +2380,11 @@ func (c *Client) SaasUsageGroupIndex(ctx context.Context, orgId int, params *Saa
 	return c.Client.Do(req)
 }
 
+// SaasUsageGroupCreateWithBody Create Usage group for the specified SaaS object
+//
+// OpenAPI documentation:
+//
+// Resource to Create a usage group for the specified SaaS object
 func (c *Client) SaasUsageGroupCreateWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasUsageGroupCreateRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1885,6 +2397,11 @@ func (c *Client) SaasUsageGroupCreateWithBody(ctx context.Context, orgId int, co
 	return c.Client.Do(req)
 }
 
+// SaasUsageGroupCreate Create Usage group for the specified SaaS object
+//
+// OpenAPI documentation:
+//
+// Resource to Create a usage group for the specified SaaS object
 func (c *Client) SaasUsageGroupCreate(ctx context.Context, orgId int, body SaasUsageGroupCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasUsageGroupCreateRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1897,6 +2414,11 @@ func (c *Client) SaasUsageGroupCreate(ctx context.Context, orgId int, body SaasU
 	return c.Client.Do(req)
 }
 
+// SaasUsageGroupDelete Delete an existing usage group for the specified SaaS object
+//
+// OpenAPI documentation:
+//
+// Delete an existing usage group for the specified SaaS object by ID.
 func (c *Client) SaasUsageGroupDelete(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasUsageGroupDeleteRequest(c.Server, orgId, id)
 	if err != nil {
@@ -1909,6 +2431,11 @@ func (c *Client) SaasUsageGroupDelete(ctx context.Context, orgId int, id string,
 	return c.Client.Do(req)
 }
 
+// SaasUsageGroupShow Show an existing usage group for the specified SaaS object
+//
+// OpenAPI documentation:
+//
+// Retrieves a existing usage group for the specified SaaS object by ID.
 func (c *Client) SaasUsageGroupShow(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasUsageGroupShowRequest(c.Server, orgId, id)
 	if err != nil {
@@ -1921,6 +2448,11 @@ func (c *Client) SaasUsageGroupShow(ctx context.Context, orgId int, id string, r
 	return c.Client.Do(req)
 }
 
+// SaasUsageGroupUpdateWithBody Update an existing usage group for the specified SaaS object
+//
+// OpenAPI documentation:
+//
+// Update an existing usage group for the specified SaaS object.
 func (c *Client) SaasUsageGroupUpdateWithBody(ctx context.Context, orgId int, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasUsageGroupUpdateRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -1933,6 +2465,11 @@ func (c *Client) SaasUsageGroupUpdateWithBody(ctx context.Context, orgId int, id
 	return c.Client.Do(req)
 }
 
+// SaasUsageGroupUpdate Update an existing usage group for the specified SaaS object
+//
+// OpenAPI documentation:
+//
+// Update an existing usage group for the specified SaaS object.
 func (c *Client) SaasUsageGroupUpdate(ctx context.Context, orgId int, id string, body SaasUsageGroupUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasUsageGroupUpdateRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -1945,6 +2482,11 @@ func (c *Client) SaasUsageGroupUpdate(ctx context.Context, orgId int, id string,
 	return c.Client.Do(req)
 }
 
+// SaasUsageGroupCreateCostWithBody Create a usage cost for the specified usage group
+//
+// OpenAPI documentation:
+//
+// Create a usage cost for the specified Usage Group
 func (c *Client) SaasUsageGroupCreateCostWithBody(ctx context.Context, orgId int, usageGroupID string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasUsageGroupCreateCostRequestWithBody(c.Server, orgId, usageGroupID, contentType, body)
 	if err != nil {
@@ -1957,6 +2499,11 @@ func (c *Client) SaasUsageGroupCreateCostWithBody(ctx context.Context, orgId int
 	return c.Client.Do(req)
 }
 
+// SaasUsageGroupCreateCost Create a usage cost for the specified usage group
+//
+// OpenAPI documentation:
+//
+// Create a usage cost for the specified Usage Group
 func (c *Client) SaasUsageGroupCreateCost(ctx context.Context, orgId int, usageGroupID string, body SaasUsageGroupCreateCostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasUsageGroupCreateCostRequest(c.Server, orgId, usageGroupID, body)
 	if err != nil {
@@ -1969,6 +2516,11 @@ func (c *Client) SaasUsageGroupCreateCost(ctx context.Context, orgId int, usageG
 	return c.Client.Do(req)
 }
 
+// SaasUsageGroupDeleteCost Delete an existing usage cost for the specified Usage Cost object
+//
+// OpenAPI documentation:
+//
+// Delete an existing usage cost for the specified Usage Cost object
 func (c *Client) SaasUsageGroupDeleteCost(ctx context.Context, orgId int, usageGroupID string, costId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasUsageGroupDeleteCostRequest(c.Server, orgId, usageGroupID, costId)
 	if err != nil {
@@ -1981,6 +2533,11 @@ func (c *Client) SaasUsageGroupDeleteCost(ctx context.Context, orgId int, usageG
 	return c.Client.Do(req)
 }
 
+// SaasUsageGroupShowCost Show an existing usage cost for the specified Usage group object
+//
+// OpenAPI documentation:
+//
+// Show an existing cost details for the specified Usage group object
 func (c *Client) SaasUsageGroupShowCost(ctx context.Context, orgId int, usageGroupID string, costId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasUsageGroupShowCostRequest(c.Server, orgId, usageGroupID, costId)
 	if err != nil {
@@ -1993,6 +2550,11 @@ func (c *Client) SaasUsageGroupShowCost(ctx context.Context, orgId int, usageGro
 	return c.Client.Do(req)
 }
 
+// SaasUsageGroupUpdateCostWithBody Update an existing cost for the specified usage group
+//
+// OpenAPI documentation:
+//
+// Update an existing cost object for the specified Usage group object
 func (c *Client) SaasUsageGroupUpdateCostWithBody(ctx context.Context, orgId int, usageGroupID string, costId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasUsageGroupUpdateCostRequestWithBody(c.Server, orgId, usageGroupID, costId, contentType, body)
 	if err != nil {
@@ -2005,6 +2567,11 @@ func (c *Client) SaasUsageGroupUpdateCostWithBody(ctx context.Context, orgId int
 	return c.Client.Do(req)
 }
 
+// SaasUsageGroupUpdateCost Update an existing cost for the specified usage group
+//
+// OpenAPI documentation:
+//
+// Update an existing cost object for the specified Usage group object
 func (c *Client) SaasUsageGroupUpdateCost(ctx context.Context, orgId int, usageGroupID string, costId string, body SaasUsageGroupUpdateCostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasUsageGroupUpdateCostRequest(c.Server, orgId, usageGroupID, costId, body)
 	if err != nil {
@@ -2017,6 +2584,11 @@ func (c *Client) SaasUsageGroupUpdateCost(ctx context.Context, orgId int, usageG
 	return c.Client.Do(req)
 }
 
+// SaasUsageMessageQueryIndex Retrieve usage for the given period of time and for given usage group.
+//
+// OpenAPI documentation:
+//
+// Retrieves usage for the given period of time and usage group.
 func (c *Client) SaasUsageMessageQueryIndex(ctx context.Context, orgId int, params *SaasUsageMessageQueryIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSaasUsageMessageQueryIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -2030,6 +2602,12 @@ func (c *Client) SaasUsageMessageQueryIndex(ctx context.Context, orgId int, para
 }
 
 // NewSaasManagedApplicationEventIndexRequest generates requests for SaasManagedApplicationEventIndex
+//
+// # NewSaasManagedApplicationEventIndexRequest List managed application events
+//
+// OpenAPI documentation:
+//
+// Retrieves a collection of managed application events.
 func NewSaasManagedApplicationEventIndexRequest(server string, orgId int, params *SaasManagedApplicationEventIndexParams) (*http.Request, error) {
 	var err error
 
@@ -2115,6 +2693,12 @@ func NewSaasManagedApplicationEventIndexRequest(server string, orgId int, params
 }
 
 // NewSaasManagedApplicationEventShowRequest generates requests for SaasManagedApplicationEventShow
+//
+// # NewSaasManagedApplicationEventShowRequest Show managed application event
+//
+// OpenAPI documentation:
+//
+// Retrieves a managed application event identified by Id
 func NewSaasManagedApplicationEventShowRequest(server string, orgId int, eventId string) (*http.Request, error) {
 	var err error
 
@@ -2156,6 +2740,12 @@ func NewSaasManagedApplicationEventShowRequest(server string, orgId int, eventId
 }
 
 // NewSaasManagedApplicationUserIndexRequest generates requests for SaasManagedApplicationUserIndex
+//
+// # NewSaasManagedApplicationUserIndexRequest List managed application users
+//
+// OpenAPI documentation:
+//
+// Retrieves a collection of managed application users.
 func NewSaasManagedApplicationUserIndexRequest(server string, orgId int, params *SaasManagedApplicationUserIndexParams) (*http.Request, error) {
 	var err error
 
@@ -2253,6 +2843,12 @@ func NewSaasManagedApplicationUserIndexRequest(server string, orgId int, params 
 }
 
 // NewSaasManagedApplicationUserShowRequest generates requests for SaasManagedApplicationUserShow
+//
+// # NewSaasManagedApplicationUserShowRequest Show managed application user
+//
+// OpenAPI documentation:
+//
+// Retrieves a managed application user identified by user ID.
 func NewSaasManagedApplicationUserShowRequest(server string, orgId int, userId string, params *SaasManagedApplicationUserShowParams) (*http.Request, error) {
 	var err error
 
@@ -2333,6 +2929,12 @@ func NewSaasManagedApplicationUserShowRequest(server string, orgId int, userId s
 }
 
 // NewSaasManagedApplicationUserIndexHistoryRequest generates requests for SaasManagedApplicationUserIndexHistory
+//
+// # NewSaasManagedApplicationUserIndexHistoryRequest List user's history
+//
+// OpenAPI documentation:
+//
+// Retrieves a managed application user's history identified by user ID.
 func NewSaasManagedApplicationUserIndexHistoryRequest(server string, orgId int, userId string) (*http.Request, error) {
 	var err error
 
@@ -2374,6 +2976,16 @@ func NewSaasManagedApplicationUserIndexHistoryRequest(server string, orgId int, 
 }
 
 // NewSaasApplicationUserActivityCountIndexActivityCountByRangesRequest calls the generic SaasApplicationUserActivityCountIndexActivityCountByRanges builder with application/json body
+//
+// # NewSaasApplicationUserActivityCountIndexActivityCountByRangesRequest List activity counts of the user
+//
+// OpenAPI documentation:
+//
+// Retrieves the activity counts of the user for all the ranges. Possible ranges are:
+//
+//	fifteen(0-15), thirty(16-30), fortyfive(31-45), sixty(46-60), ninety(61-90), onetwenty(91-120), onetwentyplus(121+)
+//
+//	The activity count is calculated by number of days past the current date.
 func NewSaasApplicationUserActivityCountIndexActivityCountByRangesRequest(server string, orgId int, body SaasApplicationUserActivityCountIndexActivityCountByRangesJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2385,6 +2997,16 @@ func NewSaasApplicationUserActivityCountIndexActivityCountByRangesRequest(server
 }
 
 // NewSaasApplicationUserActivityCountIndexActivityCountByRangesRequestWithBody generates requests for SaasApplicationUserActivityCountIndexActivityCountByRanges with any type of body
+//
+// # NewSaasApplicationUserActivityCountIndexActivityCountByRangesRequestWithBody List activity counts of the user
+//
+// OpenAPI documentation:
+//
+// Retrieves the activity counts of the user for all the ranges. Possible ranges are:
+//
+//	fifteen(0-15), thirty(16-30), fortyfive(31-45), sixty(46-60), ninety(61-90), onetwenty(91-120), onetwentyplus(121+)
+//
+//	The activity count is calculated by number of days past the current date.
 func NewSaasApplicationUserActivityCountIndexActivityCountByRangesRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2421,6 +3043,12 @@ func NewSaasApplicationUserActivityCountIndexActivityCountByRangesRequestWithBod
 }
 
 // NewSaasCustomerGroupTypeIndexRequest generates requests for SaasCustomerGroupTypeIndex
+//
+// # NewSaasCustomerGroupTypeIndexRequest List customer group types
+//
+// OpenAPI documentation:
+//
+// Retrieves a collection of customer group types.
 func NewSaasCustomerGroupTypeIndexRequest(server string, orgId int, params *SaasCustomerGroupTypeIndexParams) (*http.Request, error) {
 	var err error
 
@@ -2506,6 +3134,12 @@ func NewSaasCustomerGroupTypeIndexRequest(server string, orgId int, params *Saas
 }
 
 // NewSaasCustomerGroupTypeShowRequest generates requests for SaasCustomerGroupTypeShow
+//
+// # NewSaasCustomerGroupTypeShowRequest Show customer group type
+//
+// OpenAPI documentation:
+//
+// Retrieves a customer group type identified by a type Id.
 func NewSaasCustomerGroupTypeShowRequest(server string, orgId int, customerGroupTypeId string) (*http.Request, error) {
 	var err error
 
@@ -2547,6 +3181,12 @@ func NewSaasCustomerGroupTypeShowRequest(server string, orgId int, customerGroup
 }
 
 // NewSaasCustomerGroupTypeSummaryRequest generates requests for SaasCustomerGroupTypeSummary
+//
+// NewSaasCustomerGroupTypeSummaryRequest Retrieve summary of customer groups for a given group type.
+//
+// OpenAPI documentation:
+//
+// Retrieves user counts and total cost for all customer groups within a given group type.
 func NewSaasCustomerGroupTypeSummaryRequest(server string, orgId int, customerGroupTypeId string, params *SaasCustomerGroupTypeSummaryParams) (*http.Request, error) {
 	var err error
 
@@ -2651,6 +3291,12 @@ func NewSaasCustomerGroupTypeSummaryRequest(server string, orgId int, customerGr
 }
 
 // NewSaasCustomerGroupIndexRequest generates requests for SaasCustomerGroupIndex
+//
+// # NewSaasCustomerGroupIndexRequest List customer groups
+//
+// OpenAPI documentation:
+//
+// Retrieves a collection of customer groups.
 func NewSaasCustomerGroupIndexRequest(server string, orgId int, params *SaasCustomerGroupIndexParams) (*http.Request, error) {
 	var err error
 
@@ -2736,6 +3382,12 @@ func NewSaasCustomerGroupIndexRequest(server string, orgId int, params *SaasCust
 }
 
 // NewSaasCustomerGroupShowRequest generates requests for SaasCustomerGroupShow
+//
+// # NewSaasCustomerGroupShowRequest Show customer group
+//
+// OpenAPI documentation:
+//
+// Retrieves a customer group identified by a group id.
 func NewSaasCustomerGroupShowRequest(server string, orgId int, customerGroupId string) (*http.Request, error) {
 	var err error
 
@@ -2777,6 +3429,12 @@ func NewSaasCustomerGroupShowRequest(server string, orgId int, customerGroupId s
 }
 
 // NewSaasDiscoveredApplicationUsageRequest generates requests for SaasDiscoveredApplicationUsage
+//
+// NewSaasDiscoveredApplicationUsageRequest Retrieve summarized data around discovered application usage.
+//
+// OpenAPI documentation:
+//
+// Retrieve summarized data around discovered application usage.
 func NewSaasDiscoveredApplicationUsageRequest(server string, orgId int, params *SaasDiscoveredApplicationUsageParams) (*http.Request, error) {
 	var err error
 
@@ -2850,6 +3508,12 @@ func NewSaasDiscoveredApplicationUsageRequest(server string, orgId int, params *
 }
 
 // NewSaasImportJobIndexRequest generates requests for SaasImportJobIndex
+//
+// # NewSaasImportJobIndexRequest List import jobs
+//
+// OpenAPI documentation:
+//
+// This endpoint retrieves a list of import jobs. The import jobs may be filtered or ordered by their status.
 func NewSaasImportJobIndexRequest(server string, orgId int, params *SaasImportJobIndexParams) (*http.Request, error) {
 	var err error
 
@@ -2935,6 +3599,12 @@ func NewSaasImportJobIndexRequest(server string, orgId int, params *SaasImportJo
 }
 
 // NewSaasImportJobCreateManagedAppImportJobRequest calls the generic SaasImportJobCreateManagedAppImportJob builder with application/json body
+//
+// # NewSaasImportJobCreateManagedAppImportJobRequest Create import job
+//
+// OpenAPI documentation:
+//
+// This resource creates an import job for loading data into the managed application. SaaS data objects must be first created before an import job can be submitted.
 func NewSaasImportJobCreateManagedAppImportJobRequest(server string, orgId int, body SaasImportJobCreateManagedAppImportJobJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2946,6 +3616,12 @@ func NewSaasImportJobCreateManagedAppImportJobRequest(server string, orgId int, 
 }
 
 // NewSaasImportJobCreateManagedAppImportJobRequestWithBody generates requests for SaasImportJobCreateManagedAppImportJob with any type of body
+//
+// # NewSaasImportJobCreateManagedAppImportJobRequestWithBody Create import job
+//
+// OpenAPI documentation:
+//
+// This resource creates an import job for loading data into the managed application. SaaS data objects must be first created before an import job can be submitted.
 func NewSaasImportJobCreateManagedAppImportJobRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2982,6 +3658,12 @@ func NewSaasImportJobCreateManagedAppImportJobRequestWithBody(server string, org
 }
 
 // NewSaasImportJobShowRequest generates requests for SaasImportJobShow
+//
+// # NewSaasImportJobShowRequest Show import job
+//
+// OpenAPI documentation:
+//
+// Retrieves import job identified by ID.
 func NewSaasImportJobShowRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -3023,6 +3705,12 @@ func NewSaasImportJobShowRequest(server string, orgId int, id string) (*http.Req
 }
 
 // NewSaasLicenseIndexRequest generates requests for SaasLicenseIndex
+//
+// # NewSaasLicenseIndexRequest List licenses
+//
+// OpenAPI documentation:
+//
+// Retrieves a collection of licenses.
 func NewSaasLicenseIndexRequest(server string, orgId int, params *SaasLicenseIndexParams) (*http.Request, error) {
 	var err error
 
@@ -3108,6 +3796,12 @@ func NewSaasLicenseIndexRequest(server string, orgId int, params *SaasLicenseInd
 }
 
 // NewSaasLicenseCreateRequest calls the generic SaasLicenseCreate builder with application/json body
+//
+// # NewSaasLicenseCreateRequest Create license
+//
+// OpenAPI documentation:
+//
+// Creates a license agreement.
 func NewSaasLicenseCreateRequest(server string, orgId int, body SaasLicenseCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3119,6 +3813,12 @@ func NewSaasLicenseCreateRequest(server string, orgId int, body SaasLicenseCreat
 }
 
 // NewSaasLicenseCreateRequestWithBody generates requests for SaasLicenseCreate with any type of body
+//
+// # NewSaasLicenseCreateRequestWithBody Create license
+//
+// OpenAPI documentation:
+//
+// Creates a license agreement.
 func NewSaasLicenseCreateRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3155,6 +3855,12 @@ func NewSaasLicenseCreateRequestWithBody(server string, orgId int, contentType s
 }
 
 // NewSaasLicenseDeleteRequest generates requests for SaasLicenseDelete
+//
+// # NewSaasLicenseDeleteRequest Delete license
+//
+// OpenAPI documentation:
+//
+// Deletes a license agreement.
 func NewSaasLicenseDeleteRequest(server string, orgId int, licenseId string) (*http.Request, error) {
 	var err error
 
@@ -3196,6 +3902,12 @@ func NewSaasLicenseDeleteRequest(server string, orgId int, licenseId string) (*h
 }
 
 // NewSaasLicenseShowRequest generates requests for SaasLicenseShow
+//
+// # NewSaasLicenseShowRequest Show license
+//
+// OpenAPI documentation:
+//
+// Retrieves a license identified by ID.
 func NewSaasLicenseShowRequest(server string, orgId int, licenseId string) (*http.Request, error) {
 	var err error
 
@@ -3237,6 +3949,12 @@ func NewSaasLicenseShowRequest(server string, orgId int, licenseId string) (*htt
 }
 
 // NewSaasLicenseUpdateRequest calls the generic SaasLicenseUpdate builder with application/json body
+//
+// # NewSaasLicenseUpdateRequest Update license
+//
+// OpenAPI documentation:
+//
+// Updates a license agreement.
 func NewSaasLicenseUpdateRequest(server string, orgId int, licenseId string, body SaasLicenseUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3248,6 +3966,12 @@ func NewSaasLicenseUpdateRequest(server string, orgId int, licenseId string, bod
 }
 
 // NewSaasLicenseUpdateRequestWithBody generates requests for SaasLicenseUpdate with any type of body
+//
+// # NewSaasLicenseUpdateRequestWithBody Update license
+//
+// OpenAPI documentation:
+//
+// Updates a license agreement.
 func NewSaasLicenseUpdateRequestWithBody(server string, orgId int, licenseId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3291,6 +4015,12 @@ func NewSaasLicenseUpdateRequestWithBody(server string, orgId int, licenseId str
 }
 
 // NewSaasLicenseFeeIndexRequest generates requests for SaasLicenseFeeIndex
+//
+// # NewSaasLicenseFeeIndexRequest List license agreement fees
+//
+// OpenAPI documentation:
+//
+// Retrieves a collection of license agreement fees
 func NewSaasLicenseFeeIndexRequest(server string, orgId int, licenseId string, params *SaasLicenseFeeIndexParams) (*http.Request, error) {
 	var err error
 
@@ -3383,6 +4113,12 @@ func NewSaasLicenseFeeIndexRequest(server string, orgId int, licenseId string, p
 }
 
 // NewSaasLicenseFeeCreateRequest calls the generic SaasLicenseFeeCreate builder with application/json body
+//
+// # NewSaasLicenseFeeCreateRequest Create license agreement fee
+//
+// OpenAPI documentation:
+//
+// Creates a license fee associated with license agreement.
 func NewSaasLicenseFeeCreateRequest(server string, orgId int, licenseId string, body SaasLicenseFeeCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3394,6 +4130,12 @@ func NewSaasLicenseFeeCreateRequest(server string, orgId int, licenseId string, 
 }
 
 // NewSaasLicenseFeeCreateRequestWithBody generates requests for SaasLicenseFeeCreate with any type of body
+//
+// # NewSaasLicenseFeeCreateRequestWithBody Create license agreement fee
+//
+// OpenAPI documentation:
+//
+// Creates a license fee associated with license agreement.
 func NewSaasLicenseFeeCreateRequestWithBody(server string, orgId int, licenseId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3437,6 +4179,12 @@ func NewSaasLicenseFeeCreateRequestWithBody(server string, orgId int, licenseId 
 }
 
 // NewSaasLicenseFeeDeleteRequest generates requests for SaasLicenseFeeDelete
+//
+// # NewSaasLicenseFeeDeleteRequest Delete license agreement fee
+//
+// OpenAPI documentation:
+//
+// Deletes a license fee associated with license agreement.
 func NewSaasLicenseFeeDeleteRequest(server string, orgId int, licenseId string, feeId string) (*http.Request, error) {
 	var err error
 
@@ -3485,6 +4233,12 @@ func NewSaasLicenseFeeDeleteRequest(server string, orgId int, licenseId string, 
 }
 
 // NewSaasLicenseFeeShowRequest generates requests for SaasLicenseFeeShow
+//
+// # NewSaasLicenseFeeShowRequest Show license agreement fees
+//
+// OpenAPI documentation:
+//
+// Retrieves a license agreement fee identified by ID
 func NewSaasLicenseFeeShowRequest(server string, orgId int, licenseId string, feeId string) (*http.Request, error) {
 	var err error
 
@@ -3533,6 +4287,12 @@ func NewSaasLicenseFeeShowRequest(server string, orgId int, licenseId string, fe
 }
 
 // NewSaasLicenseFeeUpdateRequest calls the generic SaasLicenseFeeUpdate builder with application/json body
+//
+// # NewSaasLicenseFeeUpdateRequest Update license agreement fee
+//
+// OpenAPI documentation:
+//
+// Updates a license fee associated with license agreement.
 func NewSaasLicenseFeeUpdateRequest(server string, orgId int, licenseId string, feeId string, body SaasLicenseFeeUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3544,6 +4304,12 @@ func NewSaasLicenseFeeUpdateRequest(server string, orgId int, licenseId string, 
 }
 
 // NewSaasLicenseFeeUpdateRequestWithBody generates requests for SaasLicenseFeeUpdate with any type of body
+//
+// # NewSaasLicenseFeeUpdateRequestWithBody Update license agreement fee
+//
+// OpenAPI documentation:
+//
+// Updates a license fee associated with license agreement.
 func NewSaasLicenseFeeUpdateRequestWithBody(server string, orgId int, licenseId string, feeId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3594,6 +4360,12 @@ func NewSaasLicenseFeeUpdateRequestWithBody(server string, orgId int, licenseId 
 }
 
 // NewSaasLicenseNoteIndexRequest generates requests for SaasLicenseNoteIndex
+//
+// # NewSaasLicenseNoteIndexRequest List notes
+//
+// OpenAPI documentation:
+//
+// Retrieves list of notes.
 func NewSaasLicenseNoteIndexRequest(server string, orgId int, licenseId string, params *SaasLicenseNoteIndexParams) (*http.Request, error) {
 	var err error
 
@@ -3674,6 +4446,12 @@ func NewSaasLicenseNoteIndexRequest(server string, orgId int, licenseId string, 
 }
 
 // NewSaasLicenseNoteCreateRequest calls the generic SaasLicenseNoteCreate builder with application/json body
+//
+// # NewSaasLicenseNoteCreateRequest Create note
+//
+// OpenAPI documentation:
+//
+// Creates a note associated to license.
 func NewSaasLicenseNoteCreateRequest(server string, orgId int, licenseId string, body SaasLicenseNoteCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3685,6 +4463,12 @@ func NewSaasLicenseNoteCreateRequest(server string, orgId int, licenseId string,
 }
 
 // NewSaasLicenseNoteCreateRequestWithBody generates requests for SaasLicenseNoteCreate with any type of body
+//
+// # NewSaasLicenseNoteCreateRequestWithBody Create note
+//
+// OpenAPI documentation:
+//
+// Creates a note associated to license.
 func NewSaasLicenseNoteCreateRequestWithBody(server string, orgId int, licenseId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3728,6 +4512,12 @@ func NewSaasLicenseNoteCreateRequestWithBody(server string, orgId int, licenseId
 }
 
 // NewSaasLicenseNoteDeleteRequest generates requests for SaasLicenseNoteDelete
+//
+// # NewSaasLicenseNoteDeleteRequest Delete note
+//
+// OpenAPI documentation:
+//
+// Deletes a note associated to resource.
 func NewSaasLicenseNoteDeleteRequest(server string, orgId int, licenseId string, id string) (*http.Request, error) {
 	var err error
 
@@ -3776,6 +4566,12 @@ func NewSaasLicenseNoteDeleteRequest(server string, orgId int, licenseId string,
 }
 
 // NewSaasLicenseNoteShowRequest generates requests for SaasLicenseNoteShow
+//
+// # NewSaasLicenseNoteShowRequest Show note
+//
+// OpenAPI documentation:
+//
+// Retrieves a notes for given identifier.
 func NewSaasLicenseNoteShowRequest(server string, orgId int, licenseId string, id string) (*http.Request, error) {
 	var err error
 
@@ -3824,6 +4620,12 @@ func NewSaasLicenseNoteShowRequest(server string, orgId int, licenseId string, i
 }
 
 // NewSaasLicenseNoteUpdateRequest calls the generic SaasLicenseNoteUpdate builder with application/json body
+//
+// # NewSaasLicenseNoteUpdateRequest Update note
+//
+// OpenAPI documentation:
+//
+// Update the details of a note associated to resource.
 func NewSaasLicenseNoteUpdateRequest(server string, orgId int, licenseId string, id string, body SaasLicenseNoteUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3835,6 +4637,12 @@ func NewSaasLicenseNoteUpdateRequest(server string, orgId int, licenseId string,
 }
 
 // NewSaasLicenseNoteUpdateRequestWithBody generates requests for SaasLicenseNoteUpdate with any type of body
+//
+// # NewSaasLicenseNoteUpdateRequestWithBody Update note
+//
+// OpenAPI documentation:
+//
+// Update the details of a note associated to resource.
 func NewSaasLicenseNoteUpdateRequestWithBody(server string, orgId int, licenseId string, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3885,6 +4693,12 @@ func NewSaasLicenseNoteUpdateRequestWithBody(server string, orgId int, licenseId
 }
 
 // NewSaasLicenseTermIndexRequest generates requests for SaasLicenseTermIndex
+//
+// # NewSaasLicenseTermIndexRequest List license terms
+//
+// OpenAPI documentation:
+//
+// Retrieves a collection of license term details.
 func NewSaasLicenseTermIndexRequest(server string, orgId int, licenseId string, params *SaasLicenseTermIndexParams) (*http.Request, error) {
 	var err error
 
@@ -3977,6 +4791,12 @@ func NewSaasLicenseTermIndexRequest(server string, orgId int, licenseId string, 
 }
 
 // NewSaasLicenseTermCreateRequest calls the generic SaasLicenseTermCreate builder with application/json body
+//
+// # NewSaasLicenseTermCreateRequest Create license term
+//
+// OpenAPI documentation:
+//
+// Creates a license term associated with license agreement.
 func NewSaasLicenseTermCreateRequest(server string, orgId int, licenseId string, body SaasLicenseTermCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3988,6 +4808,12 @@ func NewSaasLicenseTermCreateRequest(server string, orgId int, licenseId string,
 }
 
 // NewSaasLicenseTermCreateRequestWithBody generates requests for SaasLicenseTermCreate with any type of body
+//
+// # NewSaasLicenseTermCreateRequestWithBody Create license term
+//
+// OpenAPI documentation:
+//
+// Creates a license term associated with license agreement.
 func NewSaasLicenseTermCreateRequestWithBody(server string, orgId int, licenseId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -4031,6 +4857,12 @@ func NewSaasLicenseTermCreateRequestWithBody(server string, orgId int, licenseId
 }
 
 // NewSaasLicenseTermDeleteRequest generates requests for SaasLicenseTermDelete
+//
+// # NewSaasLicenseTermDeleteRequest Delete license term
+//
+// OpenAPI documentation:
+//
+// Deletes a license term associated with license agreement.
 func NewSaasLicenseTermDeleteRequest(server string, orgId int, licenseId string, termId string) (*http.Request, error) {
 	var err error
 
@@ -4079,6 +4911,12 @@ func NewSaasLicenseTermDeleteRequest(server string, orgId int, licenseId string,
 }
 
 // NewSaasLicenseTermShowRequest generates requests for SaasLicenseTermShow
+//
+// # NewSaasLicenseTermShowRequest Show license term
+//
+// OpenAPI documentation:
+//
+// Retrieves a license term identified by ID
 func NewSaasLicenseTermShowRequest(server string, orgId int, licenseId string, termId string) (*http.Request, error) {
 	var err error
 
@@ -4127,6 +4965,12 @@ func NewSaasLicenseTermShowRequest(server string, orgId int, licenseId string, t
 }
 
 // NewSaasLicenseTermUpdateRequest calls the generic SaasLicenseTermUpdate builder with application/json body
+//
+// # NewSaasLicenseTermUpdateRequest Update license term
+//
+// OpenAPI documentation:
+//
+// Updates a license term associated with license agreement.
 func NewSaasLicenseTermUpdateRequest(server string, orgId int, licenseId string, termId string, body SaasLicenseTermUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -4138,6 +4982,12 @@ func NewSaasLicenseTermUpdateRequest(server string, orgId int, licenseId string,
 }
 
 // NewSaasLicenseTermUpdateRequestWithBody generates requests for SaasLicenseTermUpdate with any type of body
+//
+// # NewSaasLicenseTermUpdateRequestWithBody Update license term
+//
+// OpenAPI documentation:
+//
+// Updates a license term associated with license agreement.
 func NewSaasLicenseTermUpdateRequestWithBody(server string, orgId int, licenseId string, termId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -4188,6 +5038,12 @@ func NewSaasLicenseTermUpdateRequestWithBody(server string, orgId int, licenseId
 }
 
 // NewSaasLicensePurchaseIndexRequest generates requests for SaasLicensePurchaseIndex
+//
+// # NewSaasLicensePurchaseIndexRequest List purchases
+//
+// OpenAPI documentation:
+//
+// Retrieves a collection of purchases associated on the license term.
 func NewSaasLicensePurchaseIndexRequest(server string, orgId int, licenseId string, termId string) (*http.Request, error) {
 	var err error
 
@@ -4236,6 +5092,12 @@ func NewSaasLicensePurchaseIndexRequest(server string, orgId int, licenseId stri
 }
 
 // NewSaasLicensePurchaseCreateRequest calls the generic SaasLicensePurchaseCreate builder with application/json body
+//
+// # NewSaasLicensePurchaseCreateRequest Create purchase
+//
+// OpenAPI documentation:
+//
+// Creates a purchase associated with license term.
 func NewSaasLicensePurchaseCreateRequest(server string, orgId int, licenseId string, termId string, body SaasLicensePurchaseCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -4247,6 +5109,12 @@ func NewSaasLicensePurchaseCreateRequest(server string, orgId int, licenseId str
 }
 
 // NewSaasLicensePurchaseCreateRequestWithBody generates requests for SaasLicensePurchaseCreate with any type of body
+//
+// # NewSaasLicensePurchaseCreateRequestWithBody Create purchase
+//
+// OpenAPI documentation:
+//
+// Creates a purchase associated with license term.
 func NewSaasLicensePurchaseCreateRequestWithBody(server string, orgId int, licenseId string, termId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -4297,6 +5165,12 @@ func NewSaasLicensePurchaseCreateRequestWithBody(server string, orgId int, licen
 }
 
 // NewSaasLicensePurchaseDeleteRequest generates requests for SaasLicensePurchaseDelete
+//
+// # NewSaasLicensePurchaseDeleteRequest Delete purchase
+//
+// OpenAPI documentation:
+//
+// Deletes a purchase associated with license term.
 func NewSaasLicensePurchaseDeleteRequest(server string, orgId int, licenseId string, termId string, id string) (*http.Request, error) {
 	var err error
 
@@ -4352,6 +5226,12 @@ func NewSaasLicensePurchaseDeleteRequest(server string, orgId int, licenseId str
 }
 
 // NewSaasLicensePurchaseShowRequest generates requests for SaasLicensePurchaseShow
+//
+// # NewSaasLicensePurchaseShowRequest Show purchase
+//
+// OpenAPI documentation:
+//
+// Retrieves a purchase identified by ID
 func NewSaasLicensePurchaseShowRequest(server string, orgId int, licenseId string, termId string, id string) (*http.Request, error) {
 	var err error
 
@@ -4407,6 +5287,12 @@ func NewSaasLicensePurchaseShowRequest(server string, orgId int, licenseId strin
 }
 
 // NewSaasLicensePurchaseUpdateRequest calls the generic SaasLicensePurchaseUpdate builder with application/json body
+//
+// # NewSaasLicensePurchaseUpdateRequest Update purchase
+//
+// OpenAPI documentation:
+//
+// Updates a purchase for given purchase ID.
 func NewSaasLicensePurchaseUpdateRequest(server string, orgId int, licenseId string, termId string, id string, body SaasLicensePurchaseUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -4418,6 +5304,12 @@ func NewSaasLicensePurchaseUpdateRequest(server string, orgId int, licenseId str
 }
 
 // NewSaasLicensePurchaseUpdateRequestWithBody generates requests for SaasLicensePurchaseUpdate with any type of body
+//
+// # NewSaasLicensePurchaseUpdateRequestWithBody Update purchase
+//
+// OpenAPI documentation:
+//
+// Updates a purchase for given purchase ID.
 func NewSaasLicensePurchaseUpdateRequestWithBody(server string, orgId int, licenseId string, termId string, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -4475,6 +5367,12 @@ func NewSaasLicensePurchaseUpdateRequestWithBody(server string, orgId int, licen
 }
 
 // NewSaasLicenseAllocationIndexRequest generates requests for SaasLicenseAllocationIndex
+//
+// # NewSaasLicenseAllocationIndexRequest List allocations
+//
+// OpenAPI documentation:
+//
+// Retrieves a list of allocations
 func NewSaasLicenseAllocationIndexRequest(server string, orgId int, licenseId string, termId string, purchaseId string) (*http.Request, error) {
 	var err error
 
@@ -4530,6 +5428,12 @@ func NewSaasLicenseAllocationIndexRequest(server string, orgId int, licenseId st
 }
 
 // NewSaasLicenseAllocationCreateRequest calls the generic SaasLicenseAllocationCreate builder with application/json body
+//
+// # NewSaasLicenseAllocationCreateRequest Create allocation
+//
+// OpenAPI documentation:
+//
+// Creates a new allocation
 func NewSaasLicenseAllocationCreateRequest(server string, orgId int, licenseId string, termId string, purchaseId string, body SaasLicenseAllocationCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -4541,6 +5445,12 @@ func NewSaasLicenseAllocationCreateRequest(server string, orgId int, licenseId s
 }
 
 // NewSaasLicenseAllocationCreateRequestWithBody generates requests for SaasLicenseAllocationCreate with any type of body
+//
+// # NewSaasLicenseAllocationCreateRequestWithBody Create allocation
+//
+// OpenAPI documentation:
+//
+// Creates a new allocation
 func NewSaasLicenseAllocationCreateRequestWithBody(server string, orgId int, licenseId string, termId string, purchaseId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -4598,6 +5508,12 @@ func NewSaasLicenseAllocationCreateRequestWithBody(server string, orgId int, lic
 }
 
 // NewSaasLicenseAllocationDeleteRequest generates requests for SaasLicenseAllocationDelete
+//
+// # NewSaasLicenseAllocationDeleteRequest Delete allocation
+//
+// OpenAPI documentation:
+//
+// Delete an existing allocation.
 func NewSaasLicenseAllocationDeleteRequest(server string, orgId int, licenseId string, termId string, purchaseId string, id string) (*http.Request, error) {
 	var err error
 
@@ -4660,6 +5576,12 @@ func NewSaasLicenseAllocationDeleteRequest(server string, orgId int, licenseId s
 }
 
 // NewSaasLicenseAllocationUpdateRequest calls the generic SaasLicenseAllocationUpdate builder with application/json body
+//
+// # NewSaasLicenseAllocationUpdateRequest Update allocation
+//
+// OpenAPI documentation:
+//
+// Update an existing allocation.
 func NewSaasLicenseAllocationUpdateRequest(server string, orgId int, licenseId string, termId string, purchaseId string, id string, body SaasLicenseAllocationUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -4671,6 +5593,12 @@ func NewSaasLicenseAllocationUpdateRequest(server string, orgId int, licenseId s
 }
 
 // NewSaasLicenseAllocationUpdateRequestWithBody generates requests for SaasLicenseAllocationUpdate with any type of body
+//
+// # NewSaasLicenseAllocationUpdateRequestWithBody Update allocation
+//
+// OpenAPI documentation:
+//
+// Update an existing allocation.
 func NewSaasLicenseAllocationUpdateRequestWithBody(server string, orgId int, licenseId string, termId string, purchaseId string, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -4735,6 +5663,12 @@ func NewSaasLicenseAllocationUpdateRequestWithBody(server string, orgId int, lic
 }
 
 // NewSaasManagedApplicationIndexRequest generates requests for SaasManagedApplicationIndex
+//
+// # NewSaasManagedApplicationIndexRequest List managed applications
+//
+// OpenAPI documentation:
+//
+// Retrieves a collection of managed applications.
 func NewSaasManagedApplicationIndexRequest(server string, orgId int, params *SaasManagedApplicationIndexParams) (*http.Request, error) {
 	var err error
 
@@ -4832,6 +5766,12 @@ func NewSaasManagedApplicationIndexRequest(server string, orgId int, params *Saa
 }
 
 // NewSaasManagedApplicationDeleteRequest generates requests for SaasManagedApplicationDelete
+//
+// # NewSaasManagedApplicationDeleteRequest Delete managed application
+//
+// OpenAPI documentation:
+//
+// Deletes a managed application identified by ID.
 func NewSaasManagedApplicationDeleteRequest(server string, orgId int, managedAppId string) (*http.Request, error) {
 	var err error
 
@@ -4873,6 +5813,12 @@ func NewSaasManagedApplicationDeleteRequest(server string, orgId int, managedApp
 }
 
 // NewSaasManagedApplicationShowRequest generates requests for SaasManagedApplicationShow
+//
+// # NewSaasManagedApplicationShowRequest Show managed application
+//
+// OpenAPI documentation:
+//
+// Retrieves a managed application identified by ID.
 func NewSaasManagedApplicationShowRequest(server string, orgId int, managedAppId string, params *SaasManagedApplicationShowParams) (*http.Request, error) {
 	var err error
 
@@ -4941,6 +5887,12 @@ func NewSaasManagedApplicationShowRequest(server string, orgId int, managedAppId
 }
 
 // NewSaasManagedApplicationUpdateRequest calls the generic SaasManagedApplicationUpdate builder with application/json body
+//
+// # NewSaasManagedApplicationUpdateRequest Update managed application
+//
+// OpenAPI documentation:
+//
+// Updates a managed application identified by ID.
 func NewSaasManagedApplicationUpdateRequest(server string, orgId int, managedAppId string, body SaasManagedApplicationUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -4952,6 +5904,12 @@ func NewSaasManagedApplicationUpdateRequest(server string, orgId int, managedApp
 }
 
 // NewSaasManagedApplicationUpdateRequestWithBody generates requests for SaasManagedApplicationUpdate with any type of body
+//
+// # NewSaasManagedApplicationUpdateRequestWithBody Update managed application
+//
+// OpenAPI documentation:
+//
+// Updates a managed application identified by ID.
 func NewSaasManagedApplicationUpdateRequestWithBody(server string, orgId int, managedAppId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -4995,6 +5953,12 @@ func NewSaasManagedApplicationUpdateRequestWithBody(server string, orgId int, ma
 }
 
 // NewSaasManagedApplicationIndexEventsRequest generates requests for SaasManagedApplicationIndexEvents
+//
+// # NewSaasManagedApplicationIndexEventsRequest List managed application's events
+//
+// OpenAPI documentation:
+//
+// Retrieves a managed application's events identified by managed application Id.
 func NewSaasManagedApplicationIndexEventsRequest(server string, orgId int, managedAppId string, params *SaasManagedApplicationIndexEventsParams) (*http.Request, error) {
 	var err error
 
@@ -5075,6 +6039,12 @@ func NewSaasManagedApplicationIndexEventsRequest(server string, orgId int, manag
 }
 
 // NewSaasManagedApplicationIndexUsersRequest generates requests for SaasManagedApplicationIndexUsers
+//
+// # NewSaasManagedApplicationIndexUsersRequest List managed application's users
+//
+// OpenAPI documentation:
+//
+// Retrieves a managed application's users identified by managed application Id.
 func NewSaasManagedApplicationIndexUsersRequest(server string, orgId int, managedAppId string, params *SaasManagedApplicationIndexUsersParams) (*http.Request, error) {
 	var err error
 
@@ -5167,6 +6137,12 @@ func NewSaasManagedApplicationIndexUsersRequest(server string, orgId int, manage
 }
 
 // NewSaasObjectDefinitionIndexRequest generates requests for SaasObjectDefinitionIndex
+//
+// # NewSaasObjectDefinitionIndexRequest List Object Definitions
+//
+// OpenAPI documentation:
+//
+// This endpoint retrieves a list of object definitions.
 func NewSaasObjectDefinitionIndexRequest(server string, orgId int, params *SaasObjectDefinitionIndexParams) (*http.Request, error) {
 	var err error
 
@@ -5240,6 +6216,12 @@ func NewSaasObjectDefinitionIndexRequest(server string, orgId int, params *SaasO
 }
 
 // NewSaasObjectDefinitionShowRequest generates requests for SaasObjectDefinitionShow
+//
+// # NewSaasObjectDefinitionShowRequest Show an object definition
+//
+// OpenAPI documentation:
+//
+// This endpoint retrieves a single object definition.
 func NewSaasObjectDefinitionShowRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -5281,6 +6263,12 @@ func NewSaasObjectDefinitionShowRequest(server string, orgId int, id string) (*h
 }
 
 // NewSaasSaaSDataIndexRequest generates requests for SaasSaaSDataIndex
+//
+// # NewSaasSaaSDataIndexRequest List SaaS data
+//
+// OpenAPI documentation:
+//
+// This endpoint retrieves a list of saas data.
 func NewSaasSaaSDataIndexRequest(server string, orgId int, params *SaasSaaSDataIndexParams) (*http.Request, error) {
 	var err error
 
@@ -5354,6 +6342,12 @@ func NewSaasSaaSDataIndexRequest(server string, orgId int, params *SaasSaaSDataI
 }
 
 // NewSaasSaaSDataCreateRequest calls the generic SaasSaaSDataCreate builder with application/json body
+//
+// # NewSaasSaaSDataCreateRequest Create SaaS data entry
+//
+// OpenAPI documentation:
+//
+// Resource to create a SaaS data entry in order to load data files.
 func NewSaasSaaSDataCreateRequest(server string, orgId int, body SaasSaaSDataCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -5365,6 +6359,12 @@ func NewSaasSaaSDataCreateRequest(server string, orgId int, body SaasSaaSDataCre
 }
 
 // NewSaasSaaSDataCreateRequestWithBody generates requests for SaasSaaSDataCreate with any type of body
+//
+// # NewSaasSaaSDataCreateRequestWithBody Create SaaS data entry
+//
+// OpenAPI documentation:
+//
+// Resource to create a SaaS data entry in order to load data files.
 func NewSaasSaaSDataCreateRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -5401,6 +6401,12 @@ func NewSaasSaaSDataCreateRequestWithBody(server string, orgId int, contentType 
 }
 
 // NewSaasSaaSDataShowRequest generates requests for SaasSaaSDataShow
+//
+// # NewSaasSaaSDataShowRequest Show SaaS data
+//
+// OpenAPI documentation:
+//
+// This endpoint retrieves a single SaaS data entry.
 func NewSaasSaaSDataShowRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -5442,6 +6448,12 @@ func NewSaasSaaSDataShowRequest(server string, orgId int, id string) (*http.Requ
 }
 
 // NewSaasSaaSDataUploadRequest calls the generic SaasSaaSDataUpload builder with application/json body
+//
+// # NewSaasSaaSDataUploadRequest Upload data
+//
+// OpenAPI documentation:
+//
+// The upload action into a SaaS data entry. Once data is upload to the entity, this endpoint will not allow you to call this action again.
 func NewSaasSaaSDataUploadRequest(server string, orgId int, id string, params *SaasSaaSDataUploadParams, body SaasSaaSDataUploadJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -5453,6 +6465,12 @@ func NewSaasSaaSDataUploadRequest(server string, orgId int, id string, params *S
 }
 
 // NewSaasSaaSDataUploadRequestWithBody generates requests for SaasSaaSDataUpload with any type of body
+//
+// # NewSaasSaaSDataUploadRequestWithBody Upload data
+//
+// OpenAPI documentation:
+//
+// The upload action into a SaaS data entry. Once data is upload to the entity, this endpoint will not allow you to call this action again.
 func NewSaasSaaSDataUploadRequestWithBody(server string, orgId int, id string, params *SaasSaaSDataUploadParams, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -5529,6 +6547,12 @@ func NewSaasSaaSDataUploadRequestWithBody(server string, orgId int, id string, p
 }
 
 // NewSaasMetricQueryEventCountsByTypeRequest generates requests for SaasMetricQueryEventCountsByType
+//
+// # NewSaasMetricQueryEventCountsByTypeRequest Event counts by type
+//
+// OpenAPI documentation:
+//
+// Retrieves the summarized total event counts for each action type in a sub application for a given managed application.
 func NewSaasMetricQueryEventCountsByTypeRequest(server string, orgId int, params *SaasMetricQueryEventCountsByTypeParams) (*http.Request, error) {
 	var err error
 
@@ -5614,6 +6638,12 @@ func NewSaasMetricQueryEventCountsByTypeRequest(server string, orgId int, params
 }
 
 // NewSaasMetricQueryTotalEventCountsRequest generates requests for SaasMetricQueryTotalEventCounts
+//
+// # NewSaasMetricQueryTotalEventCountsRequest Total event counts
+//
+// OpenAPI documentation:
+//
+// Retrieves the event counts across all users and all action types for each sub application associated with a managed application.
 func NewSaasMetricQueryTotalEventCountsRequest(server string, orgId int, params *SaasMetricQueryTotalEventCountsParams) (*http.Request, error) {
 	var err error
 
@@ -5679,6 +6709,12 @@ func NewSaasMetricQueryTotalEventCountsRequest(server string, orgId int, params 
 }
 
 // NewSaasMetricQueryUserCountsByEventsPerformedRequest generates requests for SaasMetricQueryUserCountsByEventsPerformed
+//
+// # NewSaasMetricQueryUserCountsByEventsPerformedRequest User counts by events performed
+//
+// OpenAPI documentation:
+//
+// Retrieves the counts of users grouped into ranges by the number of events of each type they have performed against a given sub application on a managed application.
 func NewSaasMetricQueryUserCountsByEventsPerformedRequest(server string, orgId int, params *SaasMetricQueryUserCountsByEventsPerformedParams) (*http.Request, error) {
 	var err error
 
@@ -5752,6 +6788,64 @@ func NewSaasMetricQueryUserCountsByEventsPerformedRequest(server string, orgId i
 }
 
 // NewSaasMetricQueryQueryRequest calls the generic SaasMetricQueryQuery builder with application/json body
+//
+// # NewSaasMetricQueryQueryRequest Query metrics service
+//
+// OpenAPI documentation:
+//
+// The query endpoint takes in a metric query request, pulls the relevant raw data from the
+//
+//	metrics service and, marshals the result into a query result.
+//
+// ## Stored Queries
+//
+// Here is a description of each default stored query available.
+// | queryName                        | Description                                                                                                                            |
+// |---------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
+// | departmentSpend                  | The amount spent per department within the scope of the managed application. This query requires organizational data to be available.  |
+// | applicationUsage                 | The number of active/inactive/never active app users within the activity threshold.                                                    |
+// | applicationUsageOverTime         | The number of active/inactive/never active app users over a given time period.                                                         |
+// | daysSinceActiveRange             | The number of active/inactive/never application users within the given time range.                                                     |
+// | licenseUsage                     | The number of active/inactive/never application users per managed application per license.                                             |
+// | licenseUsageOverTime             | The number of active/inactive/never application users per managed application per license over a given time period .                   |
+// | totalNumberOfUsers             | The number of total app users within the activity threshold.                                                                           |
+// | totalNumberOfUsersOverTime        | The number of total app users over a given time period.                                                                                |
+// | orgInfo                          | The estimated amount spent, number of active managed apps, licenses and total inactive, never active users for entire org are returned.|
+// | orgGroupSpend                    | The amount spent per department for each department in the org, sorted by amount desc                                                  |
+// | orgApplicationUsage              | The number of active/inactive/never active app users within the activity threshold for all apps in the org, sorted by total users desc.|
+//
+// ## Dimensions
+// Dimensions that the query can be split upon.
+// | Dimensions     | Description                                                                                                                                                             |
+// |----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+// | resourceType   | If there is more than one resourceType can be a value such as appUser. If there are more resourceTypes available, they show up in the resourceType dimension construct. |
+// | group          | The groups as defined by the organizational data. For example, if department is available, the data will be split by department.                                        |
+// | resourceStatus | If the resource, such as AppUser has a status of active, never active, or inactive, the result will be split along those lines.                                            |
+//
+// ## Granularity
+// | Granularity  | Description                                                                  |
+// |--------------|------------------------------------------------------------------------------|
+// | day          | Each data point represents 24 hours in UTC.                                  |
+// | month        | Each data point represents an entire calendar month of data.                 |
+// | firstOfMonth | Each data point represents the first of the month of each month of the year. |
+//
+// ## Metrics
+// | Granularity  | Description                                                                  |
+// |--------------|------------------------------------------------------------------------------|
+// | day          | Each data point represents 24 hours in UTC.                                  |
+// | month        | Each data point represents an entire calendar month of data.                 |
+// | firstOfMonth | Each data point represents the first of the month of each month of the year. |
+//
+// ## Filter
+// | Filter       | Description                                                       |
+// |--------------|-------------------------------------------------------------------|
+// | managedAppId | The managed application id                                        |
+// | date         | A date in the format YYYY-MM-DD                                   |
+// | sku          | This value allows the filtering down to a particular license sku. |
+//
+// ## Currency
+//
+// The currency (default is USD) can be set globally in Administration -> SaaS Settings -> General within app.flexera.com.
 func NewSaasMetricQueryQueryRequest(server string, orgId string, queryName SaasMetricQueryQueryParamsQueryName, body SaasMetricQueryQueryJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -5763,6 +6857,64 @@ func NewSaasMetricQueryQueryRequest(server string, orgId string, queryName SaasM
 }
 
 // NewSaasMetricQueryQueryRequestWithBody generates requests for SaasMetricQueryQuery with any type of body
+//
+// # NewSaasMetricQueryQueryRequestWithBody Query metrics service
+//
+// OpenAPI documentation:
+//
+// The query endpoint takes in a metric query request, pulls the relevant raw data from the
+//
+//	metrics service and, marshals the result into a query result.
+//
+// ## Stored Queries
+//
+// Here is a description of each default stored query available.
+// | queryName                        | Description                                                                                                                            |
+// |---------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
+// | departmentSpend                  | The amount spent per department within the scope of the managed application. This query requires organizational data to be available.  |
+// | applicationUsage                 | The number of active/inactive/never active app users within the activity threshold.                                                    |
+// | applicationUsageOverTime         | The number of active/inactive/never active app users over a given time period.                                                         |
+// | daysSinceActiveRange             | The number of active/inactive/never application users within the given time range.                                                     |
+// | licenseUsage                     | The number of active/inactive/never application users per managed application per license.                                             |
+// | licenseUsageOverTime             | The number of active/inactive/never application users per managed application per license over a given time period .                   |
+// | totalNumberOfUsers             | The number of total app users within the activity threshold.                                                                           |
+// | totalNumberOfUsersOverTime        | The number of total app users over a given time period.                                                                                |
+// | orgInfo                          | The estimated amount spent, number of active managed apps, licenses and total inactive, never active users for entire org are returned.|
+// | orgGroupSpend                    | The amount spent per department for each department in the org, sorted by amount desc                                                  |
+// | orgApplicationUsage              | The number of active/inactive/never active app users within the activity threshold for all apps in the org, sorted by total users desc.|
+//
+// ## Dimensions
+// Dimensions that the query can be split upon.
+// | Dimensions     | Description                                                                                                                                                             |
+// |----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+// | resourceType   | If there is more than one resourceType can be a value such as appUser. If there are more resourceTypes available, they show up in the resourceType dimension construct. |
+// | group          | The groups as defined by the organizational data. For example, if department is available, the data will be split by department.                                        |
+// | resourceStatus | If the resource, such as AppUser has a status of active, never active, or inactive, the result will be split along those lines.                                            |
+//
+// ## Granularity
+// | Granularity  | Description                                                                  |
+// |--------------|------------------------------------------------------------------------------|
+// | day          | Each data point represents 24 hours in UTC.                                  |
+// | month        | Each data point represents an entire calendar month of data.                 |
+// | firstOfMonth | Each data point represents the first of the month of each month of the year. |
+//
+// ## Metrics
+// | Granularity  | Description                                                                  |
+// |--------------|------------------------------------------------------------------------------|
+// | day          | Each data point represents 24 hours in UTC.                                  |
+// | month        | Each data point represents an entire calendar month of data.                 |
+// | firstOfMonth | Each data point represents the first of the month of each month of the year. |
+//
+// ## Filter
+// | Filter       | Description                                                       |
+// |--------------|-------------------------------------------------------------------|
+// | managedAppId | The managed application id                                        |
+// | date         | A date in the format YYYY-MM-DD                                   |
+// | sku          | This value allows the filtering down to a particular license sku. |
+//
+// ## Currency
+//
+// The currency (default is USD) can be set globally in Administration -> SaaS Settings -> General within app.flexera.com.
 func NewSaasMetricQueryQueryRequestWithBody(server string, orgId string, queryName SaasMetricQueryQueryParamsQueryName, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -5806,6 +6958,12 @@ func NewSaasMetricQueryQueryRequestWithBody(server string, orgId string, queryNa
 }
 
 // NewSaasUsageGroupIndexRequest generates requests for SaasUsageGroupIndex
+//
+// # NewSaasUsageGroupIndexRequest Retrieves a collection of usage groups
+//
+// OpenAPI documentation:
+//
+// Retrieves a collection of usage groups.
 func NewSaasUsageGroupIndexRequest(server string, orgId int, params *SaasUsageGroupIndexParams) (*http.Request, error) {
 	var err error
 
@@ -5891,6 +7049,12 @@ func NewSaasUsageGroupIndexRequest(server string, orgId int, params *SaasUsageGr
 }
 
 // NewSaasUsageGroupCreateRequest calls the generic SaasUsageGroupCreate builder with application/json body
+//
+// # NewSaasUsageGroupCreateRequest Create Usage group for the specified SaaS object
+//
+// OpenAPI documentation:
+//
+// Resource to Create a usage group for the specified SaaS object
 func NewSaasUsageGroupCreateRequest(server string, orgId int, body SaasUsageGroupCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -5902,6 +7066,12 @@ func NewSaasUsageGroupCreateRequest(server string, orgId int, body SaasUsageGrou
 }
 
 // NewSaasUsageGroupCreateRequestWithBody generates requests for SaasUsageGroupCreate with any type of body
+//
+// # NewSaasUsageGroupCreateRequestWithBody Create Usage group for the specified SaaS object
+//
+// OpenAPI documentation:
+//
+// Resource to Create a usage group for the specified SaaS object
 func NewSaasUsageGroupCreateRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -5938,6 +7108,12 @@ func NewSaasUsageGroupCreateRequestWithBody(server string, orgId int, contentTyp
 }
 
 // NewSaasUsageGroupDeleteRequest generates requests for SaasUsageGroupDelete
+//
+// # NewSaasUsageGroupDeleteRequest Delete an existing usage group for the specified SaaS object
+//
+// OpenAPI documentation:
+//
+// Delete an existing usage group for the specified SaaS object by ID.
 func NewSaasUsageGroupDeleteRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -5979,6 +7155,12 @@ func NewSaasUsageGroupDeleteRequest(server string, orgId int, id string) (*http.
 }
 
 // NewSaasUsageGroupShowRequest generates requests for SaasUsageGroupShow
+//
+// # NewSaasUsageGroupShowRequest Show an existing usage group for the specified SaaS object
+//
+// OpenAPI documentation:
+//
+// Retrieves a existing usage group for the specified SaaS object by ID.
 func NewSaasUsageGroupShowRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -6020,6 +7202,12 @@ func NewSaasUsageGroupShowRequest(server string, orgId int, id string) (*http.Re
 }
 
 // NewSaasUsageGroupUpdateRequest calls the generic SaasUsageGroupUpdate builder with application/json body
+//
+// # NewSaasUsageGroupUpdateRequest Update an existing usage group for the specified SaaS object
+//
+// OpenAPI documentation:
+//
+// Update an existing usage group for the specified SaaS object.
 func NewSaasUsageGroupUpdateRequest(server string, orgId int, id string, body SaasUsageGroupUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -6031,6 +7219,12 @@ func NewSaasUsageGroupUpdateRequest(server string, orgId int, id string, body Sa
 }
 
 // NewSaasUsageGroupUpdateRequestWithBody generates requests for SaasUsageGroupUpdate with any type of body
+//
+// # NewSaasUsageGroupUpdateRequestWithBody Update an existing usage group for the specified SaaS object
+//
+// OpenAPI documentation:
+//
+// Update an existing usage group for the specified SaaS object.
 func NewSaasUsageGroupUpdateRequestWithBody(server string, orgId int, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -6074,6 +7268,12 @@ func NewSaasUsageGroupUpdateRequestWithBody(server string, orgId int, id string,
 }
 
 // NewSaasUsageGroupCreateCostRequest calls the generic SaasUsageGroupCreateCost builder with application/json body
+//
+// # NewSaasUsageGroupCreateCostRequest Create a usage cost for the specified usage group
+//
+// OpenAPI documentation:
+//
+// Create a usage cost for the specified Usage Group
 func NewSaasUsageGroupCreateCostRequest(server string, orgId int, usageGroupID string, body SaasUsageGroupCreateCostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -6085,6 +7285,12 @@ func NewSaasUsageGroupCreateCostRequest(server string, orgId int, usageGroupID s
 }
 
 // NewSaasUsageGroupCreateCostRequestWithBody generates requests for SaasUsageGroupCreateCost with any type of body
+//
+// # NewSaasUsageGroupCreateCostRequestWithBody Create a usage cost for the specified usage group
+//
+// OpenAPI documentation:
+//
+// Create a usage cost for the specified Usage Group
 func NewSaasUsageGroupCreateCostRequestWithBody(server string, orgId int, usageGroupID string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -6128,6 +7334,12 @@ func NewSaasUsageGroupCreateCostRequestWithBody(server string, orgId int, usageG
 }
 
 // NewSaasUsageGroupDeleteCostRequest generates requests for SaasUsageGroupDeleteCost
+//
+// # NewSaasUsageGroupDeleteCostRequest Delete an existing usage cost for the specified Usage Cost object
+//
+// OpenAPI documentation:
+//
+// Delete an existing usage cost for the specified Usage Cost object
 func NewSaasUsageGroupDeleteCostRequest(server string, orgId int, usageGroupID string, costId string) (*http.Request, error) {
 	var err error
 
@@ -6176,6 +7388,12 @@ func NewSaasUsageGroupDeleteCostRequest(server string, orgId int, usageGroupID s
 }
 
 // NewSaasUsageGroupShowCostRequest generates requests for SaasUsageGroupShowCost
+//
+// # NewSaasUsageGroupShowCostRequest Show an existing usage cost for the specified Usage group object
+//
+// OpenAPI documentation:
+//
+// Show an existing cost details for the specified Usage group object
 func NewSaasUsageGroupShowCostRequest(server string, orgId int, usageGroupID string, costId string) (*http.Request, error) {
 	var err error
 
@@ -6224,6 +7442,12 @@ func NewSaasUsageGroupShowCostRequest(server string, orgId int, usageGroupID str
 }
 
 // NewSaasUsageGroupUpdateCostRequest calls the generic SaasUsageGroupUpdateCost builder with application/json body
+//
+// # NewSaasUsageGroupUpdateCostRequest Update an existing cost for the specified usage group
+//
+// OpenAPI documentation:
+//
+// Update an existing cost object for the specified Usage group object
 func NewSaasUsageGroupUpdateCostRequest(server string, orgId int, usageGroupID string, costId string, body SaasUsageGroupUpdateCostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -6235,6 +7459,12 @@ func NewSaasUsageGroupUpdateCostRequest(server string, orgId int, usageGroupID s
 }
 
 // NewSaasUsageGroupUpdateCostRequestWithBody generates requests for SaasUsageGroupUpdateCost with any type of body
+//
+// # NewSaasUsageGroupUpdateCostRequestWithBody Update an existing cost for the specified usage group
+//
+// OpenAPI documentation:
+//
+// Update an existing cost object for the specified Usage group object
 func NewSaasUsageGroupUpdateCostRequestWithBody(server string, orgId int, usageGroupID string, costId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -6285,6 +7515,12 @@ func NewSaasUsageGroupUpdateCostRequestWithBody(server string, orgId int, usageG
 }
 
 // NewSaasUsageMessageQueryIndexRequest generates requests for SaasUsageMessageQueryIndex
+//
+// NewSaasUsageMessageQueryIndexRequest Retrieve usage for the given period of time and for given usage group.
+//
+// OpenAPI documentation:
+//
+// Retrieves usage for the given period of time and usage group.
 func NewSaasUsageMessageQueryIndexRequest(server string, orgId int, params *SaasUsageMessageQueryIndexParams) (*http.Request, error) {
 	var err error
 

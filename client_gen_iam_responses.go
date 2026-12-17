@@ -275,10 +275,14 @@ type IamUpdateRequestBody3ResponseSignatureAlgorithm string
 //	provider
 type IamUpdateRequestBody3ResponseSignatureVerification string
 
+// IamUserInvitationIndexResponse contains the HTTP response and any decoded response body for IamUserInvitationIndex.
 type IamUserInvitationIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamInvitationCollection
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamInvitationCollection
 }
 
 // Status returns HTTPResponse.Status
@@ -305,10 +309,14 @@ func (r IamUserInvitationIndexResponse) ContentType() string {
 	return ""
 }
 
+// IamUserInvitationShowResponse contains the HTTP response and any decoded response body for IamUserInvitationShow.
 type IamUserInvitationShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamFlexeraIamInvitation
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamFlexeraIamInvitation
 }
 
 // Status returns HTTPResponse.Status
@@ -335,8 +343,11 @@ func (r IamUserInvitationShowResponse) ContentType() string {
 	return ""
 }
 
+// IamUserInvitationAcceptInvitationResponse contains the HTTP response and any decoded response body for IamUserInvitationAcceptInvitation.
 type IamUserInvitationAcceptInvitationResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -364,8 +375,11 @@ func (r IamUserInvitationAcceptInvitationResponse) ContentType() string {
 	return ""
 }
 
+// IamUserInvitationDeclineInvitationResponse contains the HTTP response and any decoded response body for IamUserInvitationDeclineInvitation.
 type IamUserInvitationDeclineInvitationResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -393,10 +407,14 @@ func (r IamUserInvitationDeclineInvitationResponse) ContentType() string {
 	return ""
 }
 
+// IamOrganizationShowResponse contains the HTTP response and any decoded response body for IamOrganizationShow.
 type IamOrganizationShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamOrganization
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamOrganization
 }
 
 // Status returns HTTPResponse.Status
@@ -423,10 +441,14 @@ func (r IamOrganizationShowResponse) ContentType() string {
 	return ""
 }
 
+// IamAccessPolicyIndexResponse contains the HTTP response and any decoded response body for IamAccessPolicyIndex.
 type IamAccessPolicyIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamAccessPolicyList
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamAccessPolicyList
 }
 
 // Status returns HTTPResponse.Status
@@ -453,10 +475,14 @@ func (r IamAccessPolicyIndexResponse) ContentType() string {
 	return ""
 }
 
+// IamAccessPolicyCreateResponse contains the HTTP response and any decoded response body for IamAccessPolicyCreate.
 type IamAccessPolicyCreateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON201      *IamCreateResponseBody
+	// JSON201 contains the decoded response for the matching status and content type.
+	JSON201 *IamCreateResponseBody
 }
 
 // Status returns HTTPResponse.Status
@@ -483,10 +509,14 @@ func (r IamAccessPolicyCreateResponse) ContentType() string {
 	return ""
 }
 
+// IamAccessPolicyGetUserAccessPoliciesResponse contains the HTTP response and any decoded response body for IamAccessPolicyGetUserAccessPolicies.
 type IamAccessPolicyGetUserAccessPoliciesResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamUserAccessPoliciesResult
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamUserAccessPoliciesResult
 }
 
 // Status returns HTTPResponse.Status
@@ -513,8 +543,11 @@ func (r IamAccessPolicyGetUserAccessPoliciesResponse) ContentType() string {
 	return ""
 }
 
+// IamAccessPolicyDeleteResponse contains the HTTP response and any decoded response body for IamAccessPolicyDelete.
 type IamAccessPolicyDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -542,10 +575,14 @@ func (r IamAccessPolicyDeleteResponse) ContentType() string {
 	return ""
 }
 
+// IamAccessPolicyShowResponse contains the HTTP response and any decoded response body for IamAccessPolicyShow.
 type IamAccessPolicyShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamAccessPolicy
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamAccessPolicy
 }
 
 // Status returns HTTPResponse.Status
@@ -572,8 +609,11 @@ func (r IamAccessPolicyShowResponse) ContentType() string {
 	return ""
 }
 
+// IamAccessPolicyUpdateResponse contains the HTTP response and any decoded response body for IamAccessPolicyUpdate.
 type IamAccessPolicyUpdateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -601,10 +641,14 @@ func (r IamAccessPolicyUpdateResponse) ContentType() string {
 	return ""
 }
 
+// IamAccessRuleIndexResponse contains the HTTP response and any decoded response body for IamAccessRuleIndex.
 type IamAccessRuleIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamAccessRuleList
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamAccessRuleList
 }
 
 // Status returns HTTPResponse.Status
@@ -631,8 +675,11 @@ func (r IamAccessRuleIndexResponse) ContentType() string {
 	return ""
 }
 
+// IamAccessRuleGrantResponse contains the HTTP response and any decoded response body for IamAccessRuleGrant.
 type IamAccessRuleGrantResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -660,8 +707,11 @@ func (r IamAccessRuleGrantResponse) ContentType() string {
 	return ""
 }
 
+// IamAccessRuleRevokeResponse contains the HTTP response and any decoded response body for IamAccessRuleRevoke.
 type IamAccessRuleRevokeResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -689,10 +739,14 @@ func (r IamAccessRuleRevokeResponse) ContentType() string {
 	return ""
 }
 
+// IamAPIEventIndexResponse contains the HTTP response and any decoded response body for IamAPIEventIndex.
 type IamAPIEventIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamAPIEventCollection
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamAPIEventCollection
 }
 
 // Status returns HTTPResponse.Status
@@ -719,10 +773,14 @@ func (r IamAPIEventIndexResponse) ContentType() string {
 	return ""
 }
 
+// IamCapabilityIndexResponse contains the HTTP response and any decoded response body for IamCapabilityIndex.
 type IamCapabilityIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamCapabilityCollection
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamCapabilityCollection
 }
 
 // Status returns HTTPResponse.Status
@@ -749,10 +807,14 @@ func (r IamCapabilityIndexResponse) ContentType() string {
 	return ""
 }
 
+// IamCapabilityShowResponse contains the HTTP response and any decoded response body for IamCapabilityShow.
 type IamCapabilityShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamFlexeraIamCapability
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamFlexeraIamCapability
 }
 
 // Status returns HTTPResponse.Status
@@ -779,10 +841,14 @@ func (r IamCapabilityShowResponse) ContentType() string {
 	return ""
 }
 
+// IamContractsIndexResponse contains the HTTP response and any decoded response body for IamContractsIndex.
 type IamContractsIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *[]IamContract
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *[]IamContract
 }
 
 // Status returns HTTPResponse.Status
@@ -809,10 +875,14 @@ func (r IamContractsIndexResponse) ContentType() string {
 	return ""
 }
 
+// IamContractsCreateResponse contains the HTTP response and any decoded response body for IamContractsCreate.
 type IamContractsCreateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON201      *IamContract
+	// JSON201 contains the decoded response for the matching status and content type.
+	JSON201 *IamContract
 }
 
 // Status returns HTTPResponse.Status
@@ -839,8 +909,11 @@ func (r IamContractsCreateResponse) ContentType() string {
 	return ""
 }
 
+// IamContractsDeleteResponse contains the HTTP response and any decoded response body for IamContractsDelete.
 type IamContractsDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -868,10 +941,14 @@ func (r IamContractsDeleteResponse) ContentType() string {
 	return ""
 }
 
+// IamContractsShowResponse contains the HTTP response and any decoded response body for IamContractsShow.
 type IamContractsShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamContract
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamContract
 }
 
 // Status returns HTTPResponse.Status
@@ -898,8 +975,11 @@ func (r IamContractsShowResponse) ContentType() string {
 	return ""
 }
 
+// IamContractsUpdateResponse contains the HTTP response and any decoded response body for IamContractsUpdate.
 type IamContractsUpdateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -927,8 +1007,11 @@ func (r IamContractsUpdateResponse) ContentType() string {
 	return ""
 }
 
+// IamContractsActivationResponse contains the HTTP response and any decoded response body for IamContractsActivation.
 type IamContractsActivationResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -956,10 +1039,14 @@ func (r IamContractsActivationResponse) ContentType() string {
 	return ""
 }
 
+// IamCustomizationTypeIndexResponse contains the HTTP response and any decoded response body for IamCustomizationTypeIndex.
 type IamCustomizationTypeIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamCustomizationTypeList
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamCustomizationTypeList
 }
 
 // Status returns HTTPResponse.Status
@@ -986,10 +1073,14 @@ func (r IamCustomizationTypeIndexResponse) ContentType() string {
 	return ""
 }
 
+// IamCustomizationTypeShowResponse contains the HTTP response and any decoded response body for IamCustomizationTypeShow.
 type IamCustomizationTypeShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamFlexeraIamCustomizationType
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamFlexeraIamCustomizationType
 }
 
 // Status returns HTTPResponse.Status
@@ -1016,10 +1107,14 @@ func (r IamCustomizationTypeShowResponse) ContentType() string {
 	return ""
 }
 
+// IamCustomizationIndexResponse contains the HTTP response and any decoded response body for IamCustomizationIndex.
 type IamCustomizationIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamCustomizationList
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamCustomizationList
 }
 
 // Status returns HTTPResponse.Status
@@ -1046,10 +1141,14 @@ func (r IamCustomizationIndexResponse) ContentType() string {
 	return ""
 }
 
+// IamCustomizationUpdateResponse contains the HTTP response and any decoded response body for IamCustomizationUpdate.
 type IamCustomizationUpdateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamCustomizationUpdateResultList
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamCustomizationUpdateResultList
 }
 
 // Status returns HTTPResponse.Status
@@ -1076,10 +1175,14 @@ func (r IamCustomizationUpdateResponse) ContentType() string {
 	return ""
 }
 
+// IamCustomizationShowResponse contains the HTTP response and any decoded response body for IamCustomizationShow.
 type IamCustomizationShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamFlexeraIamCustomization
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamFlexeraIamCustomization
 }
 
 // Status returns HTTPResponse.Status
@@ -1106,10 +1209,14 @@ func (r IamCustomizationShowResponse) ContentType() string {
 	return ""
 }
 
+// IamEventIndexResponse contains the HTTP response and any decoded response body for IamEventIndex.
 type IamEventIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamEventCollection
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamEventCollection
 }
 
 // Status returns HTTPResponse.Status
@@ -1136,10 +1243,14 @@ func (r IamEventIndexResponse) ContentType() string {
 	return ""
 }
 
+// IamGroupIndexResponse contains the HTTP response and any decoded response body for IamGroupIndex.
 type IamGroupIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamGroupList
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamGroupList
 }
 
 // Status returns HTTPResponse.Status
@@ -1166,10 +1277,14 @@ func (r IamGroupIndexResponse) ContentType() string {
 	return ""
 }
 
+// IamGroupCreateResponse contains the HTTP response and any decoded response body for IamGroupCreate.
 type IamGroupCreateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON201      *IamFlexeraIamOrgGroup
+	// JSON201 contains the decoded response for the matching status and content type.
+	JSON201 *IamFlexeraIamOrgGroup
 }
 
 // Status returns HTTPResponse.Status
@@ -1196,10 +1311,14 @@ func (r IamGroupCreateResponse) ContentType() string {
 	return ""
 }
 
+// IamGroupMembershipIndexResponse contains the HTTP response and any decoded response body for IamGroupMembershipIndex.
 type IamGroupMembershipIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamGroupMembershipCollection
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamGroupMembershipCollection
 }
 
 // Status returns HTTPResponse.Status
@@ -1226,10 +1345,14 @@ func (r IamGroupMembershipIndexResponse) ContentType() string {
 	return ""
 }
 
+// IamGroupMembershipCreateResponse contains the HTTP response and any decoded response body for IamGroupMembershipCreate.
 type IamGroupMembershipCreateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON201      *IamGroupMembershipCollection
+	// JSON201 contains the decoded response for the matching status and content type.
+	JSON201 *IamGroupMembershipCollection
 }
 
 // Status returns HTTPResponse.Status
@@ -1256,8 +1379,11 @@ func (r IamGroupMembershipCreateResponse) ContentType() string {
 	return ""
 }
 
+// IamGroupMembershipReplaceResponse contains the HTTP response and any decoded response body for IamGroupMembershipReplace.
 type IamGroupMembershipReplaceResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1285,8 +1411,11 @@ func (r IamGroupMembershipReplaceResponse) ContentType() string {
 	return ""
 }
 
+// IamGroupMembershipDeleteResponse contains the HTTP response and any decoded response body for IamGroupMembershipDelete.
 type IamGroupMembershipDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1314,8 +1443,11 @@ func (r IamGroupMembershipDeleteResponse) ContentType() string {
 	return ""
 }
 
+// IamGroupDeleteResponse contains the HTTP response and any decoded response body for IamGroupDelete.
 type IamGroupDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1343,10 +1475,14 @@ func (r IamGroupDeleteResponse) ContentType() string {
 	return ""
 }
 
+// IamGroupShowResponse contains the HTTP response and any decoded response body for IamGroupShow.
 type IamGroupShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamFlexeraIamOrgGroup
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamFlexeraIamOrgGroup
 }
 
 // Status returns HTTPResponse.Status
@@ -1373,10 +1509,14 @@ func (r IamGroupShowResponse) ContentType() string {
 	return ""
 }
 
+// IamGroupUpdateResponse contains the HTTP response and any decoded response body for IamGroupUpdate.
 type IamGroupUpdateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamFlexeraIamOrgGroup
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamFlexeraIamOrgGroup
 }
 
 // Status returns HTTPResponse.Status
@@ -1403,10 +1543,14 @@ func (r IamGroupUpdateResponse) ContentType() string {
 	return ""
 }
 
+// IamSAML2SingleIdentityProviderShowResponse contains the HTTP response and any decoded response body for IamSAML2SingleIdentityProviderShow.
 type IamSAML2SingleIdentityProviderShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamSingleIdentityProviderID
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamSingleIdentityProviderID
 }
 
 // Status returns HTTPResponse.Status
@@ -1433,10 +1577,14 @@ func (r IamSAML2SingleIdentityProviderShowResponse) ContentType() string {
 	return ""
 }
 
+// IamSAML2IdentityProviderIndexResponse contains the HTTP response and any decoded response body for IamSAML2IdentityProviderIndex.
 type IamSAML2IdentityProviderIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamIdentityProviderCollection
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamIdentityProviderCollection
 }
 
 // Status returns HTTPResponse.Status
@@ -1463,10 +1611,14 @@ func (r IamSAML2IdentityProviderIndexResponse) ContentType() string {
 	return ""
 }
 
+// IamSAML2IdentityProviderCreateResponse contains the HTTP response and any decoded response body for IamSAML2IdentityProviderCreate.
 type IamSAML2IdentityProviderCreateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON201      *IamCreateResponseBody
+	// JSON201 contains the decoded response for the matching status and content type.
+	JSON201 *IamCreateResponseBody
 }
 
 // Status returns HTTPResponse.Status
@@ -1493,10 +1645,14 @@ func (r IamSAML2IdentityProviderCreateResponse) ContentType() string {
 	return ""
 }
 
+// IamSAML2DomainIndexResponse contains the HTTP response and any decoded response body for IamSAML2DomainIndex.
 type IamSAML2DomainIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamDomainCollection
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamDomainCollection
 }
 
 // Status returns HTTPResponse.Status
@@ -1523,10 +1679,14 @@ func (r IamSAML2DomainIndexResponse) ContentType() string {
 	return ""
 }
 
+// IamSAML2DomainRegisterResponse contains the HTTP response and any decoded response body for IamSAML2DomainRegister.
 type IamSAML2DomainRegisterResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON201      *IamRegisterResponseBody
+	// JSON201 contains the decoded response for the matching status and content type.
+	JSON201 *IamRegisterResponseBody
 }
 
 // Status returns HTTPResponse.Status
@@ -1553,8 +1713,11 @@ func (r IamSAML2DomainRegisterResponse) ContentType() string {
 	return ""
 }
 
+// IamSAML2DomainDeleteResponse contains the HTTP response and any decoded response body for IamSAML2DomainDelete.
 type IamSAML2DomainDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1582,10 +1745,14 @@ func (r IamSAML2DomainDeleteResponse) ContentType() string {
 	return ""
 }
 
+// IamSAML2DomainShowResponse contains the HTTP response and any decoded response body for IamSAML2DomainShow.
 type IamSAML2DomainShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamDomain
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamDomain
 }
 
 // Status returns HTTPResponse.Status
@@ -1612,10 +1779,14 @@ func (r IamSAML2DomainShowResponse) ContentType() string {
 	return ""
 }
 
+// IamSAML2DomainVerifyResponse contains the HTTP response and any decoded response body for IamSAML2DomainVerify.
 type IamSAML2DomainVerifyResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamDomain
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamDomain
 }
 
 // Status returns HTTPResponse.Status
@@ -1642,10 +1813,14 @@ func (r IamSAML2DomainVerifyResponse) ContentType() string {
 	return ""
 }
 
+// IamSAML2IdentityProviderSigningKeyIndexResponse contains the HTTP response and any decoded response body for IamSAML2IdentityProviderSigningKeyIndex.
 type IamSAML2IdentityProviderSigningKeyIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamSAML2IdentityProviderSigningKeyCollection
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamSAML2IdentityProviderSigningKeyCollection
 }
 
 // Status returns HTTPResponse.Status
@@ -1672,10 +1847,14 @@ func (r IamSAML2IdentityProviderSigningKeyIndexResponse) ContentType() string {
 	return ""
 }
 
+// IamSAML2IdentityProviderSigningKeyGenerateResponse contains the HTTP response and any decoded response body for IamSAML2IdentityProviderSigningKeyGenerate.
 type IamSAML2IdentityProviderSigningKeyGenerateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON201      *IamGenerateResponseBody
+	// JSON201 contains the decoded response for the matching status and content type.
+	JSON201 *IamGenerateResponseBody
 }
 
 // Status returns HTTPResponse.Status
@@ -1702,10 +1881,14 @@ func (r IamSAML2IdentityProviderSigningKeyGenerateResponse) ContentType() string
 	return ""
 }
 
+// IamSAML2IdentityProviderSigningKeyShowResponse contains the HTTP response and any decoded response body for IamSAML2IdentityProviderSigningKeyShow.
 type IamSAML2IdentityProviderSigningKeyShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamFlexeraIamSaml2IdentityProviderSigningKey
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamFlexeraIamSaml2IdentityProviderSigningKey
 }
 
 // Status returns HTTPResponse.Status
@@ -1732,8 +1915,11 @@ func (r IamSAML2IdentityProviderSigningKeyShowResponse) ContentType() string {
 	return ""
 }
 
+// IamSAML2IdentityProviderDeleteResponse contains the HTTP response and any decoded response body for IamSAML2IdentityProviderDelete.
 type IamSAML2IdentityProviderDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1761,10 +1947,14 @@ func (r IamSAML2IdentityProviderDeleteResponse) ContentType() string {
 	return ""
 }
 
+// IamSAML2IdentityProviderShowResponse contains the HTTP response and any decoded response body for IamSAML2IdentityProviderShow.
 type IamSAML2IdentityProviderShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamFlexeraIamIdentityProvider
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamFlexeraIamIdentityProvider
 }
 
 // Status returns HTTPResponse.Status
@@ -1791,8 +1981,11 @@ func (r IamSAML2IdentityProviderShowResponse) ContentType() string {
 	return ""
 }
 
+// IamSAML2IdentityProviderUpdateResponse contains the HTTP response and any decoded response body for IamSAML2IdentityProviderUpdate.
 type IamSAML2IdentityProviderUpdateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1820,8 +2013,11 @@ func (r IamSAML2IdentityProviderUpdateResponse) ContentType() string {
 	return ""
 }
 
+// IamSAML2IdentityProviderMetadataResponse contains the HTTP response and any decoded response body for IamSAML2IdentityProviderMetadata.
 type IamSAML2IdentityProviderMetadataResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1849,10 +2045,14 @@ func (r IamSAML2IdentityProviderMetadataResponse) ContentType() string {
 	return ""
 }
 
+// IamOrganizationInvitationIndexResponse contains the HTTP response and any decoded response body for IamOrganizationInvitationIndex.
 type IamOrganizationInvitationIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamInvitationCollection
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamInvitationCollection
 }
 
 // Status returns HTTPResponse.Status
@@ -1879,8 +2079,11 @@ func (r IamOrganizationInvitationIndexResponse) ContentType() string {
 	return ""
 }
 
+// IamOrganizationInvitationCreateResponse contains the HTTP response and any decoded response body for IamOrganizationInvitationCreate.
 type IamOrganizationInvitationCreateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1908,8 +2111,11 @@ func (r IamOrganizationInvitationCreateResponse) ContentType() string {
 	return ""
 }
 
+// IamOrganizationInvitationDeleteResponse contains the HTTP response and any decoded response body for IamOrganizationInvitationDelete.
 type IamOrganizationInvitationDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1937,10 +2143,14 @@ func (r IamOrganizationInvitationDeleteResponse) ContentType() string {
 	return ""
 }
 
+// IamOrganizationInvitationShowResponse contains the HTTP response and any decoded response body for IamOrganizationInvitationShow.
 type IamOrganizationInvitationShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamFlexeraIamInvitation
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamFlexeraIamInvitation
 }
 
 // Status returns HTTPResponse.Status
@@ -1967,8 +2177,11 @@ func (r IamOrganizationInvitationShowResponse) ContentType() string {
 	return ""
 }
 
+// IamOrganizationInvitationResendResponse contains the HTTP response and any decoded response body for IamOrganizationInvitationResend.
 type IamOrganizationInvitationResendResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1996,10 +2209,14 @@ func (r IamOrganizationInvitationResendResponse) ContentType() string {
 	return ""
 }
 
+// IamIPAccessControlIndexRulesResponse contains the HTTP response and any decoded response body for IamIPAccessControlIndexRules.
 type IamIPAccessControlIndexRulesResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamIPAccessControlRuleList
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamIPAccessControlRuleList
 }
 
 // Status returns HTTPResponse.Status
@@ -2026,8 +2243,11 @@ func (r IamIPAccessControlIndexRulesResponse) ContentType() string {
 	return ""
 }
 
+// IamIPAccessControlReplaceRulesResponse contains the HTTP response and any decoded response body for IamIPAccessControlReplaceRules.
 type IamIPAccessControlReplaceRulesResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -2055,10 +2275,14 @@ func (r IamIPAccessControlReplaceRulesResponse) ContentType() string {
 	return ""
 }
 
+// IamOrgLoginPolicyShowResponse contains the HTTP response and any decoded response body for IamOrgLoginPolicyShow.
 type IamOrgLoginPolicyShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamOrgLoginPolicy
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamOrgLoginPolicy
 }
 
 // Status returns HTTPResponse.Status
@@ -2085,8 +2309,11 @@ func (r IamOrgLoginPolicyShowResponse) ContentType() string {
 	return ""
 }
 
+// IamOrgLoginPolicyUpdateResponse contains the HTTP response and any decoded response body for IamOrgLoginPolicyUpdate.
 type IamOrgLoginPolicyUpdateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -2114,10 +2341,14 @@ func (r IamOrgLoginPolicyUpdateResponse) ContentType() string {
 	return ""
 }
 
+// IamOrganizationShowMspResponse contains the HTTP response and any decoded response body for IamOrganizationShowMsp.
 type IamOrganizationShowMspResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamOrganization
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamOrganization
 }
 
 // Status returns HTTPResponse.Status
@@ -2144,10 +2375,14 @@ func (r IamOrganizationShowMspResponse) ContentType() string {
 	return ""
 }
 
+// IamProjectIndexResponse contains the HTTP response and any decoded response body for IamProjectIndex.
 type IamProjectIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamProjectCollection
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamProjectCollection
 }
 
 // Status returns HTTPResponse.Status
@@ -2174,10 +2409,14 @@ func (r IamProjectIndexResponse) ContentType() string {
 	return ""
 }
 
+// IamRoleIndexResponse contains the HTTP response and any decoded response body for IamRoleIndex.
 type IamRoleIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamRoleCollection
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamRoleCollection
 }
 
 // Status returns HTTPResponse.Status
@@ -2204,10 +2443,14 @@ func (r IamRoleIndexResponse) ContentType() string {
 	return ""
 }
 
+// IamRoleShowResponse contains the HTTP response and any decoded response body for IamRoleShow.
 type IamRoleShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamFlexeraIamRoleMedia
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamFlexeraIamRoleMedia
 }
 
 // Status returns HTTPResponse.Status
@@ -2234,10 +2477,14 @@ func (r IamRoleShowResponse) ContentType() string {
 	return ""
 }
 
+// IamServiceAccountIndexResponse contains the HTTP response and any decoded response body for IamServiceAccountIndex.
 type IamServiceAccountIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamServiceAccountCollection
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamServiceAccountCollection
 }
 
 // Status returns HTTPResponse.Status
@@ -2264,8 +2511,11 @@ func (r IamServiceAccountIndexResponse) ContentType() string {
 	return ""
 }
 
+// IamServiceAccountCreateResponse contains the HTTP response and any decoded response body for IamServiceAccountCreate.
 type IamServiceAccountCreateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -2293,8 +2543,11 @@ func (r IamServiceAccountCreateResponse) ContentType() string {
 	return ""
 }
 
+// IamServiceAccountDeleteResponse contains the HTTP response and any decoded response body for IamServiceAccountDelete.
 type IamServiceAccountDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -2322,10 +2575,14 @@ func (r IamServiceAccountDeleteResponse) ContentType() string {
 	return ""
 }
 
+// IamServiceAccountShowResponse contains the HTTP response and any decoded response body for IamServiceAccountShow.
 type IamServiceAccountShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamFlexeraIamServiceAccount
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamFlexeraIamServiceAccount
 }
 
 // Status returns HTTPResponse.Status
@@ -2352,8 +2609,11 @@ func (r IamServiceAccountShowResponse) ContentType() string {
 	return ""
 }
 
+// IamServiceAccountUpdateResponse contains the HTTP response and any decoded response body for IamServiceAccountUpdate.
 type IamServiceAccountUpdateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -2381,10 +2641,14 @@ func (r IamServiceAccountUpdateResponse) ContentType() string {
 	return ""
 }
 
+// IamServiceAccountClientIndexResponse contains the HTTP response and any decoded response body for IamServiceAccountClientIndex.
 type IamServiceAccountClientIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamServiceAccountClientCollection
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamServiceAccountClientCollection
 }
 
 // Status returns HTTPResponse.Status
@@ -2411,10 +2675,14 @@ func (r IamServiceAccountClientIndexResponse) ContentType() string {
 	return ""
 }
 
+// IamServiceAccountClientCreateResponse contains the HTTP response and any decoded response body for IamServiceAccountClientCreate.
 type IamServiceAccountClientCreateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON201      *IamFlexeraIamServiceAccountClient
+	// JSON201 contains the decoded response for the matching status and content type.
+	JSON201 *IamFlexeraIamServiceAccountClient
 }
 
 // Status returns HTTPResponse.Status
@@ -2441,8 +2709,11 @@ func (r IamServiceAccountClientCreateResponse) ContentType() string {
 	return ""
 }
 
+// IamServiceAccountClientDeleteResponse contains the HTTP response and any decoded response body for IamServiceAccountClientDelete.
 type IamServiceAccountClientDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -2470,10 +2741,14 @@ func (r IamServiceAccountClientDeleteResponse) ContentType() string {
 	return ""
 }
 
+// IamServiceAccountClientShowResponse contains the HTTP response and any decoded response body for IamServiceAccountClientShow.
 type IamServiceAccountClientShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamFlexeraIamServiceAccountClient
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamFlexeraIamServiceAccountClient
 }
 
 // Status returns HTTPResponse.Status
@@ -2500,8 +2775,11 @@ func (r IamServiceAccountClientShowResponse) ContentType() string {
 	return ""
 }
 
+// IamServiceAccountClientDeleteOldSecretResponse contains the HTTP response and any decoded response body for IamServiceAccountClientDeleteOldSecret.
 type IamServiceAccountClientDeleteOldSecretResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -2529,10 +2807,14 @@ func (r IamServiceAccountClientDeleteOldSecretResponse) ContentType() string {
 	return ""
 }
 
+// IamServiceAccountClientRotateResponse contains the HTTP response and any decoded response body for IamServiceAccountClientRotate.
 type IamServiceAccountClientRotateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamFlexeraIamServiceAccountClient
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamFlexeraIamServiceAccountClient
 }
 
 // Status returns HTTPResponse.Status
@@ -2559,10 +2841,14 @@ func (r IamServiceAccountClientRotateResponse) ContentType() string {
 	return ""
 }
 
+// IamServiceAccountClientIndexClientSecretsResponse contains the HTTP response and any decoded response body for IamServiceAccountClientIndexClientSecrets.
 type IamServiceAccountClientIndexClientSecretsResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamServiceAccountClientSecretList
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamServiceAccountClientSecretList
 }
 
 // Status returns HTTPResponse.Status
@@ -2589,10 +2875,14 @@ func (r IamServiceAccountClientIndexClientSecretsResponse) ContentType() string 
 	return ""
 }
 
+// IamUserIndexResponse contains the HTTP response and any decoded response body for IamUserIndex.
 type IamUserIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamUserList
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamUserList
 }
 
 // Status returns HTTPResponse.Status
@@ -2619,10 +2909,14 @@ func (r IamUserIndexResponse) ContentType() string {
 	return ""
 }
 
+// IamUserCreateResponse contains the HTTP response and any decoded response body for IamUserCreate.
 type IamUserCreateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamCreateResponseBody2
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamCreateResponseBody2
 }
 
 // Status returns HTTPResponse.Status
@@ -2649,8 +2943,11 @@ func (r IamUserCreateResponse) ContentType() string {
 	return ""
 }
 
+// IamUserDeleteResponse contains the HTTP response and any decoded response body for IamUserDelete.
 type IamUserDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -2678,10 +2975,14 @@ func (r IamUserDeleteResponse) ContentType() string {
 	return ""
 }
 
+// IamUserShowResponse contains the HTTP response and any decoded response body for IamUserShow.
 type IamUserShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamFlexeraIamUser
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamFlexeraIamUser
 }
 
 // Status returns HTTPResponse.Status
@@ -2708,10 +3009,14 @@ func (r IamUserShowResponse) ContentType() string {
 	return ""
 }
 
+// IamUserUpdateResponse contains the HTTP response and any decoded response body for IamUserUpdate.
 type IamUserUpdateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamFlexeraIamUser
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamFlexeraIamUser
 }
 
 // Status returns HTTPResponse.Status
@@ -2738,10 +3043,14 @@ func (r IamUserUpdateResponse) ContentType() string {
 	return ""
 }
 
+// IamUserUserGroupsResponse contains the HTTP response and any decoded response body for IamUserUserGroups.
 type IamUserUserGroupsResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamUserGroupList
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamUserGroupList
 }
 
 // Status returns HTTPResponse.Status
@@ -2768,8 +3077,11 @@ func (r IamUserUserGroupsResponse) ContentType() string {
 	return ""
 }
 
+// IamRefreshTokenRevokeAllResponse contains the HTTP response and any decoded response body for IamRefreshTokenRevokeAll.
 type IamRefreshTokenRevokeAllResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -2797,10 +3109,14 @@ func (r IamRefreshTokenRevokeAllResponse) ContentType() string {
 	return ""
 }
 
+// IamRefreshTokenIndexResponse contains the HTTP response and any decoded response body for IamRefreshTokenIndex.
 type IamRefreshTokenIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *[]IamFlexeraIamRefreshToken
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *[]IamFlexeraIamRefreshToken
 }
 
 // Status returns HTTPResponse.Status
@@ -2827,8 +3143,11 @@ func (r IamRefreshTokenIndexResponse) ContentType() string {
 	return ""
 }
 
+// IamRefreshTokenRevokeResponse contains the HTTP response and any decoded response body for IamRefreshTokenRevoke.
 type IamRefreshTokenRevokeResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -2856,10 +3175,14 @@ func (r IamRefreshTokenRevokeResponse) ContentType() string {
 	return ""
 }
 
+// IamRefreshTokenShowResponse contains the HTTP response and any decoded response body for IamRefreshTokenShow.
 type IamRefreshTokenShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamFlexeraIamRefreshToken
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamFlexeraIamRefreshToken
 }
 
 // Status returns HTTPResponse.Status
@@ -2886,10 +3209,14 @@ func (r IamRefreshTokenShowResponse) ContentType() string {
 	return ""
 }
 
+// IamUserProfileShowResponse contains the HTTP response and any decoded response body for IamUserProfileShow.
 type IamUserProfileShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamUserProfile
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamUserProfile
 }
 
 // Status returns HTTPResponse.Status
@@ -2916,10 +3243,14 @@ func (r IamUserProfileShowResponse) ContentType() string {
 	return ""
 }
 
+// IamUserProfileUpdateResponse contains the HTTP response and any decoded response body for IamUserProfileUpdate.
 type IamUserProfileUpdateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamUserProfile
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamUserProfile
 }
 
 // Status returns HTTPResponse.Status
@@ -2946,11 +3277,16 @@ func (r IamUserProfileUpdateResponse) ContentType() string {
 	return ""
 }
 
+// IamUserSettingBlobRetriveGetUrlResponse contains the HTTP response and any decoded response body for IamUserSettingBlobRetriveGetUrl.
 type IamUserSettingBlobRetriveGetUrlResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamUserSettingBlob
-	JSON404      *IamUserSettingBlob
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamUserSettingBlob
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *IamUserSettingBlob
 }
 
 // Status returns HTTPResponse.Status
@@ -2977,10 +3313,14 @@ func (r IamUserSettingBlobRetriveGetUrlResponse) ContentType() string {
 	return ""
 }
 
+// IamUserSettingBlobRetrivePutUrlResponse contains the HTTP response and any decoded response body for IamUserSettingBlobRetrivePutUrl.
 type IamUserSettingBlobRetrivePutUrlResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamUserSettingBlob
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamUserSettingBlob
 }
 
 // Status returns HTTPResponse.Status
@@ -3007,10 +3347,14 @@ func (r IamUserSettingBlobRetrivePutUrlResponse) ContentType() string {
 	return ""
 }
 
+// IamUserMembershipsIndexResponse contains the HTTP response and any decoded response body for IamUserMembershipsIndex.
 type IamUserMembershipsIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamUserOrgList
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamUserOrgList
 }
 
 // Status returns HTTPResponse.Status
@@ -3037,10 +3381,14 @@ func (r IamUserMembershipsIndexResponse) ContentType() string {
 	return ""
 }
 
+// IamUserMembershipsShowPrivilegesReportResponse contains the HTTP response and any decoded response body for IamUserMembershipsShowPrivilegesReport.
 type IamUserMembershipsShowPrivilegesReportResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamUserPrivilegesReport
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamUserPrivilegesReport
 }
 
 // Status returns HTTPResponse.Status
@@ -3067,10 +3415,14 @@ func (r IamUserMembershipsShowPrivilegesReportResponse) ContentType() string {
 	return ""
 }
 
+// IamUserMembershipsIndexProjectsResponse contains the HTTP response and any decoded response body for IamUserMembershipsIndexProjects.
 type IamUserMembershipsIndexProjectsResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamUserProjectList
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamUserProjectList
 }
 
 // Status returns HTTPResponse.Status
@@ -3097,10 +3449,14 @@ func (r IamUserMembershipsIndexProjectsResponse) ContentType() string {
 	return ""
 }
 
+// IamMSPCustomerIndexResponse contains the HTTP response and any decoded response body for IamMSPCustomerIndex.
 type IamMSPCustomerIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamMSPCustomerCollection
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamMSPCustomerCollection
 }
 
 // Status returns HTTPResponse.Status
@@ -3127,8 +3483,11 @@ func (r IamMSPCustomerIndexResponse) ContentType() string {
 	return ""
 }
 
+// IamMSPCustomerCreateResponse contains the HTTP response and any decoded response body for IamMSPCustomerCreate.
 type IamMSPCustomerCreateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -3156,10 +3515,14 @@ func (r IamMSPCustomerCreateResponse) ContentType() string {
 	return ""
 }
 
+// IamMSPCustomerTagIndexCustomersResponse contains the HTTP response and any decoded response body for IamMSPCustomerTagIndexCustomers.
 type IamMSPCustomerTagIndexCustomersResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamMSPTagCustomerCollection
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamMSPTagCustomerCollection
 }
 
 // Status returns HTTPResponse.Status
@@ -3186,8 +3549,11 @@ func (r IamMSPCustomerTagIndexCustomersResponse) ContentType() string {
 	return ""
 }
 
+// IamMSPCustomerDeleteResponse contains the HTTP response and any decoded response body for IamMSPCustomerDelete.
 type IamMSPCustomerDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -3215,10 +3581,14 @@ func (r IamMSPCustomerDeleteResponse) ContentType() string {
 	return ""
 }
 
+// IamMSPCustomerShowResponse contains the HTTP response and any decoded response body for IamMSPCustomerShow.
 type IamMSPCustomerShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamFlexeraMspCustomer
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamFlexeraMspCustomer
 }
 
 // Status returns HTTPResponse.Status
@@ -3245,8 +3615,11 @@ func (r IamMSPCustomerShowResponse) ContentType() string {
 	return ""
 }
 
+// IamMSPCustomerUpdateResponse contains the HTTP response and any decoded response body for IamMSPCustomerUpdate.
 type IamMSPCustomerUpdateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -3274,10 +3647,14 @@ func (r IamMSPCustomerUpdateResponse) ContentType() string {
 	return ""
 }
 
+// IamMSPCustomerDomainVerifyResponse contains the HTTP response and any decoded response body for IamMSPCustomerDomainVerify.
 type IamMSPCustomerDomainVerifyResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamDomain
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamDomain
 }
 
 // Status returns HTTPResponse.Status
@@ -3304,10 +3681,14 @@ func (r IamMSPCustomerDomainVerifyResponse) ContentType() string {
 	return ""
 }
 
+// IamMSPCustomerTagShowResponse contains the HTTP response and any decoded response body for IamMSPCustomerTagShow.
 type IamMSPCustomerTagShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamFlexeraMspTagCollection
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamFlexeraMspTagCollection
 }
 
 // Status returns HTTPResponse.Status
@@ -3334,10 +3715,14 @@ func (r IamMSPCustomerTagShowResponse) ContentType() string {
 	return ""
 }
 
+// IamMSPCustomerTagCreateResponse contains the HTTP response and any decoded response body for IamMSPCustomerTagCreate.
 type IamMSPCustomerTagCreateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON201      *IamFlexeraMspCustomerTags
+	// JSON201 contains the decoded response for the matching status and content type.
+	JSON201 *IamFlexeraMspCustomerTags
 }
 
 // Status returns HTTPResponse.Status
@@ -3364,8 +3749,11 @@ func (r IamMSPCustomerTagCreateResponse) ContentType() string {
 	return ""
 }
 
+// IamMSPCustomerTagDeleteResponse contains the HTTP response and any decoded response body for IamMSPCustomerTagDelete.
 type IamMSPCustomerTagDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -3393,10 +3781,14 @@ func (r IamMSPCustomerTagDeleteResponse) ContentType() string {
 	return ""
 }
 
+// IamMSPCustomerV2IndexV2Response contains the HTTP response and any decoded response body for IamMSPCustomerV2IndexV2.
 type IamMSPCustomerV2IndexV2Response struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamMSPCustomerV2Collection
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamMSPCustomerV2Collection
 }
 
 // Status returns HTTPResponse.Status
@@ -3423,10 +3815,14 @@ func (r IamMSPCustomerV2IndexV2Response) ContentType() string {
 	return ""
 }
 
+// IamMSPCustomerV2CreateV2Response contains the HTTP response and any decoded response body for IamMSPCustomerV2CreateV2.
 type IamMSPCustomerV2CreateV2Response struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON409      *IamMSPCustomerError
+	// JSON409 contains the decoded response for the matching status and content type.
+	JSON409 *IamMSPCustomerError
 }
 
 // Status returns HTTPResponse.Status
@@ -3453,10 +3849,14 @@ func (r IamMSPCustomerV2CreateV2Response) ContentType() string {
 	return ""
 }
 
+// IamMSPCustomerV2BulkCreateV2Response contains the HTTP response and any decoded response body for IamMSPCustomerV2BulkCreateV2.
 type IamMSPCustomerV2BulkCreateV2Response struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamMSPCustomerBulkCreateResponseV2
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamMSPCustomerBulkCreateResponseV2
 }
 
 // Status returns HTTPResponse.Status
@@ -3483,10 +3883,14 @@ func (r IamMSPCustomerV2BulkCreateV2Response) ContentType() string {
 	return ""
 }
 
+// IamMSPCustomerV2BulkDeleteV2Response contains the HTTP response and any decoded response body for IamMSPCustomerV2BulkDeleteV2.
 type IamMSPCustomerV2BulkDeleteV2Response struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamMSPCustomerBulkDeleteResponseV2
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamMSPCustomerBulkDeleteResponseV2
 }
 
 // Status returns HTTPResponse.Status
@@ -3513,10 +3917,14 @@ func (r IamMSPCustomerV2BulkDeleteV2Response) ContentType() string {
 	return ""
 }
 
+// IamMSPCustomerV2DeleteV2Response contains the HTTP response and any decoded response body for IamMSPCustomerV2DeleteV2.
 type IamMSPCustomerV2DeleteV2Response struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON409      *IamMSPCustomerError
+	// JSON409 contains the decoded response for the matching status and content type.
+	JSON409 *IamMSPCustomerError
 }
 
 // Status returns HTTPResponse.Status
@@ -3543,10 +3951,14 @@ func (r IamMSPCustomerV2DeleteV2Response) ContentType() string {
 	return ""
 }
 
+// IamMSPCustomerV2ShowV2Response contains the HTTP response and any decoded response body for IamMSPCustomerV2ShowV2.
 type IamMSPCustomerV2ShowV2Response struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamFlexeraMspCustomerV2
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamFlexeraMspCustomerV2
 }
 
 // Status returns HTTPResponse.Status
@@ -3573,10 +3985,14 @@ func (r IamMSPCustomerV2ShowV2Response) ContentType() string {
 	return ""
 }
 
+// IamMSPCustomerV2UpdateV2Response contains the HTTP response and any decoded response body for IamMSPCustomerV2UpdateV2.
 type IamMSPCustomerV2UpdateV2Response struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON409      *IamMSPCustomerError
+	// JSON409 contains the decoded response for the matching status and content type.
+	JSON409 *IamMSPCustomerError
 }
 
 // Status returns HTTPResponse.Status
@@ -3603,17 +4019,28 @@ func (r IamMSPCustomerV2UpdateV2Response) ContentType() string {
 	return ""
 }
 
+// IamSCIMGroupIndexResponse contains the HTTP response and any decoded response body for IamSCIMGroupIndex.
 type IamSCIMGroupIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamSCIMGroupList
-	JSON400      *IamSCIMError
-	JSON401      *IamSCIMError
-	JSON403      *IamSCIMError
-	JSON404      *IamSCIMError
-	JSON429      *IamSCIMError
-	JSON500      *IamSCIMError
-	JSON502      *IamSCIMError
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamSCIMGroupList
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *IamSCIMError
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *IamSCIMError
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *IamSCIMError
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *IamSCIMError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *IamSCIMError
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *IamSCIMError
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *IamSCIMError
 }
 
 // Status returns HTTPResponse.Status
@@ -3640,17 +4067,28 @@ func (r IamSCIMGroupIndexResponse) ContentType() string {
 	return ""
 }
 
+// IamSCIMGroupCreateResponse contains the HTTP response and any decoded response body for IamSCIMGroupCreate.
 type IamSCIMGroupCreateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON201      *IamFlexeraScimGroup
-	JSON400      *IamSCIMError
-	JSON401      *IamSCIMError
-	JSON403      *IamSCIMError
-	JSON404      *IamSCIMError
-	JSON429      *IamSCIMError
-	JSON500      *IamSCIMError
-	JSON502      *IamSCIMError
+	// JSON201 contains the decoded response for the matching status and content type.
+	JSON201 *IamFlexeraScimGroup
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *IamSCIMError
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *IamSCIMError
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *IamSCIMError
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *IamSCIMError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *IamSCIMError
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *IamSCIMError
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *IamSCIMError
 }
 
 // Status returns HTTPResponse.Status
@@ -3677,16 +4115,26 @@ func (r IamSCIMGroupCreateResponse) ContentType() string {
 	return ""
 }
 
+// IamSCIMGroupDeleteResponse contains the HTTP response and any decoded response body for IamSCIMGroupDelete.
 type IamSCIMGroupDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON400      *IamSCIMError
-	JSON401      *IamSCIMError
-	JSON403      *IamSCIMError
-	JSON404      *IamSCIMError
-	JSON429      *IamSCIMError
-	JSON500      *IamSCIMError
-	JSON502      *IamSCIMError
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *IamSCIMError
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *IamSCIMError
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *IamSCIMError
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *IamSCIMError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *IamSCIMError
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *IamSCIMError
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *IamSCIMError
 }
 
 // Status returns HTTPResponse.Status
@@ -3713,17 +4161,28 @@ func (r IamSCIMGroupDeleteResponse) ContentType() string {
 	return ""
 }
 
+// IamSCIMGroupShowResponse contains the HTTP response and any decoded response body for IamSCIMGroupShow.
 type IamSCIMGroupShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamFlexeraScimGroup
-	JSON400      *IamSCIMError
-	JSON401      *IamSCIMError
-	JSON403      *IamSCIMError
-	JSON404      *IamSCIMError
-	JSON429      *IamSCIMError
-	JSON500      *IamSCIMError
-	JSON502      *IamSCIMError
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamFlexeraScimGroup
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *IamSCIMError
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *IamSCIMError
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *IamSCIMError
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *IamSCIMError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *IamSCIMError
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *IamSCIMError
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *IamSCIMError
 }
 
 // Status returns HTTPResponse.Status
@@ -3750,17 +4209,28 @@ func (r IamSCIMGroupShowResponse) ContentType() string {
 	return ""
 }
 
+// IamSCIMGroupUpdateResponse contains the HTTP response and any decoded response body for IamSCIMGroupUpdate.
 type IamSCIMGroupUpdateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamFlexeraScimGroup
-	JSON400      *IamSCIMError
-	JSON401      *IamSCIMError
-	JSON403      *IamSCIMError
-	JSON404      *IamSCIMError
-	JSON429      *IamSCIMError
-	JSON500      *IamSCIMError
-	JSON502      *IamSCIMError
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamFlexeraScimGroup
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *IamSCIMError
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *IamSCIMError
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *IamSCIMError
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *IamSCIMError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *IamSCIMError
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *IamSCIMError
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *IamSCIMError
 }
 
 // Status returns HTTPResponse.Status
@@ -3787,17 +4257,28 @@ func (r IamSCIMGroupUpdateResponse) ContentType() string {
 	return ""
 }
 
+// IamSCIMGroupReplaceResponse contains the HTTP response and any decoded response body for IamSCIMGroupReplace.
 type IamSCIMGroupReplaceResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamFlexeraScimGroup
-	JSON400      *IamSCIMError
-	JSON401      *IamSCIMError
-	JSON403      *IamSCIMError
-	JSON404      *IamSCIMError
-	JSON429      *IamSCIMError
-	JSON500      *IamSCIMError
-	JSON502      *IamSCIMError
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamFlexeraScimGroup
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *IamSCIMError
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *IamSCIMError
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *IamSCIMError
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *IamSCIMError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *IamSCIMError
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *IamSCIMError
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *IamSCIMError
 }
 
 // Status returns HTTPResponse.Status
@@ -3824,17 +4305,28 @@ func (r IamSCIMGroupReplaceResponse) ContentType() string {
 	return ""
 }
 
+// IamSCIMConfigIndexResourceTypesResponse contains the HTTP response and any decoded response body for IamSCIMConfigIndexResourceTypes.
 type IamSCIMConfigIndexResourceTypesResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamResourceTypeCollection
-	JSON400      *IamSCIMError
-	JSON401      *IamSCIMError
-	JSON403      *IamSCIMError
-	JSON404      *IamSCIMError
-	JSON429      *IamSCIMError
-	JSON500      *IamSCIMError
-	JSON502      *IamSCIMError
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamResourceTypeCollection
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *IamSCIMError
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *IamSCIMError
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *IamSCIMError
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *IamSCIMError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *IamSCIMError
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *IamSCIMError
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *IamSCIMError
 }
 
 // Status returns HTTPResponse.Status
@@ -3861,17 +4353,28 @@ func (r IamSCIMConfigIndexResourceTypesResponse) ContentType() string {
 	return ""
 }
 
+// IamSCIMConfigShowResourceTypeResponse contains the HTTP response and any decoded response body for IamSCIMConfigShowResourceType.
 type IamSCIMConfigShowResourceTypeResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamFlexeraScimResourceType
-	JSON400      *IamSCIMError
-	JSON401      *IamSCIMError
-	JSON403      *IamSCIMError
-	JSON404      *IamSCIMError
-	JSON429      *IamSCIMError
-	JSON500      *IamSCIMError
-	JSON502      *IamSCIMError
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamFlexeraScimResourceType
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *IamSCIMError
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *IamSCIMError
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *IamSCIMError
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *IamSCIMError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *IamSCIMError
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *IamSCIMError
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *IamSCIMError
 }
 
 // Status returns HTTPResponse.Status
@@ -3898,17 +4401,28 @@ func (r IamSCIMConfigShowResourceTypeResponse) ContentType() string {
 	return ""
 }
 
+// IamSCIMConfigIndexSchemasResponse contains the HTTP response and any decoded response body for IamSCIMConfigIndexSchemas.
 type IamSCIMConfigIndexSchemasResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamSchemaCollection
-	JSON400      *IamSCIMError
-	JSON401      *IamSCIMError
-	JSON403      *IamSCIMError
-	JSON404      *IamSCIMError
-	JSON429      *IamSCIMError
-	JSON500      *IamSCIMError
-	JSON502      *IamSCIMError
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamSchemaCollection
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *IamSCIMError
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *IamSCIMError
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *IamSCIMError
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *IamSCIMError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *IamSCIMError
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *IamSCIMError
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *IamSCIMError
 }
 
 // Status returns HTTPResponse.Status
@@ -3935,17 +4449,28 @@ func (r IamSCIMConfigIndexSchemasResponse) ContentType() string {
 	return ""
 }
 
+// IamSCIMConfigShowSchemaResponse contains the HTTP response and any decoded response body for IamSCIMConfigShowSchema.
 type IamSCIMConfigShowSchemaResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamFlexeraScimSchema
-	JSON400      *IamSCIMError
-	JSON401      *IamSCIMError
-	JSON403      *IamSCIMError
-	JSON404      *IamSCIMError
-	JSON429      *IamSCIMError
-	JSON500      *IamSCIMError
-	JSON502      *IamSCIMError
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamFlexeraScimSchema
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *IamSCIMError
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *IamSCIMError
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *IamSCIMError
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *IamSCIMError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *IamSCIMError
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *IamSCIMError
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *IamSCIMError
 }
 
 // Status returns HTTPResponse.Status
@@ -3972,17 +4497,28 @@ func (r IamSCIMConfigShowSchemaResponse) ContentType() string {
 	return ""
 }
 
+// IamSCIMConfigIndexServiceProviderConfigResponse contains the HTTP response and any decoded response body for IamSCIMConfigIndexServiceProviderConfig.
 type IamSCIMConfigIndexServiceProviderConfigResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamServiceProviderConfig
-	JSON400      *IamSCIMError
-	JSON401      *IamSCIMError
-	JSON403      *IamSCIMError
-	JSON404      *IamSCIMError
-	JSON429      *IamSCIMError
-	JSON500      *IamSCIMError
-	JSON502      *IamSCIMError
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamServiceProviderConfig
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *IamSCIMError
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *IamSCIMError
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *IamSCIMError
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *IamSCIMError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *IamSCIMError
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *IamSCIMError
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *IamSCIMError
 }
 
 // Status returns HTTPResponse.Status
@@ -4009,17 +4545,28 @@ func (r IamSCIMConfigIndexServiceProviderConfigResponse) ContentType() string {
 	return ""
 }
 
+// IamSCIMUserIndexResponse contains the HTTP response and any decoded response body for IamSCIMUserIndex.
 type IamSCIMUserIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamSCIMUserList
-	JSON400      *IamSCIMError
-	JSON401      *IamSCIMError
-	JSON403      *IamSCIMError
-	JSON404      *IamSCIMError
-	JSON429      *IamSCIMError
-	JSON500      *IamSCIMError
-	JSON502      *IamSCIMError
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamSCIMUserList
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *IamSCIMError
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *IamSCIMError
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *IamSCIMError
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *IamSCIMError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *IamSCIMError
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *IamSCIMError
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *IamSCIMError
 }
 
 // Status returns HTTPResponse.Status
@@ -4046,17 +4593,28 @@ func (r IamSCIMUserIndexResponse) ContentType() string {
 	return ""
 }
 
+// IamSCIMUserCreateResponse contains the HTTP response and any decoded response body for IamSCIMUserCreate.
 type IamSCIMUserCreateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON201      *IamFlexeraScimUser
-	JSON400      *IamSCIMError
-	JSON401      *IamSCIMError
-	JSON403      *IamSCIMError
-	JSON404      *IamSCIMError
-	JSON429      *IamSCIMError
-	JSON500      *IamSCIMError
-	JSON502      *IamSCIMError
+	// JSON201 contains the decoded response for the matching status and content type.
+	JSON201 *IamFlexeraScimUser
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *IamSCIMError
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *IamSCIMError
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *IamSCIMError
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *IamSCIMError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *IamSCIMError
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *IamSCIMError
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *IamSCIMError
 }
 
 // Status returns HTTPResponse.Status
@@ -4083,16 +4641,26 @@ func (r IamSCIMUserCreateResponse) ContentType() string {
 	return ""
 }
 
+// IamSCIMUserDeleteResponse contains the HTTP response and any decoded response body for IamSCIMUserDelete.
 type IamSCIMUserDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON400      *IamSCIMError
-	JSON401      *IamSCIMError
-	JSON403      *IamSCIMError
-	JSON404      *IamSCIMError
-	JSON429      *IamSCIMError
-	JSON500      *IamSCIMError
-	JSON502      *IamSCIMError
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *IamSCIMError
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *IamSCIMError
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *IamSCIMError
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *IamSCIMError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *IamSCIMError
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *IamSCIMError
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *IamSCIMError
 }
 
 // Status returns HTTPResponse.Status
@@ -4119,17 +4687,28 @@ func (r IamSCIMUserDeleteResponse) ContentType() string {
 	return ""
 }
 
+// IamSCIMUserShowResponse contains the HTTP response and any decoded response body for IamSCIMUserShow.
 type IamSCIMUserShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamFlexeraScimUser
-	JSON400      *IamSCIMError
-	JSON401      *IamSCIMError
-	JSON403      *IamSCIMError
-	JSON404      *IamSCIMError
-	JSON429      *IamSCIMError
-	JSON500      *IamSCIMError
-	JSON502      *IamSCIMError
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamFlexeraScimUser
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *IamSCIMError
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *IamSCIMError
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *IamSCIMError
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *IamSCIMError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *IamSCIMError
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *IamSCIMError
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *IamSCIMError
 }
 
 // Status returns HTTPResponse.Status
@@ -4156,17 +4735,28 @@ func (r IamSCIMUserShowResponse) ContentType() string {
 	return ""
 }
 
+// IamSCIMUserUpdateResponse contains the HTTP response and any decoded response body for IamSCIMUserUpdate.
 type IamSCIMUserUpdateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamFlexeraScimUser
-	JSON400      *IamSCIMError
-	JSON401      *IamSCIMError
-	JSON403      *IamSCIMError
-	JSON404      *IamSCIMError
-	JSON429      *IamSCIMError
-	JSON500      *IamSCIMError
-	JSON502      *IamSCIMError
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamFlexeraScimUser
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *IamSCIMError
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *IamSCIMError
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *IamSCIMError
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *IamSCIMError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *IamSCIMError
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *IamSCIMError
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *IamSCIMError
 }
 
 // Status returns HTTPResponse.Status
@@ -4193,17 +4783,28 @@ func (r IamSCIMUserUpdateResponse) ContentType() string {
 	return ""
 }
 
+// IamSCIMUserReplaceResponse contains the HTTP response and any decoded response body for IamSCIMUserReplace.
 type IamSCIMUserReplaceResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *IamFlexeraScimUser
-	JSON400      *IamSCIMError
-	JSON401      *IamSCIMError
-	JSON403      *IamSCIMError
-	JSON404      *IamSCIMError
-	JSON429      *IamSCIMError
-	JSON500      *IamSCIMError
-	JSON502      *IamSCIMError
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *IamFlexeraScimUser
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *IamSCIMError
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *IamSCIMError
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *IamSCIMError
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *IamSCIMError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *IamSCIMError
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *IamSCIMError
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *IamSCIMError
 }
 
 // Status returns HTTPResponse.Status
@@ -4231,6 +4832,12 @@ func (r IamSCIMUserReplaceResponse) ContentType() string {
 }
 
 // IamUserInvitationIndexWithResponse request returning *IamUserInvitationIndexResponse
+//
+// # IamUserInvitationIndexWithResponse Index user invitations
+//
+// OpenAPI documentation:
+//
+// Index all invitations belonging to a user.
 func (c *ClientWithResponses) IamUserInvitationIndexWithResponse(ctx context.Context, params *IamUserInvitationIndexParams, reqEditors ...RequestEditorFn) (*IamUserInvitationIndexResponse, error) {
 	rsp, err := c.IamUserInvitationIndex(ctx, params, reqEditors...)
 	if err != nil {
@@ -4240,6 +4847,12 @@ func (c *ClientWithResponses) IamUserInvitationIndexWithResponse(ctx context.Con
 }
 
 // IamUserInvitationShowWithResponse request returning *IamUserInvitationShowResponse
+//
+// # IamUserInvitationShowWithResponse Show an invitation
+//
+// OpenAPI documentation:
+//
+// Show an invitation belonging to a user.
 func (c *ClientWithResponses) IamUserInvitationShowWithResponse(ctx context.Context, id string, params *IamUserInvitationShowParams, reqEditors ...RequestEditorFn) (*IamUserInvitationShowResponse, error) {
 	rsp, err := c.IamUserInvitationShow(ctx, id, params, reqEditors...)
 	if err != nil {
@@ -4249,6 +4862,12 @@ func (c *ClientWithResponses) IamUserInvitationShowWithResponse(ctx context.Cont
 }
 
 // IamUserInvitationAcceptInvitationWithResponse request returning *IamUserInvitationAcceptInvitationResponse
+//
+// # IamUserInvitationAcceptInvitationWithResponse Accept an invitation
+//
+// OpenAPI documentation:
+//
+// Accept an invitation, granting access to the org which issues the invitation.
 func (c *ClientWithResponses) IamUserInvitationAcceptInvitationWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*IamUserInvitationAcceptInvitationResponse, error) {
 	rsp, err := c.IamUserInvitationAcceptInvitation(ctx, id, reqEditors...)
 	if err != nil {
@@ -4258,6 +4877,12 @@ func (c *ClientWithResponses) IamUserInvitationAcceptInvitationWithResponse(ctx 
 }
 
 // IamUserInvitationDeclineInvitationWithResponse request returning *IamUserInvitationDeclineInvitationResponse
+//
+// # IamUserInvitationDeclineInvitationWithResponse Decline an invitation
+//
+// OpenAPI documentation:
+//
+// Decline an invitation, which does not grant the user any access to the org that issues the invitation.
 func (c *ClientWithResponses) IamUserInvitationDeclineInvitationWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*IamUserInvitationDeclineInvitationResponse, error) {
 	rsp, err := c.IamUserInvitationDeclineInvitation(ctx, id, reqEditors...)
 	if err != nil {
@@ -4267,6 +4892,12 @@ func (c *ClientWithResponses) IamUserInvitationDeclineInvitationWithResponse(ctx
 }
 
 // IamOrganizationShowWithResponse request returning *IamOrganizationShowResponse
+//
+// # IamOrganizationShowWithResponse Show an org
+//
+// OpenAPI documentation:
+//
+// Returns details for a specific org.
 func (c *ClientWithResponses) IamOrganizationShowWithResponse(ctx context.Context, orgId int, reqEditors ...RequestEditorFn) (*IamOrganizationShowResponse, error) {
 	rsp, err := c.IamOrganizationShow(ctx, orgId, reqEditors...)
 	if err != nil {
@@ -4276,6 +4907,12 @@ func (c *ClientWithResponses) IamOrganizationShowWithResponse(ctx context.Contex
 }
 
 // IamAccessPolicyIndexWithResponse request returning *IamAccessPolicyIndexResponse
+//
+// # IamAccessPolicyIndexWithResponse List all access policies for an organization
+//
+// OpenAPI documentation:
+//
+// List all access policies for an organization.
 func (c *ClientWithResponses) IamAccessPolicyIndexWithResponse(ctx context.Context, orgId int, params *IamAccessPolicyIndexParams, reqEditors ...RequestEditorFn) (*IamAccessPolicyIndexResponse, error) {
 	rsp, err := c.IamAccessPolicyIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -4285,6 +4922,12 @@ func (c *ClientWithResponses) IamAccessPolicyIndexWithResponse(ctx context.Conte
 }
 
 // IamAccessPolicyCreateWithBodyWithResponse request with arbitrary body returning *IamAccessPolicyCreateResponse
+//
+// # IamAccessPolicyCreateWithBodyWithResponse Create a new access policy
+//
+// OpenAPI documentation:
+//
+// Create a new access policy.
 func (c *ClientWithResponses) IamAccessPolicyCreateWithBodyWithResponse(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*IamAccessPolicyCreateResponse, error) {
 	rsp, err := c.IamAccessPolicyCreateWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -4293,6 +4936,11 @@ func (c *ClientWithResponses) IamAccessPolicyCreateWithBodyWithResponse(ctx cont
 	return ParseIamAccessPolicyCreateResponse(rsp)
 }
 
+// IamAccessPolicyCreateWithResponse Create a new access policy
+//
+// OpenAPI documentation:
+//
+// Create a new access policy.
 func (c *ClientWithResponses) IamAccessPolicyCreateWithResponse(ctx context.Context, orgId int, body IamAccessPolicyCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*IamAccessPolicyCreateResponse, error) {
 	rsp, err := c.IamAccessPolicyCreate(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -4302,6 +4950,12 @@ func (c *ClientWithResponses) IamAccessPolicyCreateWithResponse(ctx context.Cont
 }
 
 // IamAccessPolicyGetUserAccessPoliciesWithResponse request returning *IamAccessPolicyGetUserAccessPoliciesResponse
+//
+// # IamAccessPolicyGetUserAccessPoliciesWithResponse Get all access policies for a specific user
+//
+// OpenAPI documentation:
+//
+// Retrieve all access policies for a specific user based on their group memberships. Only returns policies with DataAccess permissions.
 func (c *ClientWithResponses) IamAccessPolicyGetUserAccessPoliciesWithResponse(ctx context.Context, orgId int, userId int, params *IamAccessPolicyGetUserAccessPoliciesParams, reqEditors ...RequestEditorFn) (*IamAccessPolicyGetUserAccessPoliciesResponse, error) {
 	rsp, err := c.IamAccessPolicyGetUserAccessPolicies(ctx, orgId, userId, params, reqEditors...)
 	if err != nil {
@@ -4311,6 +4965,12 @@ func (c *ClientWithResponses) IamAccessPolicyGetUserAccessPoliciesWithResponse(c
 }
 
 // IamAccessPolicyDeleteWithResponse request returning *IamAccessPolicyDeleteResponse
+//
+// # IamAccessPolicyDeleteWithResponse delete Access Policy
+//
+// OpenAPI documentation:
+//
+// Delete an access policy.
 func (c *ClientWithResponses) IamAccessPolicyDeleteWithResponse(ctx context.Context, orgId int, accessPolicyId string, reqEditors ...RequestEditorFn) (*IamAccessPolicyDeleteResponse, error) {
 	rsp, err := c.IamAccessPolicyDelete(ctx, orgId, accessPolicyId, reqEditors...)
 	if err != nil {
@@ -4320,6 +4980,12 @@ func (c *ClientWithResponses) IamAccessPolicyDeleteWithResponse(ctx context.Cont
 }
 
 // IamAccessPolicyShowWithResponse request returning *IamAccessPolicyShowResponse
+//
+// IamAccessPolicyShowWithResponse Get an access policy by ID.
+//
+// OpenAPI documentation:
+//
+// Get an access policy by ID
 func (c *ClientWithResponses) IamAccessPolicyShowWithResponse(ctx context.Context, orgId int, accessPolicyId string, params *IamAccessPolicyShowParams, reqEditors ...RequestEditorFn) (*IamAccessPolicyShowResponse, error) {
 	rsp, err := c.IamAccessPolicyShow(ctx, orgId, accessPolicyId, params, reqEditors...)
 	if err != nil {
@@ -4329,6 +4995,12 @@ func (c *ClientWithResponses) IamAccessPolicyShowWithResponse(ctx context.Contex
 }
 
 // IamAccessPolicyUpdateWithBodyWithResponse request with arbitrary body returning *IamAccessPolicyUpdateResponse
+//
+// # IamAccessPolicyUpdateWithBodyWithResponse Update an access policy
+//
+// OpenAPI documentation:
+//
+// Update an access policy.
 func (c *ClientWithResponses) IamAccessPolicyUpdateWithBodyWithResponse(ctx context.Context, orgId int, accessPolicyId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*IamAccessPolicyUpdateResponse, error) {
 	rsp, err := c.IamAccessPolicyUpdateWithBody(ctx, orgId, accessPolicyId, contentType, body, reqEditors...)
 	if err != nil {
@@ -4337,6 +5009,11 @@ func (c *ClientWithResponses) IamAccessPolicyUpdateWithBodyWithResponse(ctx cont
 	return ParseIamAccessPolicyUpdateResponse(rsp)
 }
 
+// IamAccessPolicyUpdateWithResponse Update an access policy
+//
+// OpenAPI documentation:
+//
+// Update an access policy.
 func (c *ClientWithResponses) IamAccessPolicyUpdateWithResponse(ctx context.Context, orgId int, accessPolicyId string, body IamAccessPolicyUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*IamAccessPolicyUpdateResponse, error) {
 	rsp, err := c.IamAccessPolicyUpdate(ctx, orgId, accessPolicyId, body, reqEditors...)
 	if err != nil {
@@ -4346,6 +5023,12 @@ func (c *ClientWithResponses) IamAccessPolicyUpdateWithResponse(ctx context.Cont
 }
 
 // IamAccessRuleIndexWithResponse request returning *IamAccessRuleIndexResponse
+//
+// # IamAccessRuleIndexWithResponse List access rules
+//
+// OpenAPI documentation:
+//
+// Retrieve an organization's access rules.
 func (c *ClientWithResponses) IamAccessRuleIndexWithResponse(ctx context.Context, orgId int, params *IamAccessRuleIndexParams, reqEditors ...RequestEditorFn) (*IamAccessRuleIndexResponse, error) {
 	rsp, err := c.IamAccessRuleIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -4355,6 +5038,12 @@ func (c *ClientWithResponses) IamAccessRuleIndexWithResponse(ctx context.Context
 }
 
 // IamAccessRuleGrantWithBodyWithResponse request with arbitrary body returning *IamAccessRuleGrantResponse
+//
+// # IamAccessRuleGrantWithBodyWithResponse Create an access rule
+//
+// OpenAPI documentation:
+//
+// Idempotently creates an access rule.
 func (c *ClientWithResponses) IamAccessRuleGrantWithBodyWithResponse(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*IamAccessRuleGrantResponse, error) {
 	rsp, err := c.IamAccessRuleGrantWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -4363,6 +5052,11 @@ func (c *ClientWithResponses) IamAccessRuleGrantWithBodyWithResponse(ctx context
 	return ParseIamAccessRuleGrantResponse(rsp)
 }
 
+// IamAccessRuleGrantWithResponse Create an access rule
+//
+// OpenAPI documentation:
+//
+// Idempotently creates an access rule.
 func (c *ClientWithResponses) IamAccessRuleGrantWithResponse(ctx context.Context, orgId int, body IamAccessRuleGrantJSONRequestBody, reqEditors ...RequestEditorFn) (*IamAccessRuleGrantResponse, error) {
 	rsp, err := c.IamAccessRuleGrant(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -4372,6 +5066,12 @@ func (c *ClientWithResponses) IamAccessRuleGrantWithResponse(ctx context.Context
 }
 
 // IamAccessRuleRevokeWithBodyWithResponse request with arbitrary body returning *IamAccessRuleRevokeResponse
+//
+// # IamAccessRuleRevokeWithBodyWithResponse Remove an access rule
+//
+// OpenAPI documentation:
+//
+// Idempotently deletes an access rule.
 func (c *ClientWithResponses) IamAccessRuleRevokeWithBodyWithResponse(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*IamAccessRuleRevokeResponse, error) {
 	rsp, err := c.IamAccessRuleRevokeWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -4380,6 +5080,11 @@ func (c *ClientWithResponses) IamAccessRuleRevokeWithBodyWithResponse(ctx contex
 	return ParseIamAccessRuleRevokeResponse(rsp)
 }
 
+// IamAccessRuleRevokeWithResponse Remove an access rule
+//
+// OpenAPI documentation:
+//
+// Idempotently deletes an access rule.
 func (c *ClientWithResponses) IamAccessRuleRevokeWithResponse(ctx context.Context, orgId int, body IamAccessRuleRevokeJSONRequestBody, reqEditors ...RequestEditorFn) (*IamAccessRuleRevokeResponse, error) {
 	rsp, err := c.IamAccessRuleRevoke(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -4389,6 +5094,29 @@ func (c *ClientWithResponses) IamAccessRuleRevokeWithResponse(ctx context.Contex
 }
 
 // IamAPIEventIndexWithResponse request returning *IamAPIEventIndexResponse
+//
+// # IamAPIEventIndexWithResponse Index an org's API events
+//
+// OpenAPI documentation:
+//
+// Index returns a collection of API events which occurred within an organization, ordered from oldest
+// to newest.
+//
+// ### Pagination
+//
+// If the "filter" expression includes an end timestamp (e.g. "timestamp le {date}"), this endpoint will return a
+// paginated list of events which occurred before the end timestamp. After all events matching the filter have been
+// returned, the response will not include a "nextPage" attribute. However, if the request does not include a filter
+// expression or the filter expression does not set an end timestamp, then an empty page indicates that all available
+// events have been read. In this case, responses will continue to include a "nextPage" attribute to allow the reader
+// to keep their place while polling for new events.
+//
+// Standard Flexera [rate limits](https://developer.flexera.com/docs/page/rate-limiting) apply.
+//
+// ### Retention
+//
+// By default, API events are retained for 3 months. Events older than 3 months will not be returned by this API. To request
+// a longer retention policy, please contact Flexera Customer Support.
 func (c *ClientWithResponses) IamAPIEventIndexWithResponse(ctx context.Context, orgId int, params *IamAPIEventIndexParams, reqEditors ...RequestEditorFn) (*IamAPIEventIndexResponse, error) {
 	rsp, err := c.IamAPIEventIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -4398,6 +5126,12 @@ func (c *ClientWithResponses) IamAPIEventIndexWithResponse(ctx context.Context, 
 }
 
 // IamCapabilityIndexWithResponse request returning *IamCapabilityIndexResponse
+//
+// # IamCapabilityIndexWithResponse Index an org's capabilities
+//
+// OpenAPI documentation:
+//
+// Index returns a list of Capabilities to which an org has access.
 func (c *ClientWithResponses) IamCapabilityIndexWithResponse(ctx context.Context, orgId int, params *IamCapabilityIndexParams, reqEditors ...RequestEditorFn) (*IamCapabilityIndexResponse, error) {
 	rsp, err := c.IamCapabilityIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -4407,6 +5141,12 @@ func (c *ClientWithResponses) IamCapabilityIndexWithResponse(ctx context.Context
 }
 
 // IamCapabilityShowWithResponse request returning *IamCapabilityShowResponse
+//
+// # IamCapabilityShowWithResponse Show an org's capability
+//
+// OpenAPI documentation:
+//
+// Show an org's access to a capability.
 func (c *ClientWithResponses) IamCapabilityShowWithResponse(ctx context.Context, orgId int, capabilityName string, params *IamCapabilityShowParams, reqEditors ...RequestEditorFn) (*IamCapabilityShowResponse, error) {
 	rsp, err := c.IamCapabilityShow(ctx, orgId, capabilityName, params, reqEditors...)
 	if err != nil {
@@ -4416,6 +5156,30 @@ func (c *ClientWithResponses) IamCapabilityShowWithResponse(ctx context.Context,
 }
 
 // IamContractsIndexWithResponse request returning *IamContractsIndexResponse
+//
+// # IamContractsIndexWithResponse Index an org's contracts
+//
+// OpenAPI documentation:
+//
+// Retrieve a list of contracts with the following filtering options:
+//
+//   - **Only orgId**:
+//
+//   - Returns all contracts where orgId is either initiator or target
+//
+//   - **init and target parameters**:
+//
+//   - If both init and target are provided → returns only contracts between those two organizations.
+//
+//   - If only target is provided → returns contracts between orgId (as initiator) and the target.
+//
+//   - If only init is provided → returns contracts between orgId (as target) and the init.
+//
+//   - **latest_only parameter**:
+//
+//   - When set to true with init or target  → returns only the most recent contract between those two orgs.
+//
+//   - When set to true with only orgId → returns the latest contract for each pair involving that org.
 func (c *ClientWithResponses) IamContractsIndexWithResponse(ctx context.Context, orgId string, params *IamContractsIndexParams, reqEditors ...RequestEditorFn) (*IamContractsIndexResponse, error) {
 	rsp, err := c.IamContractsIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -4425,6 +5189,12 @@ func (c *ClientWithResponses) IamContractsIndexWithResponse(ctx context.Context,
 }
 
 // IamContractsCreateWithBodyWithResponse request with arbitrary body returning *IamContractsCreateResponse
+//
+// # IamContractsCreateWithBodyWithResponse Creates a contract
+//
+// OpenAPI documentation:
+//
+// Creates a new contract between two organizations. if there is an existing contract between the two organizations, it will be updated
 func (c *ClientWithResponses) IamContractsCreateWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*IamContractsCreateResponse, error) {
 	rsp, err := c.IamContractsCreateWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -4433,6 +5203,11 @@ func (c *ClientWithResponses) IamContractsCreateWithBodyWithResponse(ctx context
 	return ParseIamContractsCreateResponse(rsp)
 }
 
+// IamContractsCreateWithResponse Creates a contract
+//
+// OpenAPI documentation:
+//
+// Creates a new contract between two organizations. if there is an existing contract between the two organizations, it will be updated
 func (c *ClientWithResponses) IamContractsCreateWithResponse(ctx context.Context, orgId string, body IamContractsCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*IamContractsCreateResponse, error) {
 	rsp, err := c.IamContractsCreate(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -4442,6 +5217,12 @@ func (c *ClientWithResponses) IamContractsCreateWithResponse(ctx context.Context
 }
 
 // IamContractsDeleteWithResponse request returning *IamContractsDeleteResponse
+//
+// # IamContractsDeleteWithResponse Deletes a contract
+//
+// OpenAPI documentation:
+//
+// Delete a contract
 func (c *ClientWithResponses) IamContractsDeleteWithResponse(ctx context.Context, orgId string, id int, reqEditors ...RequestEditorFn) (*IamContractsDeleteResponse, error) {
 	rsp, err := c.IamContractsDelete(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -4451,6 +5232,12 @@ func (c *ClientWithResponses) IamContractsDeleteWithResponse(ctx context.Context
 }
 
 // IamContractsShowWithResponse request returning *IamContractsShowResponse
+//
+// # IamContractsShowWithResponse Shows an org's contract details
+//
+// OpenAPI documentation:
+//
+// Shows a single contract
 func (c *ClientWithResponses) IamContractsShowWithResponse(ctx context.Context, orgId string, id int, params *IamContractsShowParams, reqEditors ...RequestEditorFn) (*IamContractsShowResponse, error) {
 	rsp, err := c.IamContractsShow(ctx, orgId, id, params, reqEditors...)
 	if err != nil {
@@ -4460,6 +5247,12 @@ func (c *ClientWithResponses) IamContractsShowWithResponse(ctx context.Context, 
 }
 
 // IamContractsUpdateWithBodyWithResponse request with arbitrary body returning *IamContractsUpdateResponse
+//
+// # IamContractsUpdateWithBodyWithResponse Updates the last seen date of the contract
+//
+// OpenAPI documentation:
+//
+// Updates the last seen date of the contract
 func (c *ClientWithResponses) IamContractsUpdateWithBodyWithResponse(ctx context.Context, orgId string, id int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*IamContractsUpdateResponse, error) {
 	rsp, err := c.IamContractsUpdateWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -4468,6 +5261,11 @@ func (c *ClientWithResponses) IamContractsUpdateWithBodyWithResponse(ctx context
 	return ParseIamContractsUpdateResponse(rsp)
 }
 
+// IamContractsUpdateWithResponse Updates the last seen date of the contract
+//
+// OpenAPI documentation:
+//
+// Updates the last seen date of the contract
 func (c *ClientWithResponses) IamContractsUpdateWithResponse(ctx context.Context, orgId string, id int, body IamContractsUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*IamContractsUpdateResponse, error) {
 	rsp, err := c.IamContractsUpdate(ctx, orgId, id, body, reqEditors...)
 	if err != nil {
@@ -4477,6 +5275,12 @@ func (c *ClientWithResponses) IamContractsUpdateWithResponse(ctx context.Context
 }
 
 // IamContractsActivationWithBodyWithResponse request with arbitrary body returning *IamContractsActivationResponse
+//
+// # IamContractsActivationWithBodyWithResponse Enable or disable a contract
+//
+// OpenAPI documentation:
+//
+// Enable or disable a contract
 func (c *ClientWithResponses) IamContractsActivationWithBodyWithResponse(ctx context.Context, orgId string, id int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*IamContractsActivationResponse, error) {
 	rsp, err := c.IamContractsActivationWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -4485,6 +5289,11 @@ func (c *ClientWithResponses) IamContractsActivationWithBodyWithResponse(ctx con
 	return ParseIamContractsActivationResponse(rsp)
 }
 
+// IamContractsActivationWithResponse Enable or disable a contract
+//
+// OpenAPI documentation:
+//
+// Enable or disable a contract
 func (c *ClientWithResponses) IamContractsActivationWithResponse(ctx context.Context, orgId string, id int, body IamContractsActivationJSONRequestBody, reqEditors ...RequestEditorFn) (*IamContractsActivationResponse, error) {
 	rsp, err := c.IamContractsActivation(ctx, orgId, id, body, reqEditors...)
 	if err != nil {
@@ -4494,6 +5303,12 @@ func (c *ClientWithResponses) IamContractsActivationWithResponse(ctx context.Con
 }
 
 // IamCustomizationTypeIndexWithResponse request returning *IamCustomizationTypeIndexResponse
+//
+// # IamCustomizationTypeIndexWithResponse Returns types of customizations that are available to an org
+//
+// OpenAPI documentation:
+//
+// Get available customization types.
 func (c *ClientWithResponses) IamCustomizationTypeIndexWithResponse(ctx context.Context, orgId int, params *IamCustomizationTypeIndexParams, reqEditors ...RequestEditorFn) (*IamCustomizationTypeIndexResponse, error) {
 	rsp, err := c.IamCustomizationTypeIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -4503,6 +5318,12 @@ func (c *ClientWithResponses) IamCustomizationTypeIndexWithResponse(ctx context.
 }
 
 // IamCustomizationTypeShowWithResponse request returning *IamCustomizationTypeShowResponse
+//
+// # IamCustomizationTypeShowWithResponse Returns a specific customization type
+//
+// OpenAPI documentation:
+//
+// Get one available customization type.
 func (c *ClientWithResponses) IamCustomizationTypeShowWithResponse(ctx context.Context, orgId int, id string, params *IamCustomizationTypeShowParams, reqEditors ...RequestEditorFn) (*IamCustomizationTypeShowResponse, error) {
 	rsp, err := c.IamCustomizationTypeShow(ctx, orgId, id, params, reqEditors...)
 	if err != nil {
@@ -4512,6 +5333,12 @@ func (c *ClientWithResponses) IamCustomizationTypeShowWithResponse(ctx context.C
 }
 
 // IamCustomizationIndexWithResponse request returning *IamCustomizationIndexResponse
+//
+// # IamCustomizationIndexWithResponse Index customizations which have been applied to an org
+//
+// OpenAPI documentation:
+//
+// Index customizations for an org. Returns the org's own customizations merged with any inheritable customizations from the parent org (partner or MSP), where the child's own values always take precedence. Parent customizations are only included when shouldInherit is true (or unset) on the parent's record. Results are sorted by id and support pagination.
 func (c *ClientWithResponses) IamCustomizationIndexWithResponse(ctx context.Context, orgId int, params *IamCustomizationIndexParams, reqEditors ...RequestEditorFn) (*IamCustomizationIndexResponse, error) {
 	rsp, err := c.IamCustomizationIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -4521,6 +5348,12 @@ func (c *ClientWithResponses) IamCustomizationIndexWithResponse(ctx context.Cont
 }
 
 // IamCustomizationUpdateWithBodyWithResponse request with arbitrary body returning *IamCustomizationUpdateResponse
+//
+// # IamCustomizationUpdateWithBodyWithResponse Creates, updates, or removes a number of customizations
+//
+// OpenAPI documentation:
+//
+// Updates this org's customizations. Provide only the items to change: one of urlValue, stringValue, integerValue, or booleanValue creates or updates the customization; omitting all value fields and omitting shouldInherit removes it; shouldInherit can only be modified when providing a value field; omitting shouldInherit leaves it unchanged.
 func (c *ClientWithResponses) IamCustomizationUpdateWithBodyWithResponse(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*IamCustomizationUpdateResponse, error) {
 	rsp, err := c.IamCustomizationUpdateWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -4529,6 +5362,11 @@ func (c *ClientWithResponses) IamCustomizationUpdateWithBodyWithResponse(ctx con
 	return ParseIamCustomizationUpdateResponse(rsp)
 }
 
+// IamCustomizationUpdateWithResponse Creates, updates, or removes a number of customizations
+//
+// OpenAPI documentation:
+//
+// Updates this org's customizations. Provide only the items to change: one of urlValue, stringValue, integerValue, or booleanValue creates or updates the customization; omitting all value fields and omitting shouldInherit removes it; shouldInherit can only be modified when providing a value field; omitting shouldInherit leaves it unchanged.
 func (c *ClientWithResponses) IamCustomizationUpdateWithResponse(ctx context.Context, orgId int, body IamCustomizationUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*IamCustomizationUpdateResponse, error) {
 	rsp, err := c.IamCustomizationUpdate(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -4538,6 +5376,12 @@ func (c *ClientWithResponses) IamCustomizationUpdateWithResponse(ctx context.Con
 }
 
 // IamCustomizationShowWithResponse request returning *IamCustomizationShowResponse
+//
+// # IamCustomizationShowWithResponse Show an org's customization
+//
+// OpenAPI documentation:
+//
+// Returns the effective customization for an org. If the org has its own value, that is returned (source: "child"). If the org has no value but a parent org (partner or MSP) has one with shouldInherit=true (or unset), the parent's value is returned (source: "parent"). Returns 404 if no effective value exists for the org (no child override and no inheritable parent value).
 func (c *ClientWithResponses) IamCustomizationShowWithResponse(ctx context.Context, orgId int, id string, params *IamCustomizationShowParams, reqEditors ...RequestEditorFn) (*IamCustomizationShowResponse, error) {
 	rsp, err := c.IamCustomizationShow(ctx, orgId, id, params, reqEditors...)
 	if err != nil {
@@ -4547,6 +5391,29 @@ func (c *ClientWithResponses) IamCustomizationShowWithResponse(ctx context.Conte
 }
 
 // IamEventIndexWithResponse request returning *IamEventIndexResponse
+//
+// # IamEventIndexWithResponse Index an org's events
+//
+// OpenAPI documentation:
+//
+// Index returns a collection of events which occurred within an organization, ordered from oldest to
+// newest.
+//
+// ### Pagination
+//
+// If the "filter" expression includes an end timestamp (e.g. "timestamp le {date}"), this endpoint will return a
+// paginated list of events which occurred before the end timestamp. After all events matching the filter have been
+// returned, the response will not include a "nextPage" attribute. However, if the request does not include a filter
+// expression or the filter expression does not set an end timestamp, then an empty page indicates that all available
+// events have been read. In this case, responses will continue to include a "nextPage" attribute to allow the reader
+// to keep their place while polling for new events.
+//
+// Standard Flexera [rate limits](https://developer.flexera.com/docs/page/rate-limiting) apply.
+//
+// ### Retention
+//
+// By default, events are retained for 3 months. Events older than 3 months will not be returned by this API. To request
+// a longer retention policy, please contact Flexera Customer Support.
 func (c *ClientWithResponses) IamEventIndexWithResponse(ctx context.Context, orgId int, params *IamEventIndexParams, reqEditors ...RequestEditorFn) (*IamEventIndexResponse, error) {
 	rsp, err := c.IamEventIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -4556,6 +5423,12 @@ func (c *ClientWithResponses) IamEventIndexWithResponse(ctx context.Context, org
 }
 
 // IamGroupIndexWithResponse request returning *IamGroupIndexResponse
+//
+// # IamGroupIndexWithResponse Index an org's groups
+//
+// OpenAPI documentation:
+//
+// Lists all Groups in an Org.
 func (c *ClientWithResponses) IamGroupIndexWithResponse(ctx context.Context, orgId int, params *IamGroupIndexParams, reqEditors ...RequestEditorFn) (*IamGroupIndexResponse, error) {
 	rsp, err := c.IamGroupIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -4565,6 +5438,12 @@ func (c *ClientWithResponses) IamGroupIndexWithResponse(ctx context.Context, org
 }
 
 // IamGroupCreateWithBodyWithResponse request with arbitrary body returning *IamGroupCreateResponse
+//
+// # IamGroupCreateWithBodyWithResponse Create an org's group
+//
+// OpenAPI documentation:
+//
+// Creates a new Group in an Org.
 func (c *ClientWithResponses) IamGroupCreateWithBodyWithResponse(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*IamGroupCreateResponse, error) {
 	rsp, err := c.IamGroupCreateWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -4573,6 +5452,11 @@ func (c *ClientWithResponses) IamGroupCreateWithBodyWithResponse(ctx context.Con
 	return ParseIamGroupCreateResponse(rsp)
 }
 
+// IamGroupCreateWithResponse Create an org's group
+//
+// OpenAPI documentation:
+//
+// Creates a new Group in an Org.
 func (c *ClientWithResponses) IamGroupCreateWithResponse(ctx context.Context, orgId int, body IamGroupCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*IamGroupCreateResponse, error) {
 	rsp, err := c.IamGroupCreate(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -4582,6 +5466,12 @@ func (c *ClientWithResponses) IamGroupCreateWithResponse(ctx context.Context, or
 }
 
 // IamGroupMembershipIndexWithResponse request returning *IamGroupMembershipIndexResponse
+//
+// # IamGroupMembershipIndexWithResponse Index user memberships of a group in an organization
+//
+// OpenAPI documentation:
+//
+// Lists user memberships of a group in an organization.
 func (c *ClientWithResponses) IamGroupMembershipIndexWithResponse(ctx context.Context, orgId int, groupId int, params *IamGroupMembershipIndexParams, reqEditors ...RequestEditorFn) (*IamGroupMembershipIndexResponse, error) {
 	rsp, err := c.IamGroupMembershipIndex(ctx, orgId, groupId, params, reqEditors...)
 	if err != nil {
@@ -4591,6 +5481,12 @@ func (c *ClientWithResponses) IamGroupMembershipIndexWithResponse(ctx context.Co
 }
 
 // IamGroupMembershipCreateWithBodyWithResponse request with arbitrary body returning *IamGroupMembershipCreateResponse
+//
+// # IamGroupMembershipCreateWithBodyWithResponse Add users to a group
+//
+// OpenAPI documentation:
+//
+// Add users to a group.
 func (c *ClientWithResponses) IamGroupMembershipCreateWithBodyWithResponse(ctx context.Context, orgId int, groupId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*IamGroupMembershipCreateResponse, error) {
 	rsp, err := c.IamGroupMembershipCreateWithBody(ctx, orgId, groupId, contentType, body, reqEditors...)
 	if err != nil {
@@ -4599,6 +5495,11 @@ func (c *ClientWithResponses) IamGroupMembershipCreateWithBodyWithResponse(ctx c
 	return ParseIamGroupMembershipCreateResponse(rsp)
 }
 
+// IamGroupMembershipCreateWithResponse Add users to a group
+//
+// OpenAPI documentation:
+//
+// Add users to a group.
 func (c *ClientWithResponses) IamGroupMembershipCreateWithResponse(ctx context.Context, orgId int, groupId int, body IamGroupMembershipCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*IamGroupMembershipCreateResponse, error) {
 	rsp, err := c.IamGroupMembershipCreate(ctx, orgId, groupId, body, reqEditors...)
 	if err != nil {
@@ -4608,6 +5509,12 @@ func (c *ClientWithResponses) IamGroupMembershipCreateWithResponse(ctx context.C
 }
 
 // IamGroupMembershipReplaceWithBodyWithResponse request with arbitrary body returning *IamGroupMembershipReplaceResponse
+//
+// # IamGroupMembershipReplaceWithBodyWithResponse Replace users in a group
+//
+// OpenAPI documentation:
+//
+// Replaces the full user membership set of a group. Any existing users not in userIds are removed.
 func (c *ClientWithResponses) IamGroupMembershipReplaceWithBodyWithResponse(ctx context.Context, orgId int, groupId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*IamGroupMembershipReplaceResponse, error) {
 	rsp, err := c.IamGroupMembershipReplaceWithBody(ctx, orgId, groupId, contentType, body, reqEditors...)
 	if err != nil {
@@ -4616,6 +5523,11 @@ func (c *ClientWithResponses) IamGroupMembershipReplaceWithBodyWithResponse(ctx 
 	return ParseIamGroupMembershipReplaceResponse(rsp)
 }
 
+// IamGroupMembershipReplaceWithResponse Replace users in a group
+//
+// OpenAPI documentation:
+//
+// Replaces the full user membership set of a group. Any existing users not in userIds are removed.
 func (c *ClientWithResponses) IamGroupMembershipReplaceWithResponse(ctx context.Context, orgId int, groupId int, body IamGroupMembershipReplaceJSONRequestBody, reqEditors ...RequestEditorFn) (*IamGroupMembershipReplaceResponse, error) {
 	rsp, err := c.IamGroupMembershipReplace(ctx, orgId, groupId, body, reqEditors...)
 	if err != nil {
@@ -4625,6 +5537,12 @@ func (c *ClientWithResponses) IamGroupMembershipReplaceWithResponse(ctx context.
 }
 
 // IamGroupMembershipDeleteWithResponse request returning *IamGroupMembershipDeleteResponse
+//
+// # IamGroupMembershipDeleteWithResponse Delete user membership of a group
+//
+// OpenAPI documentation:
+//
+// Delete user membership of a group.
 func (c *ClientWithResponses) IamGroupMembershipDeleteWithResponse(ctx context.Context, orgId int, groupId int, id string, reqEditors ...RequestEditorFn) (*IamGroupMembershipDeleteResponse, error) {
 	rsp, err := c.IamGroupMembershipDelete(ctx, orgId, groupId, id, reqEditors...)
 	if err != nil {
@@ -4634,6 +5552,12 @@ func (c *ClientWithResponses) IamGroupMembershipDeleteWithResponse(ctx context.C
 }
 
 // IamGroupDeleteWithResponse request returning *IamGroupDeleteResponse
+//
+// # IamGroupDeleteWithResponse Delete an org's group
+//
+// OpenAPI documentation:
+//
+// Delete removes an org's group
 func (c *ClientWithResponses) IamGroupDeleteWithResponse(ctx context.Context, orgId int, id int, reqEditors ...RequestEditorFn) (*IamGroupDeleteResponse, error) {
 	rsp, err := c.IamGroupDelete(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -4643,6 +5567,12 @@ func (c *ClientWithResponses) IamGroupDeleteWithResponse(ctx context.Context, or
 }
 
 // IamGroupShowWithResponse request returning *IamGroupShowResponse
+//
+// # IamGroupShowWithResponse Show an org's group
+//
+// OpenAPI documentation:
+//
+// Shows a single Group in an Org.
 func (c *ClientWithResponses) IamGroupShowWithResponse(ctx context.Context, orgId int, id int, params *IamGroupShowParams, reqEditors ...RequestEditorFn) (*IamGroupShowResponse, error) {
 	rsp, err := c.IamGroupShow(ctx, orgId, id, params, reqEditors...)
 	if err != nil {
@@ -4652,6 +5582,12 @@ func (c *ClientWithResponses) IamGroupShowWithResponse(ctx context.Context, orgI
 }
 
 // IamGroupUpdateWithBodyWithResponse request with arbitrary body returning *IamGroupUpdateResponse
+//
+// # IamGroupUpdateWithBodyWithResponse Update an org's group
+//
+// OpenAPI documentation:
+//
+// Updates an existing Group in an Org.
 func (c *ClientWithResponses) IamGroupUpdateWithBodyWithResponse(ctx context.Context, orgId int, id int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*IamGroupUpdateResponse, error) {
 	rsp, err := c.IamGroupUpdateWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -4660,6 +5596,11 @@ func (c *ClientWithResponses) IamGroupUpdateWithBodyWithResponse(ctx context.Con
 	return ParseIamGroupUpdateResponse(rsp)
 }
 
+// IamGroupUpdateWithResponse Update an org's group
+//
+// OpenAPI documentation:
+//
+// Updates an existing Group in an Org.
 func (c *ClientWithResponses) IamGroupUpdateWithResponse(ctx context.Context, orgId int, id int, body IamGroupUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*IamGroupUpdateResponse, error) {
 	rsp, err := c.IamGroupUpdate(ctx, orgId, id, body, reqEditors...)
 	if err != nil {
@@ -4669,6 +5610,12 @@ func (c *ClientWithResponses) IamGroupUpdateWithResponse(ctx context.Context, or
 }
 
 // IamSAML2SingleIdentityProviderShowWithResponse request returning *IamSAML2SingleIdentityProviderShowResponse
+//
+// # IamSAML2SingleIdentityProviderShowWithResponse Show a public identity provider id
+//
+// OpenAPI documentation:
+//
+// Show an existing identity provider. If the organization has more than one IDP, or if the IDP does not have at least one verified domain, an error will be returned.
 func (c *ClientWithResponses) IamSAML2SingleIdentityProviderShowWithResponse(ctx context.Context, orgId int, reqEditors ...RequestEditorFn) (*IamSAML2SingleIdentityProviderShowResponse, error) {
 	rsp, err := c.IamSAML2SingleIdentityProviderShow(ctx, orgId, reqEditors...)
 	if err != nil {
@@ -4678,6 +5625,12 @@ func (c *ClientWithResponses) IamSAML2SingleIdentityProviderShowWithResponse(ctx
 }
 
 // IamSAML2IdentityProviderIndexWithResponse request returning *IamSAML2IdentityProviderIndexResponse
+//
+// # IamSAML2IdentityProviderIndexWithResponse Index an org's identity providers
+//
+// OpenAPI documentation:
+//
+// List identity providers for an org.
 func (c *ClientWithResponses) IamSAML2IdentityProviderIndexWithResponse(ctx context.Context, orgId int, params *IamSAML2IdentityProviderIndexParams, reqEditors ...RequestEditorFn) (*IamSAML2IdentityProviderIndexResponse, error) {
 	rsp, err := c.IamSAML2IdentityProviderIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -4687,6 +5640,12 @@ func (c *ClientWithResponses) IamSAML2IdentityProviderIndexWithResponse(ctx cont
 }
 
 // IamSAML2IdentityProviderCreateWithBodyWithResponse request with arbitrary body returning *IamSAML2IdentityProviderCreateResponse
+//
+// # IamSAML2IdentityProviderCreateWithBodyWithResponse Create an identity provider
+//
+// OpenAPI documentation:
+//
+// Create an identity provider that can be used to authenticate users.
 func (c *ClientWithResponses) IamSAML2IdentityProviderCreateWithBodyWithResponse(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*IamSAML2IdentityProviderCreateResponse, error) {
 	rsp, err := c.IamSAML2IdentityProviderCreateWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -4695,6 +5654,11 @@ func (c *ClientWithResponses) IamSAML2IdentityProviderCreateWithBodyWithResponse
 	return ParseIamSAML2IdentityProviderCreateResponse(rsp)
 }
 
+// IamSAML2IdentityProviderCreateWithResponse Create an identity provider
+//
+// OpenAPI documentation:
+//
+// Create an identity provider that can be used to authenticate users.
 func (c *ClientWithResponses) IamSAML2IdentityProviderCreateWithResponse(ctx context.Context, orgId int, body IamSAML2IdentityProviderCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*IamSAML2IdentityProviderCreateResponse, error) {
 	rsp, err := c.IamSAML2IdentityProviderCreate(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -4704,6 +5668,12 @@ func (c *ClientWithResponses) IamSAML2IdentityProviderCreateWithResponse(ctx con
 }
 
 // IamSAML2DomainIndexWithResponse request returning *IamSAML2DomainIndexResponse
+//
+// # IamSAML2DomainIndexWithResponse Index an IdP's domains
+//
+// OpenAPI documentation:
+//
+// List existing domains associated with an IdP.
 func (c *ClientWithResponses) IamSAML2DomainIndexWithResponse(ctx context.Context, orgId int, identityProviderId string, reqEditors ...RequestEditorFn) (*IamSAML2DomainIndexResponse, error) {
 	rsp, err := c.IamSAML2DomainIndex(ctx, orgId, identityProviderId, reqEditors...)
 	if err != nil {
@@ -4713,6 +5683,12 @@ func (c *ClientWithResponses) IamSAML2DomainIndexWithResponse(ctx context.Contex
 }
 
 // IamSAML2DomainRegisterWithBodyWithResponse request with arbitrary body returning *IamSAML2DomainRegisterResponse
+//
+// # IamSAML2DomainRegisterWithBodyWithResponse Register a new IdP domain
+//
+// OpenAPI documentation:
+//
+// Register a new, unverified domain over which an IdP will have authority, after domain verification.
 func (c *ClientWithResponses) IamSAML2DomainRegisterWithBodyWithResponse(ctx context.Context, orgId int, identityProviderId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*IamSAML2DomainRegisterResponse, error) {
 	rsp, err := c.IamSAML2DomainRegisterWithBody(ctx, orgId, identityProviderId, contentType, body, reqEditors...)
 	if err != nil {
@@ -4721,6 +5697,11 @@ func (c *ClientWithResponses) IamSAML2DomainRegisterWithBodyWithResponse(ctx con
 	return ParseIamSAML2DomainRegisterResponse(rsp)
 }
 
+// IamSAML2DomainRegisterWithResponse Register a new IdP domain
+//
+// OpenAPI documentation:
+//
+// Register a new, unverified domain over which an IdP will have authority, after domain verification.
 func (c *ClientWithResponses) IamSAML2DomainRegisterWithResponse(ctx context.Context, orgId int, identityProviderId string, body IamSAML2DomainRegisterJSONRequestBody, reqEditors ...RequestEditorFn) (*IamSAML2DomainRegisterResponse, error) {
 	rsp, err := c.IamSAML2DomainRegister(ctx, orgId, identityProviderId, body, reqEditors...)
 	if err != nil {
@@ -4730,6 +5711,12 @@ func (c *ClientWithResponses) IamSAML2DomainRegisterWithResponse(ctx context.Con
 }
 
 // IamSAML2DomainDeleteWithResponse request returning *IamSAML2DomainDeleteResponse
+//
+// # IamSAML2DomainDeleteWithResponse Delete an IdP's domain
+//
+// OpenAPI documentation:
+//
+// Delete an existing domain associated with an IdP.
 func (c *ClientWithResponses) IamSAML2DomainDeleteWithResponse(ctx context.Context, orgId int, identityProviderId string, name string, reqEditors ...RequestEditorFn) (*IamSAML2DomainDeleteResponse, error) {
 	rsp, err := c.IamSAML2DomainDelete(ctx, orgId, identityProviderId, name, reqEditors...)
 	if err != nil {
@@ -4739,6 +5726,12 @@ func (c *ClientWithResponses) IamSAML2DomainDeleteWithResponse(ctx context.Conte
 }
 
 // IamSAML2DomainShowWithResponse request returning *IamSAML2DomainShowResponse
+//
+// # IamSAML2DomainShowWithResponse Show an IdP's domain
+//
+// OpenAPI documentation:
+//
+// Show an existing domain belonging to an IDP.
 func (c *ClientWithResponses) IamSAML2DomainShowWithResponse(ctx context.Context, orgId int, identityProviderId string, name string, reqEditors ...RequestEditorFn) (*IamSAML2DomainShowResponse, error) {
 	rsp, err := c.IamSAML2DomainShow(ctx, orgId, identityProviderId, name, reqEditors...)
 	if err != nil {
@@ -4748,6 +5741,12 @@ func (c *ClientWithResponses) IamSAML2DomainShowWithResponse(ctx context.Context
 }
 
 // IamSAML2DomainVerifyWithResponse request returning *IamSAML2DomainVerifyResponse
+//
+// # IamSAML2DomainVerifyWithResponse Verify an IdP's domain
+//
+// OpenAPI documentation:
+//
+// Verify an IdP's existing domain, which has already been registered.
 func (c *ClientWithResponses) IamSAML2DomainVerifyWithResponse(ctx context.Context, orgId int, identityProviderId string, name string, reqEditors ...RequestEditorFn) (*IamSAML2DomainVerifyResponse, error) {
 	rsp, err := c.IamSAML2DomainVerify(ctx, orgId, identityProviderId, name, reqEditors...)
 	if err != nil {
@@ -4757,6 +5756,12 @@ func (c *ClientWithResponses) IamSAML2DomainVerifyWithResponse(ctx context.Conte
 }
 
 // IamSAML2IdentityProviderSigningKeyIndexWithResponse request returning *IamSAML2IdentityProviderSigningKeyIndexResponse
+//
+// # IamSAML2IdentityProviderSigningKeyIndexWithResponse Index an IdP's signing keys
+//
+// OpenAPI documentation:
+//
+// List signing keys associated with an IdP.
 func (c *ClientWithResponses) IamSAML2IdentityProviderSigningKeyIndexWithResponse(ctx context.Context, orgId int, identityProviderId string, reqEditors ...RequestEditorFn) (*IamSAML2IdentityProviderSigningKeyIndexResponse, error) {
 	rsp, err := c.IamSAML2IdentityProviderSigningKeyIndex(ctx, orgId, identityProviderId, reqEditors...)
 	if err != nil {
@@ -4766,6 +5771,13 @@ func (c *ClientWithResponses) IamSAML2IdentityProviderSigningKeyIndexWithRespons
 }
 
 // IamSAML2IdentityProviderSigningKeyGenerateWithBodyWithResponse request with arbitrary body returning *IamSAML2IdentityProviderSigningKeyGenerateResponse
+//
+// # IamSAML2IdentityProviderSigningKeyGenerateWithBodyWithResponse Generate a new signing key
+//
+// OpenAPI documentation:
+//
+// Generate a new signing key for the IdP to use when signing as part of key rotation.
+// The IdP additionally needs to be updated to make the new signing key active.
 func (c *ClientWithResponses) IamSAML2IdentityProviderSigningKeyGenerateWithBodyWithResponse(ctx context.Context, orgId int, identityProviderId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*IamSAML2IdentityProviderSigningKeyGenerateResponse, error) {
 	rsp, err := c.IamSAML2IdentityProviderSigningKeyGenerateWithBody(ctx, orgId, identityProviderId, contentType, body, reqEditors...)
 	if err != nil {
@@ -4774,6 +5786,12 @@ func (c *ClientWithResponses) IamSAML2IdentityProviderSigningKeyGenerateWithBody
 	return ParseIamSAML2IdentityProviderSigningKeyGenerateResponse(rsp)
 }
 
+// IamSAML2IdentityProviderSigningKeyGenerateWithResponse Generate a new signing key
+//
+// OpenAPI documentation:
+//
+// Generate a new signing key for the IdP to use when signing as part of key rotation.
+// The IdP additionally needs to be updated to make the new signing key active.
 func (c *ClientWithResponses) IamSAML2IdentityProviderSigningKeyGenerateWithResponse(ctx context.Context, orgId int, identityProviderId string, body IamSAML2IdentityProviderSigningKeyGenerateJSONRequestBody, reqEditors ...RequestEditorFn) (*IamSAML2IdentityProviderSigningKeyGenerateResponse, error) {
 	rsp, err := c.IamSAML2IdentityProviderSigningKeyGenerate(ctx, orgId, identityProviderId, body, reqEditors...)
 	if err != nil {
@@ -4783,6 +5801,12 @@ func (c *ClientWithResponses) IamSAML2IdentityProviderSigningKeyGenerateWithResp
 }
 
 // IamSAML2IdentityProviderSigningKeyShowWithResponse request returning *IamSAML2IdentityProviderSigningKeyShowResponse
+//
+// # IamSAML2IdentityProviderSigningKeyShowWithResponse Show a signing key
+//
+// OpenAPI documentation:
+//
+// Show an existing signing key belonging to an IdP.
 func (c *ClientWithResponses) IamSAML2IdentityProviderSigningKeyShowWithResponse(ctx context.Context, orgId int, identityProviderId string, id string, reqEditors ...RequestEditorFn) (*IamSAML2IdentityProviderSigningKeyShowResponse, error) {
 	rsp, err := c.IamSAML2IdentityProviderSigningKeyShow(ctx, orgId, identityProviderId, id, reqEditors...)
 	if err != nil {
@@ -4792,6 +5816,12 @@ func (c *ClientWithResponses) IamSAML2IdentityProviderSigningKeyShowWithResponse
 }
 
 // IamSAML2IdentityProviderDeleteWithResponse request returning *IamSAML2IdentityProviderDeleteResponse
+//
+// # IamSAML2IdentityProviderDeleteWithResponse Delete an identity provider
+//
+// OpenAPI documentation:
+//
+// Delete an existing identity provider.
 func (c *ClientWithResponses) IamSAML2IdentityProviderDeleteWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*IamSAML2IdentityProviderDeleteResponse, error) {
 	rsp, err := c.IamSAML2IdentityProviderDelete(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -4801,6 +5831,12 @@ func (c *ClientWithResponses) IamSAML2IdentityProviderDeleteWithResponse(ctx con
 }
 
 // IamSAML2IdentityProviderShowWithResponse request returning *IamSAML2IdentityProviderShowResponse
+//
+// # IamSAML2IdentityProviderShowWithResponse Show an identity provider
+//
+// OpenAPI documentation:
+//
+// Show an existing identity provider.
 func (c *ClientWithResponses) IamSAML2IdentityProviderShowWithResponse(ctx context.Context, orgId int, id string, params *IamSAML2IdentityProviderShowParams, reqEditors ...RequestEditorFn) (*IamSAML2IdentityProviderShowResponse, error) {
 	rsp, err := c.IamSAML2IdentityProviderShow(ctx, orgId, id, params, reqEditors...)
 	if err != nil {
@@ -4810,6 +5846,12 @@ func (c *ClientWithResponses) IamSAML2IdentityProviderShowWithResponse(ctx conte
 }
 
 // IamSAML2IdentityProviderUpdateWithBodyWithResponse request with arbitrary body returning *IamSAML2IdentityProviderUpdateResponse
+//
+// # IamSAML2IdentityProviderUpdateWithBodyWithResponse Update an identity provider
+//
+// OpenAPI documentation:
+//
+// Update the given properties of an existing identity provider.
 func (c *ClientWithResponses) IamSAML2IdentityProviderUpdateWithBodyWithResponse(ctx context.Context, orgId int, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*IamSAML2IdentityProviderUpdateResponse, error) {
 	rsp, err := c.IamSAML2IdentityProviderUpdateWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -4818,6 +5860,11 @@ func (c *ClientWithResponses) IamSAML2IdentityProviderUpdateWithBodyWithResponse
 	return ParseIamSAML2IdentityProviderUpdateResponse(rsp)
 }
 
+// IamSAML2IdentityProviderUpdateWithResponse Update an identity provider
+//
+// OpenAPI documentation:
+//
+// Update the given properties of an existing identity provider.
 func (c *ClientWithResponses) IamSAML2IdentityProviderUpdateWithResponse(ctx context.Context, orgId int, id string, body IamSAML2IdentityProviderUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*IamSAML2IdentityProviderUpdateResponse, error) {
 	rsp, err := c.IamSAML2IdentityProviderUpdate(ctx, orgId, id, body, reqEditors...)
 	if err != nil {
@@ -4827,6 +5874,12 @@ func (c *ClientWithResponses) IamSAML2IdentityProviderUpdateWithResponse(ctx con
 }
 
 // IamSAML2IdentityProviderMetadataWithResponse request returning *IamSAML2IdentityProviderMetadataResponse
+//
+// # IamSAML2IdentityProviderMetadataWithResponse Get identity provider metadata
+//
+// OpenAPI documentation:
+//
+// Show an existing identity provider's metadata in XML format.
 func (c *ClientWithResponses) IamSAML2IdentityProviderMetadataWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*IamSAML2IdentityProviderMetadataResponse, error) {
 	rsp, err := c.IamSAML2IdentityProviderMetadata(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -4836,6 +5889,12 @@ func (c *ClientWithResponses) IamSAML2IdentityProviderMetadataWithResponse(ctx c
 }
 
 // IamOrganizationInvitationIndexWithResponse request returning *IamOrganizationInvitationIndexResponse
+//
+// # IamOrganizationInvitationIndexWithResponse Index invitations to an org
+//
+// OpenAPI documentation:
+//
+// Index all invitations in an organization.
 func (c *ClientWithResponses) IamOrganizationInvitationIndexWithResponse(ctx context.Context, orgId int, params *IamOrganizationInvitationIndexParams, reqEditors ...RequestEditorFn) (*IamOrganizationInvitationIndexResponse, error) {
 	rsp, err := c.IamOrganizationInvitationIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -4845,6 +5904,13 @@ func (c *ClientWithResponses) IamOrganizationInvitationIndexWithResponse(ctx con
 }
 
 // IamOrganizationInvitationCreateWithBodyWithResponse request with arbitrary body returning *IamOrganizationInvitationCreateResponse
+//
+// # IamOrganizationInvitationCreateWithBodyWithResponse Create an invitation to an org
+//
+// OpenAPI documentation:
+//
+// Create an invitation to an organization, which granting roles or membership to groups within an org.
+// The invitation may also grant access to select projects within the org.
 func (c *ClientWithResponses) IamOrganizationInvitationCreateWithBodyWithResponse(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*IamOrganizationInvitationCreateResponse, error) {
 	rsp, err := c.IamOrganizationInvitationCreateWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -4853,6 +5919,12 @@ func (c *ClientWithResponses) IamOrganizationInvitationCreateWithBodyWithRespons
 	return ParseIamOrganizationInvitationCreateResponse(rsp)
 }
 
+// IamOrganizationInvitationCreateWithResponse Create an invitation to an org
+//
+// OpenAPI documentation:
+//
+// Create an invitation to an organization, which granting roles or membership to groups within an org.
+// The invitation may also grant access to select projects within the org.
 func (c *ClientWithResponses) IamOrganizationInvitationCreateWithResponse(ctx context.Context, orgId int, body IamOrganizationInvitationCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*IamOrganizationInvitationCreateResponse, error) {
 	rsp, err := c.IamOrganizationInvitationCreate(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -4862,6 +5934,12 @@ func (c *ClientWithResponses) IamOrganizationInvitationCreateWithResponse(ctx co
 }
 
 // IamOrganizationInvitationDeleteWithResponse request returning *IamOrganizationInvitationDeleteResponse
+//
+// # IamOrganizationInvitationDeleteWithResponse Delete an invitation to an org
+//
+// OpenAPI documentation:
+//
+// Delete an invitation to an org, preventing the recipient from accepting it if they have not already.
 func (c *ClientWithResponses) IamOrganizationInvitationDeleteWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*IamOrganizationInvitationDeleteResponse, error) {
 	rsp, err := c.IamOrganizationInvitationDelete(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -4871,6 +5949,12 @@ func (c *ClientWithResponses) IamOrganizationInvitationDeleteWithResponse(ctx co
 }
 
 // IamOrganizationInvitationShowWithResponse request returning *IamOrganizationInvitationShowResponse
+//
+// # IamOrganizationInvitationShowWithResponse Show an invitation
+//
+// OpenAPI documentation:
+//
+// Show an invitation.
 func (c *ClientWithResponses) IamOrganizationInvitationShowWithResponse(ctx context.Context, orgId int, id string, params *IamOrganizationInvitationShowParams, reqEditors ...RequestEditorFn) (*IamOrganizationInvitationShowResponse, error) {
 	rsp, err := c.IamOrganizationInvitationShow(ctx, orgId, id, params, reqEditors...)
 	if err != nil {
@@ -4880,6 +5964,12 @@ func (c *ClientWithResponses) IamOrganizationInvitationShowWithResponse(ctx cont
 }
 
 // IamOrganizationInvitationResendWithResponse request returning *IamOrganizationInvitationResendResponse
+//
+// # IamOrganizationInvitationResendWithResponse Resend an invitation to an org
+//
+// OpenAPI documentation:
+//
+// Resend an invitation created in an org if original invitation expired or was lost.
 func (c *ClientWithResponses) IamOrganizationInvitationResendWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*IamOrganizationInvitationResendResponse, error) {
 	rsp, err := c.IamOrganizationInvitationResend(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -4889,6 +5979,12 @@ func (c *ClientWithResponses) IamOrganizationInvitationResendWithResponse(ctx co
 }
 
 // IamIPAccessControlIndexRulesWithResponse request returning *IamIPAccessControlIndexRulesResponse
+//
+// # IamIPAccessControlIndexRulesWithResponse Index IP access control rules
+//
+// OpenAPI documentation:
+//
+// Returns the list of IP access control rules for the organization.
 func (c *ClientWithResponses) IamIPAccessControlIndexRulesWithResponse(ctx context.Context, orgId int, reqEditors ...RequestEditorFn) (*IamIPAccessControlIndexRulesResponse, error) {
 	rsp, err := c.IamIPAccessControlIndexRules(ctx, orgId, reqEditors...)
 	if err != nil {
@@ -4898,6 +5994,16 @@ func (c *ClientWithResponses) IamIPAccessControlIndexRulesWithResponse(ctx conte
 }
 
 // IamIPAccessControlReplaceRulesWithBodyWithResponse request with arbitrary body returning *IamIPAccessControlReplaceRulesResponse
+//
+// # IamIPAccessControlReplaceRulesWithBodyWithResponse Replace IP access control rules
+//
+// OpenAPI documentation:
+//
+// Replaces the current list of rules with a new list. The rules in the new list are effective
+// immediately.
+// If the rules list in the payload is empty it removes all existing rules which means connections from any IP address will be allowed.
+// To prevent accidental misconfiguration, an error will be returned if the current user's IP address is not
+// allowed by the new rules list.
 func (c *ClientWithResponses) IamIPAccessControlReplaceRulesWithBodyWithResponse(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*IamIPAccessControlReplaceRulesResponse, error) {
 	rsp, err := c.IamIPAccessControlReplaceRulesWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -4906,6 +6012,15 @@ func (c *ClientWithResponses) IamIPAccessControlReplaceRulesWithBodyWithResponse
 	return ParseIamIPAccessControlReplaceRulesResponse(rsp)
 }
 
+// IamIPAccessControlReplaceRulesWithResponse Replace IP access control rules
+//
+// OpenAPI documentation:
+//
+// Replaces the current list of rules with a new list. The rules in the new list are effective
+// immediately.
+// If the rules list in the payload is empty it removes all existing rules which means connections from any IP address will be allowed.
+// To prevent accidental misconfiguration, an error will be returned if the current user's IP address is not
+// allowed by the new rules list.
 func (c *ClientWithResponses) IamIPAccessControlReplaceRulesWithResponse(ctx context.Context, orgId int, body IamIPAccessControlReplaceRulesJSONRequestBody, reqEditors ...RequestEditorFn) (*IamIPAccessControlReplaceRulesResponse, error) {
 	rsp, err := c.IamIPAccessControlReplaceRules(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -4915,6 +6030,12 @@ func (c *ClientWithResponses) IamIPAccessControlReplaceRulesWithResponse(ctx con
 }
 
 // IamOrgLoginPolicyShowWithResponse request returning *IamOrgLoginPolicyShowResponse
+//
+// # IamOrgLoginPolicyShowWithResponse Show an org's login policy
+//
+// OpenAPI documentation:
+//
+// Show an org's login policy.
 func (c *ClientWithResponses) IamOrgLoginPolicyShowWithResponse(ctx context.Context, orgId int, reqEditors ...RequestEditorFn) (*IamOrgLoginPolicyShowResponse, error) {
 	rsp, err := c.IamOrgLoginPolicyShow(ctx, orgId, reqEditors...)
 	if err != nil {
@@ -4924,6 +6045,12 @@ func (c *ClientWithResponses) IamOrgLoginPolicyShowWithResponse(ctx context.Cont
 }
 
 // IamOrgLoginPolicyUpdateWithBodyWithResponse request with arbitrary body returning *IamOrgLoginPolicyUpdateResponse
+//
+// # IamOrgLoginPolicyUpdateWithBodyWithResponse Update an org's login policy
+//
+// OpenAPI documentation:
+//
+// Update an org's login policy.
 func (c *ClientWithResponses) IamOrgLoginPolicyUpdateWithBodyWithResponse(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*IamOrgLoginPolicyUpdateResponse, error) {
 	rsp, err := c.IamOrgLoginPolicyUpdateWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -4932,6 +6059,11 @@ func (c *ClientWithResponses) IamOrgLoginPolicyUpdateWithBodyWithResponse(ctx co
 	return ParseIamOrgLoginPolicyUpdateResponse(rsp)
 }
 
+// IamOrgLoginPolicyUpdateWithResponse Update an org's login policy
+//
+// OpenAPI documentation:
+//
+// Update an org's login policy.
 func (c *ClientWithResponses) IamOrgLoginPolicyUpdateWithResponse(ctx context.Context, orgId int, body IamOrgLoginPolicyUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*IamOrgLoginPolicyUpdateResponse, error) {
 	rsp, err := c.IamOrgLoginPolicyUpdate(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -4941,6 +6073,12 @@ func (c *ClientWithResponses) IamOrgLoginPolicyUpdateWithResponse(ctx context.Co
 }
 
 // IamOrganizationShowMspWithResponse request returning *IamOrganizationShowMspResponse
+//
+// # IamOrganizationShowMspWithResponse Show an MSP org
+//
+// OpenAPI documentation:
+//
+// Returns details for a specific org only if it is an MSP org
 func (c *ClientWithResponses) IamOrganizationShowMspWithResponse(ctx context.Context, orgId int, targetOrgId int, reqEditors ...RequestEditorFn) (*IamOrganizationShowMspResponse, error) {
 	rsp, err := c.IamOrganizationShowMsp(ctx, orgId, targetOrgId, reqEditors...)
 	if err != nil {
@@ -4950,6 +6088,12 @@ func (c *ClientWithResponses) IamOrganizationShowMspWithResponse(ctx context.Con
 }
 
 // IamProjectIndexWithResponse request returning *IamProjectIndexResponse
+//
+// # IamProjectIndexWithResponse Index an org's projects
+//
+// OpenAPI documentation:
+//
+// Index returns all projects in an org.
 func (c *ClientWithResponses) IamProjectIndexWithResponse(ctx context.Context, orgId int, params *IamProjectIndexParams, reqEditors ...RequestEditorFn) (*IamProjectIndexResponse, error) {
 	rsp, err := c.IamProjectIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -4959,6 +6103,12 @@ func (c *ClientWithResponses) IamProjectIndexWithResponse(ctx context.Context, o
 }
 
 // IamRoleIndexWithResponse request returning *IamRoleIndexResponse
+//
+// # IamRoleIndexWithResponse Index an org's roles
+//
+// OpenAPI documentation:
+//
+// Index returns a list of roles for an org
 func (c *ClientWithResponses) IamRoleIndexWithResponse(ctx context.Context, orgId int, params *IamRoleIndexParams, reqEditors ...RequestEditorFn) (*IamRoleIndexResponse, error) {
 	rsp, err := c.IamRoleIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -4968,6 +6118,12 @@ func (c *ClientWithResponses) IamRoleIndexWithResponse(ctx context.Context, orgI
 }
 
 // IamRoleShowWithResponse request returning *IamRoleShowResponse
+//
+// # IamRoleShowWithResponse Show an org's role
+//
+// OpenAPI documentation:
+//
+// Show a role in an org
 func (c *ClientWithResponses) IamRoleShowWithResponse(ctx context.Context, orgId int, id int, params *IamRoleShowParams, reqEditors ...RequestEditorFn) (*IamRoleShowResponse, error) {
 	rsp, err := c.IamRoleShow(ctx, orgId, id, params, reqEditors...)
 	if err != nil {
@@ -4977,6 +6133,12 @@ func (c *ClientWithResponses) IamRoleShowWithResponse(ctx context.Context, orgId
 }
 
 // IamServiceAccountIndexWithResponse request returning *IamServiceAccountIndexResponse
+//
+// # IamServiceAccountIndexWithResponse Index an org's service accounts
+//
+// OpenAPI documentation:
+//
+// Index returns all service accounts in an org.
 func (c *ClientWithResponses) IamServiceAccountIndexWithResponse(ctx context.Context, orgId int, params *IamServiceAccountIndexParams, reqEditors ...RequestEditorFn) (*IamServiceAccountIndexResponse, error) {
 	rsp, err := c.IamServiceAccountIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -4986,6 +6148,13 @@ func (c *ClientWithResponses) IamServiceAccountIndexWithResponse(ctx context.Con
 }
 
 // IamServiceAccountCreateWithBodyWithResponse request with arbitrary body returning *IamServiceAccountCreateResponse
+//
+// # IamServiceAccountCreateWithBodyWithResponse Create a service account
+//
+// OpenAPI documentation:
+//
+// Create adds a new service account to an org. A maximum of 20 service accounts may exist in an org at
+// any one time.
 func (c *ClientWithResponses) IamServiceAccountCreateWithBodyWithResponse(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*IamServiceAccountCreateResponse, error) {
 	rsp, err := c.IamServiceAccountCreateWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -4994,6 +6163,12 @@ func (c *ClientWithResponses) IamServiceAccountCreateWithBodyWithResponse(ctx co
 	return ParseIamServiceAccountCreateResponse(rsp)
 }
 
+// IamServiceAccountCreateWithResponse Create a service account
+//
+// OpenAPI documentation:
+//
+// Create adds a new service account to an org. A maximum of 20 service accounts may exist in an org at
+// any one time.
 func (c *ClientWithResponses) IamServiceAccountCreateWithResponse(ctx context.Context, orgId int, body IamServiceAccountCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*IamServiceAccountCreateResponse, error) {
 	rsp, err := c.IamServiceAccountCreate(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -5003,6 +6178,12 @@ func (c *ClientWithResponses) IamServiceAccountCreateWithResponse(ctx context.Co
 }
 
 // IamServiceAccountDeleteWithResponse request returning *IamServiceAccountDeleteResponse
+//
+// # IamServiceAccountDeleteWithResponse Delete a service account
+//
+// OpenAPI documentation:
+//
+// Delete removes a service account, invalidating all the service account's clients.
 func (c *ClientWithResponses) IamServiceAccountDeleteWithResponse(ctx context.Context, orgId int, id int, reqEditors ...RequestEditorFn) (*IamServiceAccountDeleteResponse, error) {
 	rsp, err := c.IamServiceAccountDelete(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -5012,6 +6193,12 @@ func (c *ClientWithResponses) IamServiceAccountDeleteWithResponse(ctx context.Co
 }
 
 // IamServiceAccountShowWithResponse request returning *IamServiceAccountShowResponse
+//
+// # IamServiceAccountShowWithResponse Show an org's service account
+//
+// OpenAPI documentation:
+//
+// Show returns detail for a specific service account.
 func (c *ClientWithResponses) IamServiceAccountShowWithResponse(ctx context.Context, orgId int, id int, params *IamServiceAccountShowParams, reqEditors ...RequestEditorFn) (*IamServiceAccountShowResponse, error) {
 	rsp, err := c.IamServiceAccountShow(ctx, orgId, id, params, reqEditors...)
 	if err != nil {
@@ -5021,6 +6208,12 @@ func (c *ClientWithResponses) IamServiceAccountShowWithResponse(ctx context.Cont
 }
 
 // IamServiceAccountUpdateWithBodyWithResponse request with arbitrary body returning *IamServiceAccountUpdateResponse
+//
+// # IamServiceAccountUpdateWithBodyWithResponse Update a service account
+//
+// OpenAPI documentation:
+//
+// Update modifies a service account.
 func (c *ClientWithResponses) IamServiceAccountUpdateWithBodyWithResponse(ctx context.Context, orgId int, id int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*IamServiceAccountUpdateResponse, error) {
 	rsp, err := c.IamServiceAccountUpdateWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -5029,6 +6222,11 @@ func (c *ClientWithResponses) IamServiceAccountUpdateWithBodyWithResponse(ctx co
 	return ParseIamServiceAccountUpdateResponse(rsp)
 }
 
+// IamServiceAccountUpdateWithResponse Update a service account
+//
+// OpenAPI documentation:
+//
+// Update modifies a service account.
 func (c *ClientWithResponses) IamServiceAccountUpdateWithResponse(ctx context.Context, orgId int, id int, body IamServiceAccountUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*IamServiceAccountUpdateResponse, error) {
 	rsp, err := c.IamServiceAccountUpdate(ctx, orgId, id, body, reqEditors...)
 	if err != nil {
@@ -5038,6 +6236,12 @@ func (c *ClientWithResponses) IamServiceAccountUpdateWithResponse(ctx context.Co
 }
 
 // IamServiceAccountClientIndexWithResponse request returning *IamServiceAccountClientIndexResponse
+//
+// # IamServiceAccountClientIndexWithResponse Index a service account's clients
+//
+// OpenAPI documentation:
+//
+// Index returns all clients for a service account.
 func (c *ClientWithResponses) IamServiceAccountClientIndexWithResponse(ctx context.Context, orgId int, serviceAccountId int, reqEditors ...RequestEditorFn) (*IamServiceAccountClientIndexResponse, error) {
 	rsp, err := c.IamServiceAccountClientIndex(ctx, orgId, serviceAccountId, reqEditors...)
 	if err != nil {
@@ -5047,6 +6251,14 @@ func (c *ClientWithResponses) IamServiceAccountClientIndexWithResponse(ctx conte
 }
 
 // IamServiceAccountClientCreateWithResponse request returning *IamServiceAccountClientCreateResponse
+//
+// # IamServiceAccountClientCreateWithResponse Create a service account client
+//
+// OpenAPI documentation:
+//
+// Create adds a new service account client. The create response is the only time
+// that the sensitive client secret is available. A maximum of 2 service account clients may exist
+// for each service account at any one time.
 func (c *ClientWithResponses) IamServiceAccountClientCreateWithResponse(ctx context.Context, orgId int, serviceAccountId int, params *IamServiceAccountClientCreateParams, reqEditors ...RequestEditorFn) (*IamServiceAccountClientCreateResponse, error) {
 	rsp, err := c.IamServiceAccountClientCreate(ctx, orgId, serviceAccountId, params, reqEditors...)
 	if err != nil {
@@ -5056,6 +6268,13 @@ func (c *ClientWithResponses) IamServiceAccountClientCreateWithResponse(ctx cont
 }
 
 // IamServiceAccountClientDeleteWithResponse request returning *IamServiceAccountClientDeleteResponse
+//
+// # IamServiceAccountClientDeleteWithResponse Delete a service account client
+//
+// OpenAPI documentation:
+//
+// Delete removes a service account client, invalidating the client's ID and secret. Other
+// clients belonging to the service account are unaffected.
 func (c *ClientWithResponses) IamServiceAccountClientDeleteWithResponse(ctx context.Context, orgId int, serviceAccountId int, clientId string, reqEditors ...RequestEditorFn) (*IamServiceAccountClientDeleteResponse, error) {
 	rsp, err := c.IamServiceAccountClientDelete(ctx, orgId, serviceAccountId, clientId, reqEditors...)
 	if err != nil {
@@ -5065,6 +6284,12 @@ func (c *ClientWithResponses) IamServiceAccountClientDeleteWithResponse(ctx cont
 }
 
 // IamServiceAccountClientShowWithResponse request returning *IamServiceAccountClientShowResponse
+//
+// # IamServiceAccountClientShowWithResponse Show service account client details
+//
+// OpenAPI documentation:
+//
+// Show returns detail for a specific client.
 func (c *ClientWithResponses) IamServiceAccountClientShowWithResponse(ctx context.Context, orgId int, serviceAccountId int, clientId string, reqEditors ...RequestEditorFn) (*IamServiceAccountClientShowResponse, error) {
 	rsp, err := c.IamServiceAccountClientShow(ctx, orgId, serviceAccountId, clientId, reqEditors...)
 	if err != nil {
@@ -5074,6 +6299,13 @@ func (c *ClientWithResponses) IamServiceAccountClientShowWithResponse(ctx contex
 }
 
 // IamServiceAccountClientDeleteOldSecretWithResponse request returning *IamServiceAccountClientDeleteOldSecretResponse
+//
+// # IamServiceAccountClientDeleteOldSecretWithResponse Delete old service account client secret
+//
+// OpenAPI documentation:
+//
+// DeleteOldSecret removes the older active client secret for an existing service account client.
+// The newest secret remains active.
 func (c *ClientWithResponses) IamServiceAccountClientDeleteOldSecretWithResponse(ctx context.Context, orgId int, serviceAccountId int, clientId string, reqEditors ...RequestEditorFn) (*IamServiceAccountClientDeleteOldSecretResponse, error) {
 	rsp, err := c.IamServiceAccountClientDeleteOldSecret(ctx, orgId, serviceAccountId, clientId, reqEditors...)
 	if err != nil {
@@ -5083,6 +6315,14 @@ func (c *ClientWithResponses) IamServiceAccountClientDeleteOldSecretWithResponse
 }
 
 // IamServiceAccountClientRotateWithResponse request returning *IamServiceAccountClientRotateResponse
+//
+// # IamServiceAccountClientRotateWithResponse Rotate a service account client secret
+//
+// OpenAPI documentation:
+//
+// Rotate creates a new client secret for an existing service account client.
+// The response is returned in the same shape as create, and may return the secret encrypted
+// when recipientPublicKey is provided.
 func (c *ClientWithResponses) IamServiceAccountClientRotateWithResponse(ctx context.Context, orgId int, serviceAccountId int, clientId string, params *IamServiceAccountClientRotateParams, reqEditors ...RequestEditorFn) (*IamServiceAccountClientRotateResponse, error) {
 	rsp, err := c.IamServiceAccountClientRotate(ctx, orgId, serviceAccountId, clientId, params, reqEditors...)
 	if err != nil {
@@ -5092,6 +6332,12 @@ func (c *ClientWithResponses) IamServiceAccountClientRotateWithResponse(ctx cont
 }
 
 // IamServiceAccountClientIndexClientSecretsWithResponse request returning *IamServiceAccountClientIndexClientSecretsResponse
+//
+// # IamServiceAccountClientIndexClientSecretsWithResponse Index a service account client's secrets
+//
+// OpenAPI documentation:
+//
+// IndexClientSecrets returns masked secret details for a service account client.
 func (c *ClientWithResponses) IamServiceAccountClientIndexClientSecretsWithResponse(ctx context.Context, orgId int, serviceAccountId int, clientId string, reqEditors ...RequestEditorFn) (*IamServiceAccountClientIndexClientSecretsResponse, error) {
 	rsp, err := c.IamServiceAccountClientIndexClientSecrets(ctx, orgId, serviceAccountId, clientId, reqEditors...)
 	if err != nil {
@@ -5101,6 +6347,12 @@ func (c *ClientWithResponses) IamServiceAccountClientIndexClientSecretsWithRespo
 }
 
 // IamUserIndexWithResponse request returning *IamUserIndexResponse
+//
+// # IamUserIndexWithResponse Index an org's users
+//
+// OpenAPI documentation:
+//
+// Returns the list of users who are affiliated to the org.
 func (c *ClientWithResponses) IamUserIndexWithResponse(ctx context.Context, orgId int, params *IamUserIndexParams, reqEditors ...RequestEditorFn) (*IamUserIndexResponse, error) {
 	rsp, err := c.IamUserIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -5110,6 +6362,14 @@ func (c *ClientWithResponses) IamUserIndexWithResponse(ctx context.Context, orgI
 }
 
 // IamUserCreateWithBodyWithResponse request with arbitrary body returning *IamUserCreateResponse
+//
+// # IamUserCreateWithBodyWithResponse Create and affiliate a user to an org
+//
+// OpenAPI documentation:
+//
+// Creates and affiliates a user to an org. The user's email domain must match a verified domain in the organization's Identity Providers.
+// If the user already exists, they are affiliated with the organization. Only user's email is required.
+// If the user does not exist, a new user is created and affiliated to the organization. In this case, User's email, first name and last name are required.
 func (c *ClientWithResponses) IamUserCreateWithBodyWithResponse(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*IamUserCreateResponse, error) {
 	rsp, err := c.IamUserCreateWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -5118,6 +6378,13 @@ func (c *ClientWithResponses) IamUserCreateWithBodyWithResponse(ctx context.Cont
 	return ParseIamUserCreateResponse(rsp)
 }
 
+// IamUserCreateWithResponse Create and affiliate a user to an org
+//
+// OpenAPI documentation:
+//
+// Creates and affiliates a user to an org. The user's email domain must match a verified domain in the organization's Identity Providers.
+// If the user already exists, they are affiliated with the organization. Only user's email is required.
+// If the user does not exist, a new user is created and affiliated to the organization. In this case, User's email, first name and last name are required.
 func (c *ClientWithResponses) IamUserCreateWithResponse(ctx context.Context, orgId int, body IamUserCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*IamUserCreateResponse, error) {
 	rsp, err := c.IamUserCreate(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -5127,6 +6394,12 @@ func (c *ClientWithResponses) IamUserCreateWithResponse(ctx context.Context, org
 }
 
 // IamUserDeleteWithResponse request returning *IamUserDeleteResponse
+//
+// # IamUserDeleteWithResponse Delete user
+//
+// OpenAPI documentation:
+//
+// Delete removes a user from an org
 func (c *ClientWithResponses) IamUserDeleteWithResponse(ctx context.Context, orgId int, id int, reqEditors ...RequestEditorFn) (*IamUserDeleteResponse, error) {
 	rsp, err := c.IamUserDelete(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -5136,6 +6409,12 @@ func (c *ClientWithResponses) IamUserDeleteWithResponse(ctx context.Context, org
 }
 
 // IamUserShowWithResponse request returning *IamUserShowResponse
+//
+// # IamUserShowWithResponse Show an individual org user
+//
+// OpenAPI documentation:
+//
+// Returns details for a specific user affiliated to an org.
 func (c *ClientWithResponses) IamUserShowWithResponse(ctx context.Context, orgId int, id int, reqEditors ...RequestEditorFn) (*IamUserShowResponse, error) {
 	rsp, err := c.IamUserShow(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -5145,6 +6424,29 @@ func (c *ClientWithResponses) IamUserShowWithResponse(ctx context.Context, orgId
 }
 
 // IamUserUpdateWithBodyWithResponse request with arbitrary body returning *IamUserUpdateResponse
+//
+// # IamUserUpdateWithBodyWithResponse Update user name
+//
+// OpenAPI documentation:
+//
+// Updates the first name and/or last name of a user affiliated to an org.
+//
+// **Required privilege**: iam:org_user:update (org_owner or equivalent).
+//
+// **Multi-org security**: The caller must have admin access in *every* org the target user
+// belongs to. If the user is affiliated with orgs A, B, and C, the caller needs access
+// in all three — not just the org specified in the request. This prevents an admin in one
+// org from modifying a shared user's name without consent from admins in other orgs.
+//
+// **Sync guard**: A successful update sets an internal `updated_by` marker
+// (`admin:{callerID}`) on the user record. The User Management Service uses this
+// marker to reject subsequent AD/SAML sync writes that would overwrite the manually-set
+// name. The marker is cleared when the IdP profile master sync next runs with a value
+// that matches the current name.
+//
+// **isNameManagedByIDP**: The response includes this flag. When `true`, the org's SAML
+// IDP has profile-master enabled, meaning the name edit may be overridden on the user's
+// next SSO login if the AD/SAML attribute mapping still points to a different value.
 func (c *ClientWithResponses) IamUserUpdateWithBodyWithResponse(ctx context.Context, orgId int, id int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*IamUserUpdateResponse, error) {
 	rsp, err := c.IamUserUpdateWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -5153,6 +6455,28 @@ func (c *ClientWithResponses) IamUserUpdateWithBodyWithResponse(ctx context.Cont
 	return ParseIamUserUpdateResponse(rsp)
 }
 
+// IamUserUpdateWithResponse Update user name
+//
+// OpenAPI documentation:
+//
+// Updates the first name and/or last name of a user affiliated to an org.
+//
+// **Required privilege**: iam:org_user:update (org_owner or equivalent).
+//
+// **Multi-org security**: The caller must have admin access in *every* org the target user
+// belongs to. If the user is affiliated with orgs A, B, and C, the caller needs access
+// in all three — not just the org specified in the request. This prevents an admin in one
+// org from modifying a shared user's name without consent from admins in other orgs.
+//
+// **Sync guard**: A successful update sets an internal `updated_by` marker
+// (`admin:{callerID}`) on the user record. The User Management Service uses this
+// marker to reject subsequent AD/SAML sync writes that would overwrite the manually-set
+// name. The marker is cleared when the IdP profile master sync next runs with a value
+// that matches the current name.
+//
+// **isNameManagedByIDP**: The response includes this flag. When `true`, the org's SAML
+// IDP has profile-master enabled, meaning the name edit may be overridden on the user's
+// next SSO login if the AD/SAML attribute mapping still points to a different value.
 func (c *ClientWithResponses) IamUserUpdateWithResponse(ctx context.Context, orgId int, id int, body IamUserUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*IamUserUpdateResponse, error) {
 	rsp, err := c.IamUserUpdate(ctx, orgId, id, body, reqEditors...)
 	if err != nil {
@@ -5162,6 +6486,12 @@ func (c *ClientWithResponses) IamUserUpdateWithResponse(ctx context.Context, org
 }
 
 // IamUserUserGroupsWithResponse request returning *IamUserUserGroupsResponse
+//
+// # IamUserUserGroupsWithResponse Get user groups
+//
+// OpenAPI documentation:
+//
+// Returns the list of groups that the user belongs to within the organization.
 func (c *ClientWithResponses) IamUserUserGroupsWithResponse(ctx context.Context, orgId int, id int, reqEditors ...RequestEditorFn) (*IamUserUserGroupsResponse, error) {
 	rsp, err := c.IamUserUserGroups(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -5171,6 +6501,14 @@ func (c *ClientWithResponses) IamUserUserGroupsWithResponse(ctx context.Context,
 }
 
 // IamRefreshTokenRevokeAllWithResponse request returning *IamRefreshTokenRevokeAllResponse
+//
+// # IamRefreshTokenRevokeAllWithResponse Revoke all user refresh tokens
+//
+// OpenAPI documentation:
+//
+// Revoke all refresh tokens belonging to a user. Supports optional query parameters orgId and userId.
+// Org owners can revoke all refresh tokens for a specific user by providing both orgId and userId in the query.
+// Note that org owners cannot revoke tokens for users who are affiliated with other organizations.
 func (c *ClientWithResponses) IamRefreshTokenRevokeAllWithResponse(ctx context.Context, params *IamRefreshTokenRevokeAllParams, reqEditors ...RequestEditorFn) (*IamRefreshTokenRevokeAllResponse, error) {
 	rsp, err := c.IamRefreshTokenRevokeAll(ctx, params, reqEditors...)
 	if err != nil {
@@ -5180,6 +6518,14 @@ func (c *ClientWithResponses) IamRefreshTokenRevokeAllWithResponse(ctx context.C
 }
 
 // IamRefreshTokenIndexWithResponse request returning *IamRefreshTokenIndexResponse
+//
+// # IamRefreshTokenIndexWithResponse Index a user's refresh tokens
+//
+// OpenAPI documentation:
+//
+// Index refresh tokens belonging to a user. Supports optional query parameters orgId and userId.
+// Org owners can list refresh tokens for a specific user by providing both orgId and userId in the query.
+// The isDeletable flag in the token response tells the org owner whether they can delete the user token or not.
 func (c *ClientWithResponses) IamRefreshTokenIndexWithResponse(ctx context.Context, params *IamRefreshTokenIndexParams, reqEditors ...RequestEditorFn) (*IamRefreshTokenIndexResponse, error) {
 	rsp, err := c.IamRefreshTokenIndex(ctx, params, reqEditors...)
 	if err != nil {
@@ -5189,6 +6535,14 @@ func (c *ClientWithResponses) IamRefreshTokenIndexWithResponse(ctx context.Conte
 }
 
 // IamRefreshTokenRevokeWithResponse request returning *IamRefreshTokenRevokeResponse
+//
+// # IamRefreshTokenRevokeWithResponse Revoke a refresh token
+//
+// OpenAPI documentation:
+//
+// Revoke a refresh token. Supports optional query parameters orgId and userId.
+// Org owners can revoke refresh token for a specific user by providing both orgId and userId in the query.
+// Note that org owners cannot revoke tokens for users who are affiliated with other organizations.
 func (c *ClientWithResponses) IamRefreshTokenRevokeWithResponse(ctx context.Context, id string, params *IamRefreshTokenRevokeParams, reqEditors ...RequestEditorFn) (*IamRefreshTokenRevokeResponse, error) {
 	rsp, err := c.IamRefreshTokenRevoke(ctx, id, params, reqEditors...)
 	if err != nil {
@@ -5198,6 +6552,12 @@ func (c *ClientWithResponses) IamRefreshTokenRevokeWithResponse(ctx context.Cont
 }
 
 // IamRefreshTokenShowWithResponse request returning *IamRefreshTokenShowResponse
+//
+// # IamRefreshTokenShowWithResponse Show a refresh token
+//
+// OpenAPI documentation:
+//
+// Show a refresh token
 func (c *ClientWithResponses) IamRefreshTokenShowWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*IamRefreshTokenShowResponse, error) {
 	rsp, err := c.IamRefreshTokenShow(ctx, id, reqEditors...)
 	if err != nil {
@@ -5207,6 +6567,21 @@ func (c *ClientWithResponses) IamRefreshTokenShowWithResponse(ctx context.Contex
 }
 
 // IamUserProfileShowWithResponse request returning *IamUserProfileShowResponse
+//
+// # IamUserProfileShowWithResponse Show current user's profile
+//
+// OpenAPI documentation:
+//
+// Returns the profile of the currently authenticated user.
+//
+// **isNameManagedByIDP**: When `true`, the user last authenticated via an external SSO/SAML
+// identity provider. This means name edits made via PATCH /iam/v1/users/me may be overridden
+// on the user's next SSO login if the IdP attribute mapping still points to different values.
+// The UI should display a warning when this flag is true.
+//
+// **Authentication**: Only the authenticated user's own profile is returned. There is no
+// admin variant of this endpoint — use GET /iam/v1/orgs/{orgId}/users/{id} for viewing
+// another user's profile.
 func (c *ClientWithResponses) IamUserProfileShowWithResponse(ctx context.Context, params *IamUserProfileShowParams, reqEditors ...RequestEditorFn) (*IamUserProfileShowResponse, error) {
 	rsp, err := c.IamUserProfileShow(ctx, params, reqEditors...)
 	if err != nil {
@@ -5216,6 +6591,24 @@ func (c *ClientWithResponses) IamUserProfileShowWithResponse(ctx context.Context
 }
 
 // IamUserProfileUpdateWithBodyWithResponse request with arbitrary body returning *IamUserProfileUpdateResponse
+//
+// # IamUserProfileUpdateWithBodyWithResponse Update current user's name
+//
+// OpenAPI documentation:
+//
+// Updates the first name and/or last name of the currently authenticated user.
+// Only fields provided in the request body are updated — omitting a field leaves it unchanged.
+//
+// **Sync guard**: A successful update sets an internal `updated_by` marker
+// (`user:{callerID}`) on the user record in UMS. The User Management Service uses this
+// marker to reject subsequent AD/SAML sync writes that would overwrite the manually-set
+// name. This protects users whose IdP has incorrect or stale attribute mappings from having
+// their name reverted every time they log in via SSO.
+//
+// **No org context required**: The update applies globally to the user record, regardless
+// of which org they are editing from. The change is reflected in all org contexts.
+//
+// **Response**: Returns 200 OK with the updated profile on success.
 func (c *ClientWithResponses) IamUserProfileUpdateWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*IamUserProfileUpdateResponse, error) {
 	rsp, err := c.IamUserProfileUpdateWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
@@ -5224,6 +6617,23 @@ func (c *ClientWithResponses) IamUserProfileUpdateWithBodyWithResponse(ctx conte
 	return ParseIamUserProfileUpdateResponse(rsp)
 }
 
+// IamUserProfileUpdateWithResponse Update current user's name
+//
+// OpenAPI documentation:
+//
+// Updates the first name and/or last name of the currently authenticated user.
+// Only fields provided in the request body are updated — omitting a field leaves it unchanged.
+//
+// **Sync guard**: A successful update sets an internal `updated_by` marker
+// (`user:{callerID}`) on the user record in UMS. The User Management Service uses this
+// marker to reject subsequent AD/SAML sync writes that would overwrite the manually-set
+// name. This protects users whose IdP has incorrect or stale attribute mappings from having
+// their name reverted every time they log in via SSO.
+//
+// **No org context required**: The update applies globally to the user record, regardless
+// of which org they are editing from. The change is reflected in all org contexts.
+//
+// **Response**: Returns 200 OK with the updated profile on success.
 func (c *ClientWithResponses) IamUserProfileUpdateWithResponse(ctx context.Context, body IamUserProfileUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*IamUserProfileUpdateResponse, error) {
 	rsp, err := c.IamUserProfileUpdate(ctx, body, reqEditors...)
 	if err != nil {
@@ -5233,6 +6643,12 @@ func (c *ClientWithResponses) IamUserProfileUpdateWithResponse(ctx context.Conte
 }
 
 // IamUserSettingBlobRetriveGetUrlWithResponse request returning *IamUserSettingBlobRetriveGetUrlResponse
+//
+// # IamUserSettingBlobRetriveGetUrlWithResponse Generates a signed URL to retrieve a user settings object from a specified key, which may represent a page ID, a combination of page ID and prefix ID, or another identifier for accessing user-specific settings
+//
+// OpenAPI documentation:
+//
+// Retrieves a signed URL to access a user settings object associated with a specified key, which may represent a page ID, a combination of page ID and prefix ID, or another identifier.
 func (c *ClientWithResponses) IamUserSettingBlobRetriveGetUrlWithResponse(ctx context.Context, params *IamUserSettingBlobRetriveGetUrlParams, reqEditors ...RequestEditorFn) (*IamUserSettingBlobRetriveGetUrlResponse, error) {
 	rsp, err := c.IamUserSettingBlobRetriveGetUrl(ctx, params, reqEditors...)
 	if err != nil {
@@ -5242,6 +6658,12 @@ func (c *ClientWithResponses) IamUserSettingBlobRetriveGetUrlWithResponse(ctx co
 }
 
 // IamUserSettingBlobRetrivePutUrlWithBodyWithResponse request with arbitrary body returning *IamUserSettingBlobRetrivePutUrlResponse
+//
+// IamUserSettingBlobRetrivePutUrlWithBodyWithResponse Generates a signed URL to store a user settings object at a specified key, which may represent a page ID or a combination of page ID and prefix ID, used for retrieving user-specific settings.
+//
+// OpenAPI documentation:
+//
+// Retrieves a signed URL for saving a user settings object at a specified key, which may represent a page ID, a combination of page ID and prefix ID, or another identifier for user-specific settings.
 func (c *ClientWithResponses) IamUserSettingBlobRetrivePutUrlWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*IamUserSettingBlobRetrivePutUrlResponse, error) {
 	rsp, err := c.IamUserSettingBlobRetrivePutUrlWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
@@ -5250,6 +6672,11 @@ func (c *ClientWithResponses) IamUserSettingBlobRetrivePutUrlWithBodyWithRespons
 	return ParseIamUserSettingBlobRetrivePutUrlResponse(rsp)
 }
 
+// IamUserSettingBlobRetrivePutUrlWithResponse Generates a signed URL to store a user settings object at a specified key, which may represent a page ID or a combination of page ID and prefix ID, used for retrieving user-specific settings.
+//
+// OpenAPI documentation:
+//
+// Retrieves a signed URL for saving a user settings object at a specified key, which may represent a page ID, a combination of page ID and prefix ID, or another identifier for user-specific settings.
 func (c *ClientWithResponses) IamUserSettingBlobRetrivePutUrlWithResponse(ctx context.Context, body IamUserSettingBlobRetrivePutUrlJSONRequestBody, reqEditors ...RequestEditorFn) (*IamUserSettingBlobRetrivePutUrlResponse, error) {
 	rsp, err := c.IamUserSettingBlobRetrivePutUrl(ctx, body, reqEditors...)
 	if err != nil {
@@ -5259,6 +6686,12 @@ func (c *ClientWithResponses) IamUserSettingBlobRetrivePutUrlWithResponse(ctx co
 }
 
 // IamUserMembershipsIndexWithResponse request returning *IamUserMembershipsIndexResponse
+//
+// # IamUserMembershipsIndexWithResponse Index a user's organizations
+//
+// OpenAPI documentation:
+//
+// Returns the list of organizations that the user belongs to.
 func (c *ClientWithResponses) IamUserMembershipsIndexWithResponse(ctx context.Context, id int, reqEditors ...RequestEditorFn) (*IamUserMembershipsIndexResponse, error) {
 	rsp, err := c.IamUserMembershipsIndex(ctx, id, reqEditors...)
 	if err != nil {
@@ -5268,6 +6701,12 @@ func (c *ClientWithResponses) IamUserMembershipsIndexWithResponse(ctx context.Co
 }
 
 // IamUserMembershipsShowPrivilegesReportWithResponse request returning *IamUserMembershipsShowPrivilegesReportResponse
+//
+// # IamUserMembershipsShowPrivilegesReportWithResponse Show a user's privileges report
+//
+// OpenAPI documentation:
+//
+// Returns a detailed report of the user's privileges across requested scopes (organizations and projects). This allows a user to discover what privileges they have been granted through various roles across different scopes.
 func (c *ClientWithResponses) IamUserMembershipsShowPrivilegesReportWithResponse(ctx context.Context, id int, params *IamUserMembershipsShowPrivilegesReportParams, reqEditors ...RequestEditorFn) (*IamUserMembershipsShowPrivilegesReportResponse, error) {
 	rsp, err := c.IamUserMembershipsShowPrivilegesReport(ctx, id, params, reqEditors...)
 	if err != nil {
@@ -5277,6 +6716,12 @@ func (c *ClientWithResponses) IamUserMembershipsShowPrivilegesReportWithResponse
 }
 
 // IamUserMembershipsIndexProjectsWithResponse request returning *IamUserMembershipsIndexProjectsResponse
+//
+// # IamUserMembershipsIndexProjectsWithResponse Index a user's projects
+//
+// OpenAPI documentation:
+//
+// Returns the list of projects that the user belongs to.
 func (c *ClientWithResponses) IamUserMembershipsIndexProjectsWithResponse(ctx context.Context, id int, params *IamUserMembershipsIndexProjectsParams, reqEditors ...RequestEditorFn) (*IamUserMembershipsIndexProjectsResponse, error) {
 	rsp, err := c.IamUserMembershipsIndexProjects(ctx, id, params, reqEditors...)
 	if err != nil {
@@ -5286,6 +6731,12 @@ func (c *ClientWithResponses) IamUserMembershipsIndexProjectsWithResponse(ctx co
 }
 
 // IamMSPCustomerIndexWithResponse request returning *IamMSPCustomerIndexResponse
+//
+// # IamMSPCustomerIndexWithResponse Index an MSP's customers
+//
+// OpenAPI documentation:
+//
+// Index a managed service provider's list of customer tenants.
 func (c *ClientWithResponses) IamMSPCustomerIndexWithResponse(ctx context.Context, orgId int, params *IamMSPCustomerIndexParams, reqEditors ...RequestEditorFn) (*IamMSPCustomerIndexResponse, error) {
 	rsp, err := c.IamMSPCustomerIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -5295,6 +6746,12 @@ func (c *ClientWithResponses) IamMSPCustomerIndexWithResponse(ctx context.Contex
 }
 
 // IamMSPCustomerCreateWithBodyWithResponse request with arbitrary body returning *IamMSPCustomerCreateResponse
+//
+// # IamMSPCustomerCreateWithBodyWithResponse Create a new MSP customer
+//
+// OpenAPI documentation:
+//
+// Create provisions a new customer tenant for a managed service provider.
 func (c *ClientWithResponses) IamMSPCustomerCreateWithBodyWithResponse(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*IamMSPCustomerCreateResponse, error) {
 	rsp, err := c.IamMSPCustomerCreateWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -5303,6 +6760,11 @@ func (c *ClientWithResponses) IamMSPCustomerCreateWithBodyWithResponse(ctx conte
 	return ParseIamMSPCustomerCreateResponse(rsp)
 }
 
+// IamMSPCustomerCreateWithResponse Create a new MSP customer
+//
+// OpenAPI documentation:
+//
+// Create provisions a new customer tenant for a managed service provider.
 func (c *ClientWithResponses) IamMSPCustomerCreateWithResponse(ctx context.Context, orgId int, body IamMSPCustomerCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*IamMSPCustomerCreateResponse, error) {
 	rsp, err := c.IamMSPCustomerCreate(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -5312,6 +6774,12 @@ func (c *ClientWithResponses) IamMSPCustomerCreateWithResponse(ctx context.Conte
 }
 
 // IamMSPCustomerTagIndexCustomersWithResponse request returning *IamMSPCustomerTagIndexCustomersResponse
+//
+// # IamMSPCustomerTagIndexCustomersWithResponse Index an MSP's customers based on tag filter
+//
+// OpenAPI documentation:
+//
+// Index a managed service provider's customers based on tag(s).
 func (c *ClientWithResponses) IamMSPCustomerTagIndexCustomersWithResponse(ctx context.Context, orgId int, params *IamMSPCustomerTagIndexCustomersParams, reqEditors ...RequestEditorFn) (*IamMSPCustomerTagIndexCustomersResponse, error) {
 	rsp, err := c.IamMSPCustomerTagIndexCustomers(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -5321,6 +6789,12 @@ func (c *ClientWithResponses) IamMSPCustomerTagIndexCustomersWithResponse(ctx co
 }
 
 // IamMSPCustomerDeleteWithResponse request returning *IamMSPCustomerDeleteResponse
+//
+// # IamMSPCustomerDeleteWithResponse Delete an MSP's customer
+//
+// OpenAPI documentation:
+//
+// Delete removes a managed service provider's customer tenant, including all data and access to the tenant.
 func (c *ClientWithResponses) IamMSPCustomerDeleteWithResponse(ctx context.Context, orgId int, customerId int, reqEditors ...RequestEditorFn) (*IamMSPCustomerDeleteResponse, error) {
 	rsp, err := c.IamMSPCustomerDelete(ctx, orgId, customerId, reqEditors...)
 	if err != nil {
@@ -5330,6 +6804,12 @@ func (c *ClientWithResponses) IamMSPCustomerDeleteWithResponse(ctx context.Conte
 }
 
 // IamMSPCustomerShowWithResponse request returning *IamMSPCustomerShowResponse
+//
+// # IamMSPCustomerShowWithResponse Index an MSP's customer
+//
+// OpenAPI documentation:
+//
+// Show details for a managed service provider's customer tenant.
 func (c *ClientWithResponses) IamMSPCustomerShowWithResponse(ctx context.Context, orgId int, customerId int, params *IamMSPCustomerShowParams, reqEditors ...RequestEditorFn) (*IamMSPCustomerShowResponse, error) {
 	rsp, err := c.IamMSPCustomerShow(ctx, orgId, customerId, params, reqEditors...)
 	if err != nil {
@@ -5339,6 +6819,12 @@ func (c *ClientWithResponses) IamMSPCustomerShowWithResponse(ctx context.Context
 }
 
 // IamMSPCustomerUpdateWithBodyWithResponse request with arbitrary body returning *IamMSPCustomerUpdateResponse
+//
+// # IamMSPCustomerUpdateWithBodyWithResponse Update an MSP's customer
+//
+// OpenAPI documentation:
+//
+// Update modifies a managed service provider's customer tenant.
 func (c *ClientWithResponses) IamMSPCustomerUpdateWithBodyWithResponse(ctx context.Context, orgId int, customerId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*IamMSPCustomerUpdateResponse, error) {
 	rsp, err := c.IamMSPCustomerUpdateWithBody(ctx, orgId, customerId, contentType, body, reqEditors...)
 	if err != nil {
@@ -5347,6 +6833,11 @@ func (c *ClientWithResponses) IamMSPCustomerUpdateWithBodyWithResponse(ctx conte
 	return ParseIamMSPCustomerUpdateResponse(rsp)
 }
 
+// IamMSPCustomerUpdateWithResponse Update an MSP's customer
+//
+// OpenAPI documentation:
+//
+// Update modifies a managed service provider's customer tenant.
 func (c *ClientWithResponses) IamMSPCustomerUpdateWithResponse(ctx context.Context, orgId int, customerId int, body IamMSPCustomerUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*IamMSPCustomerUpdateResponse, error) {
 	rsp, err := c.IamMSPCustomerUpdate(ctx, orgId, customerId, body, reqEditors...)
 	if err != nil {
@@ -5356,6 +6847,12 @@ func (c *ClientWithResponses) IamMSPCustomerUpdateWithResponse(ctx context.Conte
 }
 
 // IamMSPCustomerDomainVerifyWithResponse request returning *IamMSPCustomerDomainVerifyResponse
+//
+// # IamMSPCustomerDomainVerifyWithResponse Verify an MSP's customer's IdP's domain
+//
+// OpenAPI documentation:
+//
+// Verify an MSP's customer's IdP's domain, which has already been verified in the MSP and registered in the customer org.
 func (c *ClientWithResponses) IamMSPCustomerDomainVerifyWithResponse(ctx context.Context, orgId int, customerId int, identityProviderId string, name string, reqEditors ...RequestEditorFn) (*IamMSPCustomerDomainVerifyResponse, error) {
 	rsp, err := c.IamMSPCustomerDomainVerify(ctx, orgId, customerId, identityProviderId, name, reqEditors...)
 	if err != nil {
@@ -5365,6 +6862,12 @@ func (c *ClientWithResponses) IamMSPCustomerDomainVerifyWithResponse(ctx context
 }
 
 // IamMSPCustomerTagShowWithResponse request returning *IamMSPCustomerTagShowResponse
+//
+// # IamMSPCustomerTagShowWithResponse Show the tags for an MSP's customer
+//
+// OpenAPI documentation:
+//
+// Show the tags for a managed service provider's customer tenant.
 func (c *ClientWithResponses) IamMSPCustomerTagShowWithResponse(ctx context.Context, orgId int, customerId int, reqEditors ...RequestEditorFn) (*IamMSPCustomerTagShowResponse, error) {
 	rsp, err := c.IamMSPCustomerTagShow(ctx, orgId, customerId, reqEditors...)
 	if err != nil {
@@ -5374,6 +6877,12 @@ func (c *ClientWithResponses) IamMSPCustomerTagShowWithResponse(ctx context.Cont
 }
 
 // IamMSPCustomerTagCreateWithBodyWithResponse request with arbitrary body returning *IamMSPCustomerTagCreateResponse
+//
+// # IamMSPCustomerTagCreateWithBodyWithResponse Sets a tag on an MSP's customer
+//
+// OpenAPI documentation:
+//
+// Create sets a tag on a customer tenant for a managed service provider.
 func (c *ClientWithResponses) IamMSPCustomerTagCreateWithBodyWithResponse(ctx context.Context, orgId int, customerId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*IamMSPCustomerTagCreateResponse, error) {
 	rsp, err := c.IamMSPCustomerTagCreateWithBody(ctx, orgId, customerId, contentType, body, reqEditors...)
 	if err != nil {
@@ -5382,6 +6891,11 @@ func (c *ClientWithResponses) IamMSPCustomerTagCreateWithBodyWithResponse(ctx co
 	return ParseIamMSPCustomerTagCreateResponse(rsp)
 }
 
+// IamMSPCustomerTagCreateWithResponse Sets a tag on an MSP's customer
+//
+// OpenAPI documentation:
+//
+// Create sets a tag on a customer tenant for a managed service provider.
 func (c *ClientWithResponses) IamMSPCustomerTagCreateWithResponse(ctx context.Context, orgId int, customerId int, body IamMSPCustomerTagCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*IamMSPCustomerTagCreateResponse, error) {
 	rsp, err := c.IamMSPCustomerTagCreate(ctx, orgId, customerId, body, reqEditors...)
 	if err != nil {
@@ -5391,6 +6905,12 @@ func (c *ClientWithResponses) IamMSPCustomerTagCreateWithResponse(ctx context.Co
 }
 
 // IamMSPCustomerTagDeleteWithResponse request returning *IamMSPCustomerTagDeleteResponse
+//
+// # IamMSPCustomerTagDeleteWithResponse Delete a tag for an MSP's customer
+//
+// OpenAPI documentation:
+//
+// Delete removes a tag from the managed service provider's customer tenant.
 func (c *ClientWithResponses) IamMSPCustomerTagDeleteWithResponse(ctx context.Context, orgId int, customerId int, tag string, reqEditors ...RequestEditorFn) (*IamMSPCustomerTagDeleteResponse, error) {
 	rsp, err := c.IamMSPCustomerTagDelete(ctx, orgId, customerId, tag, reqEditors...)
 	if err != nil {
@@ -5400,6 +6920,15 @@ func (c *ClientWithResponses) IamMSPCustomerTagDeleteWithResponse(ctx context.Co
 }
 
 // IamMSPCustomerV2IndexV2WithResponse request returning *IamMSPCustomerV2IndexV2Response
+//
+// IamMSPCustomerV2IndexV2WithResponse Index an MSP's customers (v2)
+//
+// OpenAPI documentation:
+//
+// Index a managed service provider's list of customer tenants.
+//
+// V2 API enhancements over v1:
+// * Includes numberOfCustomers field for each customer, showing the count of direct children
 func (c *ClientWithResponses) IamMSPCustomerV2IndexV2WithResponse(ctx context.Context, orgId int, params *IamMSPCustomerV2IndexV2Params, reqEditors ...RequestEditorFn) (*IamMSPCustomerV2IndexV2Response, error) {
 	rsp, err := c.IamMSPCustomerV2IndexV2(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -5409,6 +6938,25 @@ func (c *ClientWithResponses) IamMSPCustomerV2IndexV2WithResponse(ctx context.Co
 }
 
 // IamMSPCustomerV2CreateV2WithBodyWithResponse request with arbitrary body returning *IamMSPCustomerV2CreateV2Response
+//
+// IamMSPCustomerV2CreateV2WithBodyWithResponse Create a new MSP customer (v2)
+//
+// OpenAPI documentation:
+//
+// Create provisions a new customer tenant for a managed service provider.
+//
+// This endpoint creates a new customer organization under the specified MSP parent organization.
+// The newly created organization is immediately available and functional. Owners specified in the request
+// are granted administrator access to the new customer organization.
+//
+// V2 API enhancements over v1:
+// * Validates MSP capability hierarchy constraints (max_depth, max_width) before creation
+// * Enforces hierarchy depth limits - prevents creating MSP children if parent's max_depth is 0
+// * Enforces hierarchy width limits - prevents creation if parent has reached max_width children
+// * Returns specific error codes for constraint violations to help diagnose issues
+//
+// Note: Capabilities granted to the customer organization must be a subset of the capabilities
+// available to the MSP parent organization.
 func (c *ClientWithResponses) IamMSPCustomerV2CreateV2WithBodyWithResponse(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*IamMSPCustomerV2CreateV2Response, error) {
 	rsp, err := c.IamMSPCustomerV2CreateV2WithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -5417,6 +6965,24 @@ func (c *ClientWithResponses) IamMSPCustomerV2CreateV2WithBodyWithResponse(ctx c
 	return ParseIamMSPCustomerV2CreateV2Response(rsp)
 }
 
+// IamMSPCustomerV2CreateV2WithResponse Create a new MSP customer (v2)
+//
+// OpenAPI documentation:
+//
+// Create provisions a new customer tenant for a managed service provider.
+//
+// This endpoint creates a new customer organization under the specified MSP parent organization.
+// The newly created organization is immediately available and functional. Owners specified in the request
+// are granted administrator access to the new customer organization.
+//
+// V2 API enhancements over v1:
+// * Validates MSP capability hierarchy constraints (max_depth, max_width) before creation
+// * Enforces hierarchy depth limits - prevents creating MSP children if parent's max_depth is 0
+// * Enforces hierarchy width limits - prevents creation if parent has reached max_width children
+// * Returns specific error codes for constraint violations to help diagnose issues
+//
+// Note: Capabilities granted to the customer organization must be a subset of the capabilities
+// available to the MSP parent organization.
 func (c *ClientWithResponses) IamMSPCustomerV2CreateV2WithResponse(ctx context.Context, orgId int, body IamMSPCustomerV2CreateV2JSONRequestBody, reqEditors ...RequestEditorFn) (*IamMSPCustomerV2CreateV2Response, error) {
 	rsp, err := c.IamMSPCustomerV2CreateV2(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -5426,6 +6992,29 @@ func (c *ClientWithResponses) IamMSPCustomerV2CreateV2WithResponse(ctx context.C
 }
 
 // IamMSPCustomerV2BulkCreateV2WithBodyWithResponse request with arbitrary body returning *IamMSPCustomerV2BulkCreateV2Response
+//
+// IamMSPCustomerV2BulkCreateV2WithBodyWithResponse Bulk create MSP customers (v2)
+//
+// OpenAPI documentation:
+//
+// BulkCreate provisions multiple customer tenants for a managed service provider in a single request.
+// This operation is limited to 100 customers in a single request.
+// Individual customer creation attempts can succeed or fail independently. The response includes detailed
+// status information for each customer creation attempt, along with summary statistics.
+//
+// Use the optional 'status' query parameter to filter which results are included in the response:
+// - Without filter: returns all results (both successful and failed)
+// - status=success: returns only successfully created customers
+// - status=failed: returns only failed customer creation attempts
+//
+// V2 API enhancements over v1:
+// * Validates MSP capability hierarchy constraints (max_depth, max_width) for each customer during creation
+// * Enforces hierarchy depth limits - prevents creating MSP children if parent's max_depth is 0
+// * Enforces hierarchy width limits - prevents creation if parent has reached max_width children
+// * Returns specific error codes for constraint violations in individual results
+//
+// Note: Capabilities granted to each customer organization must be a subset of the capabilities
+// available to the MSP parent organization.
 func (c *ClientWithResponses) IamMSPCustomerV2BulkCreateV2WithBodyWithResponse(ctx context.Context, orgId int, params *IamMSPCustomerV2BulkCreateV2Params, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*IamMSPCustomerV2BulkCreateV2Response, error) {
 	rsp, err := c.IamMSPCustomerV2BulkCreateV2WithBody(ctx, orgId, params, contentType, body, reqEditors...)
 	if err != nil {
@@ -5434,6 +7023,28 @@ func (c *ClientWithResponses) IamMSPCustomerV2BulkCreateV2WithBodyWithResponse(c
 	return ParseIamMSPCustomerV2BulkCreateV2Response(rsp)
 }
 
+// IamMSPCustomerV2BulkCreateV2WithResponse Bulk create MSP customers (v2)
+//
+// OpenAPI documentation:
+//
+// BulkCreate provisions multiple customer tenants for a managed service provider in a single request.
+// This operation is limited to 100 customers in a single request.
+// Individual customer creation attempts can succeed or fail independently. The response includes detailed
+// status information for each customer creation attempt, along with summary statistics.
+//
+// Use the optional 'status' query parameter to filter which results are included in the response:
+// - Without filter: returns all results (both successful and failed)
+// - status=success: returns only successfully created customers
+// - status=failed: returns only failed customer creation attempts
+//
+// V2 API enhancements over v1:
+// * Validates MSP capability hierarchy constraints (max_depth, max_width) for each customer during creation
+// * Enforces hierarchy depth limits - prevents creating MSP children if parent's max_depth is 0
+// * Enforces hierarchy width limits - prevents creation if parent has reached max_width children
+// * Returns specific error codes for constraint violations in individual results
+//
+// Note: Capabilities granted to each customer organization must be a subset of the capabilities
+// available to the MSP parent organization.
 func (c *ClientWithResponses) IamMSPCustomerV2BulkCreateV2WithResponse(ctx context.Context, orgId int, params *IamMSPCustomerV2BulkCreateV2Params, body IamMSPCustomerV2BulkCreateV2JSONRequestBody, reqEditors ...RequestEditorFn) (*IamMSPCustomerV2BulkCreateV2Response, error) {
 	rsp, err := c.IamMSPCustomerV2BulkCreateV2(ctx, orgId, params, body, reqEditors...)
 	if err != nil {
@@ -5443,6 +7054,25 @@ func (c *ClientWithResponses) IamMSPCustomerV2BulkCreateV2WithResponse(ctx conte
 }
 
 // IamMSPCustomerV2BulkDeleteV2WithBodyWithResponse request with arbitrary body returning *IamMSPCustomerV2BulkDeleteV2Response
+//
+// IamMSPCustomerV2BulkDeleteV2WithBodyWithResponse Bulk delete MSP customers (v2)
+//
+// OpenAPI documentation:
+//
+// BulkDelete removes multiple managed service provider customer tenants in a single request.
+// This operation is limited to 100 customers in a single request.
+// Individual customer deletion attempts can succeed or fail independently. The response includes detailed
+// status information for each customer deletion attempt, along with summary statistics.
+//
+// Use the optional 'status' query parameter to filter which results are included in the response:
+// - Without filter: returns all results (both successful and failed)
+// - status=success: returns only successfully deleted customers
+// - status=failed: returns only failed customer deletion attempts
+//
+// V2 API enhancements over v1:
+// * Validates that each organization has no child organizations before deletion
+// * Returns specific error codes for constraint violations in individual results
+// * Allows partial success - some deletions may succeed while others fail
 func (c *ClientWithResponses) IamMSPCustomerV2BulkDeleteV2WithBodyWithResponse(ctx context.Context, orgId int, params *IamMSPCustomerV2BulkDeleteV2Params, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*IamMSPCustomerV2BulkDeleteV2Response, error) {
 	rsp, err := c.IamMSPCustomerV2BulkDeleteV2WithBody(ctx, orgId, params, contentType, body, reqEditors...)
 	if err != nil {
@@ -5451,6 +7081,24 @@ func (c *ClientWithResponses) IamMSPCustomerV2BulkDeleteV2WithBodyWithResponse(c
 	return ParseIamMSPCustomerV2BulkDeleteV2Response(rsp)
 }
 
+// IamMSPCustomerV2BulkDeleteV2WithResponse Bulk delete MSP customers (v2)
+//
+// OpenAPI documentation:
+//
+// BulkDelete removes multiple managed service provider customer tenants in a single request.
+// This operation is limited to 100 customers in a single request.
+// Individual customer deletion attempts can succeed or fail independently. The response includes detailed
+// status information for each customer deletion attempt, along with summary statistics.
+//
+// Use the optional 'status' query parameter to filter which results are included in the response:
+// - Without filter: returns all results (both successful and failed)
+// - status=success: returns only successfully deleted customers
+// - status=failed: returns only failed customer deletion attempts
+//
+// V2 API enhancements over v1:
+// * Validates that each organization has no child organizations before deletion
+// * Returns specific error codes for constraint violations in individual results
+// * Allows partial success - some deletions may succeed while others fail
 func (c *ClientWithResponses) IamMSPCustomerV2BulkDeleteV2WithResponse(ctx context.Context, orgId int, params *IamMSPCustomerV2BulkDeleteV2Params, body IamMSPCustomerV2BulkDeleteV2JSONRequestBody, reqEditors ...RequestEditorFn) (*IamMSPCustomerV2BulkDeleteV2Response, error) {
 	rsp, err := c.IamMSPCustomerV2BulkDeleteV2(ctx, orgId, params, body, reqEditors...)
 	if err != nil {
@@ -5460,6 +7108,20 @@ func (c *ClientWithResponses) IamMSPCustomerV2BulkDeleteV2WithResponse(ctx conte
 }
 
 // IamMSPCustomerV2DeleteV2WithResponse request returning *IamMSPCustomerV2DeleteV2Response
+//
+// IamMSPCustomerV2DeleteV2WithResponse Delete an MSP's customer (v2)
+//
+// OpenAPI documentation:
+//
+// Delete removes a managed service provider's customer tenant, including all data and access to the tenant.
+//
+// V2 API enhancements over v1:
+// * Validates that the organization has no child organizations before deletion
+// * Requires bottom-up deletion strategy - child organizations must be deleted first
+// * Returns specific error code when deletion is blocked due to existing children
+//
+// Important: Organizations with child organizations cannot be deleted. You must delete all child
+// organizations first, starting from the deepest level of the hierarchy and working upward.
 func (c *ClientWithResponses) IamMSPCustomerV2DeleteV2WithResponse(ctx context.Context, orgId int, customerId int, reqEditors ...RequestEditorFn) (*IamMSPCustomerV2DeleteV2Response, error) {
 	rsp, err := c.IamMSPCustomerV2DeleteV2(ctx, orgId, customerId, reqEditors...)
 	if err != nil {
@@ -5469,6 +7131,16 @@ func (c *ClientWithResponses) IamMSPCustomerV2DeleteV2WithResponse(ctx context.C
 }
 
 // IamMSPCustomerV2ShowV2WithResponse request returning *IamMSPCustomerV2ShowV2Response
+//
+// IamMSPCustomerV2ShowV2WithResponse Show an MSP's customer (v2)
+//
+// OpenAPI documentation:
+//
+// Show details for a managed service provider's customer tenant.
+//
+// V2 API enhancements over v1:
+// * Includes numberOfCustomers field showing the count of direct children
+// * Added inUseByCustomers field in capabilities to indicate whether this capability is currently being used by any child customer organizations
 func (c *ClientWithResponses) IamMSPCustomerV2ShowV2WithResponse(ctx context.Context, orgId int, customerId int, params *IamMSPCustomerV2ShowV2Params, reqEditors ...RequestEditorFn) (*IamMSPCustomerV2ShowV2Response, error) {
 	rsp, err := c.IamMSPCustomerV2ShowV2(ctx, orgId, customerId, params, reqEditors...)
 	if err != nil {
@@ -5478,6 +7150,22 @@ func (c *ClientWithResponses) IamMSPCustomerV2ShowV2WithResponse(ctx context.Con
 }
 
 // IamMSPCustomerV2UpdateV2WithBodyWithResponse request with arbitrary body returning *IamMSPCustomerV2UpdateV2Response
+//
+// IamMSPCustomerV2UpdateV2WithBodyWithResponse Update an MSP's customer (v2)
+//
+// OpenAPI documentation:
+//
+// Update modifies a managed service provider's customer tenant.
+//
+// V2 API enhancements over v1:
+// * Validates MSP capability hierarchy constraints when adding or modifying MSP capability
+// * Prevents removal of capabilities if any child organizations currently have those capabilities
+// * Returns specific error codes indicating which constraints were violated
+// * Ensures hierarchy integrity is maintained across all updates
+//
+// Important: Capabilities can only be removed if no child organizations currently depend on them.
+// If you need to remove a capability that children have, you must first remove it from all children
+// or delete the child organizations.
 func (c *ClientWithResponses) IamMSPCustomerV2UpdateV2WithBodyWithResponse(ctx context.Context, orgId int, customerId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*IamMSPCustomerV2UpdateV2Response, error) {
 	rsp, err := c.IamMSPCustomerV2UpdateV2WithBody(ctx, orgId, customerId, contentType, body, reqEditors...)
 	if err != nil {
@@ -5486,6 +7174,21 @@ func (c *ClientWithResponses) IamMSPCustomerV2UpdateV2WithBodyWithResponse(ctx c
 	return ParseIamMSPCustomerV2UpdateV2Response(rsp)
 }
 
+// IamMSPCustomerV2UpdateV2WithResponse Update an MSP's customer (v2)
+//
+// OpenAPI documentation:
+//
+// Update modifies a managed service provider's customer tenant.
+//
+// V2 API enhancements over v1:
+// * Validates MSP capability hierarchy constraints when adding or modifying MSP capability
+// * Prevents removal of capabilities if any child organizations currently have those capabilities
+// * Returns specific error codes indicating which constraints were violated
+// * Ensures hierarchy integrity is maintained across all updates
+//
+// Important: Capabilities can only be removed if no child organizations currently depend on them.
+// If you need to remove a capability that children have, you must first remove it from all children
+// or delete the child organizations.
 func (c *ClientWithResponses) IamMSPCustomerV2UpdateV2WithResponse(ctx context.Context, orgId int, customerId int, body IamMSPCustomerV2UpdateV2JSONRequestBody, reqEditors ...RequestEditorFn) (*IamMSPCustomerV2UpdateV2Response, error) {
 	rsp, err := c.IamMSPCustomerV2UpdateV2(ctx, orgId, customerId, body, reqEditors...)
 	if err != nil {
@@ -5495,6 +7198,14 @@ func (c *ClientWithResponses) IamMSPCustomerV2UpdateV2WithResponse(ctx context.C
 }
 
 // IamSCIMGroupIndexWithResponse request returning *IamSCIMGroupIndexResponse
+//
+// IamSCIMGroupIndexWithResponse Index an org's groups.
+//
+// OpenAPI documentation:
+//
+// Index returns a list of groups for an org.
+//
+// This API returns the members attribute as an empty array in index responses. To retrieve members, call GET /scim/v2/orgs/{orgId}/Groups/{id}.
 func (c *ClientWithResponses) IamSCIMGroupIndexWithResponse(ctx context.Context, orgId int, params *IamSCIMGroupIndexParams, reqEditors ...RequestEditorFn) (*IamSCIMGroupIndexResponse, error) {
 	rsp, err := c.IamSCIMGroupIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -5504,6 +7215,12 @@ func (c *ClientWithResponses) IamSCIMGroupIndexWithResponse(ctx context.Context,
 }
 
 // IamSCIMGroupCreateWithBodyWithResponse request with arbitrary body returning *IamSCIMGroupCreateResponse
+//
+// IamSCIMGroupCreateWithBodyWithResponse Create a group in an org.
+//
+// OpenAPI documentation:
+//
+// Creates a new group in an org.
 func (c *ClientWithResponses) IamSCIMGroupCreateWithBodyWithResponse(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*IamSCIMGroupCreateResponse, error) {
 	rsp, err := c.IamSCIMGroupCreateWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -5512,6 +7229,11 @@ func (c *ClientWithResponses) IamSCIMGroupCreateWithBodyWithResponse(ctx context
 	return ParseIamSCIMGroupCreateResponse(rsp)
 }
 
+// IamSCIMGroupCreateWithResponse Create a group in an org.
+//
+// OpenAPI documentation:
+//
+// Creates a new group in an org.
 func (c *ClientWithResponses) IamSCIMGroupCreateWithResponse(ctx context.Context, orgId int, body IamSCIMGroupCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*IamSCIMGroupCreateResponse, error) {
 	rsp, err := c.IamSCIMGroupCreate(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -5521,6 +7243,12 @@ func (c *ClientWithResponses) IamSCIMGroupCreateWithResponse(ctx context.Context
 }
 
 // IamSCIMGroupDeleteWithResponse request returning *IamSCIMGroupDeleteResponse
+//
+// IamSCIMGroupDeleteWithResponse Delete a group.
+//
+// OpenAPI documentation:
+//
+// Delete removes a group from an org.
 func (c *ClientWithResponses) IamSCIMGroupDeleteWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*IamSCIMGroupDeleteResponse, error) {
 	rsp, err := c.IamSCIMGroupDelete(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -5530,6 +7258,12 @@ func (c *ClientWithResponses) IamSCIMGroupDeleteWithResponse(ctx context.Context
 }
 
 // IamSCIMGroupShowWithResponse request returning *IamSCIMGroupShowResponse
+//
+// IamSCIMGroupShowWithResponse Shows a group's details.
+//
+// OpenAPI documentation:
+//
+// Shows the details of a group.
 func (c *ClientWithResponses) IamSCIMGroupShowWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*IamSCIMGroupShowResponse, error) {
 	rsp, err := c.IamSCIMGroupShow(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -5539,6 +7273,12 @@ func (c *ClientWithResponses) IamSCIMGroupShowWithResponse(ctx context.Context, 
 }
 
 // IamSCIMGroupUpdateWithBodyWithResponse request with arbitrary body returning *IamSCIMGroupUpdateResponse
+//
+// # IamSCIMGroupUpdateWithBodyWithResponse Update a group's attributes
+//
+// OpenAPI documentation:
+//
+// Update modifies a group's attributes in an org.
 func (c *ClientWithResponses) IamSCIMGroupUpdateWithBodyWithResponse(ctx context.Context, orgId int, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*IamSCIMGroupUpdateResponse, error) {
 	rsp, err := c.IamSCIMGroupUpdateWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -5547,6 +7287,11 @@ func (c *ClientWithResponses) IamSCIMGroupUpdateWithBodyWithResponse(ctx context
 	return ParseIamSCIMGroupUpdateResponse(rsp)
 }
 
+// IamSCIMGroupUpdateWithResponse Update a group's attributes
+//
+// OpenAPI documentation:
+//
+// Update modifies a group's attributes in an org.
 func (c *ClientWithResponses) IamSCIMGroupUpdateWithResponse(ctx context.Context, orgId int, id string, body IamSCIMGroupUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*IamSCIMGroupUpdateResponse, error) {
 	rsp, err := c.IamSCIMGroupUpdate(ctx, orgId, id, body, reqEditors...)
 	if err != nil {
@@ -5556,6 +7301,12 @@ func (c *ClientWithResponses) IamSCIMGroupUpdateWithResponse(ctx context.Context
 }
 
 // IamSCIMGroupReplaceWithBodyWithResponse request with arbitrary body returning *IamSCIMGroupReplaceResponse
+//
+// # IamSCIMGroupReplaceWithBodyWithResponse Replace a group's attributes
+//
+// OpenAPI documentation:
+//
+// Replaces a group's attributes in an org.
 func (c *ClientWithResponses) IamSCIMGroupReplaceWithBodyWithResponse(ctx context.Context, orgId int, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*IamSCIMGroupReplaceResponse, error) {
 	rsp, err := c.IamSCIMGroupReplaceWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -5564,6 +7315,11 @@ func (c *ClientWithResponses) IamSCIMGroupReplaceWithBodyWithResponse(ctx contex
 	return ParseIamSCIMGroupReplaceResponse(rsp)
 }
 
+// IamSCIMGroupReplaceWithResponse Replace a group's attributes
+//
+// OpenAPI documentation:
+//
+// Replaces a group's attributes in an org.
 func (c *ClientWithResponses) IamSCIMGroupReplaceWithResponse(ctx context.Context, orgId int, id string, body IamSCIMGroupReplaceJSONRequestBody, reqEditors ...RequestEditorFn) (*IamSCIMGroupReplaceResponse, error) {
 	rsp, err := c.IamSCIMGroupReplace(ctx, orgId, id, body, reqEditors...)
 	if err != nil {
@@ -5573,6 +7329,12 @@ func (c *ClientWithResponses) IamSCIMGroupReplaceWithResponse(ctx context.Contex
 }
 
 // IamSCIMConfigIndexResourceTypesWithResponse request returning *IamSCIMConfigIndexResourceTypesResponse
+//
+// IamSCIMConfigIndexResourceTypesWithResponse Returns a list of supported resource types for an org.
+//
+// OpenAPI documentation:
+//
+// Index returns a list of supported resource types for an org.
 func (c *ClientWithResponses) IamSCIMConfigIndexResourceTypesWithResponse(ctx context.Context, orgId int, reqEditors ...RequestEditorFn) (*IamSCIMConfigIndexResourceTypesResponse, error) {
 	rsp, err := c.IamSCIMConfigIndexResourceTypes(ctx, orgId, reqEditors...)
 	if err != nil {
@@ -5582,6 +7344,12 @@ func (c *ClientWithResponses) IamSCIMConfigIndexResourceTypesWithResponse(ctx co
 }
 
 // IamSCIMConfigShowResourceTypeWithResponse request returning *IamSCIMConfigShowResourceTypeResponse
+//
+// IamSCIMConfigShowResourceTypeWithResponse Shows a supported resource type for an org.
+//
+// OpenAPI documentation:
+//
+// Show returns a supported resource type for an org.
 func (c *ClientWithResponses) IamSCIMConfigShowResourceTypeWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*IamSCIMConfigShowResourceTypeResponse, error) {
 	rsp, err := c.IamSCIMConfigShowResourceType(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -5591,6 +7359,12 @@ func (c *ClientWithResponses) IamSCIMConfigShowResourceTypeWithResponse(ctx cont
 }
 
 // IamSCIMConfigIndexSchemasWithResponse request returning *IamSCIMConfigIndexSchemasResponse
+//
+// IamSCIMConfigIndexSchemasWithResponse Returns a list of supported schemas for an org.
+//
+// OpenAPI documentation:
+//
+// Index returns a list of supported schemas for an org.
 func (c *ClientWithResponses) IamSCIMConfigIndexSchemasWithResponse(ctx context.Context, orgId int, reqEditors ...RequestEditorFn) (*IamSCIMConfigIndexSchemasResponse, error) {
 	rsp, err := c.IamSCIMConfigIndexSchemas(ctx, orgId, reqEditors...)
 	if err != nil {
@@ -5600,6 +7374,12 @@ func (c *ClientWithResponses) IamSCIMConfigIndexSchemasWithResponse(ctx context.
 }
 
 // IamSCIMConfigShowSchemaWithResponse request returning *IamSCIMConfigShowSchemaResponse
+//
+// IamSCIMConfigShowSchemaWithResponse Shows a supported schema for an org.
+//
+// OpenAPI documentation:
+//
+// Show returns a supported schema for an org.
 func (c *ClientWithResponses) IamSCIMConfigShowSchemaWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*IamSCIMConfigShowSchemaResponse, error) {
 	rsp, err := c.IamSCIMConfigShowSchema(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -5609,6 +7389,12 @@ func (c *ClientWithResponses) IamSCIMConfigShowSchemaWithResponse(ctx context.Co
 }
 
 // IamSCIMConfigIndexServiceProviderConfigWithResponse request returning *IamSCIMConfigIndexServiceProviderConfigResponse
+//
+// # IamSCIMConfigIndexServiceProviderConfigWithResponse Index an org's service provider configuration
+//
+// OpenAPI documentation:
+//
+// Index returns a list of service provider configurations for an org.
 func (c *ClientWithResponses) IamSCIMConfigIndexServiceProviderConfigWithResponse(ctx context.Context, orgId int, reqEditors ...RequestEditorFn) (*IamSCIMConfigIndexServiceProviderConfigResponse, error) {
 	rsp, err := c.IamSCIMConfigIndexServiceProviderConfig(ctx, orgId, reqEditors...)
 	if err != nil {
@@ -5618,6 +7404,12 @@ func (c *ClientWithResponses) IamSCIMConfigIndexServiceProviderConfigWithRespons
 }
 
 // IamSCIMUserIndexWithResponse request returning *IamSCIMUserIndexResponse
+//
+// IamSCIMUserIndexWithResponse Index an org's users.
+//
+// OpenAPI documentation:
+//
+// Index returns a list of users for an org.
 func (c *ClientWithResponses) IamSCIMUserIndexWithResponse(ctx context.Context, orgId int, params *IamSCIMUserIndexParams, reqEditors ...RequestEditorFn) (*IamSCIMUserIndexResponse, error) {
 	rsp, err := c.IamSCIMUserIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -5627,6 +7419,12 @@ func (c *ClientWithResponses) IamSCIMUserIndexWithResponse(ctx context.Context, 
 }
 
 // IamSCIMUserCreateWithBodyWithResponse request with arbitrary body returning *IamSCIMUserCreateResponse
+//
+// # IamSCIMUserCreateWithBodyWithResponse Create a user
+//
+// OpenAPI documentation:
+//
+// Creates a new user in an org.
 func (c *ClientWithResponses) IamSCIMUserCreateWithBodyWithResponse(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*IamSCIMUserCreateResponse, error) {
 	rsp, err := c.IamSCIMUserCreateWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -5635,6 +7433,11 @@ func (c *ClientWithResponses) IamSCIMUserCreateWithBodyWithResponse(ctx context.
 	return ParseIamSCIMUserCreateResponse(rsp)
 }
 
+// IamSCIMUserCreateWithResponse Create a user
+//
+// OpenAPI documentation:
+//
+// Creates a new user in an org.
 func (c *ClientWithResponses) IamSCIMUserCreateWithResponse(ctx context.Context, orgId int, body IamSCIMUserCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*IamSCIMUserCreateResponse, error) {
 	rsp, err := c.IamSCIMUserCreate(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -5644,6 +7447,12 @@ func (c *ClientWithResponses) IamSCIMUserCreateWithResponse(ctx context.Context,
 }
 
 // IamSCIMUserDeleteWithResponse request returning *IamSCIMUserDeleteResponse
+//
+// IamSCIMUserDeleteWithResponse Delete a user.
+//
+// OpenAPI documentation:
+//
+// Delete removes a user from an org.
 func (c *ClientWithResponses) IamSCIMUserDeleteWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*IamSCIMUserDeleteResponse, error) {
 	rsp, err := c.IamSCIMUserDelete(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -5653,6 +7462,12 @@ func (c *ClientWithResponses) IamSCIMUserDeleteWithResponse(ctx context.Context,
 }
 
 // IamSCIMUserShowWithResponse request returning *IamSCIMUserShowResponse
+//
+// IamSCIMUserShowWithResponse Shows a user's details.
+//
+// OpenAPI documentation:
+//
+// Shows the details of a user.
 func (c *ClientWithResponses) IamSCIMUserShowWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*IamSCIMUserShowResponse, error) {
 	rsp, err := c.IamSCIMUserShow(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -5662,6 +7477,12 @@ func (c *ClientWithResponses) IamSCIMUserShowWithResponse(ctx context.Context, o
 }
 
 // IamSCIMUserUpdateWithBodyWithResponse request with arbitrary body returning *IamSCIMUserUpdateResponse
+//
+// # IamSCIMUserUpdateWithBodyWithResponse Update a user's attributes
+//
+// OpenAPI documentation:
+//
+// Update modifies a user's attributes in an org.
 func (c *ClientWithResponses) IamSCIMUserUpdateWithBodyWithResponse(ctx context.Context, orgId int, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*IamSCIMUserUpdateResponse, error) {
 	rsp, err := c.IamSCIMUserUpdateWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -5670,6 +7491,11 @@ func (c *ClientWithResponses) IamSCIMUserUpdateWithBodyWithResponse(ctx context.
 	return ParseIamSCIMUserUpdateResponse(rsp)
 }
 
+// IamSCIMUserUpdateWithResponse Update a user's attributes
+//
+// OpenAPI documentation:
+//
+// Update modifies a user's attributes in an org.
 func (c *ClientWithResponses) IamSCIMUserUpdateWithResponse(ctx context.Context, orgId int, id string, body IamSCIMUserUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*IamSCIMUserUpdateResponse, error) {
 	rsp, err := c.IamSCIMUserUpdate(ctx, orgId, id, body, reqEditors...)
 	if err != nil {
@@ -5679,6 +7505,12 @@ func (c *ClientWithResponses) IamSCIMUserUpdateWithResponse(ctx context.Context,
 }
 
 // IamSCIMUserReplaceWithBodyWithResponse request with arbitrary body returning *IamSCIMUserReplaceResponse
+//
+// # IamSCIMUserReplaceWithBodyWithResponse Replace a user's attributes
+//
+// OpenAPI documentation:
+//
+// Replaces a user's attributes in an org.
 func (c *ClientWithResponses) IamSCIMUserReplaceWithBodyWithResponse(ctx context.Context, orgId int, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*IamSCIMUserReplaceResponse, error) {
 	rsp, err := c.IamSCIMUserReplaceWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -5687,6 +7519,11 @@ func (c *ClientWithResponses) IamSCIMUserReplaceWithBodyWithResponse(ctx context
 	return ParseIamSCIMUserReplaceResponse(rsp)
 }
 
+// IamSCIMUserReplaceWithResponse Replace a user's attributes
+//
+// OpenAPI documentation:
+//
+// Replaces a user's attributes in an org.
 func (c *ClientWithResponses) IamSCIMUserReplaceWithResponse(ctx context.Context, orgId int, id string, body IamSCIMUserReplaceJSONRequestBody, reqEditors ...RequestEditorFn) (*IamSCIMUserReplaceResponse, error) {
 	rsp, err := c.IamSCIMUserReplace(ctx, orgId, id, body, reqEditors...)
 	if err != nil {

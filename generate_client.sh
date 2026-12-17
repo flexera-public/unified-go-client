@@ -25,6 +25,9 @@ echo "→ Generating Go client from $SPEC_FILE"
 rm -f "$TEMP_CLIENT"
 go tool oapi-codegen -config "$SCRIPT_DIR/config.yaml" "$SPEC_FILE"
 
+echo "→ Adding generated API documentation"
+go run "$SCRIPT_DIR/cmd/client-docs" --input "$TEMP_CLIENT" --spec "$SPEC_FILE"
+
 echo "→ Splitting generated client by source spec and concern"
 go run "$SCRIPT_DIR/cmd/split-client" \
   --input "$TEMP_CLIENT" \

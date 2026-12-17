@@ -10,10 +10,14 @@ import (
 	"strings"
 )
 
+// GraphqlGraphqlQueryResponse contains the HTTP response and any decoded response body for GraphqlGraphqlQuery.
 type GraphqlGraphqlQueryResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *interface{}
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *interface{}
 }
 
 // Status returns HTTPResponse.Status
@@ -40,10 +44,14 @@ func (r GraphqlGraphqlQueryResponse) ContentType() string {
 	return ""
 }
 
+// GraphqlGraphqlTableSchemaResponse contains the HTTP response and any decoded response body for GraphqlGraphqlTableSchema.
 type GraphqlGraphqlTableSchemaResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *interface{}
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *interface{}
 }
 
 // Status returns HTTPResponse.Status
@@ -71,6 +79,12 @@ func (r GraphqlGraphqlTableSchemaResponse) ContentType() string {
 }
 
 // GraphqlGraphqlQueryWithResponse request returning *GraphqlGraphqlQueryResponse
+//
+// # GraphqlGraphqlQueryWithResponse query graphql
+//
+// OpenAPI documentation:
+//
+// Standard GraphQL query end-point.
 func (c *ClientWithResponses) GraphqlGraphqlQueryWithResponse(ctx context.Context, orgId int64, params *GraphqlGraphqlQueryParams, reqEditors ...RequestEditorFn) (*GraphqlGraphqlQueryResponse, error) {
 	rsp, err := c.GraphqlGraphqlQuery(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -80,6 +94,12 @@ func (c *ClientWithResponses) GraphqlGraphqlQueryWithResponse(ctx context.Contex
 }
 
 // GraphqlGraphqlTableSchemaWithBodyWithResponse request with arbitrary body returning *GraphqlGraphqlTableSchemaResponse
+//
+// # GraphqlGraphqlTableSchemaWithBodyWithResponse tableSchema graphql
+//
+// OpenAPI documentation:
+//
+// Returns a table schema which includes all possible fields.
 func (c *ClientWithResponses) GraphqlGraphqlTableSchemaWithBodyWithResponse(ctx context.Context, orgId int64, params *GraphqlGraphqlTableSchemaParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*GraphqlGraphqlTableSchemaResponse, error) {
 	rsp, err := c.GraphqlGraphqlTableSchemaWithBody(ctx, orgId, params, contentType, body, reqEditors...)
 	if err != nil {
@@ -88,6 +108,11 @@ func (c *ClientWithResponses) GraphqlGraphqlTableSchemaWithBodyWithResponse(ctx 
 	return ParseGraphqlGraphqlTableSchemaResponse(rsp)
 }
 
+// GraphqlGraphqlTableSchemaWithResponse tableSchema graphql
+//
+// OpenAPI documentation:
+//
+// Returns a table schema which includes all possible fields.
 func (c *ClientWithResponses) GraphqlGraphqlTableSchemaWithResponse(ctx context.Context, orgId int64, params *GraphqlGraphqlTableSchemaParams, body GraphqlGraphqlTableSchemaJSONRequestBody, reqEditors ...RequestEditorFn) (*GraphqlGraphqlTableSchemaResponse, error) {
 	rsp, err := c.GraphqlGraphqlTableSchema(ctx, orgId, params, body, reqEditors...)
 	if err != nil {

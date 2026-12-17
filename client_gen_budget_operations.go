@@ -105,6 +105,11 @@ type BudgetBudgetCreateJSONRequestBody = BudgetCreateRequestBody
 // BudgetBudgetUpdateJSONRequestBody defines body for BudgetBudgetUpdate for application/json ContentType.
 type BudgetBudgetUpdateJSONRequestBody = BudgetCreateRequestBody
 
+// BudgetBudgetIndex Index budgets
+//
+// OpenAPI documentation:
+//
+// Lists all budgets for the given organization.
 func (c *Client) BudgetBudgetIndex(ctx context.Context, orgId int, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBudgetBudgetIndexRequest(c.Server, orgId)
 	if err != nil {
@@ -117,6 +122,11 @@ func (c *Client) BudgetBudgetIndex(ctx context.Context, orgId int, reqEditors ..
 	return c.Client.Do(req)
 }
 
+// BudgetBudgetCreateWithBody Creates a budget
+//
+// OpenAPI documentation:
+//
+// Creates a budget for the given organization.
 func (c *Client) BudgetBudgetCreateWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBudgetBudgetCreateRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -129,6 +139,11 @@ func (c *Client) BudgetBudgetCreateWithBody(ctx context.Context, orgId int, cont
 	return c.Client.Do(req)
 }
 
+// BudgetBudgetCreate Creates a budget
+//
+// OpenAPI documentation:
+//
+// Creates a budget for the given organization.
 func (c *Client) BudgetBudgetCreate(ctx context.Context, orgId int, body BudgetBudgetCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBudgetBudgetCreateRequest(c.Server, orgId, body)
 	if err != nil {
@@ -141,6 +156,11 @@ func (c *Client) BudgetBudgetCreate(ctx context.Context, orgId int, body BudgetB
 	return c.Client.Do(req)
 }
 
+// BudgetBudgetDelete Deletes a budget
+//
+// OpenAPI documentation:
+//
+// Deletes a budget for the given organization and budget ID.
 func (c *Client) BudgetBudgetDelete(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBudgetBudgetDeleteRequest(c.Server, orgId, id)
 	if err != nil {
@@ -153,6 +173,11 @@ func (c *Client) BudgetBudgetDelete(ctx context.Context, orgId int, id string, r
 	return c.Client.Do(req)
 }
 
+// BudgetBudgetShow Shows individual budget
+//
+// OpenAPI documentation:
+//
+// Shows a budget for the given organization and budget ID.
 func (c *Client) BudgetBudgetShow(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBudgetBudgetShowRequest(c.Server, orgId, id)
 	if err != nil {
@@ -165,6 +190,11 @@ func (c *Client) BudgetBudgetShow(ctx context.Context, orgId int, id string, req
 	return c.Client.Do(req)
 }
 
+// BudgetBudgetUpdateWithBody Updates a budget
+//
+// OpenAPI documentation:
+//
+// Replaces a specific budget for the given organization and budget ID.
 func (c *Client) BudgetBudgetUpdateWithBody(ctx context.Context, orgId int, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBudgetBudgetUpdateRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -177,6 +207,11 @@ func (c *Client) BudgetBudgetUpdateWithBody(ctx context.Context, orgId int, id s
 	return c.Client.Do(req)
 }
 
+// BudgetBudgetUpdate Updates a budget
+//
+// OpenAPI documentation:
+//
+// Replaces a specific budget for the given organization and budget ID.
 func (c *Client) BudgetBudgetUpdate(ctx context.Context, orgId int, id string, body BudgetBudgetUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBudgetBudgetUpdateRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -189,6 +224,61 @@ func (c *Client) BudgetBudgetUpdate(ctx context.Context, orgId int, id string, b
 	return c.Client.Do(req)
 }
 
+// BudgetBudgetReport Provides a report comparing budget with actual spend
+//
+// OpenAPI documentation:
+//
+// Returns a report comparing the budget and forecast to the actual spend.
+//
+// The response is similar to the rows returned by the `costs/aggregated` API.
+//
+// Each row represents a specific combination of dimension values and timestamp, and includes the corresponding budget amount, forecast amount, actual spend amount and variance (between forecast and actual).
+//
+// The API also expects the user to have cost access to the segments in the report. If the budget uses billing center level dimensions, access to each row/segment
+// is determined by the user's access to costs on the billing center. If the budget doesn't use billing center level dimensions, then the user is expected to have
+// cost access at the org level.
+//
+// By default, the report contains one row for each combination of budget segment and year-month.
+// For example, for a budget with 10 budget segments covering 12 months,
+// the report would return 120 rows (i.e., 10 segments * 12 months).
+//
+// ### Budgeted and Unbudgeted spend
+// All rows include a `budgeted` dimension with a boolean value.
+// It is `false` only if the row contains new dimension values from the cost data that were not described by the budget segments.
+//
+// For example, if a budget defines segments for 2 specific account values, for those rows the `budgeted` dimension will be `true`.
+//
+// If a 3rd account appears in the billing data, its row will be returned with the `budgeted` dimension set to `false`.
+//
+// This allows you to identify the unbudgeted spend from the 3rd account. You may then wish to either:
+// - update the budget segments to cover the new account,
+// - or modify the budget's filter expression to exclude the account.
+//
+// ### Filtering
+// To narrow the report to a specific range of year-months, specify the start and end dates in the filter query parameter.
+//
+// By default, the budget report returns all the budgeted and unbudgeted rows.
+// - Set the `budgeted` parameter to `true` to return only budgeted rows.
+// - Set the `budgeted` parameter to `false` to return only unbudgeted rows.
+//
+// ### Aggregation across budget segments
+// The report API can sum up results based on the requested `dimensions`.
+//
+// For example, consider a budget broken down by two dimensions: Vendor and Account.
+//
+// - If the `dimensions` list includes both Vendor and Account, the report will display the full budget details, with rows for potentially dozens of accounts.
+// - If the `dimensions` list includes only Vendor, the report will return fewer rows, providing a summary of the budget, forecast, actual spend and variance for each vendor.
+// - If the `dimensions` list is empty, the report will return just one row for each year-month, summarizing the total budget, forecast, actual spend and variance across all budget segments.
+//
+// ### Aggregation across year-months
+//
+// The report API can also sum up results across year-months.
+//
+// By default, it returns one row for each budget segment and year-month combination.
+//
+// However, by setting the `summarized` parameter to `true`,
+// the report will return only one row per budget segment,
+// representing its total budget, forecast, spend and variance across all the selected year-months.
 func (c *Client) BudgetBudgetReport(ctx context.Context, orgId int, id string, params *BudgetBudgetReportParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBudgetBudgetReportRequest(c.Server, orgId, id, params)
 	if err != nil {
@@ -201,6 +291,11 @@ func (c *Client) BudgetBudgetReport(ctx context.Context, orgId int, id string, p
 	return c.Client.Do(req)
 }
 
+// BudgetCloudVendorAccountIndex List all cloud vendor accounts
+//
+// OpenAPI documentation:
+//
+// Lists all cloud vendor accounts, including account tag information.
 func (c *Client) BudgetCloudVendorAccountIndex(ctx context.Context, orgId int, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBudgetCloudVendorAccountIndexRequest(c.Server, orgId)
 	if err != nil {
@@ -214,6 +309,12 @@ func (c *Client) BudgetCloudVendorAccountIndex(ctx context.Context, orgId int, r
 }
 
 // NewBudgetBudgetIndexRequest generates requests for BudgetBudgetIndex
+//
+// # NewBudgetBudgetIndexRequest Index budgets
+//
+// OpenAPI documentation:
+//
+// Lists all budgets for the given organization.
 func NewBudgetBudgetIndexRequest(server string, orgId int) (*http.Request, error) {
 	var err error
 
@@ -248,6 +349,12 @@ func NewBudgetBudgetIndexRequest(server string, orgId int) (*http.Request, error
 }
 
 // NewBudgetBudgetCreateRequest calls the generic BudgetBudgetCreate builder with application/json body
+//
+// # NewBudgetBudgetCreateRequest Creates a budget
+//
+// OpenAPI documentation:
+//
+// Creates a budget for the given organization.
 func NewBudgetBudgetCreateRequest(server string, orgId int, body BudgetBudgetCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -259,6 +366,12 @@ func NewBudgetBudgetCreateRequest(server string, orgId int, body BudgetBudgetCre
 }
 
 // NewBudgetBudgetCreateRequestWithBody generates requests for BudgetBudgetCreate with any type of body
+//
+// # NewBudgetBudgetCreateRequestWithBody Creates a budget
+//
+// OpenAPI documentation:
+//
+// Creates a budget for the given organization.
 func NewBudgetBudgetCreateRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -295,6 +408,12 @@ func NewBudgetBudgetCreateRequestWithBody(server string, orgId int, contentType 
 }
 
 // NewBudgetBudgetDeleteRequest generates requests for BudgetBudgetDelete
+//
+// # NewBudgetBudgetDeleteRequest Deletes a budget
+//
+// OpenAPI documentation:
+//
+// Deletes a budget for the given organization and budget ID.
 func NewBudgetBudgetDeleteRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -336,6 +455,12 @@ func NewBudgetBudgetDeleteRequest(server string, orgId int, id string) (*http.Re
 }
 
 // NewBudgetBudgetShowRequest generates requests for BudgetBudgetShow
+//
+// # NewBudgetBudgetShowRequest Shows individual budget
+//
+// OpenAPI documentation:
+//
+// Shows a budget for the given organization and budget ID.
 func NewBudgetBudgetShowRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -377,6 +502,12 @@ func NewBudgetBudgetShowRequest(server string, orgId int, id string) (*http.Requ
 }
 
 // NewBudgetBudgetUpdateRequest calls the generic BudgetBudgetUpdate builder with application/json body
+//
+// # NewBudgetBudgetUpdateRequest Updates a budget
+//
+// OpenAPI documentation:
+//
+// Replaces a specific budget for the given organization and budget ID.
 func NewBudgetBudgetUpdateRequest(server string, orgId int, id string, body BudgetBudgetUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -388,6 +519,12 @@ func NewBudgetBudgetUpdateRequest(server string, orgId int, id string, body Budg
 }
 
 // NewBudgetBudgetUpdateRequestWithBody generates requests for BudgetBudgetUpdate with any type of body
+//
+// # NewBudgetBudgetUpdateRequestWithBody Updates a budget
+//
+// OpenAPI documentation:
+//
+// Replaces a specific budget for the given organization and budget ID.
 func NewBudgetBudgetUpdateRequestWithBody(server string, orgId int, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -431,6 +568,62 @@ func NewBudgetBudgetUpdateRequestWithBody(server string, orgId int, id string, c
 }
 
 // NewBudgetBudgetReportRequest generates requests for BudgetBudgetReport
+//
+// # NewBudgetBudgetReportRequest Provides a report comparing budget with actual spend
+//
+// OpenAPI documentation:
+//
+// Returns a report comparing the budget and forecast to the actual spend.
+//
+// The response is similar to the rows returned by the `costs/aggregated` API.
+//
+// Each row represents a specific combination of dimension values and timestamp, and includes the corresponding budget amount, forecast amount, actual spend amount and variance (between forecast and actual).
+//
+// The API also expects the user to have cost access to the segments in the report. If the budget uses billing center level dimensions, access to each row/segment
+// is determined by the user's access to costs on the billing center. If the budget doesn't use billing center level dimensions, then the user is expected to have
+// cost access at the org level.
+//
+// By default, the report contains one row for each combination of budget segment and year-month.
+// For example, for a budget with 10 budget segments covering 12 months,
+// the report would return 120 rows (i.e., 10 segments * 12 months).
+//
+// ### Budgeted and Unbudgeted spend
+// All rows include a `budgeted` dimension with a boolean value.
+// It is `false` only if the row contains new dimension values from the cost data that were not described by the budget segments.
+//
+// For example, if a budget defines segments for 2 specific account values, for those rows the `budgeted` dimension will be `true`.
+//
+// If a 3rd account appears in the billing data, its row will be returned with the `budgeted` dimension set to `false`.
+//
+// This allows you to identify the unbudgeted spend from the 3rd account. You may then wish to either:
+// - update the budget segments to cover the new account,
+// - or modify the budget's filter expression to exclude the account.
+//
+// ### Filtering
+// To narrow the report to a specific range of year-months, specify the start and end dates in the filter query parameter.
+//
+// By default, the budget report returns all the budgeted and unbudgeted rows.
+// - Set the `budgeted` parameter to `true` to return only budgeted rows.
+// - Set the `budgeted` parameter to `false` to return only unbudgeted rows.
+//
+// ### Aggregation across budget segments
+// The report API can sum up results based on the requested `dimensions`.
+//
+// For example, consider a budget broken down by two dimensions: Vendor and Account.
+//
+// - If the `dimensions` list includes both Vendor and Account, the report will display the full budget details, with rows for potentially dozens of accounts.
+// - If the `dimensions` list includes only Vendor, the report will return fewer rows, providing a summary of the budget, forecast, actual spend and variance for each vendor.
+// - If the `dimensions` list is empty, the report will return just one row for each year-month, summarizing the total budget, forecast, actual spend and variance across all budget segments.
+//
+// ### Aggregation across year-months
+//
+// The report API can also sum up results across year-months.
+//
+// By default, it returns one row for each budget segment and year-month combination.
+//
+// However, by setting the `summarized` parameter to `true`,
+// the report will return only one row per budget segment,
+// representing its total budget, forecast, spend and variance across all the selected year-months.
 func NewBudgetBudgetReportRequest(server string, orgId int, id string, params *BudgetBudgetReportParams) (*http.Request, error) {
 	var err error
 
@@ -539,6 +732,12 @@ func NewBudgetBudgetReportRequest(server string, orgId int, id string, params *B
 }
 
 // NewBudgetCloudVendorAccountIndexRequest generates requests for BudgetCloudVendorAccountIndex
+//
+// # NewBudgetCloudVendorAccountIndexRequest List all cloud vendor accounts
+//
+// OpenAPI documentation:
+//
+// Lists all cloud vendor accounts, including account tag information.
 func NewBudgetCloudVendorAccountIndexRequest(server string, orgId int) (*http.Request, error) {
 	var err error
 

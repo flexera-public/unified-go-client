@@ -1312,25 +1312,44 @@ type BillUploadFileResponseBodyCollection = []BillUploadFileResponseBody
 // BillUploadFileResponseCollection FileCollectionResponse is the result type for an array of FileResponse (default view)
 type BillUploadFileResponseCollection = []BillUploadFileResponse
 
+// BillUploadBillUploadIndexResponse contains the HTTP response and any decoded response body for BillUploadBillUploadIndex.
 type BillUploadBillUploadIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillUploadBillUploadBillUploadResponseCollection
-	XML200       *BillUploadBillUploadBillUploadResponseCollection
-	JSON400      *BillUploadBillUploadIndexBadRequestResponseBody
-	XML400       *BillUploadBillUploadIndexBadRequestResponseBody
-	JSON401      *BillUploadBillUploadIndexUnauthorizedResponseBody
-	XML401       *BillUploadBillUploadIndexUnauthorizedResponseBody
-	JSON403      *BillUploadBillUploadIndexForbiddenResponseBody
-	XML403       *BillUploadBillUploadIndexForbiddenResponseBody
-	JSON404      *BillUploadBillUploadIndexNotFoundResponseBody
-	XML404       *BillUploadBillUploadIndexNotFoundResponseBody
-	JSON429      *BillUploadBillUploadIndexTooManyRequestsResponseBody
-	XML429       *BillUploadBillUploadIndexTooManyRequestsResponseBody
-	JSON500      *BillUploadBillUploadIndexInternalErrorResponseBody
-	XML500       *BillUploadBillUploadIndexInternalErrorResponseBody
-	JSON502      *BillUploadBillUploadIndexBadGatewayResponseBody
-	XML502       *BillUploadBillUploadIndexBadGatewayResponseBody
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillUploadBillUploadBillUploadResponseCollection
+	// XML200 contains the decoded response for the matching status and content type.
+	XML200 *BillUploadBillUploadBillUploadResponseCollection
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *BillUploadBillUploadIndexBadRequestResponseBody
+	// XML400 contains the decoded response for the matching status and content type.
+	XML400 *BillUploadBillUploadIndexBadRequestResponseBody
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *BillUploadBillUploadIndexUnauthorizedResponseBody
+	// XML401 contains the decoded response for the matching status and content type.
+	XML401 *BillUploadBillUploadIndexUnauthorizedResponseBody
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *BillUploadBillUploadIndexForbiddenResponseBody
+	// XML403 contains the decoded response for the matching status and content type.
+	XML403 *BillUploadBillUploadIndexForbiddenResponseBody
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *BillUploadBillUploadIndexNotFoundResponseBody
+	// XML404 contains the decoded response for the matching status and content type.
+	XML404 *BillUploadBillUploadIndexNotFoundResponseBody
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *BillUploadBillUploadIndexTooManyRequestsResponseBody
+	// XML429 contains the decoded response for the matching status and content type.
+	XML429 *BillUploadBillUploadIndexTooManyRequestsResponseBody
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *BillUploadBillUploadIndexInternalErrorResponseBody
+	// XML500 contains the decoded response for the matching status and content type.
+	XML500 *BillUploadBillUploadIndexInternalErrorResponseBody
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *BillUploadBillUploadIndexBadGatewayResponseBody
+	// XML502 contains the decoded response for the matching status and content type.
+	XML502 *BillUploadBillUploadIndexBadGatewayResponseBody
 }
 
 // Status returns HTTPResponse.Status
@@ -1357,27 +1376,48 @@ func (r BillUploadBillUploadIndexResponse) ContentType() string {
 	return ""
 }
 
+// BillUploadBillUploadCreateResponse contains the HTTP response and any decoded response body for BillUploadBillUploadCreate.
 type BillUploadBillUploadCreateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON201      *BillUploadBillUploadCreateResponseBody
-	XML201       *BillUploadBillUploadCreateResponseBody
-	JSON400      *BillUploadBillUploadCreateBadRequestResponseBody
-	XML400       *BillUploadBillUploadCreateBadRequestResponseBody
-	JSON401      *BillUploadBillUploadCreateUnauthorizedResponseBody
-	XML401       *BillUploadBillUploadCreateUnauthorizedResponseBody
-	JSON403      *BillUploadBillUploadCreateForbiddenResponseBody
-	XML403       *BillUploadBillUploadCreateForbiddenResponseBody
-	JSON404      *BillUploadBillUploadCreateNotFoundResponseBody
-	XML404       *BillUploadBillUploadCreateNotFoundResponseBody
-	JSON409      *BillUploadBillUploadCreateConflictResponseBody
-	XML409       *BillUploadBillUploadCreateConflictResponseBody
-	JSON429      *BillUploadBillUploadCreateTooManyRequestsResponseBody
-	XML429       *BillUploadBillUploadCreateTooManyRequestsResponseBody
-	JSON500      *BillUploadBillUploadCreateInternalErrorResponseBody
-	XML500       *BillUploadBillUploadCreateInternalErrorResponseBody
-	JSON502      *BillUploadBillUploadCreateBadGatewayResponseBody
-	XML502       *BillUploadBillUploadCreateBadGatewayResponseBody
+	// JSON201 contains the decoded response for the matching status and content type.
+	JSON201 *BillUploadBillUploadCreateResponseBody
+	// XML201 contains the decoded response for the matching status and content type.
+	XML201 *BillUploadBillUploadCreateResponseBody
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *BillUploadBillUploadCreateBadRequestResponseBody
+	// XML400 contains the decoded response for the matching status and content type.
+	XML400 *BillUploadBillUploadCreateBadRequestResponseBody
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *BillUploadBillUploadCreateUnauthorizedResponseBody
+	// XML401 contains the decoded response for the matching status and content type.
+	XML401 *BillUploadBillUploadCreateUnauthorizedResponseBody
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *BillUploadBillUploadCreateForbiddenResponseBody
+	// XML403 contains the decoded response for the matching status and content type.
+	XML403 *BillUploadBillUploadCreateForbiddenResponseBody
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *BillUploadBillUploadCreateNotFoundResponseBody
+	// XML404 contains the decoded response for the matching status and content type.
+	XML404 *BillUploadBillUploadCreateNotFoundResponseBody
+	// JSON409 contains the decoded response for the matching status and content type.
+	JSON409 *BillUploadBillUploadCreateConflictResponseBody
+	// XML409 contains the decoded response for the matching status and content type.
+	XML409 *BillUploadBillUploadCreateConflictResponseBody
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *BillUploadBillUploadCreateTooManyRequestsResponseBody
+	// XML429 contains the decoded response for the matching status and content type.
+	XML429 *BillUploadBillUploadCreateTooManyRequestsResponseBody
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *BillUploadBillUploadCreateInternalErrorResponseBody
+	// XML500 contains the decoded response for the matching status and content type.
+	XML500 *BillUploadBillUploadCreateInternalErrorResponseBody
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *BillUploadBillUploadCreateBadGatewayResponseBody
+	// XML502 contains the decoded response for the matching status and content type.
+	XML502 *BillUploadBillUploadCreateBadGatewayResponseBody
 }
 
 // Status returns HTTPResponse.Status
@@ -1404,23 +1444,40 @@ func (r BillUploadBillUploadCreateResponse) ContentType() string {
 	return ""
 }
 
+// BillUploadBillUploadDeleteResponse contains the HTTP response and any decoded response body for BillUploadBillUploadDelete.
 type BillUploadBillUploadDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON400      *BillUploadBillUploadDeleteBadRequestResponseBody
-	XML400       *BillUploadBillUploadDeleteBadRequestResponseBody
-	JSON401      *BillUploadBillUploadDeleteUnauthorizedResponseBody
-	XML401       *BillUploadBillUploadDeleteUnauthorizedResponseBody
-	JSON403      *BillUploadBillUploadDeleteForbiddenResponseBody
-	XML403       *BillUploadBillUploadDeleteForbiddenResponseBody
-	JSON404      *BillUploadBillUploadDeleteNotFoundResponseBody
-	XML404       *BillUploadBillUploadDeleteNotFoundResponseBody
-	JSON429      *BillUploadBillUploadDeleteTooManyRequestsResponseBody
-	XML429       *BillUploadBillUploadDeleteTooManyRequestsResponseBody
-	JSON500      *BillUploadBillUploadDeleteInternalErrorResponseBody
-	XML500       *BillUploadBillUploadDeleteInternalErrorResponseBody
-	JSON502      *BillUploadBillUploadDeleteBadGatewayResponseBody
-	XML502       *BillUploadBillUploadDeleteBadGatewayResponseBody
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *BillUploadBillUploadDeleteBadRequestResponseBody
+	// XML400 contains the decoded response for the matching status and content type.
+	XML400 *BillUploadBillUploadDeleteBadRequestResponseBody
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *BillUploadBillUploadDeleteUnauthorizedResponseBody
+	// XML401 contains the decoded response for the matching status and content type.
+	XML401 *BillUploadBillUploadDeleteUnauthorizedResponseBody
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *BillUploadBillUploadDeleteForbiddenResponseBody
+	// XML403 contains the decoded response for the matching status and content type.
+	XML403 *BillUploadBillUploadDeleteForbiddenResponseBody
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *BillUploadBillUploadDeleteNotFoundResponseBody
+	// XML404 contains the decoded response for the matching status and content type.
+	XML404 *BillUploadBillUploadDeleteNotFoundResponseBody
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *BillUploadBillUploadDeleteTooManyRequestsResponseBody
+	// XML429 contains the decoded response for the matching status and content type.
+	XML429 *BillUploadBillUploadDeleteTooManyRequestsResponseBody
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *BillUploadBillUploadDeleteInternalErrorResponseBody
+	// XML500 contains the decoded response for the matching status and content type.
+	XML500 *BillUploadBillUploadDeleteInternalErrorResponseBody
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *BillUploadBillUploadDeleteBadGatewayResponseBody
+	// XML502 contains the decoded response for the matching status and content type.
+	XML502 *BillUploadBillUploadDeleteBadGatewayResponseBody
 }
 
 // Status returns HTTPResponse.Status
@@ -1447,25 +1504,44 @@ func (r BillUploadBillUploadDeleteResponse) ContentType() string {
 	return ""
 }
 
+// BillUploadBillUploadShowResponse contains the HTTP response and any decoded response body for BillUploadBillUploadShow.
 type BillUploadBillUploadShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillUploadBillUploadShowResponseBody
-	XML200       *BillUploadBillUploadShowResponseBody
-	JSON400      *BillUploadBillUploadShowBadRequestResponseBody
-	XML400       *BillUploadBillUploadShowBadRequestResponseBody
-	JSON401      *BillUploadBillUploadShowUnauthorizedResponseBody
-	XML401       *BillUploadBillUploadShowUnauthorizedResponseBody
-	JSON403      *BillUploadBillUploadShowForbiddenResponseBody
-	XML403       *BillUploadBillUploadShowForbiddenResponseBody
-	JSON404      *BillUploadBillUploadShowNotFoundResponseBody
-	XML404       *BillUploadBillUploadShowNotFoundResponseBody
-	JSON429      *BillUploadBillUploadShowTooManyRequestsResponseBody
-	XML429       *BillUploadBillUploadShowTooManyRequestsResponseBody
-	JSON500      *BillUploadBillUploadShowInternalErrorResponseBody
-	XML500       *BillUploadBillUploadShowInternalErrorResponseBody
-	JSON502      *BillUploadBillUploadShowBadGatewayResponseBody
-	XML502       *BillUploadBillUploadShowBadGatewayResponseBody
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillUploadBillUploadShowResponseBody
+	// XML200 contains the decoded response for the matching status and content type.
+	XML200 *BillUploadBillUploadShowResponseBody
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *BillUploadBillUploadShowBadRequestResponseBody
+	// XML400 contains the decoded response for the matching status and content type.
+	XML400 *BillUploadBillUploadShowBadRequestResponseBody
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *BillUploadBillUploadShowUnauthorizedResponseBody
+	// XML401 contains the decoded response for the matching status and content type.
+	XML401 *BillUploadBillUploadShowUnauthorizedResponseBody
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *BillUploadBillUploadShowForbiddenResponseBody
+	// XML403 contains the decoded response for the matching status and content type.
+	XML403 *BillUploadBillUploadShowForbiddenResponseBody
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *BillUploadBillUploadShowNotFoundResponseBody
+	// XML404 contains the decoded response for the matching status and content type.
+	XML404 *BillUploadBillUploadShowNotFoundResponseBody
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *BillUploadBillUploadShowTooManyRequestsResponseBody
+	// XML429 contains the decoded response for the matching status and content type.
+	XML429 *BillUploadBillUploadShowTooManyRequestsResponseBody
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *BillUploadBillUploadShowInternalErrorResponseBody
+	// XML500 contains the decoded response for the matching status and content type.
+	XML500 *BillUploadBillUploadShowInternalErrorResponseBody
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *BillUploadBillUploadShowBadGatewayResponseBody
+	// XML502 contains the decoded response for the matching status and content type.
+	XML502 *BillUploadBillUploadShowBadGatewayResponseBody
 }
 
 // Status returns HTTPResponse.Status
@@ -1492,29 +1568,52 @@ func (r BillUploadBillUploadShowResponse) ContentType() string {
 	return ""
 }
 
+// BillUploadBillUploadCreateFileResponse contains the HTTP response and any decoded response body for BillUploadBillUploadCreateFile.
 type BillUploadBillUploadCreateFileResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON201      *BillUploadBillUploadCreateFileResponseBody
-	XML201       *BillUploadBillUploadCreateFileResponseBody
-	JSON400      *BillUploadBillUploadCreateFileBadRequestResponseBody
-	XML400       *BillUploadBillUploadCreateFileBadRequestResponseBody
-	JSON401      *BillUploadBillUploadCreateFileUnauthorizedResponseBody
-	XML401       *BillUploadBillUploadCreateFileUnauthorizedResponseBody
-	JSON403      *BillUploadBillUploadCreateFileForbiddenResponseBody
-	XML403       *BillUploadBillUploadCreateFileForbiddenResponseBody
-	JSON404      *BillUploadBillUploadCreateFileNotFoundResponseBody
-	XML404       *BillUploadBillUploadCreateFileNotFoundResponseBody
-	JSON409      *BillUploadBillUploadCreateFileConflictResponseBody
-	XML409       *BillUploadBillUploadCreateFileConflictResponseBody
-	JSON413      *BillUploadBillUploadCreateFileRequestEntityTooLargeResponseBody
-	XML413       *BillUploadBillUploadCreateFileRequestEntityTooLargeResponseBody
-	JSON429      *BillUploadBillUploadCreateFileTooManyRequestsResponseBody
-	XML429       *BillUploadBillUploadCreateFileTooManyRequestsResponseBody
-	JSON500      *BillUploadBillUploadCreateFileInternalErrorResponseBody
-	XML500       *BillUploadBillUploadCreateFileInternalErrorResponseBody
-	JSON502      *BillUploadBillUploadCreateFileBadGatewayResponseBody
-	XML502       *BillUploadBillUploadCreateFileBadGatewayResponseBody
+	// JSON201 contains the decoded response for the matching status and content type.
+	JSON201 *BillUploadBillUploadCreateFileResponseBody
+	// XML201 contains the decoded response for the matching status and content type.
+	XML201 *BillUploadBillUploadCreateFileResponseBody
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *BillUploadBillUploadCreateFileBadRequestResponseBody
+	// XML400 contains the decoded response for the matching status and content type.
+	XML400 *BillUploadBillUploadCreateFileBadRequestResponseBody
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *BillUploadBillUploadCreateFileUnauthorizedResponseBody
+	// XML401 contains the decoded response for the matching status and content type.
+	XML401 *BillUploadBillUploadCreateFileUnauthorizedResponseBody
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *BillUploadBillUploadCreateFileForbiddenResponseBody
+	// XML403 contains the decoded response for the matching status and content type.
+	XML403 *BillUploadBillUploadCreateFileForbiddenResponseBody
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *BillUploadBillUploadCreateFileNotFoundResponseBody
+	// XML404 contains the decoded response for the matching status and content type.
+	XML404 *BillUploadBillUploadCreateFileNotFoundResponseBody
+	// JSON409 contains the decoded response for the matching status and content type.
+	JSON409 *BillUploadBillUploadCreateFileConflictResponseBody
+	// XML409 contains the decoded response for the matching status and content type.
+	XML409 *BillUploadBillUploadCreateFileConflictResponseBody
+	// JSON413 contains the decoded response for the matching status and content type.
+	JSON413 *BillUploadBillUploadCreateFileRequestEntityTooLargeResponseBody
+	// XML413 contains the decoded response for the matching status and content type.
+	XML413 *BillUploadBillUploadCreateFileRequestEntityTooLargeResponseBody
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *BillUploadBillUploadCreateFileTooManyRequestsResponseBody
+	// XML429 contains the decoded response for the matching status and content type.
+	XML429 *BillUploadBillUploadCreateFileTooManyRequestsResponseBody
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *BillUploadBillUploadCreateFileInternalErrorResponseBody
+	// XML500 contains the decoded response for the matching status and content type.
+	XML500 *BillUploadBillUploadCreateFileInternalErrorResponseBody
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *BillUploadBillUploadCreateFileBadGatewayResponseBody
+	// XML502 contains the decoded response for the matching status and content type.
+	XML502 *BillUploadBillUploadCreateFileBadGatewayResponseBody
 }
 
 // Status returns HTTPResponse.Status
@@ -1541,25 +1640,44 @@ func (r BillUploadBillUploadCreateFileResponse) ContentType() string {
 	return ""
 }
 
+// BillUploadBillUploadCreateOperationResponse contains the HTTP response and any decoded response body for BillUploadBillUploadCreateOperation.
 type BillUploadBillUploadCreateOperationResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillUploadBillUploadCreateOperationResponseBody
-	XML200       *BillUploadBillUploadCreateOperationResponseBody
-	JSON400      *BillUploadBillUploadCreateOperationBadRequestResponseBody
-	XML400       *BillUploadBillUploadCreateOperationBadRequestResponseBody
-	JSON401      *BillUploadBillUploadCreateOperationUnauthorizedResponseBody
-	XML401       *BillUploadBillUploadCreateOperationUnauthorizedResponseBody
-	JSON403      *BillUploadBillUploadCreateOperationForbiddenResponseBody
-	XML403       *BillUploadBillUploadCreateOperationForbiddenResponseBody
-	JSON404      *BillUploadBillUploadCreateOperationNotFoundResponseBody
-	XML404       *BillUploadBillUploadCreateOperationNotFoundResponseBody
-	JSON429      *BillUploadBillUploadCreateOperationTooManyRequestsResponseBody
-	XML429       *BillUploadBillUploadCreateOperationTooManyRequestsResponseBody
-	JSON500      *BillUploadBillUploadCreateOperationInternalErrorResponseBody
-	XML500       *BillUploadBillUploadCreateOperationInternalErrorResponseBody
-	JSON502      *BillUploadBillUploadCreateOperationBadGatewayResponseBody
-	XML502       *BillUploadBillUploadCreateOperationBadGatewayResponseBody
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillUploadBillUploadCreateOperationResponseBody
+	// XML200 contains the decoded response for the matching status and content type.
+	XML200 *BillUploadBillUploadCreateOperationResponseBody
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *BillUploadBillUploadCreateOperationBadRequestResponseBody
+	// XML400 contains the decoded response for the matching status and content type.
+	XML400 *BillUploadBillUploadCreateOperationBadRequestResponseBody
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *BillUploadBillUploadCreateOperationUnauthorizedResponseBody
+	// XML401 contains the decoded response for the matching status and content type.
+	XML401 *BillUploadBillUploadCreateOperationUnauthorizedResponseBody
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *BillUploadBillUploadCreateOperationForbiddenResponseBody
+	// XML403 contains the decoded response for the matching status and content type.
+	XML403 *BillUploadBillUploadCreateOperationForbiddenResponseBody
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *BillUploadBillUploadCreateOperationNotFoundResponseBody
+	// XML404 contains the decoded response for the matching status and content type.
+	XML404 *BillUploadBillUploadCreateOperationNotFoundResponseBody
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *BillUploadBillUploadCreateOperationTooManyRequestsResponseBody
+	// XML429 contains the decoded response for the matching status and content type.
+	XML429 *BillUploadBillUploadCreateOperationTooManyRequestsResponseBody
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *BillUploadBillUploadCreateOperationInternalErrorResponseBody
+	// XML500 contains the decoded response for the matching status and content type.
+	XML500 *BillUploadBillUploadCreateOperationInternalErrorResponseBody
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *BillUploadBillUploadCreateOperationBadGatewayResponseBody
+	// XML502 contains the decoded response for the matching status and content type.
+	XML502 *BillUploadBillUploadCreateOperationBadGatewayResponseBody
 }
 
 // Status returns HTTPResponse.Status
@@ -1587,6 +1705,15 @@ func (r BillUploadBillUploadCreateOperationResponse) ContentType() string {
 }
 
 // BillUploadBillUploadIndexWithResponse request returning *BillUploadBillUploadIndexResponse
+//
+// BillUploadBillUploadIndexWithResponse sends the request and parses the response.
+//
+// OpenAPI documentation:
+//
+// Lists existing bill uploads. You can filter by bill upload and/or billing period, too..
+//
+// **Required security scopes for JWTAuth**:
+//   - `optima:bill_upload:index+optima:bill_connect:index+common:org:own`
 func (c *ClientWithResponses) BillUploadBillUploadIndexWithResponse(ctx context.Context, orgId int, params *BillUploadBillUploadIndexParams, reqEditors ...RequestEditorFn) (*BillUploadBillUploadIndexResponse, error) {
 	rsp, err := c.BillUploadBillUploadIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -1596,6 +1723,15 @@ func (c *ClientWithResponses) BillUploadBillUploadIndexWithResponse(ctx context.
 }
 
 // BillUploadBillUploadCreateWithBodyWithResponse request with arbitrary body returning *BillUploadBillUploadCreateResponse
+//
+// BillUploadBillUploadCreateWithBodyWithResponse sends the request and parses the response.
+//
+// OpenAPI documentation:
+//
+// Creates a new bill upload, for a given [bill connect](https://reference.rightscale.com/optima-bill/#/CBIBillConnects) and billing period (month, yyyy-mm). Committing and processing a bill upload replaces that month of data for the bill connect/org.
+//
+// **Required security scopes for JWTAuth**:
+//   - `optima:bill_upload:create+optima:bill_connect:create+common:org:own`
 func (c *ClientWithResponses) BillUploadBillUploadCreateWithBodyWithResponse(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*BillUploadBillUploadCreateResponse, error) {
 	rsp, err := c.BillUploadBillUploadCreateWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1604,6 +1740,14 @@ func (c *ClientWithResponses) BillUploadBillUploadCreateWithBodyWithResponse(ctx
 	return ParseBillUploadBillUploadCreateResponse(rsp)
 }
 
+// BillUploadBillUploadCreateWithResponse sends the request and parses the response.
+//
+// OpenAPI documentation:
+//
+// Creates a new bill upload, for a given [bill connect](https://reference.rightscale.com/optima-bill/#/CBIBillConnects) and billing period (month, yyyy-mm). Committing and processing a bill upload replaces that month of data for the bill connect/org.
+//
+// **Required security scopes for JWTAuth**:
+//   - `optima:bill_upload:create+optima:bill_connect:create+common:org:own`
 func (c *ClientWithResponses) BillUploadBillUploadCreateWithResponse(ctx context.Context, orgId int, body BillUploadBillUploadCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*BillUploadBillUploadCreateResponse, error) {
 	rsp, err := c.BillUploadBillUploadCreate(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -1613,6 +1757,15 @@ func (c *ClientWithResponses) BillUploadBillUploadCreateWithResponse(ctx context
 }
 
 // BillUploadBillUploadDeleteWithResponse request returning *BillUploadBillUploadDeleteResponse
+//
+// BillUploadBillUploadDeleteWithResponse sends the request and parses the response.
+//
+// OpenAPI documentation:
+//
+// Deletes a bill upload, provided  it is in the aborted state.
+//
+// **Required security scopes for JWTAuth**:
+//   - `optima:bill_upload:delete+optima:bill_connect:delete+common:org:own`
 func (c *ClientWithResponses) BillUploadBillUploadDeleteWithResponse(ctx context.Context, orgId int, billUploadId openapi_types.UUID, reqEditors ...RequestEditorFn) (*BillUploadBillUploadDeleteResponse, error) {
 	rsp, err := c.BillUploadBillUploadDelete(ctx, orgId, billUploadId, reqEditors...)
 	if err != nil {
@@ -1622,6 +1775,15 @@ func (c *ClientWithResponses) BillUploadBillUploadDeleteWithResponse(ctx context
 }
 
 // BillUploadBillUploadShowWithResponse request returning *BillUploadBillUploadShowResponse
+//
+// BillUploadBillUploadShowWithResponse sends the request and parses the response.
+//
+// OpenAPI documentation:
+//
+// Shows the details of a bill upload, including the list of successfully uploaded files so far.
+//
+// **Required security scopes for JWTAuth**:
+//   - `optima:bill_upload:show+optima:bill_connect:show+common:org:own`
 func (c *ClientWithResponses) BillUploadBillUploadShowWithResponse(ctx context.Context, orgId int, billUploadId openapi_types.UUID, reqEditors ...RequestEditorFn) (*BillUploadBillUploadShowResponse, error) {
 	rsp, err := c.BillUploadBillUploadShow(ctx, orgId, billUploadId, reqEditors...)
 	if err != nil {
@@ -1631,6 +1793,17 @@ func (c *ClientWithResponses) BillUploadBillUploadShowWithResponse(ctx context.C
 }
 
 // BillUploadBillUploadCreateFileWithBodyWithResponse request with arbitrary body returning *BillUploadBillUploadCreateFileResponse
+//
+// BillUploadBillUploadCreateFileWithBodyWithResponse sends the request and parses the response.
+//
+// OpenAPI documentation:
+//
+// Uploads a file, adding it to the given bill upload.
+// Note, by default, you can only upload 500 files max per bill upload, and each must be smaller than 1000 MB.
+// If the upload is successful, a MD5 hash is returned, so that you can verify its integrity.
+//
+// **Required security scopes for JWTAuth**:
+//   - `optima:bill_upload:create+optima:bill_connect:create+common:org:own`
 func (c *ClientWithResponses) BillUploadBillUploadCreateFileWithBodyWithResponse(ctx context.Context, orgId int, billUploadId openapi_types.UUID, fileId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*BillUploadBillUploadCreateFileResponse, error) {
 	rsp, err := c.BillUploadBillUploadCreateFileWithBody(ctx, orgId, billUploadId, fileId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1640,6 +1813,15 @@ func (c *ClientWithResponses) BillUploadBillUploadCreateFileWithBodyWithResponse
 }
 
 // BillUploadBillUploadCreateOperationWithBodyWithResponse request with arbitrary body returning *BillUploadBillUploadCreateOperationResponse
+//
+// BillUploadBillUploadCreateOperationWithBodyWithResponse sends the request and parses the response.
+//
+// OpenAPI documentation:
+//
+// Performs an operation (i.e. commit or abort) on a bill upload. Committing triggers processing of all uploaded files and replaces that month of data for the bill connect/org; aborting closes the upload and any uploaded files will not be processed.
+//
+// **Required security scopes for JWTAuth**:
+//   - `optima:bill_upload:create+optima:bill_connect:create+common:org:own`
 func (c *ClientWithResponses) BillUploadBillUploadCreateOperationWithBodyWithResponse(ctx context.Context, orgId int, billUploadId openapi_types.UUID, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*BillUploadBillUploadCreateOperationResponse, error) {
 	rsp, err := c.BillUploadBillUploadCreateOperationWithBody(ctx, orgId, billUploadId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1648,6 +1830,14 @@ func (c *ClientWithResponses) BillUploadBillUploadCreateOperationWithBodyWithRes
 	return ParseBillUploadBillUploadCreateOperationResponse(rsp)
 }
 
+// BillUploadBillUploadCreateOperationWithResponse sends the request and parses the response.
+//
+// OpenAPI documentation:
+//
+// Performs an operation (i.e. commit or abort) on a bill upload. Committing triggers processing of all uploaded files and replaces that month of data for the bill connect/org; aborting closes the upload and any uploaded files will not be processed.
+//
+// **Required security scopes for JWTAuth**:
+//   - `optima:bill_upload:create+optima:bill_connect:create+common:org:own`
 func (c *ClientWithResponses) BillUploadBillUploadCreateOperationWithResponse(ctx context.Context, orgId int, billUploadId openapi_types.UUID, body BillUploadBillUploadCreateOperationJSONRequestBody, reqEditors ...RequestEditorFn) (*BillUploadBillUploadCreateOperationResponse, error) {
 	rsp, err := c.BillUploadBillUploadCreateOperation(ctx, orgId, billUploadId, body, reqEditors...)
 	if err != nil {

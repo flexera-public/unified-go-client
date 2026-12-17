@@ -308,6 +308,16 @@ type FnmsInstalledSoftwareV2CreateV2Params struct {
 	Accept *FnmsInstalledSoftwareV2CreateV2ParamsAccept `json:"Accept,omitempty"`
 }
 
+// FnmsAssetIndex List assets
+//
+// OpenAPI documentation:
+//
+// Flexera One IT Asset Management (ITAM) Asset API offers detailed information about Assets managed within Flexera One ITAM. Users can filter to retrieve relevant assets by type, status, or location. The API provides asset details data along with inventory date, enterprise group (location, cost center, department), assigned and logged-in user, and purchase details.
+// Overall, the Flexera One ITAM Asset API serves as a crucial tool for maintaining accurate records of IT assets, supporting efficient IT asset management processes, and enabling organizations to achieve greater control and compliance in managing their IT resources.<br>
+// **Benefits and Practical Applications:**
+// * **Integration Capabilities:** The API supports seamless integration with other systems and tools within the organization's IT environment. This integration facilitates automated workflows for asset management, compliance monitoring, and optimization.<br><br>
+// * **Comprehensive Asset Management:** By leveraging this API, organizations can achieve enhanced asset management practices, including tracking asset lifecycles, optimizing asset utilization, and ensuring compliance with licensing and security policies.<br><br>
+// * **Enhanced Visibility and Control:** Access to detailed asset information through the API enables IT teams to gain better visibility into their asset inventory, make informed decisions, and effectively manage resources across the enterprise.<br><br>
 func (c *Client) FnmsAssetIndex(ctx context.Context, orgId int64, params *FnmsAssetIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFnmsAssetIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -320,6 +330,11 @@ func (c *Client) FnmsAssetIndex(ctx context.Context, orgId int64, params *FnmsAs
 	return c.Client.Do(req)
 }
 
+// FnmsFileShow Show file
+//
+// OpenAPI documentation:
+//
+// Flexera One ITAM File Show API provides a `Location` header containing the URL to download the file.
 func (c *Client) FnmsFileShow(ctx context.Context, orgId int64, filename string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFnmsFileShowRequest(c.Server, orgId, filename)
 	if err != nil {
@@ -332,6 +347,23 @@ func (c *Client) FnmsFileShow(ctx context.Context, orgId int64, filename string,
 	return c.Client.Do(req)
 }
 
+// FnmsApplicationExecuteAsync Initiate an async application execution
+//
+// OpenAPI documentation:
+//
+// Starts an asynchronous execution to list applications for an organization. Applications are processed in the background, and optionally results can be partitioned into pages for retrieval.
+//
+//	**Benefits and Practical Applications:**
+//	* **Background Processing:** Large application datasets are processed asynchronously, avoiding the constraints of synchronous request timeouts.<br><br>
+//	* **Efficient Retrieval:** Results are pre-partitioned into pages, so each retrieval call is fast regardless of total result size.<br><br>
+//	* **Deduplication:** If an identical extraction is already running, the API returns the existing job details (409 Conflict) unless forceNewExecution=true is specified.<br><br>
+//
+//	**Important:** The limit parameter is fixed at job creation time and defaults to 10000 if not specified. Results are pre-partitioned into immutable pages in the background based on that limit value. It cannot be changed after the job has been initiated.
+//
+//	**Steps:**
+//	* **Step 1:** POST to .../installed-applications-async with optional limit and forceNewExecution parameters. Returns a jobId and statusUrl.
+//	* **Step 2:** GET {statusUrl} to poll until status is "Completed".
+//	* **Step 3:** Use the retrieveUrl from the completed status response to fetch the first page of results. Navigate to subsequent pages by sending the page query parameter.
 func (c *Client) FnmsApplicationExecuteAsync(ctx context.Context, orgId int64, params *FnmsApplicationExecuteAsyncParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFnmsApplicationExecuteAsyncRequest(c.Server, orgId, params)
 	if err != nil {
@@ -344,6 +376,24 @@ func (c *Client) FnmsApplicationExecuteAsync(ctx context.Context, orgId int64, p
 	return c.Client.Do(req)
 }
 
+// FnmsApplicationExecuteAsyncRetrieve Retrieve async application execution results
+//
+// OpenAPI documentation:
+//
+// Retrieves pre-computed results from a completed async application execution without re-executing the query. The pagination settings are fixed when the job is initiated.
+//
+// **Pagination:**
+// Omit page or set page=1 for the first page. For JSON responses, follow nextPage or the Link header to retrieve subsequent pages. For CSV responses, use the Link header. The Link header is absent on the last page.
+//
+// **Response format:**
+// Use the Accept header to request application/json (default) or text/csv. JSON responses include values, limit, total and nextPage. CSV responses contain no JSON envelope. Read the response body until the stream completes.
+//
+// **Job availability:**
+// Returns 409 Conflict with temporary=true while the job is Created or In progress; poll the status endpoint until Completed. For an Errored job, returns 409 Conflict with temporary=false; check errorMessage on the status endpoint before starting a new extraction.
+//
+// **Examples:**
+// * Retrieve page 1: GET /fnms/v1/orgs/12345/installed-applications-async/faddf4d5-e28c-4f96-940d-205c52ed18de/retrieve?page=1
+// * Retrieve page 2: GET /fnms/v1/orgs/12345/installed-applications-async/faddf4d5-e28c-4f96-940d-205c52ed18de/retrieve?page=2
 func (c *Client) FnmsApplicationExecuteAsyncRetrieve(ctx context.Context, orgId int64, jobId string, params *FnmsApplicationExecuteAsyncRetrieveParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFnmsApplicationExecuteAsyncRetrieveRequest(c.Server, orgId, jobId, params)
 	if err != nil {
@@ -356,6 +406,11 @@ func (c *Client) FnmsApplicationExecuteAsyncRetrieve(ctx context.Context, orgId 
 	return c.Client.Do(req)
 }
 
+// FnmsApplicationExecuteAsyncStatus Get async application execution status
+//
+// OpenAPI documentation:
+//
+// Returns the status of an async application execution. Poll until status is "Completed" or "Errored". When completed, total and retrieveUrl are available. Pagination fields are present only if pagination was enabled at job creation. If the job failed, check errorMessage for details.
 func (c *Client) FnmsApplicationExecuteAsyncStatus(ctx context.Context, orgId int64, jobId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFnmsApplicationExecuteAsyncStatusRequest(c.Server, orgId, jobId)
 	if err != nil {
@@ -368,6 +423,17 @@ func (c *Client) FnmsApplicationExecuteAsyncStatus(ctx context.Context, orgId in
 	return c.Client.Do(req)
 }
 
+// FnmsInventoryIndex List inventories
+//
+// OpenAPI documentation:
+//
+// Flexera One IT Asset Management (ITAM) Inventory Devices API offers detailed information about inventoried devices. Users can filter devices by type, status, manufacturer, or location. The API provides data on the last inventory source, inventory date, enterprise group (location, cost center, department), assigned and logged-in user details, and linked assets.
+// By using the Flexera One ITAM Inventory Devices API, organizations can enhance visibility into their inventoried devices, improve asset management practices, ensure compliance with licensing and security policies, and streamline IT operations. This API is essential for maintaining an accurate and current inventory of IT assets throughout the enterprise and for updating hardware inventory data into the CMDB.<br>
+// **Benefits and Practical Applications:**
+// * **Visibility into Inventoried Devices:** The API provides detailed insights into all inventoried devices within the organization's IT infrastructure. This visibility includes hardware details, such as device types, models, configurations, and ownership from location and cost center perspectives.<br><br>
+// * **Improved Asset Management Practices:** By accessing comprehensive device information through the API, organizations can implement more robust asset management practices. This includes tracking device lifecycles, optimizing asset usage, and identifying opportunities for cost savings.<br><br>
+// * **Streamlined IT Operations:** Integrating the API into IT operations allows for streamlined processes. Organizations can automate inventory updates, perform audits efficiently, and allocate resources more effectively based on real-time data.<br><br>
+// * **Integration with CMDB:** One significant advantage is that the API provides current hardware inventory data with the business context into the Configuration Management Database (CMDB). This integration enhances the accuracy and completeness of the CMDB, supporting IT Service Management (ITSM) processes such as incident management, change management, and asset relationship mapping.<br><br>
 func (c *Client) FnmsInventoryIndex(ctx context.Context, orgId int64, params *FnmsInventoryIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFnmsInventoryIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -380,6 +446,19 @@ func (c *Client) FnmsInventoryIndex(ctx context.Context, orgId int64, params *Fn
 	return c.Client.Do(req)
 }
 
+// FnmsLicenseAttributes List license attributes
+//
+// OpenAPI documentation:
+//
+// Flexera One IT Asset Management (ITAM) Licenses Attributes API is intended to give organizations visibility, compliance, and optimization details for software licenses. This includes compliance status, metrics, duration, purchases, consumption, and usage, as well as category, serial number, and license key rules. This empowers IT teams to streamline the license management process, reduce compliance risks, and effectively optimize software spending.<br>
+// **Benefits and Practical Applications:**
+// * **Compliance and optimization details:** Provides insights into the actual used, consumed and purchased across the organization.<br><br>
+// * **Purchase and Renewal Details:**<br><br>
+//   - **Purchase Information:** Provides details related to the purchase of each license, including purchase date, cost, and renewal terms.<br><br>
+//   - **Renewal Alerts:** Alerts regarding upcoming renewals or expirations, helping organizations stay proactive in managing their software assets.<br><br>
+//   - **Integration and Automation:** Enables seamless integration with other IT systems and tools, supporting automated workflows for license management, compliance monitoring, and reporting.
+//     Facilitates real-time updates and data synchronization with external systems to ensure accurate and up-to-date license information.<br><br>
+//   - **Risk Reduction and Cost Efficiency:** Empowers IT teams to reduce compliance risks by ensuring adherence to license agreements and regulations. Supports cost-efficient management of software assets by optimizing license allocations and identifying opportunities for cost savings.<br><br>
 func (c *Client) FnmsLicenseAttributes(ctx context.Context, orgId int64, params *FnmsLicenseAttributesParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFnmsLicenseAttributesRequest(c.Server, orgId, params)
 	if err != nil {
@@ -392,6 +471,15 @@ func (c *Client) FnmsLicenseAttributes(ctx context.Context, orgId int64, params 
 	return c.Client.Do(req)
 }
 
+// FnmsLicenseEntitlements List license entitlements
+//
+// OpenAPI documentation:
+//
+// Flexera One IT Asset Management (ITAM) Licenses Entitlements API is specifically designed to provide organizations with detailed insights into the entitlements configured on each software license the organization is managing within ITAM.<br>
+// **Benefits and Practical Applications:**
+// * **Integration and Automation:** Supports integration with other IT systems and tools, facilitating automated workflows for license management, compliance monitoring, and reporting. Enables real-time data synchronization and updates with external systems to ensure accurate and up-to-date entitlement information.<br><br>
+// * **Visibility and Control:** Facilitates proactive management of entitlements, allowing for optimization of license allocations and cost management.<br><br>
+// * **Purchased and entitlement limits:** Understanding and effectively managing purchased licenses, entitlement limits, and added extra entitlements. This ensures compliance, cost efficiency, and strategic alignment of software resources with organizational goals.<br><br>
 func (c *Client) FnmsLicenseEntitlements(ctx context.Context, orgId int64, params *FnmsLicenseEntitlementsParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFnmsLicenseEntitlementsRequest(c.Server, orgId, params)
 	if err != nil {
@@ -404,6 +492,24 @@ func (c *Client) FnmsLicenseEntitlements(ctx context.Context, orgId int64, param
 	return c.Client.Do(req)
 }
 
+// FnmsLicensedApplicationExecuteAsync Initiate an async licensed applications extraction
+//
+// OpenAPI documentation:
+//
+// Async version of the licensed applications index endpoint. Starts an asynchronous extraction of all licensed applications in the organization, optionally filtered by status. The extraction is executed in the background, and results are partitioned into pages and stored for later retrieval.
+//
+// **Benefits and Practical Applications:**
+// * **Background Processing:** Large licensed application datasets are processed in the background instead of within a single synchronous request.<br><br>
+// * **Paged Retrieval:** Results are pre-partitioned into pages, so retrieval does not re-execute the query.<br><br>
+//
+// **Important:**
+// * The limit parameter is fixed at job creation time and defaults to 10000 if not specified. Results are pre-partitioned into immutable pages in the background based on that limit value. It cannot be changed after the job has been initiated.
+// * If an identical extraction is already running, a new job is not created. Instead, a 409 Conflict is returned with the existing job details. Set forceNewExecution=true to start a new job regardless.
+//
+// **Steps:**
+// * **Step 1:** POST to .../licensed-applications-async with optional status, limit and forceNewExecution parameters. Returns a jobId and statusUrl.
+// * **Step 2:** GET {statusUrl} to poll until status is "Completed".
+// * **Step 3:** Use the retrieveUrl from the completed status response to fetch the first page of results. Navigate to subsequent pages by sending the page query parameter.
 func (c *Client) FnmsLicensedApplicationExecuteAsync(ctx context.Context, orgId int64, params *FnmsLicensedApplicationExecuteAsyncParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFnmsLicensedApplicationExecuteAsyncRequest(c.Server, orgId, params)
 	if err != nil {
@@ -416,6 +522,21 @@ func (c *Client) FnmsLicensedApplicationExecuteAsync(ctx context.Context, orgId 
 	return c.Client.Do(req)
 }
 
+// FnmsLicensedApplicationExecuteAsyncRetrieve Retrieve async licensed applications extraction results
+//
+// OpenAPI documentation:
+//
+// Retrieves paginated results from a completed async licensed applications extraction.
+//
+// Each page is a pre-computed chunk stored during job execution. Retrieval does not re-execute the query. It simply fetches the corresponding pre-computed page. The page size is fixed at the limit value specified when the job was initiated and cannot be changed.
+//
+// On the first call, you can omit the page parameter or set page=1 to receive the first page. For JSON responses, the body includes pagination metadata. For CSV responses, use the Link header to navigate pages; when the Link header is absent, all pages have been retrieved.
+//
+// This endpoint streams the response body; clients should read the response body until the stream completes.
+//
+// **409 Conflict responses:**
+// * **Results not yet ready**: If retrieval is attempted before the extraction job has completed, a 409 Conflict is returned with temporary=true. Poll the status endpoint until the job reaches Completed before retrieving results.
+// * **Job errored**: If the job is in an Errored state, a 409 Conflict is returned with temporary=false, indicating that results are not available for this job. Initiate a new extraction to try again.
 func (c *Client) FnmsLicensedApplicationExecuteAsyncRetrieve(ctx context.Context, orgId int64, jobId string, params *FnmsLicensedApplicationExecuteAsyncRetrieveParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFnmsLicensedApplicationExecuteAsyncRetrieveRequest(c.Server, orgId, jobId, params)
 	if err != nil {
@@ -428,6 +549,19 @@ func (c *Client) FnmsLicensedApplicationExecuteAsyncRetrieve(ctx context.Context
 	return c.Client.Do(req)
 }
 
+// FnmsLicensedApplicationExecuteAsyncStatus Get async licensed applications extraction status
+//
+// OpenAPI documentation:
+//
+// Returns the current status of an async licensed applications extraction job. Poll this endpoint until the status is "Completed" or "Errored".
+//
+// When the job completes successfully, the response includes total, totalPages, and a retrieveUrl to start fetching results.
+//
+// **Job Status Reference:**
+// * **Created**: The job has been accepted and is queued for processing.
+// * **In progress**: The extraction is actively running.
+// * **Completed**: The extraction finished successfully. Results are available via the retrieveUrl.
+// * **Errored**: The extraction failed and is not retried automatically. See errorMessage for details. To try again, initiate a new extraction.
 func (c *Client) FnmsLicensedApplicationExecuteAsyncStatus(ctx context.Context, orgId int64, jobId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFnmsLicensedApplicationExecuteAsyncStatusRequest(c.Server, orgId, jobId)
 	if err != nil {
@@ -440,6 +574,22 @@ func (c *Client) FnmsLicensedApplicationExecuteAsyncStatus(ctx context.Context, 
 	return c.Client.Do(req)
 }
 
+// FnmsLicenseLicensesAsync Initiate an async license execution
+//
+// OpenAPI documentation:
+//
+// Starts an asynchronous execution to list software licenses for an organization. Licenses are processed in the background, and optionally results can be partitioned into pages for retrieval.
+//
+// The optional filter parameter supports filtering by typeCategory (user, device, or processor). All optional parameters are supplied in the query string; no request body is required.
+//
+// **Pagination:** Pagination is optional. Omit limit to retrieve all matching licenses in a single streamed response without pagination. To enable pagination, specify limit between 5000 and 10000 to set the number of licenses per result page. The filter and pagination settings are fixed when the job is initiated and cannot be changed during retrieval.
+//
+// **Deduplication:** If a matching license execution is already running, the API returns 409 Conflict with the existing job details. Set forceNewExecution=true to skip this check and start a new execution.
+//
+// **Steps:**
+// * **Step 1:** POST to /fnms/v1/orgs/{orgId}/licenses-async with optional filter, limit, and forceNewExecution parameters. A successful request returns 202 Accepted with a jobId and statusUrl.
+// * **Step 2:** GET the statusUrl to poll until status is "Completed" or "Errored". If the job fails, check errorMessage for details.
+// * **Step 3:** When completed, use retrieveUrl from the status response to fetch results. If pagination was enabled, use nextPage in JSON responses or the Link header to retrieve subsequent pages.
 func (c *Client) FnmsLicenseLicensesAsync(ctx context.Context, orgId int64, params *FnmsLicenseLicensesAsyncParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFnmsLicenseLicensesAsyncRequest(c.Server, orgId, params)
 	if err != nil {
@@ -452,6 +602,28 @@ func (c *Client) FnmsLicenseLicensesAsync(ctx context.Context, orgId int64, para
 	return c.Client.Do(req)
 }
 
+// FnmsLicenseLicensesAsyncRetrieve Retrieve async license execution results
+//
+// OpenAPI documentation:
+//
+// Retrieves pre-computed results from a completed async license execution without re-executing the query. The filter and pagination settings are fixed when the job is initiated. The optional view parameter selects the license properties returned and defaults to the index view.
+//
+// **Response view:**
+// Use the optional view query parameter to select index (default) or extended. The view is selected at retrieval time, not when starting the extraction, and changes only the response representation of the stored records. Each page request selects its own view; use the same view across pages for a consistent response shape.
+//
+// **Pagination:**
+// Omit page or set page=1 for the first page. For JSON responses, follow nextPage or the Link header to retrieve subsequent pages. For CSV responses, use the Link header. The Link header is absent on the last page.
+//
+// **Response format:**
+// Use the Accept header to request application/json (default) or text/csv. JSON responses include values, limit, total and nextPage. CSV responses contain no JSON envelope. Read the response body until the stream completes.
+//
+// **Job availability:**
+// Returns 409 Conflict with temporary=true while the job is Created or In progress; poll the status endpoint until Completed. For an Errored job, returns 409 Conflict with temporary=false; check errorMessage on the status endpoint before starting a new extraction.
+//
+// **Examples:**
+// * Retrieve page 1 using the default index view: GET /fnms/v1/orgs/12345/licenses-async/6f689130-2bf1-47b2-8be2-7d05307c63c4/retrieve?page=1
+// * Retrieve page 1 using the extended view: GET /fnms/v1/orgs/12345/licenses-async/6f689130-2bf1-47b2-8be2-7d05307c63c4/retrieve?view=extended&page=1
+// * Retrieve page 2 using the extended view: GET /fnms/v1/orgs/12345/licenses-async/6f689130-2bf1-47b2-8be2-7d05307c63c4/retrieve?view=extended&page=2
 func (c *Client) FnmsLicenseLicensesAsyncRetrieve(ctx context.Context, orgId int64, jobId string, params *FnmsLicenseLicensesAsyncRetrieveParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFnmsLicenseLicensesAsyncRetrieveRequest(c.Server, orgId, jobId, params)
 	if err != nil {
@@ -464,6 +636,11 @@ func (c *Client) FnmsLicenseLicensesAsyncRetrieve(ctx context.Context, orgId int
 	return c.Client.Do(req)
 }
 
+// FnmsLicenseLicensesAsyncStatus Get async license execution status
+//
+// OpenAPI documentation:
+//
+// Returns the status of an async license execution. Poll until status is "Completed" or "Errored". When completed, total and retrieveUrl are available. Pagination fields are present only if pagination was enabled at job creation. If the job failed, check errorMessage for details.
 func (c *Client) FnmsLicenseLicensesAsyncStatus(ctx context.Context, orgId int64, jobId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFnmsLicenseLicensesAsyncStatusRequest(c.Server, orgId, jobId)
 	if err != nil {
@@ -476,6 +653,86 @@ func (c *Client) FnmsLicenseLicensesAsyncStatus(ctx context.Context, orgId int64
 	return c.Client.Do(req)
 }
 
+// FnmsLicenseAllocation Allocate a license to users/devices
+//
+// OpenAPI documentation:
+//
+// License allocation API aims to automate and streamline the allocation of licenses. This includes assigning one or more users or devices to a specific user or device license, including the license key, expiry date, and reason for the allocation.
+// The License Allocation API enables integration with IT Service Management (ITSM) workflows and other IT Asset Management (ITAM) automation processes. This streamlines the management of software licenses by automating allocation, thereby enhancing the organization's ability to efficiently manage license distribution, tracking, and compliance across their IT infrastructure.<br>
+//
+// **Notes:**
+//
+// * If a license allocation process request for allocation but not to consume until the requested application is installed and reported by inventory data, we recommend keeping the "Allocations consume license entitlements" setting unchecked on the license properties "User Rights & Rules" tab.
+// * The response will only include the allocations that were not successfully processed, along with the reason for failure. If all allocations were successful, allocationStatuses will be omitted or an empty array (the response body may be an empty JSON object).
+//
+// **Benefits and Practical Applications:**
+// * **License Request Automation:** Allows users to request licenses through automated workflows.
+// * **Lifecycle Management:** Manages licenses from allocation to expiration, ensuring optimal utilization and compliance.
+// * **Efficiency:** Reduces manual effort and potential errors in license assignment/allocation.
+// * **Compliance:** Ensures that license allocations are tracked and documented correctly, aiding in compliance audits.
+// * **Integration:** Fits into existing ITSM and ITAM workflows, enhancing overall IT governance and asset management practices.
+//
+//	Note: Valid licenseExpiryDate format
+//	    YYYY-MM-DD
+//	        e.g. 2020-03-05
+//
+//	    OR
+//
+//	    YYYY-MM-DD HH:mm:SS
+//	        e.g. 2020-03-05 17:59:00
+//
+//	User-based allocation JSON request format:
+//	    [
+//	        {
+//	            "samAccountName": "qa.flexera.com\\user1",
+//	            "userEmailAddress": "user1@flexera.com",
+//	            "licenseKey": "ABC101",
+//	            "licenseExpiryDate": "2025-12-31",
+//	            "allocationReason": "Development",
+//	            "exemptionReason": ""
+//	        },
+//	        {
+//	            "samAccountName": "qa.flexera.com\\user2",
+//	            "userEmailAddress": "user2@flexera.com",
+//	            "licenseKey": "ABC105",
+//	            "licenseExpiryDate": "2025-12-31",
+//	            "allocationReason": "QA",
+//	            "exemptionReason": ""
+//	        }
+//	    ]
+//
+//	User-based allocation CSV request format:
+//
+//	    samAccountName,userEmailAddress,licenseKey,licenseExpiryDate,allocationReason,exemptionReason
+//	    qa.flexera.com\user1,user1@flexera.com,ABC101,"2025-12-31",Development,
+//	    qa.flexera.com\user2,user2@flexera.com,ABC105,"2025-12-31",QA,
+//
+//
+//	Device-based allocation JSON request format:
+//	    [
+//	        {
+//	            "deviceSerial": "GK0L9X1",
+//	            "deviceName": "test-machine",
+//	            "licenseKey": "ABC101",
+//	            "licenseExpiryDate": "2025-12-31",
+//	            "allocationReason": "Development",
+//	            "exemptionReason": ""
+//	        },
+//	        {
+//	            "deviceSerial": "AB0L9X45",
+//	            "deviceName": "redirection",
+//	            "licenseKey": "ABC102",
+//	            "licenseExpiryDate": "2025-12-31",
+//	            "allocationReason": "Development,Staging",
+//	            "exemptionReason": ""
+//	        }
+//	    ]
+//
+//	Device-based allocation CSV request format:
+//
+//	    deviceSerial,deviceName,licenseKey,licenseExpiryDate,allocationReason,exemptionReason
+//	    GK0L9X1,test-machine,ABC101,"2025-12-31",Development,
+//	    AB0L9X45,redirection,ABC105,"2025-12-31",QA,
 func (c *Client) FnmsLicenseAllocation(ctx context.Context, orgId int64, licenseId string, params *FnmsLicenseAllocationParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFnmsLicenseAllocationRequest(c.Server, orgId, licenseId, params)
 	if err != nil {
@@ -488,6 +745,23 @@ func (c *Client) FnmsLicenseAllocation(ctx context.Context, orgId int64, license
 	return c.Client.Do(req)
 }
 
+// FnmsLicenseConsumptionAsync Initiate an async license consumption extraction
+//
+// OpenAPI documentation:
+//
+// Starts an asynchronous extraction of consumption records for a license.
+//
+// Use the optional limit query parameter to set the number of records per result page. It defaults to 10000 and must be between 5000 and 10000. The page size is fixed for the lifetime of the job.
+//
+// If an identical extraction for the same organization, license and limit is already running, returns 409 Conflict with the existing job details. Set forceNewExecution=true to start a new job regardless.
+//
+// **Workflow:**
+// * **Step 1 - Start:** POST to .../licenses/{licenseId}/consumption-async with optional limit and forceNewExecution query parameters and no request body. The response includes jobId and statusUrl.
+// * **Step 2 - Check status:** GET {statusUrl} until status is "Completed" or "Errored". If the job errored, check errorMessage before starting a new extraction.
+// * **Step 3 - Retrieve results:** When the job is completed, GET the retrieveUrl returned by the status endpoint. See the retrieval endpoint for response views, formats and pagination.
+//
+// **Example:**
+// * Start an extraction with 5000 records per page: POST /fnms/v1/orgs/12345/licenses/794ca625-4230-4c8d-9bfc-3849d9d89857/consumption-async?limit=5000
 func (c *Client) FnmsLicenseConsumptionAsync(ctx context.Context, orgId int64, licenseId string, params *FnmsLicenseConsumptionAsyncParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFnmsLicenseConsumptionAsyncRequest(c.Server, orgId, licenseId, params)
 	if err != nil {
@@ -500,6 +774,30 @@ func (c *Client) FnmsLicenseConsumptionAsync(ctx context.Context, orgId int64, l
 	return c.Client.Do(req)
 }
 
+// FnmsLicenseConsumptionAsyncRetrieve Retrieve async license consumption extraction results
+//
+// OpenAPI documentation:
+//
+// Streams one page of consumption records from a completed extraction. Results are stored in pre-partitioned immutable pages; retrieval does not re-execute the query. The page size is fixed by the limit specified when the job was created.
+//
+// **Response view:**
+// Use the optional view query parameter to select index (default) or extended. The view is selected at retrieval time, not when starting the extraction, and changes only the response representation of the stored records. Each page request selects its own view; use the same view across pages for a consistent response shape.
+//
+// **Pagination:**
+// Omit page or set page=1 for the first page. For JSON responses, follow nextPage or the Link header to retrieve subsequent pages. For CSV responses, use the Link header. The Link header is absent on the last page.
+//
+// **Response format:**
+// Use the Accept header to request application/json (default) or text/csv. JSON responses include values, limit, total and nextPage. CSV responses contain no JSON envelope. Read the response body until the stream completes.
+//
+// **Job availability:**
+// Returns 409 Conflict with temporary=true while the job is Created or In progress; poll the status endpoint until Completed. For an Errored job, returns 409 Conflict with temporary=false; check errorMessage on the status endpoint before starting a new extraction.
+//
+// The job must belong to the organization and license identified in the URL; otherwise returns 404 Not Found.
+//
+// **Examples:**
+// * Retrieve page 1 using the default index view: GET /fnms/v1/orgs/12345/licenses/794ca625-4230-4c8d-9bfc-3849d9d89857/consumption-async/a1b2c3d4-e5f6-7890-abcd-ef1234567890/retrieve?page=1
+// * Retrieve page 1 using the extended view: GET /fnms/v1/orgs/12345/licenses/794ca625-4230-4c8d-9bfc-3849d9d89857/consumption-async/a1b2c3d4-e5f6-7890-abcd-ef1234567890/retrieve?view=extended&page=1
+// * Retrieve page 2 using the extended view: GET /fnms/v1/orgs/12345/licenses/794ca625-4230-4c8d-9bfc-3849d9d89857/consumption-async/a1b2c3d4-e5f6-7890-abcd-ef1234567890/retrieve?view=extended&page=2
 func (c *Client) FnmsLicenseConsumptionAsyncRetrieve(ctx context.Context, orgId int64, licenseId string, jobId string, params *FnmsLicenseConsumptionAsyncRetrieveParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFnmsLicenseConsumptionAsyncRetrieveRequest(c.Server, orgId, licenseId, jobId, params)
 	if err != nil {
@@ -512,6 +810,19 @@ func (c *Client) FnmsLicenseConsumptionAsyncRetrieve(ctx context.Context, orgId 
 	return c.Client.Do(req)
 }
 
+// FnmsLicenseConsumptionAsyncStatus Get async license consumption extraction status
+//
+// OpenAPI documentation:
+//
+// Returns the current status of an async license consumption extraction job. Poll until status is "Completed" or "Errored".
+//
+// **Job statuses:**
+// * **Created**: The extraction is queued for processing.
+// * **In progress**: The extraction is actively running.
+// * **Completed**: Results are available via retrieveUrl; total and totalPages are available.
+// * **Errored**: The extraction failed. See errorMessage and initiate a new extraction to try again.
+//
+// The job must belong to the organization and license identified in the URL; otherwise returns 404 Not Found.
 func (c *Client) FnmsLicenseConsumptionAsyncStatus(ctx context.Context, orgId int64, licenseId string, jobId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFnmsLicenseConsumptionAsyncStatusRequest(c.Server, orgId, licenseId, jobId)
 	if err != nil {
@@ -524,6 +835,56 @@ func (c *Client) FnmsLicenseConsumptionAsyncStatus(ctx context.Context, orgId in
 	return c.Client.Do(req)
 }
 
+// FnmsLicenseDeallocation Deallocate a license from users/devices.
+//
+// OpenAPI documentation:
+//
+// The License De-allocation API serves as a counterpart to the License Allocation API, focusing on automating the process of removing or de-allocating licenses from users or devices within an IT environment.
+// The API automates the license de-allocation process, which involves removing assigned licenses from one or more users or devices. Provides interface to integrate with IT Service Management (ITSM) workflows or other IT automation processes to ensure seamless management of license removals.<br>
+// **Note:** The response will only include the de-allocations that were not successfully processed, along with the reason for failure. If all de-allocations were successful, deallocationStatuses will be omitted or an empty array (the response body may be an empty JSON object).<br>
+// **Benefits and Practical Applications:**
+// * **License Reclamation:** Automates the process of reclaiming licenses from users or devices that no longer require them, optimizing license utilization.
+// * **Cost Management:** Helps organizations manage costs by ensuring licenses are not wasted on unused.
+// * **Efficiency:** Reduces administrative overhead and potential errors associated with manual de-allocation processes.
+// * **Compliance:** Ensures that licenses are properly reclaimed when no longer needed, helping organizations maintain compliance with licensing agreements.
+// * **Integration:** Integrates with existing ITSM and ITAM workflows, providing a holistic approach to license management and governance.
+//
+//	User-based de-allocation JSON request format:
+//	    [
+//	        {
+//	            "samAccountName": "qa.flexera.com\\user1",
+//	            "userEmailAddress": "user1@flexera.com",
+//	        },
+//	        {
+//	            "samAccountName": "qa.flexera.com\\user2",
+//	            "userEmailAddress": "user2@flexera.com",
+//	        }
+//	    ]
+//
+//	User-based de-allocation CSV request format:
+//
+//	    samAccountName,userEmailAddress
+//	    qa.flexera.com\user1,user1@flexera.com
+//	    qa.flexera.com\user2,user2@flexera.com
+//
+//
+//	Device-based de-allocation JSON request format:
+//	    [
+//	        {
+//	            "deviceSerial": "GK0L9X1",
+//	            "deviceName": "test-machine",
+//	        },
+//	        {
+//	            "deviceSerial": "AB0L9X45",
+//	            "deviceName": "redirection",
+//	        }
+//	    ]
+//
+//	Device-based de-allocation CSV request format:
+//
+//	    deviceSerial,deviceName
+//	    GK0L9X1,test-machine
+//	    AB0L9X45,redirection
 func (c *Client) FnmsLicenseDeallocation(ctx context.Context, orgId int64, licenseId string, params *FnmsLicenseDeallocationParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFnmsLicenseDeallocationRequest(c.Server, orgId, licenseId, params)
 	if err != nil {
@@ -536,6 +897,19 @@ func (c *Client) FnmsLicenseDeallocation(ctx context.Context, orgId int64, licen
 	return c.Client.Do(req)
 }
 
+// FnmsLicenseDevicesAsync Initiate an async licensed devices extraction
+//
+// OpenAPI documentation:
+//
+// Starts an asynchronous extraction of devices associated with a license. Devices are processed in the background and results are partitioned into pages for efficient retrieval.
+//
+// The limit parameter is fixed at job creation time and defaults to 10000. It cannot be changed after the job has been initiated. No filters are supported.
+// If an identical extraction is already running, the API returns 409 Conflict with the existing job details.
+//
+// **Steps:**
+// * **Step 1:** POST to .../licenses/{licenseId}/devices-async with an optional limit parameter. Returns a jobId and statusUrl.
+// * **Step 2:** GET {statusUrl} to poll until status is "Completed" or "Errored".
+// * **Step 3:** Use the retrieveUrl from the completed status response to fetch results. Specify view=index or view=extended on retrieval and use the page parameter for subsequent pages.
 func (c *Client) FnmsLicenseDevicesAsync(ctx context.Context, orgId int64, licenseId string, params *FnmsLicenseDevicesAsyncParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFnmsLicenseDevicesAsyncRequest(c.Server, orgId, licenseId, params)
 	if err != nil {
@@ -548,6 +922,19 @@ func (c *Client) FnmsLicenseDevicesAsync(ctx context.Context, orgId int64, licen
 	return c.Client.Do(req)
 }
 
+// FnmsLicenseDevicesAsyncRetrieve Retrieve async licensed devices extraction results
+//
+// OpenAPI documentation:
+//
+// Retrieves paginated results from a completed async licensed devices extraction.
+//
+// Each page is pre-computed during extraction. Retrieval does not re-execute the query, and the page size is fixed at the limit specified when the job was initiated.
+// The view parameter controls the device details returned: index is the default, and extended includes additional device and application details. No filters are supported.
+//
+// Omit page or set page=1 to retrieve the first page. For JSON responses, the body includes pagination metadata. For CSV responses, use the Link header to navigate pages; when the Link header is absent, all pages have been retrieved. Pagination URLs preserve the selected view.
+// This endpoint streams the response body; clients should read until the stream completes.
+//
+// Retrieval before the job is completed returns 409 Conflict. Poll the status endpoint until the status is "Completed". If the job is "Errored", initiate a new extraction.
 func (c *Client) FnmsLicenseDevicesAsyncRetrieve(ctx context.Context, orgId int64, licenseId string, jobId string, params *FnmsLicenseDevicesAsyncRetrieveParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFnmsLicenseDevicesAsyncRetrieveRequest(c.Server, orgId, licenseId, jobId, params)
 	if err != nil {
@@ -560,6 +947,17 @@ func (c *Client) FnmsLicenseDevicesAsyncRetrieve(ctx context.Context, orgId int6
 	return c.Client.Do(req)
 }
 
+// FnmsLicenseDevicesAsyncStatus Get async licensed devices extraction status
+//
+// OpenAPI documentation:
+//
+// Returns the current status of an async licensed devices extraction job. Poll this endpoint until the status is "Completed" or "Errored".
+//
+// **Job statuses:**
+// * **Created**: The job has been accepted and is queued for processing.
+// * **In progress**: The extraction is actively running.
+// * **Completed**: The extraction finished successfully. The response includes total, totalPages, and a retrieveUrl.
+// * **Errored**: The extraction failed. Check errorMessage for details and initiate a new extraction to try again.
 func (c *Client) FnmsLicenseDevicesAsyncStatus(ctx context.Context, orgId int64, licenseId string, jobId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFnmsLicenseDevicesAsyncStatusRequest(c.Server, orgId, licenseId, jobId)
 	if err != nil {
@@ -572,6 +970,15 @@ func (c *Client) FnmsLicenseDevicesAsyncStatus(ctx context.Context, orgId int64,
 	return c.Client.Do(req)
 }
 
+// FnmsReportIndex List ITAM saved and built-in reports
+//
+// OpenAPI documentation:
+//
+// Flexera One ITAM Reports List API helps retrieve a list of built-in and custom reports, including the report title (name), report ID, and additional details for automating the Report Execute API.<br>
+// **Benefits and Practical Applications:**
+// * **Enhanced Decision-Making:** Customers can get detailed and tailored list of built-in and custom reports including additional details.<br><br>
+// * **Integration and Automation:** Enables seamless integration with other IT systems and tools, supporting automated workflows for report generation.<br><br>
+// * **Parameter Support Integrating:** This feature, allows for more effective filtering of report data within the Execute and Export API.Please note that this functionality is primarily intended for built-in reports.
 func (c *Client) FnmsReportIndex(ctx context.Context, orgId int64, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFnmsReportIndexRequest(c.Server, orgId)
 	if err != nil {
@@ -584,6 +991,15 @@ func (c *Client) FnmsReportIndex(ctx context.Context, orgId int64, reqEditors ..
 	return c.Client.Do(req)
 }
 
+// FnmsReportReportExportStatus Status of the report export
+//
+// OpenAPI documentation:
+//
+// Flexera One ITAM Report Export Status API accepts the "Export ID" and returns the status of report being generated for the export.
+// Once a report export starts, the Report Export Status API uses "Export ID" for tracking the status of report being generated for exporting.<br>
+// **Benefits and Practical Applications:**
+// * **Enhanced Decision-Making:** Customers can track the status of report being generated for exporting.<br><br>
+// * **Efficiency and Automation:** By using the API for status retrieval, organizations save time and reduce manual effort.<br><br>
 func (c *Client) FnmsReportReportExportStatus(ctx context.Context, orgId int64, exportId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFnmsReportReportExportStatusRequest(c.Server, orgId, exportId)
 	if err != nil {
@@ -596,6 +1012,23 @@ func (c *Client) FnmsReportReportExportStatus(ctx context.Context, orgId int64, 
 	return c.Client.Do(req)
 }
 
+// FnmsReportExecuteAsync Initiate an async report execution
+//
+// OpenAPI documentation:
+//
+// Async version of the execute endpoint. Starts an asynchronous execution of a saved or built-in ITAM report. The report is executed in the background, and results are partitioned into pages and stored for efficient retrieval.
+//
+// **Benefits and Practical Applications:**
+// * **No Timeouts:** Large reports that would otherwise time out are processed in the background.<br><br>
+// * **Efficient Retrieval:** Results are pre-partitioned into pages, so each retrieval call is fast regardless of total result size.<br><br>
+// * **Deduplication:** If an identical execution is already running, the API returns the existing job details (409 Conflict) unless forceNewExecution=true is specified.<br><br>
+//
+// **Important:** The limit parameter is fixed at job creation time and defaults to 10000 if not specified. Results are pre-partitioned into immutable pages in the background based on that limit value. It cannot be changed after the job has been initiated.
+//
+// **Steps:**
+// * **Step 1:** POST to .../reports/{id}/execute-async with optional limit and forceNewExecution parameters. Returns a jobId and statusUrl.
+// * **Step 2:** GET {statusUrl} to poll until status is "Completed".
+// * **Step 3:** Use the retrieveUrl from the completed status response to fetch the first page of results. Use the page URL from each response to fetch subsequent pages.
 func (c *Client) FnmsReportExecuteAsync(ctx context.Context, orgId int64, id string, params *FnmsReportExecuteAsyncParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFnmsReportExecuteAsyncRequest(c.Server, orgId, id, params)
 	if err != nil {
@@ -608,6 +1041,18 @@ func (c *Client) FnmsReportExecuteAsync(ctx context.Context, orgId int64, id str
 	return c.Client.Do(req)
 }
 
+// FnmsReportExecuteAsyncRetrieve Retrieve async report execution results
+//
+// OpenAPI documentation:
+//
+// Retrieves paginated results from a completed async report execution.
+//
+// Each page is a pre-computed chunk stored during job execution. Retrieval does not re-execute the query. It simply fetches the corresponding pre-computed page. The page size is fixed at the limit value specified when the job was initiated and cannot be changed.
+//
+// On the first call, you can omit the page parameter or set page=1 to receive the first page. For JSON responses, the body includes pagination metadata. For CSV responses, use the Link header to navigate pages; when the Link header is absent, all pages have been retrieved.
+// This endpoint streams the response body; clients should read the response body until the stream completes.
+//
+// **Calling retrieve before the job is complete:** If this endpoint is called while the job status is still "Created" or "In progress", it returns 409 Conflict. Poll the status endpoint (/{id}/execute-async/{jobId}/status) until the status is "Completed" before calling this endpoint.
 func (c *Client) FnmsReportExecuteAsyncRetrieve(ctx context.Context, orgId int64, id string, jobId string, params *FnmsReportExecuteAsyncRetrieveParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFnmsReportExecuteAsyncRetrieveRequest(c.Server, orgId, id, jobId, params)
 	if err != nil {
@@ -620,6 +1065,19 @@ func (c *Client) FnmsReportExecuteAsyncRetrieve(ctx context.Context, orgId int64
 	return c.Client.Do(req)
 }
 
+// FnmsReportExecuteAsyncStatus Get async report execution status
+//
+// OpenAPI documentation:
+//
+// Returns the current status of an async report execution job. Poll this endpoint until the status is "Completed" or "Errored".
+//
+// **Job statuses:**
+// * **Created**: The job has been accepted and is queued for processing.
+// * **In progress**: The job is actively running.
+// * **Completed**: The report executed successfully. Results are available via the retrieveUrl.
+// * **Errored**: The job failed. Check the errorMessage field for details.
+//
+// When the job completes successfully, the response includes total, totalPages, and a retrieveUrl to start fetching results.
 func (c *Client) FnmsReportExecuteAsyncStatus(ctx context.Context, orgId int64, id string, jobId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFnmsReportExecuteAsyncStatusRequest(c.Server, orgId, id, jobId)
 	if err != nil {
@@ -632,6 +1090,22 @@ func (c *Client) FnmsReportExecuteAsyncStatus(ctx context.Context, orgId int64, 
 	return c.Client.Do(req)
 }
 
+// FnmsReportExportReport Export the saved and built-in report
+//
+// OpenAPI documentation:
+//
+// Flexera One ITAM Report Export API creates a file containing dynamic report data for the built-in and custom saved report. This API is capable of asynchronously generating a report data which can be downloaded as a zip file.<br>
+// **Benefits and Practical Applications:**
+// * **Enhanced Decision-Making:** Customers can generate detailed and tailored reports that provide insights into IT asset management, compliance statuses, and other data needed by business owners.<br><br>
+// * **Efficiency and Automation:** By automating the report generation process and using the API for data retrieval, organizations save time and reduce manual effort.<br><br>
+// * **Integration:** The flexibility of the Report Execute API allows seamless integration with other IT systems, enabling data-driven decision-making and comprehensive IT asset management practices.<br><br>
+// * **Built-In Report with Parameter Support**: We can now retrieve data from built-in reports with parameter support. This feature allows for more effective data retrieval and filtering within the Execute and Export API. Please note that this functionality is primarily intended for built-in reports.<br><br>
+// * **Export File Availability (1 hour):** The generated export file is available for download for 1 hour after it is created; after that you must request a new export.<br><br>
+//
+// **Steps:**
+// * **Step 1:** Send a POST request (without a data payload) to "/fnms/v1/orgs/{orgId}/reports/{id}/exports". This starts the generation and returns an export ID.
+// * **Step 2:** Send a GET request to "/fnms/v1/orgs/{orgId}/reports/exports/{exportId}" with the export ID returned in Step 1. This should eventually return a status of "Completed", along with a "path" and "completionDate".
+// * **Step 3:** Use the "path" to download the content. This will be a long Flexera One download URL using the base domain for your organization's zone, such as "https://api.flexera.com/fnmsdata/v1/b0db7056f3b382e9efbdf154f46..." for NAM.
 func (c *Client) FnmsReportExportReport(ctx context.Context, orgId int64, id string, params *FnmsReportExportReportParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFnmsReportExportReportRequest(c.Server, orgId, id, params)
 	if err != nil {
@@ -644,6 +1118,39 @@ func (c *Client) FnmsReportExportReport(ctx context.Context, orgId int64, id str
 	return c.Client.Do(req)
 }
 
+// FnmsSystemHealthGet Get system health status
+//
+// OpenAPI documentation:
+//
+// The System Health API returns the same data that is visible from the System Health page in the UI. Users can use query parameters to access specific health components or combine multiple parameters to return multiple sets of data.
+//
+// **Available Health Components:**
+// * **ARL Status** - Application Recognition Library status
+// * **SKU Library** - SKU Library status
+// * **PURL** - Package URL status
+// * **Data Platform** - Imported software status
+// * **License Reconciliation** - License reconciliation status
+// * **Beacon Status** - Beacon connectivity status
+// * **Inventory Data Inputs** - Data inputs with issues
+// * **Import Resolver Errors** - Failures processing discovery and inventory uploads
+// * **Business Adapters** - Business data inputs with issues
+// * **FNMEA Agent Report Log Rotation** - Engineering Applications agents with report log rotation issues
+//
+// **Benefits:**
+// * **Comprehensive System Monitoring:** Get visibility into all critical system components in one API call
+// * **Flexible Data Retrieval:** Request specific health components or combine multiple components as needed
+// * **Integration Support:** Enable automated monitoring and alerting based on system health status
+// * **Operational Efficiency:** Programmatically access the same health data visible in the UI for reporting and dashboards
+//
+// **Usage Examples:**
+// * Get all health data: /fnms/v1/orgs/12345/system-health
+// * Get specific components: /fnms/v1/orgs/12345/system-health?arlStatus&purlStatus&importResolverErrors
+// * Get single component: /fnms/v1/orgs/12345/system-health?beaconStatus
+//
+// **Important Notes:**
+// * **Query Parameters:** Simply including a query parameter in the URL (e.g., ?arlStatus) is sufficient to request that component. No value is required.
+// * **Timestamps:** All timestamps returned by this API are in UTC format. The FNMS UI may convert these to the operator's local timezone for display.
+// * **Data Retrieval Status:** Each health component includes a dataRetrievalStatus field. Always check this field before using the component data. If the value is 'failed' or 'unknown', an error occurred during data collection and the returned fields contain default values that do not reflect the actual component status.
 func (c *Client) FnmsSystemHealthGet(ctx context.Context, orgId int64, params *FnmsSystemHealthGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFnmsSystemHealthGetRequest(c.Server, orgId, params)
 	if err != nil {
@@ -656,6 +1163,23 @@ func (c *Client) FnmsSystemHealthGet(ctx context.Context, orgId int64, params *F
 	return c.Client.Do(req)
 }
 
+// FnmsSystemTasksExecuteAsync Initiate an async system task execution
+//
+// OpenAPI documentation:
+//
+// Starts an asynchronous execution to retrieve system tasks. The execution is performed in the background, and results are partitioned into pages and stored for efficient retrieval.
+//
+//	**Benefits and Practical Applications:**
+//	* **Background Processing:** Large system tasks retrievals are processed asynchronously, avoiding the constraints of synchronous timeouts.<br><br>
+//	* **Efficient Retrieval:** Results are pre-partitioned into pages, so each retrieval call is fast regardless of total result size.<br><br>
+//	* **Deduplication:** If an identical execution is already running, the API returns the existing job details (409 Conflict) unless forceNewExecution=true is specified.<br><br>
+//
+//	**Important:** The request parameters are fixed at job creation time and cannot be changed after the job has been initiated.
+//
+//	**Steps:**
+//	* **Step 1:** POST to .../system-tasks-async with the necessary request parameters. Returns a jobId and statusUrl.
+//	* **Step 2:** GET {statusUrl} to poll until status is "Completed".
+//	* **Step 3:** Use the retrieveUrl from the completed status response to fetch the first page of results. Navigate to subsequent pages by sending the page query parameter.
 func (c *Client) FnmsSystemTasksExecuteAsync(ctx context.Context, orgId int64, params *FnmsSystemTasksExecuteAsyncParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFnmsSystemTasksExecuteAsyncRequest(c.Server, orgId, params)
 	if err != nil {
@@ -668,6 +1192,21 @@ func (c *Client) FnmsSystemTasksExecuteAsync(ctx context.Context, orgId int64, p
 	return c.Client.Do(req)
 }
 
+// FnmsSystemTasksExecuteAsyncRetrieve Retrieve async system tasks execution results
+//
+// OpenAPI documentation:
+//
+// Retrieves paginated results from a completed async system tasks execution.
+//
+//	Each page is a pre-computed chunk stored during job execution. Retrieval does not re-execute the query. It simply fetches the corresponding pre-computed page. The page size and task results are fixed at the values specified
+//	when the job was initiated and cannot be changed.
+//
+//	On the first call, you can omit the page parameter or set page=1 to retrieve the first page. For JSON responses, the body includes pagination metadata. For CSV responses, use the Link header to navigate pages; when the Link header is absent, all pages have been retrieved.
+//
+//	The endpoint streams the response body; clients should read the response body until the stream completes.
+//
+//	**409 Conflict responses:**
+//	* **Results not yet ready**: If retrieval is attempted before the job has completed, a 409 Conflict is returned with temporary=true. Poll the status endpoint until the job reaches Completed before retrieving results.
 func (c *Client) FnmsSystemTasksExecuteAsyncRetrieve(ctx context.Context, orgId int64, jobId string, params *FnmsSystemTasksExecuteAsyncRetrieveParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFnmsSystemTasksExecuteAsyncRetrieveRequest(c.Server, orgId, jobId, params)
 	if err != nil {
@@ -680,6 +1219,19 @@ func (c *Client) FnmsSystemTasksExecuteAsyncRetrieve(ctx context.Context, orgId 
 	return c.Client.Do(req)
 }
 
+// FnmsSystemTasksExecuteAsyncStatus Get async system tasks execution status
+//
+// OpenAPI documentation:
+//
+// Returns the current status of an async system tasks execution. Poll this endpoint until the status is "Completed", or "Errored"".
+//
+//	When the job completed successfully, the response includes total, totalPages, and a retrieveUrl to start fetching results.
+//
+//	**Job Status Reference:**
+//	* **Created**: The job has been accepted and is queued for processing.
+//	* **In progress**: The execution is actively running.
+//	* **Completed**: The execution finished successfully. Results are available via the retrieveUrl.
+//	* **Errored**: The execution failed due to a non-recoverable error. See errorMessage for details.
 func (c *Client) FnmsSystemTasksExecuteAsyncStatus(ctx context.Context, orgId int64, jobId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFnmsSystemTasksExecuteAsyncStatusRequest(c.Server, orgId, jobId)
 	if err != nil {
@@ -692,6 +1244,112 @@ func (c *Client) FnmsSystemTasksExecuteAsyncStatus(ctx context.Context, orgId in
 	return c.Client.Do(req)
 }
 
+// FnmsInstalledSoftwareV2CreateV2 Create a file containing active devices with installed software
+//
+// OpenAPI documentation:
+//
+// The Flexera One ITAM Installed Software V2 API generates a report file containing all active devices and their installed software. Report generation is asynchronous, and the output is downloaded as a ZIP file.
+//
+// There are three steps to get the report:
+//
+//   - **Step 1: Start report generation**
+//     Send a POST request (no request body) to:
+//     "/fnms/v2/orgs/{orgId}/devices/installed-software"
+//     The request initiates report generation and returns a job status of **Created**.
+//
+// * **Step 2: Wait for completion (two options)**
+//
+//  1. **Poll the generation endpoint**
+//     Repeat the same POST request to "/fnms/v2/orgs/{orgId}/devices/installed-software" until the response status becomes **Completed** and includes a **completionDate**.
+//
+//  2. **Check the generated file endpoint**
+//     Use the file path returned in the Step 1 response and send a GET request, for example:
+//     "/fnms/v1/orgs/{orgId}/files/{filename}"
+//     When the file is ready, the response includes a **Location** header containing the download URL.
+//
+//     - **Step 3: Download the ZIP**
+//     Retrieve the ZIP from the URL provided in the **Location** header. This will typically be a long URL, for example, "https://api.flexera.com/fnmsdata/v1/b0db7056f3b382e9efbdf154f469d407980e98ffc39973dc95730226097e7419.zip".
+//
+// ```
+//
+//	{
+//	  "assignedUser": "Galaxy Admin",
+//	  "computerId": 38183,
+//	  "computerName": "LTP-EMEA-102830",
+//	  "deviceStatus": "Active",
+//	  "hostNameForTheVM": "ws01e",
+//	  "hostedIn": "AWS",
+//	  "inventoryDate": "2006-09-15",
+//	  "inventoryDeviceRole": "Production",
+//	  "inventoryDeviceType": "Virtual Machine",
+//	  "ipAddress": "10.0.1.2",
+//	  "lastInventorySource": "Flexera Saas",
+//	  "lastLoggedInUser": "csa-test-user-1",
+//	  "manufacturer": "Dell",
+//	  "model": "Optiplex",
+//	  "numberOfCores": 1,
+//	  "numberOfProcessors": 1,
+//	  "os": "Microsoft Windows Server 2008 R2 Enterprise",
+//	  "processorType": "Intel",
+//	  "serialNo": "8NOGS1S",
+//	  "softwareTitles": [
+//	    {
+//	      "accessMode": "ZenDesktop",
+//	      "category": "Software",
+//	      "classification": "Freeware",
+//	      "discoveryDate": "2006-01-15",
+//	      "edition": "Enterprise",
+//	      "lastUsedDate": "2006-10-18",
+//	      "productName": "SQL Server",
+//	      "publisher": "Microsoft",
+//	      "softwareStatus": "[Authorized]",
+//	      "softwareTitleName": "Windows Server 2008 R2 Enterprise",
+//	      "version": "2008 R2"
+//	    },
+//	    {
+//	      "accessMode": "ZenDesktop",
+//	      "category": "Software",
+//	      "classification": "Freeware",
+//	      "discoveryDate": "2006-01-15",
+//	      "edition": "Enterprise",
+//	      "lastUsedDate": "2006-10-18",
+//	      "productName": "SQL Server",
+//	      "publisher": "Microsoft",
+//	      "softwareStatus": "[Authorized]",
+//	      "softwareTitleName": "Windows Server 2008 R2 Enterprise",
+//	      "version": "2008 R2"
+//	    },
+//	    {
+//	      "accessMode": "ZenDesktop",
+//	      "category": "Software",
+//	      "classification": "Freeware",
+//	      "discoveryDate": "2006-01-15",
+//	      "edition": "Enterprise",
+//	      "lastUsedDate": "2006-10-18",
+//	      "productName": "SQL Server",
+//	      "publisher": "Microsoft",
+//	      "softwareStatus": "[Authorized]",
+//	      "softwareTitleName": "Windows Server 2008 R2 Enterprise",
+//	      "version": "2008 R2"
+//	    },
+//	    {
+//	      "accessMode": "ZenDesktop",
+//	      "category": "Software",
+//	      "classification": "Freeware",
+//	      "discoveryDate": "2006-01-15",
+//	      "edition": "Enterprise",
+//	      "lastUsedDate": "2006-10-18",
+//	      "productName": "SQL Server",
+//	      "publisher": "Microsoft",
+//	      "softwareStatus": "[Authorized]",
+//	      "softwareTitleName": "Windows Server 2008 R2 Enterprise",
+//	      "version": "2008 R2"
+//	    }
+//	  ],
+//	  "totalMemory": 1073741824
+//	}
+//
+// ```
 func (c *Client) FnmsInstalledSoftwareV2CreateV2(ctx context.Context, orgId int64, params *FnmsInstalledSoftwareV2CreateV2Params, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFnmsInstalledSoftwareV2CreateV2Request(c.Server, orgId, params)
 	if err != nil {
@@ -705,6 +1363,17 @@ func (c *Client) FnmsInstalledSoftwareV2CreateV2(ctx context.Context, orgId int6
 }
 
 // NewFnmsAssetIndexRequest generates requests for FnmsAssetIndex
+//
+// # NewFnmsAssetIndexRequest List assets
+//
+// OpenAPI documentation:
+//
+// Flexera One IT Asset Management (ITAM) Asset API offers detailed information about Assets managed within Flexera One ITAM. Users can filter to retrieve relevant assets by type, status, or location. The API provides asset details data along with inventory date, enterprise group (location, cost center, department), assigned and logged-in user, and purchase details.
+// Overall, the Flexera One ITAM Asset API serves as a crucial tool for maintaining accurate records of IT assets, supporting efficient IT asset management processes, and enabling organizations to achieve greater control and compliance in managing their IT resources.<br>
+// **Benefits and Practical Applications:**
+// * **Integration Capabilities:** The API supports seamless integration with other systems and tools within the organization's IT environment. This integration facilitates automated workflows for asset management, compliance monitoring, and optimization.<br><br>
+// * **Comprehensive Asset Management:** By leveraging this API, organizations can achieve enhanced asset management practices, including tracking asset lifecycles, optimizing asset utilization, and ensuring compliance with licensing and security policies.<br><br>
+// * **Enhanced Visibility and Control:** Access to detailed asset information through the API enables IT teams to gain better visibility into their asset inventory, make informed decisions, and effectively manage resources across the enterprise.<br><br>
 func NewFnmsAssetIndexRequest(server string, orgId int64, params *FnmsAssetIndexParams) (*http.Request, error) {
 	var err error
 
@@ -814,6 +1483,12 @@ func NewFnmsAssetIndexRequest(server string, orgId int64, params *FnmsAssetIndex
 }
 
 // NewFnmsFileShowRequest generates requests for FnmsFileShow
+//
+// # NewFnmsFileShowRequest Show file
+//
+// OpenAPI documentation:
+//
+// Flexera One ITAM File Show API provides a `Location` header containing the URL to download the file.
 func NewFnmsFileShowRequest(server string, orgId int64, filename string) (*http.Request, error) {
 	var err error
 
@@ -855,6 +1530,24 @@ func NewFnmsFileShowRequest(server string, orgId int64, filename string) (*http.
 }
 
 // NewFnmsApplicationExecuteAsyncRequest generates requests for FnmsApplicationExecuteAsync
+//
+// # NewFnmsApplicationExecuteAsyncRequest Initiate an async application execution
+//
+// OpenAPI documentation:
+//
+// Starts an asynchronous execution to list applications for an organization. Applications are processed in the background, and optionally results can be partitioned into pages for retrieval.
+//
+//	**Benefits and Practical Applications:**
+//	* **Background Processing:** Large application datasets are processed asynchronously, avoiding the constraints of synchronous request timeouts.<br><br>
+//	* **Efficient Retrieval:** Results are pre-partitioned into pages, so each retrieval call is fast regardless of total result size.<br><br>
+//	* **Deduplication:** If an identical extraction is already running, the API returns the existing job details (409 Conflict) unless forceNewExecution=true is specified.<br><br>
+//
+//	**Important:** The limit parameter is fixed at job creation time and defaults to 10000 if not specified. Results are pre-partitioned into immutable pages in the background based on that limit value. It cannot be changed after the job has been initiated.
+//
+//	**Steps:**
+//	* **Step 1:** POST to .../installed-applications-async with optional limit and forceNewExecution parameters. Returns a jobId and statusUrl.
+//	* **Step 2:** GET {statusUrl} to poll until status is "Completed".
+//	* **Step 3:** Use the retrieveUrl from the completed status response to fetch the first page of results. Navigate to subsequent pages by sending the page query parameter.
 func NewFnmsApplicationExecuteAsyncRequest(server string, orgId int64, params *FnmsApplicationExecuteAsyncParams) (*http.Request, error) {
 	var err error
 
@@ -928,6 +1621,25 @@ func NewFnmsApplicationExecuteAsyncRequest(server string, orgId int64, params *F
 }
 
 // NewFnmsApplicationExecuteAsyncRetrieveRequest generates requests for FnmsApplicationExecuteAsyncRetrieve
+//
+// # NewFnmsApplicationExecuteAsyncRetrieveRequest Retrieve async application execution results
+//
+// OpenAPI documentation:
+//
+// Retrieves pre-computed results from a completed async application execution without re-executing the query. The pagination settings are fixed when the job is initiated.
+//
+// **Pagination:**
+// Omit page or set page=1 for the first page. For JSON responses, follow nextPage or the Link header to retrieve subsequent pages. For CSV responses, use the Link header. The Link header is absent on the last page.
+//
+// **Response format:**
+// Use the Accept header to request application/json (default) or text/csv. JSON responses include values, limit, total and nextPage. CSV responses contain no JSON envelope. Read the response body until the stream completes.
+//
+// **Job availability:**
+// Returns 409 Conflict with temporary=true while the job is Created or In progress; poll the status endpoint until Completed. For an Errored job, returns 409 Conflict with temporary=false; check errorMessage on the status endpoint before starting a new extraction.
+//
+// **Examples:**
+// * Retrieve page 1: GET /fnms/v1/orgs/12345/installed-applications-async/faddf4d5-e28c-4f96-940d-205c52ed18de/retrieve?page=1
+// * Retrieve page 2: GET /fnms/v1/orgs/12345/installed-applications-async/faddf4d5-e28c-4f96-940d-205c52ed18de/retrieve?page=2
 func NewFnmsApplicationExecuteAsyncRetrieveRequest(server string, orgId int64, jobId string, params *FnmsApplicationExecuteAsyncRetrieveParams) (*http.Request, error) {
 	var err error
 
@@ -1011,6 +1723,12 @@ func NewFnmsApplicationExecuteAsyncRetrieveRequest(server string, orgId int64, j
 }
 
 // NewFnmsApplicationExecuteAsyncStatusRequest generates requests for FnmsApplicationExecuteAsyncStatus
+//
+// # NewFnmsApplicationExecuteAsyncStatusRequest Get async application execution status
+//
+// OpenAPI documentation:
+//
+// Returns the status of an async application execution. Poll until status is "Completed" or "Errored". When completed, total and retrieveUrl are available. Pagination fields are present only if pagination was enabled at job creation. If the job failed, check errorMessage for details.
 func NewFnmsApplicationExecuteAsyncStatusRequest(server string, orgId int64, jobId string) (*http.Request, error) {
 	var err error
 
@@ -1052,6 +1770,18 @@ func NewFnmsApplicationExecuteAsyncStatusRequest(server string, orgId int64, job
 }
 
 // NewFnmsInventoryIndexRequest generates requests for FnmsInventoryIndex
+//
+// # NewFnmsInventoryIndexRequest List inventories
+//
+// OpenAPI documentation:
+//
+// Flexera One IT Asset Management (ITAM) Inventory Devices API offers detailed information about inventoried devices. Users can filter devices by type, status, manufacturer, or location. The API provides data on the last inventory source, inventory date, enterprise group (location, cost center, department), assigned and logged-in user details, and linked assets.
+// By using the Flexera One ITAM Inventory Devices API, organizations can enhance visibility into their inventoried devices, improve asset management practices, ensure compliance with licensing and security policies, and streamline IT operations. This API is essential for maintaining an accurate and current inventory of IT assets throughout the enterprise and for updating hardware inventory data into the CMDB.<br>
+// **Benefits and Practical Applications:**
+// * **Visibility into Inventoried Devices:** The API provides detailed insights into all inventoried devices within the organization's IT infrastructure. This visibility includes hardware details, such as device types, models, configurations, and ownership from location and cost center perspectives.<br><br>
+// * **Improved Asset Management Practices:** By accessing comprehensive device information through the API, organizations can implement more robust asset management practices. This includes tracking device lifecycles, optimizing asset usage, and identifying opportunities for cost savings.<br><br>
+// * **Streamlined IT Operations:** Integrating the API into IT operations allows for streamlined processes. Organizations can automate inventory updates, perform audits efficiently, and allocate resources more effectively based on real-time data.<br><br>
+// * **Integration with CMDB:** One significant advantage is that the API provides current hardware inventory data with the business context into the Configuration Management Database (CMDB). This integration enhances the accuracy and completeness of the CMDB, supporting IT Service Management (ITSM) processes such as incident management, change management, and asset relationship mapping.<br><br>
 func NewFnmsInventoryIndexRequest(server string, orgId int64, params *FnmsInventoryIndexParams) (*http.Request, error) {
 	var err error
 
@@ -1185,6 +1915,20 @@ func NewFnmsInventoryIndexRequest(server string, orgId int64, params *FnmsInvent
 }
 
 // NewFnmsLicenseAttributesRequest generates requests for FnmsLicenseAttributes
+//
+// # NewFnmsLicenseAttributesRequest List license attributes
+//
+// OpenAPI documentation:
+//
+// Flexera One IT Asset Management (ITAM) Licenses Attributes API is intended to give organizations visibility, compliance, and optimization details for software licenses. This includes compliance status, metrics, duration, purchases, consumption, and usage, as well as category, serial number, and license key rules. This empowers IT teams to streamline the license management process, reduce compliance risks, and effectively optimize software spending.<br>
+// **Benefits and Practical Applications:**
+// * **Compliance and optimization details:** Provides insights into the actual used, consumed and purchased across the organization.<br><br>
+// * **Purchase and Renewal Details:**<br><br>
+//   - **Purchase Information:** Provides details related to the purchase of each license, including purchase date, cost, and renewal terms.<br><br>
+//   - **Renewal Alerts:** Alerts regarding upcoming renewals or expirations, helping organizations stay proactive in managing their software assets.<br><br>
+//   - **Integration and Automation:** Enables seamless integration with other IT systems and tools, supporting automated workflows for license management, compliance monitoring, and reporting.
+//     Facilitates real-time updates and data synchronization with external systems to ensure accurate and up-to-date license information.<br><br>
+//   - **Risk Reduction and Cost Efficiency:** Empowers IT teams to reduce compliance risks by ensuring adherence to license agreements and regulations. Supports cost-efficient management of software assets by optimizing license allocations and identifying opportunities for cost savings.<br><br>
 func NewFnmsLicenseAttributesRequest(server string, orgId int64, params *FnmsLicenseAttributesParams) (*http.Request, error) {
 	var err error
 
@@ -1258,6 +2002,16 @@ func NewFnmsLicenseAttributesRequest(server string, orgId int64, params *FnmsLic
 }
 
 // NewFnmsLicenseEntitlementsRequest generates requests for FnmsLicenseEntitlements
+//
+// # NewFnmsLicenseEntitlementsRequest List license entitlements
+//
+// OpenAPI documentation:
+//
+// Flexera One IT Asset Management (ITAM) Licenses Entitlements API is specifically designed to provide organizations with detailed insights into the entitlements configured on each software license the organization is managing within ITAM.<br>
+// **Benefits and Practical Applications:**
+// * **Integration and Automation:** Supports integration with other IT systems and tools, facilitating automated workflows for license management, compliance monitoring, and reporting. Enables real-time data synchronization and updates with external systems to ensure accurate and up-to-date entitlement information.<br><br>
+// * **Visibility and Control:** Facilitates proactive management of entitlements, allowing for optimization of license allocations and cost management.<br><br>
+// * **Purchased and entitlement limits:** Understanding and effectively managing purchased licenses, entitlement limits, and added extra entitlements. This ensures compliance, cost efficiency, and strategic alignment of software resources with organizational goals.<br><br>
 func NewFnmsLicenseEntitlementsRequest(server string, orgId int64, params *FnmsLicenseEntitlementsParams) (*http.Request, error) {
 	var err error
 
@@ -1331,6 +2085,25 @@ func NewFnmsLicenseEntitlementsRequest(server string, orgId int64, params *FnmsL
 }
 
 // NewFnmsLicensedApplicationExecuteAsyncRequest generates requests for FnmsLicensedApplicationExecuteAsync
+//
+// # NewFnmsLicensedApplicationExecuteAsyncRequest Initiate an async licensed applications extraction
+//
+// OpenAPI documentation:
+//
+// Async version of the licensed applications index endpoint. Starts an asynchronous extraction of all licensed applications in the organization, optionally filtered by status. The extraction is executed in the background, and results are partitioned into pages and stored for later retrieval.
+//
+// **Benefits and Practical Applications:**
+// * **Background Processing:** Large licensed application datasets are processed in the background instead of within a single synchronous request.<br><br>
+// * **Paged Retrieval:** Results are pre-partitioned into pages, so retrieval does not re-execute the query.<br><br>
+//
+// **Important:**
+// * The limit parameter is fixed at job creation time and defaults to 10000 if not specified. Results are pre-partitioned into immutable pages in the background based on that limit value. It cannot be changed after the job has been initiated.
+// * If an identical extraction is already running, a new job is not created. Instead, a 409 Conflict is returned with the existing job details. Set forceNewExecution=true to start a new job regardless.
+//
+// **Steps:**
+// * **Step 1:** POST to .../licensed-applications-async with optional status, limit and forceNewExecution parameters. Returns a jobId and statusUrl.
+// * **Step 2:** GET {statusUrl} to poll until status is "Completed".
+// * **Step 3:** Use the retrieveUrl from the completed status response to fetch the first page of results. Navigate to subsequent pages by sending the page query parameter.
 func NewFnmsLicensedApplicationExecuteAsyncRequest(server string, orgId int64, params *FnmsLicensedApplicationExecuteAsyncParams) (*http.Request, error) {
 	var err error
 
@@ -1416,6 +2189,22 @@ func NewFnmsLicensedApplicationExecuteAsyncRequest(server string, orgId int64, p
 }
 
 // NewFnmsLicensedApplicationExecuteAsyncRetrieveRequest generates requests for FnmsLicensedApplicationExecuteAsyncRetrieve
+//
+// # NewFnmsLicensedApplicationExecuteAsyncRetrieveRequest Retrieve async licensed applications extraction results
+//
+// OpenAPI documentation:
+//
+// Retrieves paginated results from a completed async licensed applications extraction.
+//
+// Each page is a pre-computed chunk stored during job execution. Retrieval does not re-execute the query. It simply fetches the corresponding pre-computed page. The page size is fixed at the limit value specified when the job was initiated and cannot be changed.
+//
+// On the first call, you can omit the page parameter or set page=1 to receive the first page. For JSON responses, the body includes pagination metadata. For CSV responses, use the Link header to navigate pages; when the Link header is absent, all pages have been retrieved.
+//
+// This endpoint streams the response body; clients should read the response body until the stream completes.
+//
+// **409 Conflict responses:**
+// * **Results not yet ready**: If retrieval is attempted before the extraction job has completed, a 409 Conflict is returned with temporary=true. Poll the status endpoint until the job reaches Completed before retrieving results.
+// * **Job errored**: If the job is in an Errored state, a 409 Conflict is returned with temporary=false, indicating that results are not available for this job. Initiate a new extraction to try again.
 func NewFnmsLicensedApplicationExecuteAsyncRetrieveRequest(server string, orgId int64, jobId string, params *FnmsLicensedApplicationExecuteAsyncRetrieveParams) (*http.Request, error) {
 	var err error
 
@@ -1499,6 +2288,20 @@ func NewFnmsLicensedApplicationExecuteAsyncRetrieveRequest(server string, orgId 
 }
 
 // NewFnmsLicensedApplicationExecuteAsyncStatusRequest generates requests for FnmsLicensedApplicationExecuteAsyncStatus
+//
+// # NewFnmsLicensedApplicationExecuteAsyncStatusRequest Get async licensed applications extraction status
+//
+// OpenAPI documentation:
+//
+// Returns the current status of an async licensed applications extraction job. Poll this endpoint until the status is "Completed" or "Errored".
+//
+// When the job completes successfully, the response includes total, totalPages, and a retrieveUrl to start fetching results.
+//
+// **Job Status Reference:**
+// * **Created**: The job has been accepted and is queued for processing.
+// * **In progress**: The extraction is actively running.
+// * **Completed**: The extraction finished successfully. Results are available via the retrieveUrl.
+// * **Errored**: The extraction failed and is not retried automatically. See errorMessage for details. To try again, initiate a new extraction.
 func NewFnmsLicensedApplicationExecuteAsyncStatusRequest(server string, orgId int64, jobId string) (*http.Request, error) {
 	var err error
 
@@ -1540,6 +2343,23 @@ func NewFnmsLicensedApplicationExecuteAsyncStatusRequest(server string, orgId in
 }
 
 // NewFnmsLicenseLicensesAsyncRequest generates requests for FnmsLicenseLicensesAsync
+//
+// # NewFnmsLicenseLicensesAsyncRequest Initiate an async license execution
+//
+// OpenAPI documentation:
+//
+// Starts an asynchronous execution to list software licenses for an organization. Licenses are processed in the background, and optionally results can be partitioned into pages for retrieval.
+//
+// The optional filter parameter supports filtering by typeCategory (user, device, or processor). All optional parameters are supplied in the query string; no request body is required.
+//
+// **Pagination:** Pagination is optional. Omit limit to retrieve all matching licenses in a single streamed response without pagination. To enable pagination, specify limit between 5000 and 10000 to set the number of licenses per result page. The filter and pagination settings are fixed when the job is initiated and cannot be changed during retrieval.
+//
+// **Deduplication:** If a matching license execution is already running, the API returns 409 Conflict with the existing job details. Set forceNewExecution=true to skip this check and start a new execution.
+//
+// **Steps:**
+// * **Step 1:** POST to /fnms/v1/orgs/{orgId}/licenses-async with optional filter, limit, and forceNewExecution parameters. A successful request returns 202 Accepted with a jobId and statusUrl.
+// * **Step 2:** GET the statusUrl to poll until status is "Completed" or "Errored". If the job fails, check errorMessage for details.
+// * **Step 3:** When completed, use retrieveUrl from the status response to fetch results. If pagination was enabled, use nextPage in JSON responses or the Link header to retrieve subsequent pages.
 func NewFnmsLicenseLicensesAsyncRequest(server string, orgId int64, params *FnmsLicenseLicensesAsyncParams) (*http.Request, error) {
 	var err error
 
@@ -1625,6 +2445,29 @@ func NewFnmsLicenseLicensesAsyncRequest(server string, orgId int64, params *Fnms
 }
 
 // NewFnmsLicenseLicensesAsyncRetrieveRequest generates requests for FnmsLicenseLicensesAsyncRetrieve
+//
+// # NewFnmsLicenseLicensesAsyncRetrieveRequest Retrieve async license execution results
+//
+// OpenAPI documentation:
+//
+// Retrieves pre-computed results from a completed async license execution without re-executing the query. The filter and pagination settings are fixed when the job is initiated. The optional view parameter selects the license properties returned and defaults to the index view.
+//
+// **Response view:**
+// Use the optional view query parameter to select index (default) or extended. The view is selected at retrieval time, not when starting the extraction, and changes only the response representation of the stored records. Each page request selects its own view; use the same view across pages for a consistent response shape.
+//
+// **Pagination:**
+// Omit page or set page=1 for the first page. For JSON responses, follow nextPage or the Link header to retrieve subsequent pages. For CSV responses, use the Link header. The Link header is absent on the last page.
+//
+// **Response format:**
+// Use the Accept header to request application/json (default) or text/csv. JSON responses include values, limit, total and nextPage. CSV responses contain no JSON envelope. Read the response body until the stream completes.
+//
+// **Job availability:**
+// Returns 409 Conflict with temporary=true while the job is Created or In progress; poll the status endpoint until Completed. For an Errored job, returns 409 Conflict with temporary=false; check errorMessage on the status endpoint before starting a new extraction.
+//
+// **Examples:**
+// * Retrieve page 1 using the default index view: GET /fnms/v1/orgs/12345/licenses-async/6f689130-2bf1-47b2-8be2-7d05307c63c4/retrieve?page=1
+// * Retrieve page 1 using the extended view: GET /fnms/v1/orgs/12345/licenses-async/6f689130-2bf1-47b2-8be2-7d05307c63c4/retrieve?view=extended&page=1
+// * Retrieve page 2 using the extended view: GET /fnms/v1/orgs/12345/licenses-async/6f689130-2bf1-47b2-8be2-7d05307c63c4/retrieve?view=extended&page=2
 func NewFnmsLicenseLicensesAsyncRetrieveRequest(server string, orgId int64, jobId string, params *FnmsLicenseLicensesAsyncRetrieveParams) (*http.Request, error) {
 	var err error
 
@@ -1720,6 +2563,12 @@ func NewFnmsLicenseLicensesAsyncRetrieveRequest(server string, orgId int64, jobI
 }
 
 // NewFnmsLicenseLicensesAsyncStatusRequest generates requests for FnmsLicenseLicensesAsyncStatus
+//
+// # NewFnmsLicenseLicensesAsyncStatusRequest Get async license execution status
+//
+// OpenAPI documentation:
+//
+// Returns the status of an async license execution. Poll until status is "Completed" or "Errored". When completed, total and retrieveUrl are available. Pagination fields are present only if pagination was enabled at job creation. If the job failed, check errorMessage for details.
 func NewFnmsLicenseLicensesAsyncStatusRequest(server string, orgId int64, jobId string) (*http.Request, error) {
 	var err error
 
@@ -1761,6 +2610,87 @@ func NewFnmsLicenseLicensesAsyncStatusRequest(server string, orgId int64, jobId 
 }
 
 // NewFnmsLicenseAllocationRequest generates requests for FnmsLicenseAllocation
+//
+// NewFnmsLicenseAllocationRequest Allocate a license to users/devices
+//
+// OpenAPI documentation:
+//
+// License allocation API aims to automate and streamline the allocation of licenses. This includes assigning one or more users or devices to a specific user or device license, including the license key, expiry date, and reason for the allocation.
+// The License Allocation API enables integration with IT Service Management (ITSM) workflows and other IT Asset Management (ITAM) automation processes. This streamlines the management of software licenses by automating allocation, thereby enhancing the organization's ability to efficiently manage license distribution, tracking, and compliance across their IT infrastructure.<br>
+//
+// **Notes:**
+//
+// * If a license allocation process request for allocation but not to consume until the requested application is installed and reported by inventory data, we recommend keeping the "Allocations consume license entitlements" setting unchecked on the license properties "User Rights & Rules" tab.
+// * The response will only include the allocations that were not successfully processed, along with the reason for failure. If all allocations were successful, allocationStatuses will be omitted or an empty array (the response body may be an empty JSON object).
+//
+// **Benefits and Practical Applications:**
+// * **License Request Automation:** Allows users to request licenses through automated workflows.
+// * **Lifecycle Management:** Manages licenses from allocation to expiration, ensuring optimal utilization and compliance.
+// * **Efficiency:** Reduces manual effort and potential errors in license assignment/allocation.
+// * **Compliance:** Ensures that license allocations are tracked and documented correctly, aiding in compliance audits.
+// * **Integration:** Fits into existing ITSM and ITAM workflows, enhancing overall IT governance and asset management practices.
+//
+//	Note: Valid licenseExpiryDate format
+//	    YYYY-MM-DD
+//	        e.g. 2020-03-05
+//
+//	    OR
+//
+//	    YYYY-MM-DD HH:mm:SS
+//	        e.g. 2020-03-05 17:59:00
+//
+//	User-based allocation JSON request format:
+//	    [
+//	        {
+//	            "samAccountName": "qa.flexera.com\\user1",
+//	            "userEmailAddress": "user1@flexera.com",
+//	            "licenseKey": "ABC101",
+//	            "licenseExpiryDate": "2025-12-31",
+//	            "allocationReason": "Development",
+//	            "exemptionReason": ""
+//	        },
+//	        {
+//	            "samAccountName": "qa.flexera.com\\user2",
+//	            "userEmailAddress": "user2@flexera.com",
+//	            "licenseKey": "ABC105",
+//	            "licenseExpiryDate": "2025-12-31",
+//	            "allocationReason": "QA",
+//	            "exemptionReason": ""
+//	        }
+//	    ]
+//
+//	User-based allocation CSV request format:
+//
+//	    samAccountName,userEmailAddress,licenseKey,licenseExpiryDate,allocationReason,exemptionReason
+//	    qa.flexera.com\user1,user1@flexera.com,ABC101,"2025-12-31",Development,
+//	    qa.flexera.com\user2,user2@flexera.com,ABC105,"2025-12-31",QA,
+//
+//
+//	Device-based allocation JSON request format:
+//	    [
+//	        {
+//	            "deviceSerial": "GK0L9X1",
+//	            "deviceName": "test-machine",
+//	            "licenseKey": "ABC101",
+//	            "licenseExpiryDate": "2025-12-31",
+//	            "allocationReason": "Development",
+//	            "exemptionReason": ""
+//	        },
+//	        {
+//	            "deviceSerial": "AB0L9X45",
+//	            "deviceName": "redirection",
+//	            "licenseKey": "ABC102",
+//	            "licenseExpiryDate": "2025-12-31",
+//	            "allocationReason": "Development,Staging",
+//	            "exemptionReason": ""
+//	        }
+//	    ]
+//
+//	Device-based allocation CSV request format:
+//
+//	    deviceSerial,deviceName,licenseKey,licenseExpiryDate,allocationReason,exemptionReason
+//	    GK0L9X1,test-machine,ABC101,"2025-12-31",Development,
+//	    AB0L9X45,redirection,ABC105,"2025-12-31",QA,
 func NewFnmsLicenseAllocationRequest(server string, orgId int64, licenseId string, params *FnmsLicenseAllocationParams) (*http.Request, error) {
 	var err error
 
@@ -1815,6 +2745,24 @@ func NewFnmsLicenseAllocationRequest(server string, orgId int64, licenseId strin
 }
 
 // NewFnmsLicenseConsumptionAsyncRequest generates requests for FnmsLicenseConsumptionAsync
+//
+// # NewFnmsLicenseConsumptionAsyncRequest Initiate an async license consumption extraction
+//
+// OpenAPI documentation:
+//
+// Starts an asynchronous extraction of consumption records for a license.
+//
+// Use the optional limit query parameter to set the number of records per result page. It defaults to 10000 and must be between 5000 and 10000. The page size is fixed for the lifetime of the job.
+//
+// If an identical extraction for the same organization, license and limit is already running, returns 409 Conflict with the existing job details. Set forceNewExecution=true to start a new job regardless.
+//
+// **Workflow:**
+// * **Step 1 - Start:** POST to .../licenses/{licenseId}/consumption-async with optional limit and forceNewExecution query parameters and no request body. The response includes jobId and statusUrl.
+// * **Step 2 - Check status:** GET {statusUrl} until status is "Completed" or "Errored". If the job errored, check errorMessage before starting a new extraction.
+// * **Step 3 - Retrieve results:** When the job is completed, GET the retrieveUrl returned by the status endpoint. See the retrieval endpoint for response views, formats and pagination.
+//
+// **Example:**
+// * Start an extraction with 5000 records per page: POST /fnms/v1/orgs/12345/licenses/794ca625-4230-4c8d-9bfc-3849d9d89857/consumption-async?limit=5000
 func NewFnmsLicenseConsumptionAsyncRequest(server string, orgId int64, licenseId string, params *FnmsLicenseConsumptionAsyncParams) (*http.Request, error) {
 	var err error
 
@@ -1895,6 +2843,31 @@ func NewFnmsLicenseConsumptionAsyncRequest(server string, orgId int64, licenseId
 }
 
 // NewFnmsLicenseConsumptionAsyncRetrieveRequest generates requests for FnmsLicenseConsumptionAsyncRetrieve
+//
+// # NewFnmsLicenseConsumptionAsyncRetrieveRequest Retrieve async license consumption extraction results
+//
+// OpenAPI documentation:
+//
+// Streams one page of consumption records from a completed extraction. Results are stored in pre-partitioned immutable pages; retrieval does not re-execute the query. The page size is fixed by the limit specified when the job was created.
+//
+// **Response view:**
+// Use the optional view query parameter to select index (default) or extended. The view is selected at retrieval time, not when starting the extraction, and changes only the response representation of the stored records. Each page request selects its own view; use the same view across pages for a consistent response shape.
+//
+// **Pagination:**
+// Omit page or set page=1 for the first page. For JSON responses, follow nextPage or the Link header to retrieve subsequent pages. For CSV responses, use the Link header. The Link header is absent on the last page.
+//
+// **Response format:**
+// Use the Accept header to request application/json (default) or text/csv. JSON responses include values, limit, total and nextPage. CSV responses contain no JSON envelope. Read the response body until the stream completes.
+//
+// **Job availability:**
+// Returns 409 Conflict with temporary=true while the job is Created or In progress; poll the status endpoint until Completed. For an Errored job, returns 409 Conflict with temporary=false; check errorMessage on the status endpoint before starting a new extraction.
+//
+// The job must belong to the organization and license identified in the URL; otherwise returns 404 Not Found.
+//
+// **Examples:**
+// * Retrieve page 1 using the default index view: GET /fnms/v1/orgs/12345/licenses/794ca625-4230-4c8d-9bfc-3849d9d89857/consumption-async/a1b2c3d4-e5f6-7890-abcd-ef1234567890/retrieve?page=1
+// * Retrieve page 1 using the extended view: GET /fnms/v1/orgs/12345/licenses/794ca625-4230-4c8d-9bfc-3849d9d89857/consumption-async/a1b2c3d4-e5f6-7890-abcd-ef1234567890/retrieve?view=extended&page=1
+// * Retrieve page 2 using the extended view: GET /fnms/v1/orgs/12345/licenses/794ca625-4230-4c8d-9bfc-3849d9d89857/consumption-async/a1b2c3d4-e5f6-7890-abcd-ef1234567890/retrieve?view=extended&page=2
 func NewFnmsLicenseConsumptionAsyncRetrieveRequest(server string, orgId int64, licenseId string, jobId string, params *FnmsLicenseConsumptionAsyncRetrieveParams) (*http.Request, error) {
 	var err error
 
@@ -1997,6 +2970,20 @@ func NewFnmsLicenseConsumptionAsyncRetrieveRequest(server string, orgId int64, l
 }
 
 // NewFnmsLicenseConsumptionAsyncStatusRequest generates requests for FnmsLicenseConsumptionAsyncStatus
+//
+// # NewFnmsLicenseConsumptionAsyncStatusRequest Get async license consumption extraction status
+//
+// OpenAPI documentation:
+//
+// Returns the current status of an async license consumption extraction job. Poll until status is "Completed" or "Errored".
+//
+// **Job statuses:**
+// * **Created**: The extraction is queued for processing.
+// * **In progress**: The extraction is actively running.
+// * **Completed**: Results are available via retrieveUrl; total and totalPages are available.
+// * **Errored**: The extraction failed. See errorMessage and initiate a new extraction to try again.
+//
+// The job must belong to the organization and license identified in the URL; otherwise returns 404 Not Found.
 func NewFnmsLicenseConsumptionAsyncStatusRequest(server string, orgId int64, licenseId string, jobId string) (*http.Request, error) {
 	var err error
 
@@ -2045,6 +3032,57 @@ func NewFnmsLicenseConsumptionAsyncStatusRequest(server string, orgId int64, lic
 }
 
 // NewFnmsLicenseDeallocationRequest generates requests for FnmsLicenseDeallocation
+//
+// NewFnmsLicenseDeallocationRequest Deallocate a license from users/devices.
+//
+// OpenAPI documentation:
+//
+// The License De-allocation API serves as a counterpart to the License Allocation API, focusing on automating the process of removing or de-allocating licenses from users or devices within an IT environment.
+// The API automates the license de-allocation process, which involves removing assigned licenses from one or more users or devices. Provides interface to integrate with IT Service Management (ITSM) workflows or other IT automation processes to ensure seamless management of license removals.<br>
+// **Note:** The response will only include the de-allocations that were not successfully processed, along with the reason for failure. If all de-allocations were successful, deallocationStatuses will be omitted or an empty array (the response body may be an empty JSON object).<br>
+// **Benefits and Practical Applications:**
+// * **License Reclamation:** Automates the process of reclaiming licenses from users or devices that no longer require them, optimizing license utilization.
+// * **Cost Management:** Helps organizations manage costs by ensuring licenses are not wasted on unused.
+// * **Efficiency:** Reduces administrative overhead and potential errors associated with manual de-allocation processes.
+// * **Compliance:** Ensures that licenses are properly reclaimed when no longer needed, helping organizations maintain compliance with licensing agreements.
+// * **Integration:** Integrates with existing ITSM and ITAM workflows, providing a holistic approach to license management and governance.
+//
+//	User-based de-allocation JSON request format:
+//	    [
+//	        {
+//	            "samAccountName": "qa.flexera.com\\user1",
+//	            "userEmailAddress": "user1@flexera.com",
+//	        },
+//	        {
+//	            "samAccountName": "qa.flexera.com\\user2",
+//	            "userEmailAddress": "user2@flexera.com",
+//	        }
+//	    ]
+//
+//	User-based de-allocation CSV request format:
+//
+//	    samAccountName,userEmailAddress
+//	    qa.flexera.com\user1,user1@flexera.com
+//	    qa.flexera.com\user2,user2@flexera.com
+//
+//
+//	Device-based de-allocation JSON request format:
+//	    [
+//	        {
+//	            "deviceSerial": "GK0L9X1",
+//	            "deviceName": "test-machine",
+//	        },
+//	        {
+//	            "deviceSerial": "AB0L9X45",
+//	            "deviceName": "redirection",
+//	        }
+//	    ]
+//
+//	Device-based de-allocation CSV request format:
+//
+//	    deviceSerial,deviceName
+//	    GK0L9X1,test-machine
+//	    AB0L9X45,redirection
 func NewFnmsLicenseDeallocationRequest(server string, orgId int64, licenseId string, params *FnmsLicenseDeallocationParams) (*http.Request, error) {
 	var err error
 
@@ -2099,6 +3137,20 @@ func NewFnmsLicenseDeallocationRequest(server string, orgId int64, licenseId str
 }
 
 // NewFnmsLicenseDevicesAsyncRequest generates requests for FnmsLicenseDevicesAsync
+//
+// # NewFnmsLicenseDevicesAsyncRequest Initiate an async licensed devices extraction
+//
+// OpenAPI documentation:
+//
+// Starts an asynchronous extraction of devices associated with a license. Devices are processed in the background and results are partitioned into pages for efficient retrieval.
+//
+// The limit parameter is fixed at job creation time and defaults to 10000. It cannot be changed after the job has been initiated. No filters are supported.
+// If an identical extraction is already running, the API returns 409 Conflict with the existing job details.
+//
+// **Steps:**
+// * **Step 1:** POST to .../licenses/{licenseId}/devices-async with an optional limit parameter. Returns a jobId and statusUrl.
+// * **Step 2:** GET {statusUrl} to poll until status is "Completed" or "Errored".
+// * **Step 3:** Use the retrieveUrl from the completed status response to fetch results. Specify view=index or view=extended on retrieval and use the page parameter for subsequent pages.
 func NewFnmsLicenseDevicesAsyncRequest(server string, orgId int64, licenseId string, params *FnmsLicenseDevicesAsyncParams) (*http.Request, error) {
 	var err error
 
@@ -2167,6 +3219,20 @@ func NewFnmsLicenseDevicesAsyncRequest(server string, orgId int64, licenseId str
 }
 
 // NewFnmsLicenseDevicesAsyncRetrieveRequest generates requests for FnmsLicenseDevicesAsyncRetrieve
+//
+// # NewFnmsLicenseDevicesAsyncRetrieveRequest Retrieve async licensed devices extraction results
+//
+// OpenAPI documentation:
+//
+// Retrieves paginated results from a completed async licensed devices extraction.
+//
+// Each page is pre-computed during extraction. Retrieval does not re-execute the query, and the page size is fixed at the limit specified when the job was initiated.
+// The view parameter controls the device details returned: index is the default, and extended includes additional device and application details. No filters are supported.
+//
+// Omit page or set page=1 to retrieve the first page. For JSON responses, the body includes pagination metadata. For CSV responses, use the Link header to navigate pages; when the Link header is absent, all pages have been retrieved. Pagination URLs preserve the selected view.
+// This endpoint streams the response body; clients should read until the stream completes.
+//
+// Retrieval before the job is completed returns 409 Conflict. Poll the status endpoint until the status is "Completed". If the job is "Errored", initiate a new extraction.
 func NewFnmsLicenseDevicesAsyncRetrieveRequest(server string, orgId int64, licenseId string, jobId string, params *FnmsLicenseDevicesAsyncRetrieveParams) (*http.Request, error) {
 	var err error
 
@@ -2269,6 +3335,18 @@ func NewFnmsLicenseDevicesAsyncRetrieveRequest(server string, orgId int64, licen
 }
 
 // NewFnmsLicenseDevicesAsyncStatusRequest generates requests for FnmsLicenseDevicesAsyncStatus
+//
+// # NewFnmsLicenseDevicesAsyncStatusRequest Get async licensed devices extraction status
+//
+// OpenAPI documentation:
+//
+// Returns the current status of an async licensed devices extraction job. Poll this endpoint until the status is "Completed" or "Errored".
+//
+// **Job statuses:**
+// * **Created**: The job has been accepted and is queued for processing.
+// * **In progress**: The extraction is actively running.
+// * **Completed**: The extraction finished successfully. The response includes total, totalPages, and a retrieveUrl.
+// * **Errored**: The extraction failed. Check errorMessage for details and initiate a new extraction to try again.
 func NewFnmsLicenseDevicesAsyncStatusRequest(server string, orgId int64, licenseId string, jobId string) (*http.Request, error) {
 	var err error
 
@@ -2317,6 +3395,16 @@ func NewFnmsLicenseDevicesAsyncStatusRequest(server string, orgId int64, license
 }
 
 // NewFnmsReportIndexRequest generates requests for FnmsReportIndex
+//
+// # NewFnmsReportIndexRequest List ITAM saved and built-in reports
+//
+// OpenAPI documentation:
+//
+// Flexera One ITAM Reports List API helps retrieve a list of built-in and custom reports, including the report title (name), report ID, and additional details for automating the Report Execute API.<br>
+// **Benefits and Practical Applications:**
+// * **Enhanced Decision-Making:** Customers can get detailed and tailored list of built-in and custom reports including additional details.<br><br>
+// * **Integration and Automation:** Enables seamless integration with other IT systems and tools, supporting automated workflows for report generation.<br><br>
+// * **Parameter Support Integrating:** This feature, allows for more effective filtering of report data within the Execute and Export API.Please note that this functionality is primarily intended for built-in reports.
 func NewFnmsReportIndexRequest(server string, orgId int64) (*http.Request, error) {
 	var err error
 
@@ -2351,6 +3439,16 @@ func NewFnmsReportIndexRequest(server string, orgId int64) (*http.Request, error
 }
 
 // NewFnmsReportReportExportStatusRequest generates requests for FnmsReportReportExportStatus
+//
+// # NewFnmsReportReportExportStatusRequest Status of the report export
+//
+// OpenAPI documentation:
+//
+// Flexera One ITAM Report Export Status API accepts the "Export ID" and returns the status of report being generated for the export.
+// Once a report export starts, the Report Export Status API uses "Export ID" for tracking the status of report being generated for exporting.<br>
+// **Benefits and Practical Applications:**
+// * **Enhanced Decision-Making:** Customers can track the status of report being generated for exporting.<br><br>
+// * **Efficiency and Automation:** By using the API for status retrieval, organizations save time and reduce manual effort.<br><br>
 func NewFnmsReportReportExportStatusRequest(server string, orgId int64, exportId string) (*http.Request, error) {
 	var err error
 
@@ -2392,6 +3490,24 @@ func NewFnmsReportReportExportStatusRequest(server string, orgId int64, exportId
 }
 
 // NewFnmsReportExecuteAsyncRequest generates requests for FnmsReportExecuteAsync
+//
+// # NewFnmsReportExecuteAsyncRequest Initiate an async report execution
+//
+// OpenAPI documentation:
+//
+// Async version of the execute endpoint. Starts an asynchronous execution of a saved or built-in ITAM report. The report is executed in the background, and results are partitioned into pages and stored for efficient retrieval.
+//
+// **Benefits and Practical Applications:**
+// * **No Timeouts:** Large reports that would otherwise time out are processed in the background.<br><br>
+// * **Efficient Retrieval:** Results are pre-partitioned into pages, so each retrieval call is fast regardless of total result size.<br><br>
+// * **Deduplication:** If an identical execution is already running, the API returns the existing job details (409 Conflict) unless forceNewExecution=true is specified.<br><br>
+//
+// **Important:** The limit parameter is fixed at job creation time and defaults to 10000 if not specified. Results are pre-partitioned into immutable pages in the background based on that limit value. It cannot be changed after the job has been initiated.
+//
+// **Steps:**
+// * **Step 1:** POST to .../reports/{id}/execute-async with optional limit and forceNewExecution parameters. Returns a jobId and statusUrl.
+// * **Step 2:** GET {statusUrl} to poll until status is "Completed".
+// * **Step 3:** Use the retrieveUrl from the completed status response to fetch the first page of results. Use the page URL from each response to fetch subsequent pages.
 func NewFnmsReportExecuteAsyncRequest(server string, orgId int64, id string, params *FnmsReportExecuteAsyncParams) (*http.Request, error) {
 	var err error
 
@@ -2496,6 +3612,19 @@ func NewFnmsReportExecuteAsyncRequest(server string, orgId int64, id string, par
 }
 
 // NewFnmsReportExecuteAsyncRetrieveRequest generates requests for FnmsReportExecuteAsyncRetrieve
+//
+// # NewFnmsReportExecuteAsyncRetrieveRequest Retrieve async report execution results
+//
+// OpenAPI documentation:
+//
+// Retrieves paginated results from a completed async report execution.
+//
+// Each page is a pre-computed chunk stored during job execution. Retrieval does not re-execute the query. It simply fetches the corresponding pre-computed page. The page size is fixed at the limit value specified when the job was initiated and cannot be changed.
+//
+// On the first call, you can omit the page parameter or set page=1 to receive the first page. For JSON responses, the body includes pagination metadata. For CSV responses, use the Link header to navigate pages; when the Link header is absent, all pages have been retrieved.
+// This endpoint streams the response body; clients should read the response body until the stream completes.
+//
+// **Calling retrieve before the job is complete:** If this endpoint is called while the job status is still "Created" or "In progress", it returns 409 Conflict. Poll the status endpoint (/{id}/execute-async/{jobId}/status) until the status is "Completed" before calling this endpoint.
 func NewFnmsReportExecuteAsyncRetrieveRequest(server string, orgId int64, id string, jobId string, params *FnmsReportExecuteAsyncRetrieveParams) (*http.Request, error) {
 	var err error
 
@@ -2586,6 +3715,20 @@ func NewFnmsReportExecuteAsyncRetrieveRequest(server string, orgId int64, id str
 }
 
 // NewFnmsReportExecuteAsyncStatusRequest generates requests for FnmsReportExecuteAsyncStatus
+//
+// # NewFnmsReportExecuteAsyncStatusRequest Get async report execution status
+//
+// OpenAPI documentation:
+//
+// Returns the current status of an async report execution job. Poll this endpoint until the status is "Completed" or "Errored".
+//
+// **Job statuses:**
+// * **Created**: The job has been accepted and is queued for processing.
+// * **In progress**: The job is actively running.
+// * **Completed**: The report executed successfully. Results are available via the retrieveUrl.
+// * **Errored**: The job failed. Check the errorMessage field for details.
+//
+// When the job completes successfully, the response includes total, totalPages, and a retrieveUrl to start fetching results.
 func NewFnmsReportExecuteAsyncStatusRequest(server string, orgId int64, id string, jobId string) (*http.Request, error) {
 	var err error
 
@@ -2634,6 +3777,23 @@ func NewFnmsReportExecuteAsyncStatusRequest(server string, orgId int64, id strin
 }
 
 // NewFnmsReportExportReportRequest generates requests for FnmsReportExportReport
+//
+// # NewFnmsReportExportReportRequest Export the saved and built-in report
+//
+// OpenAPI documentation:
+//
+// Flexera One ITAM Report Export API creates a file containing dynamic report data for the built-in and custom saved report. This API is capable of asynchronously generating a report data which can be downloaded as a zip file.<br>
+// **Benefits and Practical Applications:**
+// * **Enhanced Decision-Making:** Customers can generate detailed and tailored reports that provide insights into IT asset management, compliance statuses, and other data needed by business owners.<br><br>
+// * **Efficiency and Automation:** By automating the report generation process and using the API for data retrieval, organizations save time and reduce manual effort.<br><br>
+// * **Integration:** The flexibility of the Report Execute API allows seamless integration with other IT systems, enabling data-driven decision-making and comprehensive IT asset management practices.<br><br>
+// * **Built-In Report with Parameter Support**: We can now retrieve data from built-in reports with parameter support. This feature allows for more effective data retrieval and filtering within the Execute and Export API. Please note that this functionality is primarily intended for built-in reports.<br><br>
+// * **Export File Availability (1 hour):** The generated export file is available for download for 1 hour after it is created; after that you must request a new export.<br><br>
+//
+// **Steps:**
+// * **Step 1:** Send a POST request (without a data payload) to "/fnms/v1/orgs/{orgId}/reports/{id}/exports". This starts the generation and returns an export ID.
+// * **Step 2:** Send a GET request to "/fnms/v1/orgs/{orgId}/reports/exports/{exportId}" with the export ID returned in Step 1. This should eventually return a status of "Completed", along with a "path" and "completionDate".
+// * **Step 3:** Use the "path" to download the content. This will be a long Flexera One download URL using the base domain for your organization's zone, such as "https://api.flexera.com/fnmsdata/v1/b0db7056f3b382e9efbdf154f46..." for NAM.
 func NewFnmsReportExportReportRequest(server string, orgId int64, id string, params *FnmsReportExportReportParams) (*http.Request, error) {
 	var err error
 
@@ -2729,6 +3889,40 @@ func NewFnmsReportExportReportRequest(server string, orgId int64, id string, par
 }
 
 // NewFnmsSystemHealthGetRequest generates requests for FnmsSystemHealthGet
+//
+// # NewFnmsSystemHealthGetRequest Get system health status
+//
+// OpenAPI documentation:
+//
+// The System Health API returns the same data that is visible from the System Health page in the UI. Users can use query parameters to access specific health components or combine multiple parameters to return multiple sets of data.
+//
+// **Available Health Components:**
+// * **ARL Status** - Application Recognition Library status
+// * **SKU Library** - SKU Library status
+// * **PURL** - Package URL status
+// * **Data Platform** - Imported software status
+// * **License Reconciliation** - License reconciliation status
+// * **Beacon Status** - Beacon connectivity status
+// * **Inventory Data Inputs** - Data inputs with issues
+// * **Import Resolver Errors** - Failures processing discovery and inventory uploads
+// * **Business Adapters** - Business data inputs with issues
+// * **FNMEA Agent Report Log Rotation** - Engineering Applications agents with report log rotation issues
+//
+// **Benefits:**
+// * **Comprehensive System Monitoring:** Get visibility into all critical system components in one API call
+// * **Flexible Data Retrieval:** Request specific health components or combine multiple components as needed
+// * **Integration Support:** Enable automated monitoring and alerting based on system health status
+// * **Operational Efficiency:** Programmatically access the same health data visible in the UI for reporting and dashboards
+//
+// **Usage Examples:**
+// * Get all health data: /fnms/v1/orgs/12345/system-health
+// * Get specific components: /fnms/v1/orgs/12345/system-health?arlStatus&purlStatus&importResolverErrors
+// * Get single component: /fnms/v1/orgs/12345/system-health?beaconStatus
+//
+// **Important Notes:**
+// * **Query Parameters:** Simply including a query parameter in the URL (e.g., ?arlStatus) is sufficient to request that component. No value is required.
+// * **Timestamps:** All timestamps returned by this API are in UTC format. The FNMS UI may convert these to the operator's local timezone for display.
+// * **Data Retrieval Status:** Each health component includes a dataRetrievalStatus field. Always check this field before using the component data. If the value is 'failed' or 'unknown', an error occurred during data collection and the returned fields contain default values that do not reflect the actual component status.
 func NewFnmsSystemHealthGetRequest(server string, orgId int64, params *FnmsSystemHealthGetParams) (*http.Request, error) {
 	var err error
 
@@ -2898,6 +4092,24 @@ func NewFnmsSystemHealthGetRequest(server string, orgId int64, params *FnmsSyste
 }
 
 // NewFnmsSystemTasksExecuteAsyncRequest generates requests for FnmsSystemTasksExecuteAsync
+//
+// # NewFnmsSystemTasksExecuteAsyncRequest Initiate an async system task execution
+//
+// OpenAPI documentation:
+//
+// Starts an asynchronous execution to retrieve system tasks. The execution is performed in the background, and results are partitioned into pages and stored for efficient retrieval.
+//
+//	**Benefits and Practical Applications:**
+//	* **Background Processing:** Large system tasks retrievals are processed asynchronously, avoiding the constraints of synchronous timeouts.<br><br>
+//	* **Efficient Retrieval:** Results are pre-partitioned into pages, so each retrieval call is fast regardless of total result size.<br><br>
+//	* **Deduplication:** If an identical execution is already running, the API returns the existing job details (409 Conflict) unless forceNewExecution=true is specified.<br><br>
+//
+//	**Important:** The request parameters are fixed at job creation time and cannot be changed after the job has been initiated.
+//
+//	**Steps:**
+//	* **Step 1:** POST to .../system-tasks-async with the necessary request parameters. Returns a jobId and statusUrl.
+//	* **Step 2:** GET {statusUrl} to poll until status is "Completed".
+//	* **Step 3:** Use the retrieveUrl from the completed status response to fetch the first page of results. Navigate to subsequent pages by sending the page query parameter.
 func NewFnmsSystemTasksExecuteAsyncRequest(server string, orgId int64, params *FnmsSystemTasksExecuteAsyncParams) (*http.Request, error) {
 	var err error
 
@@ -3019,6 +4231,22 @@ func NewFnmsSystemTasksExecuteAsyncRequest(server string, orgId int64, params *F
 }
 
 // NewFnmsSystemTasksExecuteAsyncRetrieveRequest generates requests for FnmsSystemTasksExecuteAsyncRetrieve
+//
+// # NewFnmsSystemTasksExecuteAsyncRetrieveRequest Retrieve async system tasks execution results
+//
+// OpenAPI documentation:
+//
+// Retrieves paginated results from a completed async system tasks execution.
+//
+//	Each page is a pre-computed chunk stored during job execution. Retrieval does not re-execute the query. It simply fetches the corresponding pre-computed page. The page size and task results are fixed at the values specified
+//	when the job was initiated and cannot be changed.
+//
+//	On the first call, you can omit the page parameter or set page=1 to retrieve the first page. For JSON responses, the body includes pagination metadata. For CSV responses, use the Link header to navigate pages; when the Link header is absent, all pages have been retrieved.
+//
+//	The endpoint streams the response body; clients should read the response body until the stream completes.
+//
+//	**409 Conflict responses:**
+//	* **Results not yet ready**: If retrieval is attempted before the job has completed, a 409 Conflict is returned with temporary=true. Poll the status endpoint until the job reaches Completed before retrieving results.
 func NewFnmsSystemTasksExecuteAsyncRetrieveRequest(server string, orgId int64, jobId string, params *FnmsSystemTasksExecuteAsyncRetrieveParams) (*http.Request, error) {
 	var err error
 
@@ -3102,6 +4330,20 @@ func NewFnmsSystemTasksExecuteAsyncRetrieveRequest(server string, orgId int64, j
 }
 
 // NewFnmsSystemTasksExecuteAsyncStatusRequest generates requests for FnmsSystemTasksExecuteAsyncStatus
+//
+// # NewFnmsSystemTasksExecuteAsyncStatusRequest Get async system tasks execution status
+//
+// OpenAPI documentation:
+//
+// Returns the current status of an async system tasks execution. Poll this endpoint until the status is "Completed", or "Errored"".
+//
+//	When the job completed successfully, the response includes total, totalPages, and a retrieveUrl to start fetching results.
+//
+//	**Job Status Reference:**
+//	* **Created**: The job has been accepted and is queued for processing.
+//	* **In progress**: The execution is actively running.
+//	* **Completed**: The execution finished successfully. Results are available via the retrieveUrl.
+//	* **Errored**: The execution failed due to a non-recoverable error. See errorMessage for details.
 func NewFnmsSystemTasksExecuteAsyncStatusRequest(server string, orgId int64, jobId string) (*http.Request, error) {
 	var err error
 
@@ -3143,6 +4385,113 @@ func NewFnmsSystemTasksExecuteAsyncStatusRequest(server string, orgId int64, job
 }
 
 // NewFnmsInstalledSoftwareV2CreateV2Request generates requests for FnmsInstalledSoftwareV2CreateV2
+//
+// # NewFnmsInstalledSoftwareV2CreateV2Request Create a file containing active devices with installed software
+//
+// OpenAPI documentation:
+//
+// The Flexera One ITAM Installed Software V2 API generates a report file containing all active devices and their installed software. Report generation is asynchronous, and the output is downloaded as a ZIP file.
+//
+// There are three steps to get the report:
+//
+//   - **Step 1: Start report generation**
+//     Send a POST request (no request body) to:
+//     "/fnms/v2/orgs/{orgId}/devices/installed-software"
+//     The request initiates report generation and returns a job status of **Created**.
+//
+// * **Step 2: Wait for completion (two options)**
+//
+//  1. **Poll the generation endpoint**
+//     Repeat the same POST request to "/fnms/v2/orgs/{orgId}/devices/installed-software" until the response status becomes **Completed** and includes a **completionDate**.
+//
+//  2. **Check the generated file endpoint**
+//     Use the file path returned in the Step 1 response and send a GET request, for example:
+//     "/fnms/v1/orgs/{orgId}/files/{filename}"
+//     When the file is ready, the response includes a **Location** header containing the download URL.
+//
+//     - **Step 3: Download the ZIP**
+//     Retrieve the ZIP from the URL provided in the **Location** header. This will typically be a long URL, for example, "https://api.flexera.com/fnmsdata/v1/b0db7056f3b382e9efbdf154f469d407980e98ffc39973dc95730226097e7419.zip".
+//
+// ```
+//
+//	{
+//	  "assignedUser": "Galaxy Admin",
+//	  "computerId": 38183,
+//	  "computerName": "LTP-EMEA-102830",
+//	  "deviceStatus": "Active",
+//	  "hostNameForTheVM": "ws01e",
+//	  "hostedIn": "AWS",
+//	  "inventoryDate": "2006-09-15",
+//	  "inventoryDeviceRole": "Production",
+//	  "inventoryDeviceType": "Virtual Machine",
+//	  "ipAddress": "10.0.1.2",
+//	  "lastInventorySource": "Flexera Saas",
+//	  "lastLoggedInUser": "csa-test-user-1",
+//	  "manufacturer": "Dell",
+//	  "model": "Optiplex",
+//	  "numberOfCores": 1,
+//	  "numberOfProcessors": 1,
+//	  "os": "Microsoft Windows Server 2008 R2 Enterprise",
+//	  "processorType": "Intel",
+//	  "serialNo": "8NOGS1S",
+//	  "softwareTitles": [
+//	    {
+//	      "accessMode": "ZenDesktop",
+//	      "category": "Software",
+//	      "classification": "Freeware",
+//	      "discoveryDate": "2006-01-15",
+//	      "edition": "Enterprise",
+//	      "lastUsedDate": "2006-10-18",
+//	      "productName": "SQL Server",
+//	      "publisher": "Microsoft",
+//	      "softwareStatus": "[Authorized]",
+//	      "softwareTitleName": "Windows Server 2008 R2 Enterprise",
+//	      "version": "2008 R2"
+//	    },
+//	    {
+//	      "accessMode": "ZenDesktop",
+//	      "category": "Software",
+//	      "classification": "Freeware",
+//	      "discoveryDate": "2006-01-15",
+//	      "edition": "Enterprise",
+//	      "lastUsedDate": "2006-10-18",
+//	      "productName": "SQL Server",
+//	      "publisher": "Microsoft",
+//	      "softwareStatus": "[Authorized]",
+//	      "softwareTitleName": "Windows Server 2008 R2 Enterprise",
+//	      "version": "2008 R2"
+//	    },
+//	    {
+//	      "accessMode": "ZenDesktop",
+//	      "category": "Software",
+//	      "classification": "Freeware",
+//	      "discoveryDate": "2006-01-15",
+//	      "edition": "Enterprise",
+//	      "lastUsedDate": "2006-10-18",
+//	      "productName": "SQL Server",
+//	      "publisher": "Microsoft",
+//	      "softwareStatus": "[Authorized]",
+//	      "softwareTitleName": "Windows Server 2008 R2 Enterprise",
+//	      "version": "2008 R2"
+//	    },
+//	    {
+//	      "accessMode": "ZenDesktop",
+//	      "category": "Software",
+//	      "classification": "Freeware",
+//	      "discoveryDate": "2006-01-15",
+//	      "edition": "Enterprise",
+//	      "lastUsedDate": "2006-10-18",
+//	      "productName": "SQL Server",
+//	      "publisher": "Microsoft",
+//	      "softwareStatus": "[Authorized]",
+//	      "softwareTitleName": "Windows Server 2008 R2 Enterprise",
+//	      "version": "2008 R2"
+//	    }
+//	  ],
+//	  "totalMemory": 1073741824
+//	}
+//
+// ```
 func NewFnmsInstalledSoftwareV2CreateV2Request(server string, orgId int64, params *FnmsInstalledSoftwareV2CreateV2Params) (*http.Request, error) {
 	var err error
 

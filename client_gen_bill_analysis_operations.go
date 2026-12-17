@@ -807,6 +807,11 @@ type BillAnalysisCustomDimensionCreateJSONRequestBody = BillAnalysisCreateReques
 // BillAnalysisCustomDimensionUpdateJSONRequestBody defines body for BillAnalysisCustomDimensionUpdate for application/json ContentType.
 type BillAnalysisCustomDimensionUpdateJSONRequestBody = BillAnalysisCreateRequestBody3
 
+// BillAnalysisAdjustmentDefinitionShow show adjustment-definition
+//
+// OpenAPI documentation:
+//
+// Return the adjustment program for the org.
 func (c *Client) BillAnalysisAdjustmentDefinitionShow(ctx context.Context, orgId int64, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisAdjustmentDefinitionShowRequest(c.Server, orgId)
 	if err != nil {
@@ -819,6 +824,11 @@ func (c *Client) BillAnalysisAdjustmentDefinitionShow(ctx context.Context, orgId
 	return c.Client.Do(req)
 }
 
+// BillAnalysisAdjustmentDefinitionUpdateWithBody update adjustment-definition
+//
+// OpenAPI documentation:
+//
+// Replaces the adjustment program for the org.
 func (c *Client) BillAnalysisAdjustmentDefinitionUpdateWithBody(ctx context.Context, orgId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisAdjustmentDefinitionUpdateRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -831,6 +841,11 @@ func (c *Client) BillAnalysisAdjustmentDefinitionUpdateWithBody(ctx context.Cont
 	return c.Client.Do(req)
 }
 
+// BillAnalysisAdjustmentDefinitionUpdate update adjustment-definition
+//
+// OpenAPI documentation:
+//
+// Replaces the adjustment program for the org.
 func (c *Client) BillAnalysisAdjustmentDefinitionUpdate(ctx context.Context, orgId int64, body BillAnalysisAdjustmentDefinitionUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisAdjustmentDefinitionUpdateRequest(c.Server, orgId, body)
 	if err != nil {
@@ -843,6 +858,11 @@ func (c *Client) BillAnalysisAdjustmentDefinitionUpdate(ctx context.Context, org
 	return c.Client.Do(req)
 }
 
+// BillAnalysisAnomaliesReportWithBody report anomalies
+//
+// OpenAPI documentation:
+//
+// Generate an anomaly report for the provided dimensions
 func (c *Client) BillAnalysisAnomaliesReportWithBody(ctx context.Context, orgId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisAnomaliesReportRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -855,6 +875,11 @@ func (c *Client) BillAnalysisAnomaliesReportWithBody(ctx context.Context, orgId 
 	return c.Client.Do(req)
 }
 
+// BillAnalysisAnomaliesReport report anomalies
+//
+// OpenAPI documentation:
+//
+// Generate an anomaly report for the provided dimensions
 func (c *Client) BillAnalysisAnomaliesReport(ctx context.Context, orgId int64, body BillAnalysisAnomaliesReportJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisAnomaliesReportRequest(c.Server, orgId, body)
 	if err != nil {
@@ -867,6 +892,11 @@ func (c *Client) BillAnalysisAnomaliesReport(ctx context.Context, orgId int64, b
 	return c.Client.Do(req)
 }
 
+// BillAnalysisBillMonthsSearch search bill-months
+//
+// OpenAPI documentation:
+//
+// Search bill months with filters and sorting
 func (c *Client) BillAnalysisBillMonthsSearch(ctx context.Context, orgId int64, params *BillAnalysisBillMonthsSearchParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisBillMonthsSearchRequest(c.Server, orgId, params)
 	if err != nil {
@@ -879,6 +909,11 @@ func (c *Client) BillAnalysisBillMonthsSearch(ctx context.Context, orgId int64, 
 	return c.Client.Do(req)
 }
 
+// BillAnalysisBillMonthsReprocessWithBody reprocess bill-months
+//
+// OpenAPI documentation:
+//
+// Reprocess bill months, with optional unlocking
 func (c *Client) BillAnalysisBillMonthsReprocessWithBody(ctx context.Context, orgId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisBillMonthsReprocessRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -891,6 +926,11 @@ func (c *Client) BillAnalysisBillMonthsReprocessWithBody(ctx context.Context, or
 	return c.Client.Do(req)
 }
 
+// BillAnalysisBillMonthsReprocess reprocess bill-months
+//
+// OpenAPI documentation:
+//
+// Reprocess bill months, with optional unlocking
 func (c *Client) BillAnalysisBillMonthsReprocess(ctx context.Context, orgId int64, body BillAnalysisBillMonthsReprocessJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisBillMonthsReprocessRequest(c.Server, orgId, body)
 	if err != nil {
@@ -903,6 +943,11 @@ func (c *Client) BillAnalysisBillMonthsReprocess(ctx context.Context, orgId int6
 	return c.Client.Do(req)
 }
 
+// BillAnalysisBillMonthsDownload download bill-months
+//
+// OpenAPI documentation:
+//
+// Download bill months data in CSV format using a download token
 func (c *Client) BillAnalysisBillMonthsDownload(ctx context.Context, orgId int64, params *BillAnalysisBillMonthsDownloadParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisBillMonthsDownloadRequest(c.Server, orgId, params)
 	if err != nil {
@@ -915,6 +960,11 @@ func (c *Client) BillAnalysisBillMonthsDownload(ctx context.Context, orgId int64
 	return c.Client.Do(req)
 }
 
+// BillAnalysisBillingSettingsShow show billing-settings
+//
+// OpenAPI documentation:
+//
+// Get the current automatic locking settings
 func (c *Client) BillAnalysisBillingSettingsShow(ctx context.Context, orgId int64, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisBillingSettingsShowRequest(c.Server, orgId)
 	if err != nil {
@@ -927,6 +977,11 @@ func (c *Client) BillAnalysisBillingSettingsShow(ctx context.Context, orgId int6
 	return c.Client.Do(req)
 }
 
+// BillAnalysisBillingSettingsUpdateWithBody update billing-settings
+//
+// OpenAPI documentation:
+//
+// Update the current automatic locking settings
 func (c *Client) BillAnalysisBillingSettingsUpdateWithBody(ctx context.Context, orgId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisBillingSettingsUpdateRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -939,6 +994,11 @@ func (c *Client) BillAnalysisBillingSettingsUpdateWithBody(ctx context.Context, 
 	return c.Client.Do(req)
 }
 
+// BillAnalysisBillingSettingsUpdate update billing-settings
+//
+// OpenAPI documentation:
+//
+// Update the current automatic locking settings
 func (c *Client) BillAnalysisBillingSettingsUpdate(ctx context.Context, orgId int64, body BillAnalysisBillingSettingsUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisBillingSettingsUpdateRequest(c.Server, orgId, body)
 	if err != nil {
@@ -951,6 +1011,11 @@ func (c *Client) BillAnalysisBillingSettingsUpdate(ctx context.Context, orgId in
 	return c.Client.Do(req)
 }
 
+// BillAnalysisCloudVendorAccountsIndex index cloud_vendor_accounts
+//
+// OpenAPI documentation:
+//
+// List all the cloud vendor account resources for the specified Org.
 func (c *Client) BillAnalysisCloudVendorAccountsIndex(ctx context.Context, orgId int64, params *BillAnalysisCloudVendorAccountsIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisCloudVendorAccountsIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -963,6 +1028,16 @@ func (c *Client) BillAnalysisCloudVendorAccountsIndex(ctx context.Context, orgId
 	return c.Client.Do(req)
 }
 
+// BillAnalysisCostsAggregatedWithBody aggregated costs
+//
+// OpenAPI documentation:
+//
+// Queries the costs stored at the given granularity, filtered by the BillingCenterIDs provided.
+// Returns aggregated costs grouped by the specified dimensions.<br/>
+// See also: the `costs/select` action.<br/>
+// For month granularity, the start_at and end_at times are specified in YYYY-MM format, and can cover no more than 24 months.
+// For day granularity, the start_at and end_at times are specified in YYYY-MM-DD format, and can cover no more than 31 days.
+// User must have the 'optima:billing_center:show' privilege on the billing center(s) to make this call.
 func (c *Client) BillAnalysisCostsAggregatedWithBody(ctx context.Context, orgId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisCostsAggregatedRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -975,6 +1050,16 @@ func (c *Client) BillAnalysisCostsAggregatedWithBody(ctx context.Context, orgId 
 	return c.Client.Do(req)
 }
 
+// BillAnalysisCostsAggregated aggregated costs
+//
+// OpenAPI documentation:
+//
+// Queries the costs stored at the given granularity, filtered by the BillingCenterIDs provided.
+// Returns aggregated costs grouped by the specified dimensions.<br/>
+// See also: the `costs/select` action.<br/>
+// For month granularity, the start_at and end_at times are specified in YYYY-MM format, and can cover no more than 24 months.
+// For day granularity, the start_at and end_at times are specified in YYYY-MM-DD format, and can cover no more than 31 days.
+// User must have the 'optima:billing_center:show' privilege on the billing center(s) to make this call.
 func (c *Client) BillAnalysisCostsAggregated(ctx context.Context, orgId int64, body BillAnalysisCostsAggregatedJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisCostsAggregatedRequest(c.Server, orgId, body)
 	if err != nil {
@@ -987,6 +1072,11 @@ func (c *Client) BillAnalysisCostsAggregated(ctx context.Context, orgId int64, b
 	return c.Client.Do(req)
 }
 
+// BillAnalysisCostsDimensions dimensions costs
+//
+// OpenAPI documentation:
+//
+// Returns the dimensions available to use in the `costs/aggregated` and `costs/select` actions.
 func (c *Client) BillAnalysisCostsDimensions(ctx context.Context, orgId int64, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisCostsDimensionsRequest(c.Server, orgId)
 	if err != nil {
@@ -999,6 +1089,11 @@ func (c *Client) BillAnalysisCostsDimensions(ctx context.Context, orgId int64, r
 	return c.Client.Do(req)
 }
 
+// BillAnalysisCostsExportSelectWithBody exportSelect costs
+//
+// OpenAPI documentation:
+//
+// Initiates an export of cost data and returns a unique export ID for tracking the export status.
 func (c *Client) BillAnalysisCostsExportSelectWithBody(ctx context.Context, orgId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisCostsExportSelectRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1011,6 +1106,11 @@ func (c *Client) BillAnalysisCostsExportSelectWithBody(ctx context.Context, orgI
 	return c.Client.Do(req)
 }
 
+// BillAnalysisCostsExportSelect exportSelect costs
+//
+// OpenAPI documentation:
+//
+// Initiates an export of cost data and returns a unique export ID for tracking the export status.
 func (c *Client) BillAnalysisCostsExportSelect(ctx context.Context, orgId int64, body BillAnalysisCostsExportSelectJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisCostsExportSelectRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1023,6 +1123,12 @@ func (c *Client) BillAnalysisCostsExportSelect(ctx context.Context, orgId int64,
 	return c.Client.Do(req)
 }
 
+// BillAnalysisCostsExportSelectStatus exportSelectStatus costs
+//
+// OpenAPI documentation:
+//
+// Checks the status of an export initiated by the `costs/exportSelect` action.
+// Returns the status of the export, and if it is complete, a link to download the results.
 func (c *Client) BillAnalysisCostsExportSelectStatus(ctx context.Context, orgId int64, exportId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisCostsExportSelectStatusRequest(c.Server, orgId, exportId)
 	if err != nil {
@@ -1035,6 +1141,11 @@ func (c *Client) BillAnalysisCostsExportSelectStatus(ctx context.Context, orgId 
 	return c.Client.Do(req)
 }
 
+// BillAnalysisCostsMetrics metrics costs
+//
+// OpenAPI documentation:
+//
+// Returns the metrics available to use in the `costs/aggregated` and `costs/select` actions.
 func (c *Client) BillAnalysisCostsMetrics(ctx context.Context, orgId int64, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisCostsMetricsRequest(c.Server, orgId)
 	if err != nil {
@@ -1047,6 +1158,16 @@ func (c *Client) BillAnalysisCostsMetrics(ctx context.Context, orgId int64, reqE
 	return c.Client.Do(req)
 }
 
+// BillAnalysisCostsSelectWithBody select costs
+//
+// OpenAPI documentation:
+//
+// Queries the costs stored at the given granularity, filtered by the BillingCenters provided.<br/>
+// This action is nearly identical to `costs/aggregated` except this returns the stored costs unmodified, with no group-by aggregation performed. So it can quickly return results (up to the max row `limit`) even for queries that would otherwise produce a very large response.
+// Additionally, it supports returning the `resource_id` dimension.<br/>
+// For month granularity, the start_at and end_at times are specified in YYYY-MM format, and can cover no more than 24 months.
+// For day granularity, the start_at and end_at times are specified in YYYY-MM-DD format, and can cover no more than 31 days.
+// User must have the 'optima:billing_center:show' privilege on the billing center(s) to make this call.
 func (c *Client) BillAnalysisCostsSelectWithBody(ctx context.Context, orgId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisCostsSelectRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1059,6 +1180,16 @@ func (c *Client) BillAnalysisCostsSelectWithBody(ctx context.Context, orgId int6
 	return c.Client.Do(req)
 }
 
+// BillAnalysisCostsSelect select costs
+//
+// OpenAPI documentation:
+//
+// Queries the costs stored at the given granularity, filtered by the BillingCenters provided.<br/>
+// This action is nearly identical to `costs/aggregated` except this returns the stored costs unmodified, with no group-by aggregation performed. So it can quickly return results (up to the max row `limit`) even for queries that would otherwise produce a very large response.
+// Additionally, it supports returning the `resource_id` dimension.<br/>
+// For month granularity, the start_at and end_at times are specified in YYYY-MM format, and can cover no more than 24 months.
+// For day granularity, the start_at and end_at times are specified in YYYY-MM-DD format, and can cover no more than 31 days.
+// User must have the 'optima:billing_center:show' privilege on the billing center(s) to make this call.
 func (c *Client) BillAnalysisCostsSelect(ctx context.Context, orgId int64, body BillAnalysisCostsSelectJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisCostsSelectRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1071,6 +1202,11 @@ func (c *Client) BillAnalysisCostsSelect(ctx context.Context, orgId int64, body 
 	return c.Client.Do(req)
 }
 
+// BillAnalysisCustomDimensionsIndex index custom_dimensions
+//
+// OpenAPI documentation:
+//
+// Lists all Dimensions in a given Org.
 func (c *Client) BillAnalysisCustomDimensionsIndex(ctx context.Context, orgId int64, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisCustomDimensionsIndexRequest(c.Server, orgId)
 	if err != nil {
@@ -1083,6 +1219,11 @@ func (c *Client) BillAnalysisCustomDimensionsIndex(ctx context.Context, orgId in
 	return c.Client.Do(req)
 }
 
+// BillAnalysisCustomDimensionsCreateWithBody create custom_dimensions
+//
+// OpenAPI documentation:
+//
+// Creates a Dimensions in a given Org.
 func (c *Client) BillAnalysisCustomDimensionsCreateWithBody(ctx context.Context, orgId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisCustomDimensionsCreateRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1095,6 +1236,11 @@ func (c *Client) BillAnalysisCustomDimensionsCreateWithBody(ctx context.Context,
 	return c.Client.Do(req)
 }
 
+// BillAnalysisCustomDimensionsCreate create custom_dimensions
+//
+// OpenAPI documentation:
+//
+// Creates a Dimensions in a given Org.
 func (c *Client) BillAnalysisCustomDimensionsCreate(ctx context.Context, orgId int64, body BillAnalysisCustomDimensionsCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisCustomDimensionsCreateRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1107,6 +1253,11 @@ func (c *Client) BillAnalysisCustomDimensionsCreate(ctx context.Context, orgId i
 	return c.Client.Do(req)
 }
 
+// BillAnalysisCustomDimensionsDestroy destroy custom_dimensions
+//
+// OpenAPI documentation:
+//
+// Destroys a non-Default Dimension from a given Org.
 func (c *Client) BillAnalysisCustomDimensionsDestroy(ctx context.Context, orgId int64, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisCustomDimensionsDestroyRequest(c.Server, orgId, id)
 	if err != nil {
@@ -1119,6 +1270,11 @@ func (c *Client) BillAnalysisCustomDimensionsDestroy(ctx context.Context, orgId 
 	return c.Client.Do(req)
 }
 
+// BillAnalysisCustomDimensionsShow show custom_dimensions
+//
+// OpenAPI documentation:
+//
+// Shows a specified Dimension in a given Org.
 func (c *Client) BillAnalysisCustomDimensionsShow(ctx context.Context, orgId int64, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisCustomDimensionsShowRequest(c.Server, orgId, id)
 	if err != nil {
@@ -1131,6 +1287,11 @@ func (c *Client) BillAnalysisCustomDimensionsShow(ctx context.Context, orgId int
 	return c.Client.Do(req)
 }
 
+// BillAnalysisCustomDimensionsReplaceWithBody replace custom_dimensions
+//
+// OpenAPI documentation:
+//
+// Replaces a non-Default Dimension in a given Org.
 func (c *Client) BillAnalysisCustomDimensionsReplaceWithBody(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisCustomDimensionsReplaceRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -1143,6 +1304,11 @@ func (c *Client) BillAnalysisCustomDimensionsReplaceWithBody(ctx context.Context
 	return c.Client.Do(req)
 }
 
+// BillAnalysisCustomDimensionsReplace replace custom_dimensions
+//
+// OpenAPI documentation:
+//
+// Replaces a non-Default Dimension in a given Org.
 func (c *Client) BillAnalysisCustomDimensionsReplace(ctx context.Context, orgId int64, id string, body BillAnalysisCustomDimensionsReplaceJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisCustomDimensionsReplaceRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -1155,6 +1321,12 @@ func (c *Client) BillAnalysisCustomDimensionsReplace(ctx context.Context, orgId 
 	return c.Client.Do(req)
 }
 
+// BillAnalysisOrgDashboardsIndex index org_dashboards
+//
+// OpenAPI documentation:
+//
+// Lists all Dashboards for a given Org.
+// Requires user to have `optima:public_dashboard:index` on a billing center within the org.
 func (c *Client) BillAnalysisOrgDashboardsIndex(ctx context.Context, orgId int64, params *BillAnalysisOrgDashboardsIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisOrgDashboardsIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -1167,6 +1339,11 @@ func (c *Client) BillAnalysisOrgDashboardsIndex(ctx context.Context, orgId int64
 	return c.Client.Do(req)
 }
 
+// BillAnalysisOrgDashboardsCreateWithBody create org_dashboards
+//
+// OpenAPI documentation:
+//
+// Creates a Dashboard for a given Org.
 func (c *Client) BillAnalysisOrgDashboardsCreateWithBody(ctx context.Context, orgId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisOrgDashboardsCreateRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1179,6 +1356,11 @@ func (c *Client) BillAnalysisOrgDashboardsCreateWithBody(ctx context.Context, or
 	return c.Client.Do(req)
 }
 
+// BillAnalysisOrgDashboardsCreate create org_dashboards
+//
+// OpenAPI documentation:
+//
+// Creates a Dashboard for a given Org.
 func (c *Client) BillAnalysisOrgDashboardsCreate(ctx context.Context, orgId int64, body BillAnalysisOrgDashboardsCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisOrgDashboardsCreateRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1191,6 +1373,11 @@ func (c *Client) BillAnalysisOrgDashboardsCreate(ctx context.Context, orgId int6
 	return c.Client.Do(req)
 }
 
+// BillAnalysisOrgDashboardsDestroy destroy org_dashboards
+//
+// OpenAPI documentation:
+//
+// Destroys a Dashboard for a given Org.
 func (c *Client) BillAnalysisOrgDashboardsDestroy(ctx context.Context, orgId int64, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisOrgDashboardsDestroyRequest(c.Server, orgId, id)
 	if err != nil {
@@ -1203,6 +1390,12 @@ func (c *Client) BillAnalysisOrgDashboardsDestroy(ctx context.Context, orgId int
 	return c.Client.Do(req)
 }
 
+// BillAnalysisOrgDashboardsShow show org_dashboards
+//
+// OpenAPI documentation:
+//
+// Shows a Dashboard for a given Org.
+// Requires user to have `optima:public_dashboard:show` on a billing center within the org.
 func (c *Client) BillAnalysisOrgDashboardsShow(ctx context.Context, orgId int64, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisOrgDashboardsShowRequest(c.Server, orgId, id)
 	if err != nil {
@@ -1215,6 +1408,11 @@ func (c *Client) BillAnalysisOrgDashboardsShow(ctx context.Context, orgId int64,
 	return c.Client.Do(req)
 }
 
+// BillAnalysisOrgDashboardsReplaceWithBody replace org_dashboards
+//
+// OpenAPI documentation:
+//
+// Replaces a specific Dashboard for a given Org.
 func (c *Client) BillAnalysisOrgDashboardsReplaceWithBody(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisOrgDashboardsReplaceRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -1227,6 +1425,11 @@ func (c *Client) BillAnalysisOrgDashboardsReplaceWithBody(ctx context.Context, o
 	return c.Client.Do(req)
 }
 
+// BillAnalysisOrgDashboardsReplace replace org_dashboards
+//
+// OpenAPI documentation:
+//
+// Replaces a specific Dashboard for a given Org.
 func (c *Client) BillAnalysisOrgDashboardsReplace(ctx context.Context, orgId int64, id string, body BillAnalysisOrgDashboardsReplaceJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisOrgDashboardsReplaceRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -1239,6 +1442,11 @@ func (c *Client) BillAnalysisOrgDashboardsReplace(ctx context.Context, orgId int
 	return c.Client.Do(req)
 }
 
+// BillAnalysisForecastsReportWithBody report forecasts
+//
+// OpenAPI documentation:
+//
+// Generate a forecast report for the provided dimensions
 func (c *Client) BillAnalysisForecastsReportWithBody(ctx context.Context, orgId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisForecastsReportRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1251,6 +1459,11 @@ func (c *Client) BillAnalysisForecastsReportWithBody(ctx context.Context, orgId 
 	return c.Client.Do(req)
 }
 
+// BillAnalysisForecastsReport report forecasts
+//
+// OpenAPI documentation:
+//
+// Generate a forecast report for the provided dimensions
 func (c *Client) BillAnalysisForecastsReport(ctx context.Context, orgId int64, body BillAnalysisForecastsReportJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisForecastsReportRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1263,6 +1476,11 @@ func (c *Client) BillAnalysisForecastsReport(ctx context.Context, orgId int64, b
 	return c.Client.Do(req)
 }
 
+// BillAnalysisCommitmentReallocationSettingShow show commitment_reallocation_setting
+//
+// OpenAPI documentation:
+//
+// Retrieve the commitment reallocation settings for the org.
 func (c *Client) BillAnalysisCommitmentReallocationSettingShow(ctx context.Context, orgId int64, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisCommitmentReallocationSettingShowRequest(c.Server, orgId)
 	if err != nil {
@@ -1275,6 +1493,11 @@ func (c *Client) BillAnalysisCommitmentReallocationSettingShow(ctx context.Conte
 	return c.Client.Do(req)
 }
 
+// BillAnalysisCommitmentReallocationSettingUpsertWithBody upsert commitment_reallocation_setting
+//
+// OpenAPI documentation:
+//
+// Creates or update the commitment reallocation settings for the org.
 func (c *Client) BillAnalysisCommitmentReallocationSettingUpsertWithBody(ctx context.Context, orgId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisCommitmentReallocationSettingUpsertRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1287,6 +1510,11 @@ func (c *Client) BillAnalysisCommitmentReallocationSettingUpsertWithBody(ctx con
 	return c.Client.Do(req)
 }
 
+// BillAnalysisCommitmentReallocationSettingUpsert upsert commitment_reallocation_setting
+//
+// OpenAPI documentation:
+//
+// Creates or update the commitment reallocation settings for the org.
 func (c *Client) BillAnalysisCommitmentReallocationSettingUpsert(ctx context.Context, orgId int64, body BillAnalysisCommitmentReallocationSettingUpsertJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisCommitmentReallocationSettingUpsertRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1299,6 +1527,12 @@ func (c *Client) BillAnalysisCommitmentReallocationSettingUpsert(ctx context.Con
 	return c.Client.Do(req)
 }
 
+// BillAnalysisCurrencySettingShow show currency_setting
+//
+// OpenAPI documentation:
+//
+// Retrieve the [ISO-4217 currency code](https://en.wikipedia.org/wiki/ISO_4217) for the org.
+// See the [currency setting documentation](https://docs.flexera.com/flexera/EN/Optima/Currency_Support.htm) for more details.
 func (c *Client) BillAnalysisCurrencySettingShow(ctx context.Context, orgId int64, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisCurrencySettingShowRequest(c.Server, orgId)
 	if err != nil {
@@ -1311,6 +1545,12 @@ func (c *Client) BillAnalysisCurrencySettingShow(ctx context.Context, orgId int6
 	return c.Client.Do(req)
 }
 
+// BillAnalysisCurrencySettingUpdateWithBody update currency_setting
+//
+// OpenAPI documentation:
+//
+// Update the [ISO-4217 currency code](https://en.wikipedia.org/wiki/ISO_4217) for the org.
+// See the [currency setting documentation](https://docs.flexera.com/flexera/EN/Optima/Currency_Support.htm) for more details.
 func (c *Client) BillAnalysisCurrencySettingUpdateWithBody(ctx context.Context, orgId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisCurrencySettingUpdateRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1323,6 +1563,12 @@ func (c *Client) BillAnalysisCurrencySettingUpdateWithBody(ctx context.Context, 
 	return c.Client.Do(req)
 }
 
+// BillAnalysisCurrencySettingUpdate update currency_setting
+//
+// OpenAPI documentation:
+//
+// Update the [ISO-4217 currency code](https://en.wikipedia.org/wiki/ISO_4217) for the org.
+// See the [currency setting documentation](https://docs.flexera.com/flexera/EN/Optima/Currency_Support.htm) for more details.
 func (c *Client) BillAnalysisCurrencySettingUpdate(ctx context.Context, orgId int64, body BillAnalysisCurrencySettingUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisCurrencySettingUpdateRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1335,6 +1581,11 @@ func (c *Client) BillAnalysisCurrencySettingUpdate(ctx context.Context, orgId in
 	return c.Client.Do(req)
 }
 
+// BillAnalysisCustomDashboardsIndex index custom_dashboards
+//
+// OpenAPI documentation:
+//
+// Lists all Dashboards for a given Org and User.
 func (c *Client) BillAnalysisCustomDashboardsIndex(ctx context.Context, orgId int64, user int64, params *BillAnalysisCustomDashboardsIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisCustomDashboardsIndexRequest(c.Server, orgId, user, params)
 	if err != nil {
@@ -1347,6 +1598,11 @@ func (c *Client) BillAnalysisCustomDashboardsIndex(ctx context.Context, orgId in
 	return c.Client.Do(req)
 }
 
+// BillAnalysisCustomDashboardsCreateWithBody create custom_dashboards
+//
+// OpenAPI documentation:
+//
+// Creates a Dashboard for a given Org and User.
 func (c *Client) BillAnalysisCustomDashboardsCreateWithBody(ctx context.Context, orgId int64, user int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisCustomDashboardsCreateRequestWithBody(c.Server, orgId, user, contentType, body)
 	if err != nil {
@@ -1359,6 +1615,11 @@ func (c *Client) BillAnalysisCustomDashboardsCreateWithBody(ctx context.Context,
 	return c.Client.Do(req)
 }
 
+// BillAnalysisCustomDashboardsCreate create custom_dashboards
+//
+// OpenAPI documentation:
+//
+// Creates a Dashboard for a given Org and User.
 func (c *Client) BillAnalysisCustomDashboardsCreate(ctx context.Context, orgId int64, user int64, body BillAnalysisCustomDashboardsCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisCustomDashboardsCreateRequest(c.Server, orgId, user, body)
 	if err != nil {
@@ -1371,6 +1632,11 @@ func (c *Client) BillAnalysisCustomDashboardsCreate(ctx context.Context, orgId i
 	return c.Client.Do(req)
 }
 
+// BillAnalysisCustomDashboardsDestroy destroy custom_dashboards
+//
+// OpenAPI documentation:
+//
+// Destroys a Dashboard for a given Org and User.
 func (c *Client) BillAnalysisCustomDashboardsDestroy(ctx context.Context, orgId int64, user int64, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisCustomDashboardsDestroyRequest(c.Server, orgId, user, id)
 	if err != nil {
@@ -1383,6 +1649,11 @@ func (c *Client) BillAnalysisCustomDashboardsDestroy(ctx context.Context, orgId 
 	return c.Client.Do(req)
 }
 
+// BillAnalysisCustomDashboardsShow show custom_dashboards
+//
+// OpenAPI documentation:
+//
+// Shows a Dashboard for a given Org and User.
 func (c *Client) BillAnalysisCustomDashboardsShow(ctx context.Context, orgId int64, user int64, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisCustomDashboardsShowRequest(c.Server, orgId, user, id)
 	if err != nil {
@@ -1395,6 +1666,11 @@ func (c *Client) BillAnalysisCustomDashboardsShow(ctx context.Context, orgId int
 	return c.Client.Do(req)
 }
 
+// BillAnalysisCustomDashboardsReplaceWithBody replace custom_dashboards
+//
+// OpenAPI documentation:
+//
+// Replaces a specific Dashboard for a given Org and User.
 func (c *Client) BillAnalysisCustomDashboardsReplaceWithBody(ctx context.Context, orgId int64, user int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisCustomDashboardsReplaceRequestWithBody(c.Server, orgId, user, id, contentType, body)
 	if err != nil {
@@ -1407,6 +1683,11 @@ func (c *Client) BillAnalysisCustomDashboardsReplaceWithBody(ctx context.Context
 	return c.Client.Do(req)
 }
 
+// BillAnalysisCustomDashboardsReplace replace custom_dashboards
+//
+// OpenAPI documentation:
+//
+// Replaces a specific Dashboard for a given Org and User.
 func (c *Client) BillAnalysisCustomDashboardsReplace(ctx context.Context, orgId int64, user int64, id string, body BillAnalysisCustomDashboardsReplaceJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisCustomDashboardsReplaceRequest(c.Server, orgId, user, id, body)
 	if err != nil {
@@ -1419,6 +1700,11 @@ func (c *Client) BillAnalysisCustomDashboardsReplace(ctx context.Context, orgId 
 	return c.Client.Do(req)
 }
 
+// BillAnalysisAnomaliesIndexWithBody index anomalies
+//
+// OpenAPI documentation:
+//
+// List all anomalies for a given org, filtered by the supported dimensions and metric. The startAt and endAt times are specified in YYYY-MM-DD format. User must have the 'common:org:own' privilege to make this call.
 func (c *Client) BillAnalysisAnomaliesIndexWithBody(ctx context.Context, orgId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisAnomaliesIndexRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1431,6 +1717,11 @@ func (c *Client) BillAnalysisAnomaliesIndexWithBody(ctx context.Context, orgId i
 	return c.Client.Do(req)
 }
 
+// BillAnalysisAnomaliesIndex index anomalies
+//
+// OpenAPI documentation:
+//
+// List all anomalies for a given org, filtered by the supported dimensions and metric. The startAt and endAt times are specified in YYYY-MM-DD format. User must have the 'common:org:own' privilege to make this call.
 func (c *Client) BillAnalysisAnomaliesIndex(ctx context.Context, orgId int64, body BillAnalysisAnomaliesIndexJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisAnomaliesIndexRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1443,6 +1734,11 @@ func (c *Client) BillAnalysisAnomaliesIndex(ctx context.Context, orgId int64, bo
 	return c.Client.Do(req)
 }
 
+// BillAnalysisAnomaliesAggregatedWithBody aggregated anomalies
+//
+// OpenAPI documentation:
+//
+// List aggregated anomaly metrics for a given org, filtered by the supported dimensions and metric. The startAt and endAt times are specified in YYYY-MM-DD format. User must have the 'common:org:own' privilege to make this call.
 func (c *Client) BillAnalysisAnomaliesAggregatedWithBody(ctx context.Context, orgId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisAnomaliesAggregatedRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1455,6 +1751,11 @@ func (c *Client) BillAnalysisAnomaliesAggregatedWithBody(ctx context.Context, or
 	return c.Client.Do(req)
 }
 
+// BillAnalysisAnomaliesAggregated aggregated anomalies
+//
+// OpenAPI documentation:
+//
+// List aggregated anomaly metrics for a given org, filtered by the supported dimensions and metric. The startAt and endAt times are specified in YYYY-MM-DD format. User must have the 'common:org:own' privilege to make this call.
 func (c *Client) BillAnalysisAnomaliesAggregated(ctx context.Context, orgId int64, body BillAnalysisAnomaliesAggregatedJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisAnomaliesAggregatedRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1467,6 +1768,11 @@ func (c *Client) BillAnalysisAnomaliesAggregated(ctx context.Context, orgId int6
 	return c.Client.Do(req)
 }
 
+// BillAnalysisAnomaliesSummary summary anomalies
+//
+// OpenAPI documentation:
+//
+// Fetch details and time series data for a given org and anomaly ID
 func (c *Client) BillAnalysisAnomaliesSummary(ctx context.Context, orgId int64, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisAnomaliesSummaryRequest(c.Server, orgId, id)
 	if err != nil {
@@ -1479,6 +1785,11 @@ func (c *Client) BillAnalysisAnomaliesSummary(ctx context.Context, orgId int64, 
 	return c.Client.Do(req)
 }
 
+// BillAnalysisCustomDimensionIndex Index custom dimensions
+//
+// OpenAPI documentation:
+//
+// Lists all custom dimensions in a given organization.
 func (c *Client) BillAnalysisCustomDimensionIndex(ctx context.Context, orgId int64, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisCustomDimensionIndexRequest(c.Server, orgId)
 	if err != nil {
@@ -1491,6 +1802,11 @@ func (c *Client) BillAnalysisCustomDimensionIndex(ctx context.Context, orgId int
 	return c.Client.Do(req)
 }
 
+// BillAnalysisCustomDimensionCreateWithBody Creates a custom dimension
+//
+// OpenAPI documentation:
+//
+// Creates a custom dimension in a given organization.
 func (c *Client) BillAnalysisCustomDimensionCreateWithBody(ctx context.Context, orgId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisCustomDimensionCreateRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1503,6 +1819,11 @@ func (c *Client) BillAnalysisCustomDimensionCreateWithBody(ctx context.Context, 
 	return c.Client.Do(req)
 }
 
+// BillAnalysisCustomDimensionCreate Creates a custom dimension
+//
+// OpenAPI documentation:
+//
+// Creates a custom dimension in a given organization.
 func (c *Client) BillAnalysisCustomDimensionCreate(ctx context.Context, orgId int64, body BillAnalysisCustomDimensionCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisCustomDimensionCreateRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1515,6 +1836,11 @@ func (c *Client) BillAnalysisCustomDimensionCreate(ctx context.Context, orgId in
 	return c.Client.Do(req)
 }
 
+// BillAnalysisCustomDimensionDelete Destroys a custom dimension
+//
+// OpenAPI documentation:
+//
+// Destroys a non-default custom dimension in a given organization.
 func (c *Client) BillAnalysisCustomDimensionDelete(ctx context.Context, orgId int64, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisCustomDimensionDeleteRequest(c.Server, orgId, id)
 	if err != nil {
@@ -1527,6 +1853,11 @@ func (c *Client) BillAnalysisCustomDimensionDelete(ctx context.Context, orgId in
 	return c.Client.Do(req)
 }
 
+// BillAnalysisCustomDimensionShow Show a custom dimension result
+//
+// OpenAPI documentation:
+//
+// Shows a specified custom dimension in a given organization.
 func (c *Client) BillAnalysisCustomDimensionShow(ctx context.Context, orgId int64, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisCustomDimensionShowRequest(c.Server, orgId, id)
 	if err != nil {
@@ -1539,6 +1870,11 @@ func (c *Client) BillAnalysisCustomDimensionShow(ctx context.Context, orgId int6
 	return c.Client.Do(req)
 }
 
+// BillAnalysisCustomDimensionUpdateWithBody Updates a custom dimension
+//
+// OpenAPI documentation:
+//
+// Updates a non-default custom dimension in a given organization.
 func (c *Client) BillAnalysisCustomDimensionUpdateWithBody(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisCustomDimensionUpdateRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -1551,6 +1887,11 @@ func (c *Client) BillAnalysisCustomDimensionUpdateWithBody(ctx context.Context, 
 	return c.Client.Do(req)
 }
 
+// BillAnalysisCustomDimensionUpdate Updates a custom dimension
+//
+// OpenAPI documentation:
+//
+// Updates a non-default custom dimension in a given organization.
 func (c *Client) BillAnalysisCustomDimensionUpdate(ctx context.Context, orgId int64, id string, body BillAnalysisCustomDimensionUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillAnalysisCustomDimensionUpdateRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -1564,6 +1905,12 @@ func (c *Client) BillAnalysisCustomDimensionUpdate(ctx context.Context, orgId in
 }
 
 // NewBillAnalysisAdjustmentDefinitionShowRequest generates requests for BillAnalysisAdjustmentDefinitionShow
+//
+// # NewBillAnalysisAdjustmentDefinitionShowRequest show adjustment-definition
+//
+// OpenAPI documentation:
+//
+// Return the adjustment program for the org.
 func NewBillAnalysisAdjustmentDefinitionShowRequest(server string, orgId int64) (*http.Request, error) {
 	var err error
 
@@ -1598,6 +1945,12 @@ func NewBillAnalysisAdjustmentDefinitionShowRequest(server string, orgId int64) 
 }
 
 // NewBillAnalysisAdjustmentDefinitionUpdateRequest calls the generic BillAnalysisAdjustmentDefinitionUpdate builder with application/json body
+//
+// # NewBillAnalysisAdjustmentDefinitionUpdateRequest update adjustment-definition
+//
+// OpenAPI documentation:
+//
+// Replaces the adjustment program for the org.
 func NewBillAnalysisAdjustmentDefinitionUpdateRequest(server string, orgId int64, body BillAnalysisAdjustmentDefinitionUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -1609,6 +1962,12 @@ func NewBillAnalysisAdjustmentDefinitionUpdateRequest(server string, orgId int64
 }
 
 // NewBillAnalysisAdjustmentDefinitionUpdateRequestWithBody generates requests for BillAnalysisAdjustmentDefinitionUpdate with any type of body
+//
+// # NewBillAnalysisAdjustmentDefinitionUpdateRequestWithBody update adjustment-definition
+//
+// OpenAPI documentation:
+//
+// Replaces the adjustment program for the org.
 func NewBillAnalysisAdjustmentDefinitionUpdateRequestWithBody(server string, orgId int64, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1645,6 +2004,12 @@ func NewBillAnalysisAdjustmentDefinitionUpdateRequestWithBody(server string, org
 }
 
 // NewBillAnalysisAnomaliesReportRequest calls the generic BillAnalysisAnomaliesReport builder with application/json body
+//
+// # NewBillAnalysisAnomaliesReportRequest report anomalies
+//
+// OpenAPI documentation:
+//
+// Generate an anomaly report for the provided dimensions
 func NewBillAnalysisAnomaliesReportRequest(server string, orgId int64, body BillAnalysisAnomaliesReportJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -1656,6 +2021,12 @@ func NewBillAnalysisAnomaliesReportRequest(server string, orgId int64, body Bill
 }
 
 // NewBillAnalysisAnomaliesReportRequestWithBody generates requests for BillAnalysisAnomaliesReport with any type of body
+//
+// # NewBillAnalysisAnomaliesReportRequestWithBody report anomalies
+//
+// OpenAPI documentation:
+//
+// Generate an anomaly report for the provided dimensions
 func NewBillAnalysisAnomaliesReportRequestWithBody(server string, orgId int64, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1692,6 +2063,12 @@ func NewBillAnalysisAnomaliesReportRequestWithBody(server string, orgId int64, c
 }
 
 // NewBillAnalysisBillMonthsSearchRequest generates requests for BillAnalysisBillMonthsSearch
+//
+// # NewBillAnalysisBillMonthsSearchRequest search bill-months
+//
+// OpenAPI documentation:
+//
+// Search bill months with filters and sorting
 func NewBillAnalysisBillMonthsSearchRequest(server string, orgId int64, params *BillAnalysisBillMonthsSearchParams) (*http.Request, error) {
 	var err error
 
@@ -1801,6 +2178,12 @@ func NewBillAnalysisBillMonthsSearchRequest(server string, orgId int64, params *
 }
 
 // NewBillAnalysisBillMonthsReprocessRequest calls the generic BillAnalysisBillMonthsReprocess builder with application/json body
+//
+// # NewBillAnalysisBillMonthsReprocessRequest reprocess bill-months
+//
+// OpenAPI documentation:
+//
+// Reprocess bill months, with optional unlocking
 func NewBillAnalysisBillMonthsReprocessRequest(server string, orgId int64, body BillAnalysisBillMonthsReprocessJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -1812,6 +2195,12 @@ func NewBillAnalysisBillMonthsReprocessRequest(server string, orgId int64, body 
 }
 
 // NewBillAnalysisBillMonthsReprocessRequestWithBody generates requests for BillAnalysisBillMonthsReprocess with any type of body
+//
+// # NewBillAnalysisBillMonthsReprocessRequestWithBody reprocess bill-months
+//
+// OpenAPI documentation:
+//
+// Reprocess bill months, with optional unlocking
 func NewBillAnalysisBillMonthsReprocessRequestWithBody(server string, orgId int64, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1848,6 +2237,12 @@ func NewBillAnalysisBillMonthsReprocessRequestWithBody(server string, orgId int6
 }
 
 // NewBillAnalysisBillMonthsDownloadRequest generates requests for BillAnalysisBillMonthsDownload
+//
+// # NewBillAnalysisBillMonthsDownloadRequest download bill-months
+//
+// OpenAPI documentation:
+//
+// Download bill months data in CSV format using a download token
 func NewBillAnalysisBillMonthsDownloadRequest(server string, orgId int64, params *BillAnalysisBillMonthsDownloadParams) (*http.Request, error) {
 	var err error
 
@@ -1917,6 +2312,12 @@ func NewBillAnalysisBillMonthsDownloadRequest(server string, orgId int64, params
 }
 
 // NewBillAnalysisBillingSettingsShowRequest generates requests for BillAnalysisBillingSettingsShow
+//
+// # NewBillAnalysisBillingSettingsShowRequest show billing-settings
+//
+// OpenAPI documentation:
+//
+// Get the current automatic locking settings
 func NewBillAnalysisBillingSettingsShowRequest(server string, orgId int64) (*http.Request, error) {
 	var err error
 
@@ -1951,6 +2352,12 @@ func NewBillAnalysisBillingSettingsShowRequest(server string, orgId int64) (*htt
 }
 
 // NewBillAnalysisBillingSettingsUpdateRequest calls the generic BillAnalysisBillingSettingsUpdate builder with application/json body
+//
+// # NewBillAnalysisBillingSettingsUpdateRequest update billing-settings
+//
+// OpenAPI documentation:
+//
+// Update the current automatic locking settings
 func NewBillAnalysisBillingSettingsUpdateRequest(server string, orgId int64, body BillAnalysisBillingSettingsUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -1962,6 +2369,12 @@ func NewBillAnalysisBillingSettingsUpdateRequest(server string, orgId int64, bod
 }
 
 // NewBillAnalysisBillingSettingsUpdateRequestWithBody generates requests for BillAnalysisBillingSettingsUpdate with any type of body
+//
+// # NewBillAnalysisBillingSettingsUpdateRequestWithBody update billing-settings
+//
+// OpenAPI documentation:
+//
+// Update the current automatic locking settings
 func NewBillAnalysisBillingSettingsUpdateRequestWithBody(server string, orgId int64, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1998,6 +2411,12 @@ func NewBillAnalysisBillingSettingsUpdateRequestWithBody(server string, orgId in
 }
 
 // NewBillAnalysisCloudVendorAccountsIndexRequest generates requests for BillAnalysisCloudVendorAccountsIndex
+//
+// NewBillAnalysisCloudVendorAccountsIndexRequest index cloud_vendor_accounts
+//
+// OpenAPI documentation:
+//
+// List all the cloud vendor account resources for the specified Org.
 func NewBillAnalysisCloudVendorAccountsIndexRequest(server string, orgId int64, params *BillAnalysisCloudVendorAccountsIndexParams) (*http.Request, error) {
 	var err error
 
@@ -2059,6 +2478,17 @@ func NewBillAnalysisCloudVendorAccountsIndexRequest(server string, orgId int64, 
 }
 
 // NewBillAnalysisCostsAggregatedRequest calls the generic BillAnalysisCostsAggregated builder with application/json body
+//
+// # NewBillAnalysisCostsAggregatedRequest aggregated costs
+//
+// OpenAPI documentation:
+//
+// Queries the costs stored at the given granularity, filtered by the BillingCenterIDs provided.
+// Returns aggregated costs grouped by the specified dimensions.<br/>
+// See also: the `costs/select` action.<br/>
+// For month granularity, the start_at and end_at times are specified in YYYY-MM format, and can cover no more than 24 months.
+// For day granularity, the start_at and end_at times are specified in YYYY-MM-DD format, and can cover no more than 31 days.
+// User must have the 'optima:billing_center:show' privilege on the billing center(s) to make this call.
 func NewBillAnalysisCostsAggregatedRequest(server string, orgId int64, body BillAnalysisCostsAggregatedJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2070,6 +2500,17 @@ func NewBillAnalysisCostsAggregatedRequest(server string, orgId int64, body Bill
 }
 
 // NewBillAnalysisCostsAggregatedRequestWithBody generates requests for BillAnalysisCostsAggregated with any type of body
+//
+// # NewBillAnalysisCostsAggregatedRequestWithBody aggregated costs
+//
+// OpenAPI documentation:
+//
+// Queries the costs stored at the given granularity, filtered by the BillingCenterIDs provided.
+// Returns aggregated costs grouped by the specified dimensions.<br/>
+// See also: the `costs/select` action.<br/>
+// For month granularity, the start_at and end_at times are specified in YYYY-MM format, and can cover no more than 24 months.
+// For day granularity, the start_at and end_at times are specified in YYYY-MM-DD format, and can cover no more than 31 days.
+// User must have the 'optima:billing_center:show' privilege on the billing center(s) to make this call.
 func NewBillAnalysisCostsAggregatedRequestWithBody(server string, orgId int64, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2106,6 +2547,12 @@ func NewBillAnalysisCostsAggregatedRequestWithBody(server string, orgId int64, c
 }
 
 // NewBillAnalysisCostsDimensionsRequest generates requests for BillAnalysisCostsDimensions
+//
+// # NewBillAnalysisCostsDimensionsRequest dimensions costs
+//
+// OpenAPI documentation:
+//
+// Returns the dimensions available to use in the `costs/aggregated` and `costs/select` actions.
 func NewBillAnalysisCostsDimensionsRequest(server string, orgId int64) (*http.Request, error) {
 	var err error
 
@@ -2140,6 +2587,12 @@ func NewBillAnalysisCostsDimensionsRequest(server string, orgId int64) (*http.Re
 }
 
 // NewBillAnalysisCostsExportSelectRequest calls the generic BillAnalysisCostsExportSelect builder with application/json body
+//
+// # NewBillAnalysisCostsExportSelectRequest exportSelect costs
+//
+// OpenAPI documentation:
+//
+// Initiates an export of cost data and returns a unique export ID for tracking the export status.
 func NewBillAnalysisCostsExportSelectRequest(server string, orgId int64, body BillAnalysisCostsExportSelectJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2151,6 +2604,12 @@ func NewBillAnalysisCostsExportSelectRequest(server string, orgId int64, body Bi
 }
 
 // NewBillAnalysisCostsExportSelectRequestWithBody generates requests for BillAnalysisCostsExportSelect with any type of body
+//
+// # NewBillAnalysisCostsExportSelectRequestWithBody exportSelect costs
+//
+// OpenAPI documentation:
+//
+// Initiates an export of cost data and returns a unique export ID for tracking the export status.
 func NewBillAnalysisCostsExportSelectRequestWithBody(server string, orgId int64, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2187,6 +2646,13 @@ func NewBillAnalysisCostsExportSelectRequestWithBody(server string, orgId int64,
 }
 
 // NewBillAnalysisCostsExportSelectStatusRequest generates requests for BillAnalysisCostsExportSelectStatus
+//
+// # NewBillAnalysisCostsExportSelectStatusRequest exportSelectStatus costs
+//
+// OpenAPI documentation:
+//
+// Checks the status of an export initiated by the `costs/exportSelect` action.
+// Returns the status of the export, and if it is complete, a link to download the results.
 func NewBillAnalysisCostsExportSelectStatusRequest(server string, orgId int64, exportId string) (*http.Request, error) {
 	var err error
 
@@ -2228,6 +2694,12 @@ func NewBillAnalysisCostsExportSelectStatusRequest(server string, orgId int64, e
 }
 
 // NewBillAnalysisCostsMetricsRequest generates requests for BillAnalysisCostsMetrics
+//
+// # NewBillAnalysisCostsMetricsRequest metrics costs
+//
+// OpenAPI documentation:
+//
+// Returns the metrics available to use in the `costs/aggregated` and `costs/select` actions.
 func NewBillAnalysisCostsMetricsRequest(server string, orgId int64) (*http.Request, error) {
 	var err error
 
@@ -2262,6 +2734,17 @@ func NewBillAnalysisCostsMetricsRequest(server string, orgId int64) (*http.Reque
 }
 
 // NewBillAnalysisCostsSelectRequest calls the generic BillAnalysisCostsSelect builder with application/json body
+//
+// # NewBillAnalysisCostsSelectRequest select costs
+//
+// OpenAPI documentation:
+//
+// Queries the costs stored at the given granularity, filtered by the BillingCenters provided.<br/>
+// This action is nearly identical to `costs/aggregated` except this returns the stored costs unmodified, with no group-by aggregation performed. So it can quickly return results (up to the max row `limit`) even for queries that would otherwise produce a very large response.
+// Additionally, it supports returning the `resource_id` dimension.<br/>
+// For month granularity, the start_at and end_at times are specified in YYYY-MM format, and can cover no more than 24 months.
+// For day granularity, the start_at and end_at times are specified in YYYY-MM-DD format, and can cover no more than 31 days.
+// User must have the 'optima:billing_center:show' privilege on the billing center(s) to make this call.
 func NewBillAnalysisCostsSelectRequest(server string, orgId int64, body BillAnalysisCostsSelectJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2273,6 +2756,17 @@ func NewBillAnalysisCostsSelectRequest(server string, orgId int64, body BillAnal
 }
 
 // NewBillAnalysisCostsSelectRequestWithBody generates requests for BillAnalysisCostsSelect with any type of body
+//
+// # NewBillAnalysisCostsSelectRequestWithBody select costs
+//
+// OpenAPI documentation:
+//
+// Queries the costs stored at the given granularity, filtered by the BillingCenters provided.<br/>
+// This action is nearly identical to `costs/aggregated` except this returns the stored costs unmodified, with no group-by aggregation performed. So it can quickly return results (up to the max row `limit`) even for queries that would otherwise produce a very large response.
+// Additionally, it supports returning the `resource_id` dimension.<br/>
+// For month granularity, the start_at and end_at times are specified in YYYY-MM format, and can cover no more than 24 months.
+// For day granularity, the start_at and end_at times are specified in YYYY-MM-DD format, and can cover no more than 31 days.
+// User must have the 'optima:billing_center:show' privilege on the billing center(s) to make this call.
 func NewBillAnalysisCostsSelectRequestWithBody(server string, orgId int64, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2309,6 +2803,12 @@ func NewBillAnalysisCostsSelectRequestWithBody(server string, orgId int64, conte
 }
 
 // NewBillAnalysisCustomDimensionsIndexRequest generates requests for BillAnalysisCustomDimensionsIndex
+//
+// NewBillAnalysisCustomDimensionsIndexRequest index custom_dimensions
+//
+// OpenAPI documentation:
+//
+// Lists all Dimensions in a given Org.
 func NewBillAnalysisCustomDimensionsIndexRequest(server string, orgId int64) (*http.Request, error) {
 	var err error
 
@@ -2343,6 +2843,12 @@ func NewBillAnalysisCustomDimensionsIndexRequest(server string, orgId int64) (*h
 }
 
 // NewBillAnalysisCustomDimensionsCreateRequest calls the generic BillAnalysisCustomDimensionsCreate builder with application/json body
+//
+// NewBillAnalysisCustomDimensionsCreateRequest create custom_dimensions
+//
+// OpenAPI documentation:
+//
+// Creates a Dimensions in a given Org.
 func NewBillAnalysisCustomDimensionsCreateRequest(server string, orgId int64, body BillAnalysisCustomDimensionsCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2354,6 +2860,12 @@ func NewBillAnalysisCustomDimensionsCreateRequest(server string, orgId int64, bo
 }
 
 // NewBillAnalysisCustomDimensionsCreateRequestWithBody generates requests for BillAnalysisCustomDimensionsCreate with any type of body
+//
+// NewBillAnalysisCustomDimensionsCreateRequestWithBody create custom_dimensions
+//
+// OpenAPI documentation:
+//
+// Creates a Dimensions in a given Org.
 func NewBillAnalysisCustomDimensionsCreateRequestWithBody(server string, orgId int64, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2390,6 +2902,12 @@ func NewBillAnalysisCustomDimensionsCreateRequestWithBody(server string, orgId i
 }
 
 // NewBillAnalysisCustomDimensionsDestroyRequest generates requests for BillAnalysisCustomDimensionsDestroy
+//
+// NewBillAnalysisCustomDimensionsDestroyRequest destroy custom_dimensions
+//
+// OpenAPI documentation:
+//
+// Destroys a non-Default Dimension from a given Org.
 func NewBillAnalysisCustomDimensionsDestroyRequest(server string, orgId int64, id string) (*http.Request, error) {
 	var err error
 
@@ -2431,6 +2949,12 @@ func NewBillAnalysisCustomDimensionsDestroyRequest(server string, orgId int64, i
 }
 
 // NewBillAnalysisCustomDimensionsShowRequest generates requests for BillAnalysisCustomDimensionsShow
+//
+// NewBillAnalysisCustomDimensionsShowRequest show custom_dimensions
+//
+// OpenAPI documentation:
+//
+// Shows a specified Dimension in a given Org.
 func NewBillAnalysisCustomDimensionsShowRequest(server string, orgId int64, id string) (*http.Request, error) {
 	var err error
 
@@ -2472,6 +2996,12 @@ func NewBillAnalysisCustomDimensionsShowRequest(server string, orgId int64, id s
 }
 
 // NewBillAnalysisCustomDimensionsReplaceRequest calls the generic BillAnalysisCustomDimensionsReplace builder with application/json body
+//
+// NewBillAnalysisCustomDimensionsReplaceRequest replace custom_dimensions
+//
+// OpenAPI documentation:
+//
+// Replaces a non-Default Dimension in a given Org.
 func NewBillAnalysisCustomDimensionsReplaceRequest(server string, orgId int64, id string, body BillAnalysisCustomDimensionsReplaceJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2483,6 +3013,12 @@ func NewBillAnalysisCustomDimensionsReplaceRequest(server string, orgId int64, i
 }
 
 // NewBillAnalysisCustomDimensionsReplaceRequestWithBody generates requests for BillAnalysisCustomDimensionsReplace with any type of body
+//
+// NewBillAnalysisCustomDimensionsReplaceRequestWithBody replace custom_dimensions
+//
+// OpenAPI documentation:
+//
+// Replaces a non-Default Dimension in a given Org.
 func NewBillAnalysisCustomDimensionsReplaceRequestWithBody(server string, orgId int64, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2526,6 +3062,13 @@ func NewBillAnalysisCustomDimensionsReplaceRequestWithBody(server string, orgId 
 }
 
 // NewBillAnalysisOrgDashboardsIndexRequest generates requests for BillAnalysisOrgDashboardsIndex
+//
+// NewBillAnalysisOrgDashboardsIndexRequest index org_dashboards
+//
+// OpenAPI documentation:
+//
+// Lists all Dashboards for a given Org.
+// Requires user to have `optima:public_dashboard:index` on a billing center within the org.
 func NewBillAnalysisOrgDashboardsIndexRequest(server string, orgId int64, params *BillAnalysisOrgDashboardsIndexParams) (*http.Request, error) {
 	var err error
 
@@ -2599,6 +3142,12 @@ func NewBillAnalysisOrgDashboardsIndexRequest(server string, orgId int64, params
 }
 
 // NewBillAnalysisOrgDashboardsCreateRequest calls the generic BillAnalysisOrgDashboardsCreate builder with application/json body
+//
+// NewBillAnalysisOrgDashboardsCreateRequest create org_dashboards
+//
+// OpenAPI documentation:
+//
+// Creates a Dashboard for a given Org.
 func NewBillAnalysisOrgDashboardsCreateRequest(server string, orgId int64, body BillAnalysisOrgDashboardsCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2610,6 +3159,12 @@ func NewBillAnalysisOrgDashboardsCreateRequest(server string, orgId int64, body 
 }
 
 // NewBillAnalysisOrgDashboardsCreateRequestWithBody generates requests for BillAnalysisOrgDashboardsCreate with any type of body
+//
+// NewBillAnalysisOrgDashboardsCreateRequestWithBody create org_dashboards
+//
+// OpenAPI documentation:
+//
+// Creates a Dashboard for a given Org.
 func NewBillAnalysisOrgDashboardsCreateRequestWithBody(server string, orgId int64, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2646,6 +3201,12 @@ func NewBillAnalysisOrgDashboardsCreateRequestWithBody(server string, orgId int6
 }
 
 // NewBillAnalysisOrgDashboardsDestroyRequest generates requests for BillAnalysisOrgDashboardsDestroy
+//
+// NewBillAnalysisOrgDashboardsDestroyRequest destroy org_dashboards
+//
+// OpenAPI documentation:
+//
+// Destroys a Dashboard for a given Org.
 func NewBillAnalysisOrgDashboardsDestroyRequest(server string, orgId int64, id string) (*http.Request, error) {
 	var err error
 
@@ -2687,6 +3248,13 @@ func NewBillAnalysisOrgDashboardsDestroyRequest(server string, orgId int64, id s
 }
 
 // NewBillAnalysisOrgDashboardsShowRequest generates requests for BillAnalysisOrgDashboardsShow
+//
+// NewBillAnalysisOrgDashboardsShowRequest show org_dashboards
+//
+// OpenAPI documentation:
+//
+// Shows a Dashboard for a given Org.
+// Requires user to have `optima:public_dashboard:show` on a billing center within the org.
 func NewBillAnalysisOrgDashboardsShowRequest(server string, orgId int64, id string) (*http.Request, error) {
 	var err error
 
@@ -2728,6 +3296,12 @@ func NewBillAnalysisOrgDashboardsShowRequest(server string, orgId int64, id stri
 }
 
 // NewBillAnalysisOrgDashboardsReplaceRequest calls the generic BillAnalysisOrgDashboardsReplace builder with application/json body
+//
+// NewBillAnalysisOrgDashboardsReplaceRequest replace org_dashboards
+//
+// OpenAPI documentation:
+//
+// Replaces a specific Dashboard for a given Org.
 func NewBillAnalysisOrgDashboardsReplaceRequest(server string, orgId int64, id string, body BillAnalysisOrgDashboardsReplaceJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2739,6 +3313,12 @@ func NewBillAnalysisOrgDashboardsReplaceRequest(server string, orgId int64, id s
 }
 
 // NewBillAnalysisOrgDashboardsReplaceRequestWithBody generates requests for BillAnalysisOrgDashboardsReplace with any type of body
+//
+// NewBillAnalysisOrgDashboardsReplaceRequestWithBody replace org_dashboards
+//
+// OpenAPI documentation:
+//
+// Replaces a specific Dashboard for a given Org.
 func NewBillAnalysisOrgDashboardsReplaceRequestWithBody(server string, orgId int64, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2782,6 +3362,12 @@ func NewBillAnalysisOrgDashboardsReplaceRequestWithBody(server string, orgId int
 }
 
 // NewBillAnalysisForecastsReportRequest calls the generic BillAnalysisForecastsReport builder with application/json body
+//
+// # NewBillAnalysisForecastsReportRequest report forecasts
+//
+// OpenAPI documentation:
+//
+// Generate a forecast report for the provided dimensions
 func NewBillAnalysisForecastsReportRequest(server string, orgId int64, body BillAnalysisForecastsReportJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2793,6 +3379,12 @@ func NewBillAnalysisForecastsReportRequest(server string, orgId int64, body Bill
 }
 
 // NewBillAnalysisForecastsReportRequestWithBody generates requests for BillAnalysisForecastsReport with any type of body
+//
+// # NewBillAnalysisForecastsReportRequestWithBody report forecasts
+//
+// OpenAPI documentation:
+//
+// Generate a forecast report for the provided dimensions
 func NewBillAnalysisForecastsReportRequestWithBody(server string, orgId int64, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2829,6 +3421,12 @@ func NewBillAnalysisForecastsReportRequestWithBody(server string, orgId int64, c
 }
 
 // NewBillAnalysisCommitmentReallocationSettingShowRequest generates requests for BillAnalysisCommitmentReallocationSettingShow
+//
+// NewBillAnalysisCommitmentReallocationSettingShowRequest show commitment_reallocation_setting
+//
+// OpenAPI documentation:
+//
+// Retrieve the commitment reallocation settings for the org.
 func NewBillAnalysisCommitmentReallocationSettingShowRequest(server string, orgId int64) (*http.Request, error) {
 	var err error
 
@@ -2863,6 +3461,12 @@ func NewBillAnalysisCommitmentReallocationSettingShowRequest(server string, orgI
 }
 
 // NewBillAnalysisCommitmentReallocationSettingUpsertRequest calls the generic BillAnalysisCommitmentReallocationSettingUpsert builder with application/json body
+//
+// NewBillAnalysisCommitmentReallocationSettingUpsertRequest upsert commitment_reallocation_setting
+//
+// OpenAPI documentation:
+//
+// Creates or update the commitment reallocation settings for the org.
 func NewBillAnalysisCommitmentReallocationSettingUpsertRequest(server string, orgId int64, body BillAnalysisCommitmentReallocationSettingUpsertJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2874,6 +3478,12 @@ func NewBillAnalysisCommitmentReallocationSettingUpsertRequest(server string, or
 }
 
 // NewBillAnalysisCommitmentReallocationSettingUpsertRequestWithBody generates requests for BillAnalysisCommitmentReallocationSettingUpsert with any type of body
+//
+// NewBillAnalysisCommitmentReallocationSettingUpsertRequestWithBody upsert commitment_reallocation_setting
+//
+// OpenAPI documentation:
+//
+// Creates or update the commitment reallocation settings for the org.
 func NewBillAnalysisCommitmentReallocationSettingUpsertRequestWithBody(server string, orgId int64, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2910,6 +3520,13 @@ func NewBillAnalysisCommitmentReallocationSettingUpsertRequestWithBody(server st
 }
 
 // NewBillAnalysisCurrencySettingShowRequest generates requests for BillAnalysisCurrencySettingShow
+//
+// NewBillAnalysisCurrencySettingShowRequest show currency_setting
+//
+// OpenAPI documentation:
+//
+// Retrieve the [ISO-4217 currency code](https://en.wikipedia.org/wiki/ISO_4217) for the org.
+// See the [currency setting documentation](https://docs.flexera.com/flexera/EN/Optima/Currency_Support.htm) for more details.
 func NewBillAnalysisCurrencySettingShowRequest(server string, orgId int64) (*http.Request, error) {
 	var err error
 
@@ -2944,6 +3561,13 @@ func NewBillAnalysisCurrencySettingShowRequest(server string, orgId int64) (*htt
 }
 
 // NewBillAnalysisCurrencySettingUpdateRequest calls the generic BillAnalysisCurrencySettingUpdate builder with application/json body
+//
+// NewBillAnalysisCurrencySettingUpdateRequest update currency_setting
+//
+// OpenAPI documentation:
+//
+// Update the [ISO-4217 currency code](https://en.wikipedia.org/wiki/ISO_4217) for the org.
+// See the [currency setting documentation](https://docs.flexera.com/flexera/EN/Optima/Currency_Support.htm) for more details.
 func NewBillAnalysisCurrencySettingUpdateRequest(server string, orgId int64, body BillAnalysisCurrencySettingUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2955,6 +3579,13 @@ func NewBillAnalysisCurrencySettingUpdateRequest(server string, orgId int64, bod
 }
 
 // NewBillAnalysisCurrencySettingUpdateRequestWithBody generates requests for BillAnalysisCurrencySettingUpdate with any type of body
+//
+// NewBillAnalysisCurrencySettingUpdateRequestWithBody update currency_setting
+//
+// OpenAPI documentation:
+//
+// Update the [ISO-4217 currency code](https://en.wikipedia.org/wiki/ISO_4217) for the org.
+// See the [currency setting documentation](https://docs.flexera.com/flexera/EN/Optima/Currency_Support.htm) for more details.
 func NewBillAnalysisCurrencySettingUpdateRequestWithBody(server string, orgId int64, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2991,6 +3622,12 @@ func NewBillAnalysisCurrencySettingUpdateRequestWithBody(server string, orgId in
 }
 
 // NewBillAnalysisCustomDashboardsIndexRequest generates requests for BillAnalysisCustomDashboardsIndex
+//
+// NewBillAnalysisCustomDashboardsIndexRequest index custom_dashboards
+//
+// OpenAPI documentation:
+//
+// Lists all Dashboards for a given Org and User.
 func NewBillAnalysisCustomDashboardsIndexRequest(server string, orgId int64, user int64, params *BillAnalysisCustomDashboardsIndexParams) (*http.Request, error) {
 	var err error
 
@@ -3059,6 +3696,12 @@ func NewBillAnalysisCustomDashboardsIndexRequest(server string, orgId int64, use
 }
 
 // NewBillAnalysisCustomDashboardsCreateRequest calls the generic BillAnalysisCustomDashboardsCreate builder with application/json body
+//
+// NewBillAnalysisCustomDashboardsCreateRequest create custom_dashboards
+//
+// OpenAPI documentation:
+//
+// Creates a Dashboard for a given Org and User.
 func NewBillAnalysisCustomDashboardsCreateRequest(server string, orgId int64, user int64, body BillAnalysisCustomDashboardsCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3070,6 +3713,12 @@ func NewBillAnalysisCustomDashboardsCreateRequest(server string, orgId int64, us
 }
 
 // NewBillAnalysisCustomDashboardsCreateRequestWithBody generates requests for BillAnalysisCustomDashboardsCreate with any type of body
+//
+// NewBillAnalysisCustomDashboardsCreateRequestWithBody create custom_dashboards
+//
+// OpenAPI documentation:
+//
+// Creates a Dashboard for a given Org and User.
 func NewBillAnalysisCustomDashboardsCreateRequestWithBody(server string, orgId int64, user int64, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3113,6 +3762,12 @@ func NewBillAnalysisCustomDashboardsCreateRequestWithBody(server string, orgId i
 }
 
 // NewBillAnalysisCustomDashboardsDestroyRequest generates requests for BillAnalysisCustomDashboardsDestroy
+//
+// NewBillAnalysisCustomDashboardsDestroyRequest destroy custom_dashboards
+//
+// OpenAPI documentation:
+//
+// Destroys a Dashboard for a given Org and User.
 func NewBillAnalysisCustomDashboardsDestroyRequest(server string, orgId int64, user int64, id string) (*http.Request, error) {
 	var err error
 
@@ -3161,6 +3816,12 @@ func NewBillAnalysisCustomDashboardsDestroyRequest(server string, orgId int64, u
 }
 
 // NewBillAnalysisCustomDashboardsShowRequest generates requests for BillAnalysisCustomDashboardsShow
+//
+// NewBillAnalysisCustomDashboardsShowRequest show custom_dashboards
+//
+// OpenAPI documentation:
+//
+// Shows a Dashboard for a given Org and User.
 func NewBillAnalysisCustomDashboardsShowRequest(server string, orgId int64, user int64, id string) (*http.Request, error) {
 	var err error
 
@@ -3209,6 +3870,12 @@ func NewBillAnalysisCustomDashboardsShowRequest(server string, orgId int64, user
 }
 
 // NewBillAnalysisCustomDashboardsReplaceRequest calls the generic BillAnalysisCustomDashboardsReplace builder with application/json body
+//
+// NewBillAnalysisCustomDashboardsReplaceRequest replace custom_dashboards
+//
+// OpenAPI documentation:
+//
+// Replaces a specific Dashboard for a given Org and User.
 func NewBillAnalysisCustomDashboardsReplaceRequest(server string, orgId int64, user int64, id string, body BillAnalysisCustomDashboardsReplaceJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3220,6 +3887,12 @@ func NewBillAnalysisCustomDashboardsReplaceRequest(server string, orgId int64, u
 }
 
 // NewBillAnalysisCustomDashboardsReplaceRequestWithBody generates requests for BillAnalysisCustomDashboardsReplace with any type of body
+//
+// NewBillAnalysisCustomDashboardsReplaceRequestWithBody replace custom_dashboards
+//
+// OpenAPI documentation:
+//
+// Replaces a specific Dashboard for a given Org and User.
 func NewBillAnalysisCustomDashboardsReplaceRequestWithBody(server string, orgId int64, user int64, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3270,6 +3943,12 @@ func NewBillAnalysisCustomDashboardsReplaceRequestWithBody(server string, orgId 
 }
 
 // NewBillAnalysisAnomaliesIndexRequest calls the generic BillAnalysisAnomaliesIndex builder with application/json body
+//
+// # NewBillAnalysisAnomaliesIndexRequest index anomalies
+//
+// OpenAPI documentation:
+//
+// List all anomalies for a given org, filtered by the supported dimensions and metric. The startAt and endAt times are specified in YYYY-MM-DD format. User must have the 'common:org:own' privilege to make this call.
 func NewBillAnalysisAnomaliesIndexRequest(server string, orgId int64, body BillAnalysisAnomaliesIndexJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3281,6 +3960,12 @@ func NewBillAnalysisAnomaliesIndexRequest(server string, orgId int64, body BillA
 }
 
 // NewBillAnalysisAnomaliesIndexRequestWithBody generates requests for BillAnalysisAnomaliesIndex with any type of body
+//
+// # NewBillAnalysisAnomaliesIndexRequestWithBody index anomalies
+//
+// OpenAPI documentation:
+//
+// List all anomalies for a given org, filtered by the supported dimensions and metric. The startAt and endAt times are specified in YYYY-MM-DD format. User must have the 'common:org:own' privilege to make this call.
 func NewBillAnalysisAnomaliesIndexRequestWithBody(server string, orgId int64, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3317,6 +4002,12 @@ func NewBillAnalysisAnomaliesIndexRequestWithBody(server string, orgId int64, co
 }
 
 // NewBillAnalysisAnomaliesAggregatedRequest calls the generic BillAnalysisAnomaliesAggregated builder with application/json body
+//
+// # NewBillAnalysisAnomaliesAggregatedRequest aggregated anomalies
+//
+// OpenAPI documentation:
+//
+// List aggregated anomaly metrics for a given org, filtered by the supported dimensions and metric. The startAt and endAt times are specified in YYYY-MM-DD format. User must have the 'common:org:own' privilege to make this call.
 func NewBillAnalysisAnomaliesAggregatedRequest(server string, orgId int64, body BillAnalysisAnomaliesAggregatedJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3328,6 +4019,12 @@ func NewBillAnalysisAnomaliesAggregatedRequest(server string, orgId int64, body 
 }
 
 // NewBillAnalysisAnomaliesAggregatedRequestWithBody generates requests for BillAnalysisAnomaliesAggregated with any type of body
+//
+// # NewBillAnalysisAnomaliesAggregatedRequestWithBody aggregated anomalies
+//
+// OpenAPI documentation:
+//
+// List aggregated anomaly metrics for a given org, filtered by the supported dimensions and metric. The startAt and endAt times are specified in YYYY-MM-DD format. User must have the 'common:org:own' privilege to make this call.
 func NewBillAnalysisAnomaliesAggregatedRequestWithBody(server string, orgId int64, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3364,6 +4061,12 @@ func NewBillAnalysisAnomaliesAggregatedRequestWithBody(server string, orgId int6
 }
 
 // NewBillAnalysisAnomaliesSummaryRequest generates requests for BillAnalysisAnomaliesSummary
+//
+// # NewBillAnalysisAnomaliesSummaryRequest summary anomalies
+//
+// OpenAPI documentation:
+//
+// Fetch details and time series data for a given org and anomaly ID
 func NewBillAnalysisAnomaliesSummaryRequest(server string, orgId int64, id string) (*http.Request, error) {
 	var err error
 
@@ -3405,6 +4108,12 @@ func NewBillAnalysisAnomaliesSummaryRequest(server string, orgId int64, id strin
 }
 
 // NewBillAnalysisCustomDimensionIndexRequest generates requests for BillAnalysisCustomDimensionIndex
+//
+// # NewBillAnalysisCustomDimensionIndexRequest Index custom dimensions
+//
+// OpenAPI documentation:
+//
+// Lists all custom dimensions in a given organization.
 func NewBillAnalysisCustomDimensionIndexRequest(server string, orgId int64) (*http.Request, error) {
 	var err error
 
@@ -3439,6 +4148,12 @@ func NewBillAnalysisCustomDimensionIndexRequest(server string, orgId int64) (*ht
 }
 
 // NewBillAnalysisCustomDimensionCreateRequest calls the generic BillAnalysisCustomDimensionCreate builder with application/json body
+//
+// # NewBillAnalysisCustomDimensionCreateRequest Creates a custom dimension
+//
+// OpenAPI documentation:
+//
+// Creates a custom dimension in a given organization.
 func NewBillAnalysisCustomDimensionCreateRequest(server string, orgId int64, body BillAnalysisCustomDimensionCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3450,6 +4165,12 @@ func NewBillAnalysisCustomDimensionCreateRequest(server string, orgId int64, bod
 }
 
 // NewBillAnalysisCustomDimensionCreateRequestWithBody generates requests for BillAnalysisCustomDimensionCreate with any type of body
+//
+// # NewBillAnalysisCustomDimensionCreateRequestWithBody Creates a custom dimension
+//
+// OpenAPI documentation:
+//
+// Creates a custom dimension in a given organization.
 func NewBillAnalysisCustomDimensionCreateRequestWithBody(server string, orgId int64, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3486,6 +4207,12 @@ func NewBillAnalysisCustomDimensionCreateRequestWithBody(server string, orgId in
 }
 
 // NewBillAnalysisCustomDimensionDeleteRequest generates requests for BillAnalysisCustomDimensionDelete
+//
+// # NewBillAnalysisCustomDimensionDeleteRequest Destroys a custom dimension
+//
+// OpenAPI documentation:
+//
+// Destroys a non-default custom dimension in a given organization.
 func NewBillAnalysisCustomDimensionDeleteRequest(server string, orgId int64, id string) (*http.Request, error) {
 	var err error
 
@@ -3527,6 +4254,12 @@ func NewBillAnalysisCustomDimensionDeleteRequest(server string, orgId int64, id 
 }
 
 // NewBillAnalysisCustomDimensionShowRequest generates requests for BillAnalysisCustomDimensionShow
+//
+// # NewBillAnalysisCustomDimensionShowRequest Show a custom dimension result
+//
+// OpenAPI documentation:
+//
+// Shows a specified custom dimension in a given organization.
 func NewBillAnalysisCustomDimensionShowRequest(server string, orgId int64, id string) (*http.Request, error) {
 	var err error
 
@@ -3568,6 +4301,12 @@ func NewBillAnalysisCustomDimensionShowRequest(server string, orgId int64, id st
 }
 
 // NewBillAnalysisCustomDimensionUpdateRequest calls the generic BillAnalysisCustomDimensionUpdate builder with application/json body
+//
+// # NewBillAnalysisCustomDimensionUpdateRequest Updates a custom dimension
+//
+// OpenAPI documentation:
+//
+// Updates a non-default custom dimension in a given organization.
 func NewBillAnalysisCustomDimensionUpdateRequest(server string, orgId int64, id string, body BillAnalysisCustomDimensionUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3579,6 +4318,12 @@ func NewBillAnalysisCustomDimensionUpdateRequest(server string, orgId int64, id 
 }
 
 // NewBillAnalysisCustomDimensionUpdateRequestWithBody generates requests for BillAnalysisCustomDimensionUpdate with any type of body
+//
+// # NewBillAnalysisCustomDimensionUpdateRequestWithBody Updates a custom dimension
+//
+// OpenAPI documentation:
+//
+// Updates a non-default custom dimension in a given organization.
 func NewBillAnalysisCustomDimensionUpdateRequestWithBody(server string, orgId int64, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 

@@ -38,17 +38,28 @@ type UobsOkResponseValidationResult struct {
 	Values *[]UobsValidationResult `json:"values,omitempty"`
 }
 
+// UobsListConnectorsUobsV1OrgsOrgIdCloudConnectorsGetResponse contains the HTTP response and any decoded response body for UobsListConnectorsUobsV1OrgsOrgIdCloudConnectorsGet.
 type UobsListConnectorsUobsV1OrgsOrgIdCloudConnectorsGetResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *UobsOkResponseAny
-	JSON400      *UobsErrorResponse
-	JSON401      *UobsErrorResponse
-	JSON403      *UobsErrorResponse
-	JSON404      *UobsErrorResponse
-	JSON429      *UobsErrorResponse
-	JSON500      *UobsErrorResponse
-	JSON502      *UobsErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *UobsOkResponseAny
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *UobsErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *UobsErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *UobsErrorResponse
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *UobsErrorResponse
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *UobsErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *UobsErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *UobsErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -75,17 +86,28 @@ func (r UobsListConnectorsUobsV1OrgsOrgIdCloudConnectorsGetResponse) ContentType
 	return ""
 }
 
+// UobsGetConnectorsCountUobsV1OrgsOrgIdCloudConnectorsCountGetResponse contains the HTTP response and any decoded response body for UobsGetConnectorsCountUobsV1OrgsOrgIdCloudConnectorsCountGet.
 type UobsGetConnectorsCountUobsV1OrgsOrgIdCloudConnectorsCountGetResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *UobsOkResponseAny
-	JSON400      *UobsErrorResponse
-	JSON401      *UobsErrorResponse
-	JSON403      *UobsErrorResponse
-	JSON404      *UobsErrorResponse
-	JSON429      *UobsErrorResponse
-	JSON500      *UobsErrorResponse
-	JSON502      *UobsErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *UobsOkResponseAny
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *UobsErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *UobsErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *UobsErrorResponse
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *UobsErrorResponse
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *UobsErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *UobsErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *UobsErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -112,17 +134,28 @@ func (r UobsGetConnectorsCountUobsV1OrgsOrgIdCloudConnectorsCountGetResponse) Co
 	return ""
 }
 
+// UobsGetConnectorStatusUobsV1OrgsOrgIdCloudConnectorsStatusGetResponse contains the HTTP response and any decoded response body for UobsGetConnectorStatusUobsV1OrgsOrgIdCloudConnectorsStatusGet.
 type UobsGetConnectorStatusUobsV1OrgsOrgIdCloudConnectorsStatusGetResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *UobsOkResponseAny
-	JSON400      *UobsErrorResponse
-	JSON401      *UobsErrorResponse
-	JSON403      *UobsErrorResponse
-	JSON404      *UobsErrorResponse
-	JSON429      *UobsErrorResponse
-	JSON500      *UobsErrorResponse
-	JSON502      *UobsErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *UobsOkResponseAny
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *UobsErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *UobsErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *UobsErrorResponse
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *UobsErrorResponse
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *UobsErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *UobsErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *UobsErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -149,17 +182,28 @@ func (r UobsGetConnectorStatusUobsV1OrgsOrgIdCloudConnectorsStatusGetResponse) C
 	return ""
 }
 
+// UobsGetConnectorUobsV1OrgsOrgIdCloudConnectorsIdentifierGetResponse contains the HTTP response and any decoded response body for UobsGetConnectorUobsV1OrgsOrgIdCloudConnectorsIdentifierGet.
 type UobsGetConnectorUobsV1OrgsOrgIdCloudConnectorsIdentifierGetResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *UobsOkResponseAny
-	JSON400      *UobsErrorResponse
-	JSON401      *UobsErrorResponse
-	JSON403      *UobsErrorResponse
-	JSON404      *UobsErrorResponse
-	JSON429      *UobsErrorResponse
-	JSON500      *UobsErrorResponse
-	JSON502      *UobsErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *UobsOkResponseAny
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *UobsErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *UobsErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *UobsErrorResponse
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *UobsErrorResponse
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *UobsErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *UobsErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *UobsErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -186,17 +230,28 @@ func (r UobsGetConnectorUobsV1OrgsOrgIdCloudConnectorsIdentifierGetResponse) Con
 	return ""
 }
 
+// UobsValidateDatabricksUobsV1OrgsOrgIdCloudDatabricksValidatePostResponse contains the HTTP response and any decoded response body for UobsValidateDatabricksUobsV1OrgsOrgIdCloudDatabricksValidatePost.
 type UobsValidateDatabricksUobsV1OrgsOrgIdCloudDatabricksValidatePostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *UobsOkResponseValidationResult
-	JSON400      *UobsErrorResponse
-	JSON401      *UobsErrorResponse
-	JSON403      *UobsErrorResponse
-	JSON404      *UobsErrorResponse
-	JSON429      *UobsErrorResponse
-	JSON500      *UobsErrorResponse
-	JSON502      *UobsErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *UobsOkResponseValidationResult
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *UobsErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *UobsErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *UobsErrorResponse
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *UobsErrorResponse
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *UobsErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *UobsErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *UobsErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -223,17 +278,28 @@ func (r UobsValidateDatabricksUobsV1OrgsOrgIdCloudDatabricksValidatePostResponse
 	return ""
 }
 
+// UobsTriggerOnboardingDeleteUobsV1OrgsOrgIdCloudOnboardingDeleteResponse contains the HTTP response and any decoded response body for UobsTriggerOnboardingDeleteUobsV1OrgsOrgIdCloudOnboardingDelete.
 type UobsTriggerOnboardingDeleteUobsV1OrgsOrgIdCloudOnboardingDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON202      *UobsOkResponseAny
-	JSON400      *UobsErrorResponse
-	JSON401      *UobsErrorResponse
-	JSON403      *UobsErrorResponse
-	JSON404      *UobsErrorResponse
-	JSON429      *UobsErrorResponse
-	JSON500      *UobsErrorResponse
-	JSON502      *UobsErrorResponse
+	// JSON202 contains the decoded response for the matching status and content type.
+	JSON202 *UobsOkResponseAny
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *UobsErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *UobsErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *UobsErrorResponse
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *UobsErrorResponse
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *UobsErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *UobsErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *UobsErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -260,15 +326,24 @@ func (r UobsTriggerOnboardingDeleteUobsV1OrgsOrgIdCloudOnboardingDeleteResponse)
 	return ""
 }
 
+// UobsTriggerOnboardingPostDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksPostResponse contains the HTTP response and any decoded response body for UobsTriggerOnboardingPostDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksPost.
 type UobsTriggerOnboardingPostDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksPostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON202      *UobsOkResponseAny
-	JSON401      *UobsErrorResponse
-	JSON403      *UobsErrorResponse
-	JSON404      *UobsErrorResponse
-	JSON429      *UobsErrorResponse
-	JSON500      *UobsErrorResponse
+	// JSON202 contains the decoded response for the matching status and content type.
+	JSON202 *UobsOkResponseAny
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *UobsErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *UobsErrorResponse
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *UobsErrorResponse
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *UobsErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *UobsErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -295,14 +370,22 @@ func (r UobsTriggerOnboardingPostDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabri
 	return ""
 }
 
+// UobsTriggerOnboardingPutDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksConnectorIdPutResponse contains the HTTP response and any decoded response body for UobsTriggerOnboardingPutDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksConnectorIdPut.
 type UobsTriggerOnboardingPutDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksConnectorIdPutResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON202      *UobsOkResponseAny
-	JSON401      *UobsErrorResponse
-	JSON403      *UobsErrorResponse
-	JSON429      *UobsErrorResponse
-	JSON500      *UobsErrorResponse
+	// JSON202 contains the decoded response for the matching status and content type.
+	JSON202 *UobsOkResponseAny
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *UobsErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *UobsErrorResponse
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *UobsErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *UobsErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -329,17 +412,28 @@ func (r UobsTriggerOnboardingPutDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabric
 	return ""
 }
 
+// UobsTriggerOnboardingPostGcpUobsV1OrgsOrgIdCloudOnboardingGcpPostResponse contains the HTTP response and any decoded response body for UobsTriggerOnboardingPostGcpUobsV1OrgsOrgIdCloudOnboardingGcpPost.
 type UobsTriggerOnboardingPostGcpUobsV1OrgsOrgIdCloudOnboardingGcpPostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON202      *UobsOkResponseAny
-	JSON400      *UobsErrorResponse
-	JSON401      *UobsErrorResponse
-	JSON403      *UobsErrorResponse
-	JSON404      *UobsErrorResponse
-	JSON429      *UobsErrorResponse
-	JSON500      *UobsErrorResponse
-	JSON502      *UobsErrorResponse
+	// JSON202 contains the decoded response for the matching status and content type.
+	JSON202 *UobsOkResponseAny
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *UobsErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *UobsErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *UobsErrorResponse
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *UobsErrorResponse
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *UobsErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *UobsErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *UobsErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -366,17 +460,28 @@ func (r UobsTriggerOnboardingPostGcpUobsV1OrgsOrgIdCloudOnboardingGcpPostRespons
 	return ""
 }
 
+// UobsTriggerOnboardingPutGcpUobsV1OrgsOrgIdCloudOnboardingGcpConnectorIdPutResponse contains the HTTP response and any decoded response body for UobsTriggerOnboardingPutGcpUobsV1OrgsOrgIdCloudOnboardingGcpConnectorIdPut.
 type UobsTriggerOnboardingPutGcpUobsV1OrgsOrgIdCloudOnboardingGcpConnectorIdPutResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON202      *UobsOkResponseAny
-	JSON400      *UobsErrorResponse
-	JSON401      *UobsErrorResponse
-	JSON403      *UobsErrorResponse
-	JSON404      *UobsErrorResponse
-	JSON429      *UobsErrorResponse
-	JSON500      *UobsErrorResponse
-	JSON502      *UobsErrorResponse
+	// JSON202 contains the decoded response for the matching status and content type.
+	JSON202 *UobsOkResponseAny
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *UobsErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *UobsErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *UobsErrorResponse
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *UobsErrorResponse
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *UobsErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *UobsErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *UobsErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -403,17 +508,28 @@ func (r UobsTriggerOnboardingPutGcpUobsV1OrgsOrgIdCloudOnboardingGcpConnectorIdP
 	return ""
 }
 
+// UobsTriggerOnboardingPostSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakePostResponse contains the HTTP response and any decoded response body for UobsTriggerOnboardingPostSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakePost.
 type UobsTriggerOnboardingPostSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakePostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON202      *UobsOkResponseAny
-	JSON400      *UobsErrorResponse
-	JSON401      *UobsErrorResponse
-	JSON403      *UobsErrorResponse
-	JSON404      *UobsErrorResponse
-	JSON429      *UobsErrorResponse
-	JSON500      *UobsErrorResponse
-	JSON502      *UobsErrorResponse
+	// JSON202 contains the decoded response for the matching status and content type.
+	JSON202 *UobsOkResponseAny
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *UobsErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *UobsErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *UobsErrorResponse
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *UobsErrorResponse
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *UobsErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *UobsErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *UobsErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -440,16 +556,26 @@ func (r UobsTriggerOnboardingPostSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflak
 	return ""
 }
 
+// UobsTriggerOnboardingPutSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdPutResponse contains the HTTP response and any decoded response body for UobsTriggerOnboardingPutSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdPut.
 type UobsTriggerOnboardingPutSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdPutResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON202      *UobsOkResponseAny
-	JSON400      *UobsErrorResponse
-	JSON401      *UobsErrorResponse
-	JSON403      *UobsErrorResponse
-	JSON429      *UobsErrorResponse
-	JSON500      *UobsErrorResponse
-	JSON502      *UobsErrorResponse
+	// JSON202 contains the decoded response for the matching status and content type.
+	JSON202 *UobsOkResponseAny
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *UobsErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *UobsErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *UobsErrorResponse
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *UobsErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *UobsErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *UobsErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -476,16 +602,26 @@ func (r UobsTriggerOnboardingPutSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflake
 	return ""
 }
 
+// UobsTriggerCollectSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdCollectPostResponse contains the HTTP response and any decoded response body for UobsTriggerCollectSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdCollectPost.
 type UobsTriggerCollectSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdCollectPostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON202      *UobsOkResponseAny
-	JSON400      *UobsErrorResponse
-	JSON401      *UobsErrorResponse
-	JSON403      *UobsErrorResponse
-	JSON429      *UobsErrorResponse
-	JSON500      *UobsErrorResponse
-	JSON502      *UobsErrorResponse
+	// JSON202 contains the decoded response for the matching status and content type.
+	JSON202 *UobsOkResponseAny
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *UobsErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *UobsErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *UobsErrorResponse
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *UobsErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *UobsErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *UobsErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -512,17 +648,28 @@ func (r UobsTriggerCollectSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnec
 	return ""
 }
 
+// UobsValidateSnowflakeUobsV1OrgsOrgIdCloudSnowflakeValidatePostResponse contains the HTTP response and any decoded response body for UobsValidateSnowflakeUobsV1OrgsOrgIdCloudSnowflakeValidatePost.
 type UobsValidateSnowflakeUobsV1OrgsOrgIdCloudSnowflakeValidatePostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *UobsOkResponseValidationResult
-	JSON400      *UobsErrorResponse
-	JSON401      *UobsErrorResponse
-	JSON403      *UobsErrorResponse
-	JSON404      *UobsErrorResponse
-	JSON429      *UobsErrorResponse
-	JSON500      *UobsErrorResponse
-	JSON502      *UobsErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *UobsOkResponseValidationResult
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *UobsErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *UobsErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *UobsErrorResponse
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *UobsErrorResponse
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *UobsErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *UobsErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *UobsErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -549,17 +696,28 @@ func (r UobsValidateSnowflakeUobsV1OrgsOrgIdCloudSnowflakeValidatePostResponse) 
 	return ""
 }
 
+// UobsListConnectorsUobsV1OrgsOrgIdSaasConnectorsGetResponse contains the HTTP response and any decoded response body for UobsListConnectorsUobsV1OrgsOrgIdSaasConnectorsGet.
 type UobsListConnectorsUobsV1OrgsOrgIdSaasConnectorsGetResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *UobsOkResponseSaasConnectorRead
-	JSON400      *UobsErrorResponse
-	JSON401      *UobsErrorResponse
-	JSON403      *UobsErrorResponse
-	JSON404      *UobsErrorResponse
-	JSON429      *UobsErrorResponse
-	JSON500      *UobsErrorResponse
-	JSON502      *UobsErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *UobsOkResponseSaasConnectorRead
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *UobsErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *UobsErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *UobsErrorResponse
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *UobsErrorResponse
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *UobsErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *UobsErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *UobsErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -586,17 +744,28 @@ func (r UobsListConnectorsUobsV1OrgsOrgIdSaasConnectorsGetResponse) ContentType(
 	return ""
 }
 
+// UobsGetConnectorsCountUobsV1OrgsOrgIdSaasConnectorsCountGetResponse contains the HTTP response and any decoded response body for UobsGetConnectorsCountUobsV1OrgsOrgIdSaasConnectorsCountGet.
 type UobsGetConnectorsCountUobsV1OrgsOrgIdSaasConnectorsCountGetResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *UobsOkResponseAny
-	JSON400      *UobsErrorResponse
-	JSON401      *UobsErrorResponse
-	JSON403      *UobsErrorResponse
-	JSON404      *UobsErrorResponse
-	JSON429      *UobsErrorResponse
-	JSON500      *UobsErrorResponse
-	JSON502      *UobsErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *UobsOkResponseAny
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *UobsErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *UobsErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *UobsErrorResponse
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *UobsErrorResponse
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *UobsErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *UobsErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *UobsErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -623,17 +792,28 @@ func (r UobsGetConnectorsCountUobsV1OrgsOrgIdSaasConnectorsCountGetResponse) Con
 	return ""
 }
 
+// UobsGetConnectorStatusUobsV1OrgsOrgIdSaasConnectorsStatusGetResponse contains the HTTP response and any decoded response body for UobsGetConnectorStatusUobsV1OrgsOrgIdSaasConnectorsStatusGet.
 type UobsGetConnectorStatusUobsV1OrgsOrgIdSaasConnectorsStatusGetResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *UobsOkResponseAny
-	JSON400      *UobsErrorResponse
-	JSON401      *UobsErrorResponse
-	JSON403      *UobsErrorResponse
-	JSON404      *UobsErrorResponse
-	JSON429      *UobsErrorResponse
-	JSON500      *UobsErrorResponse
-	JSON502      *UobsErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *UobsOkResponseAny
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *UobsErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *UobsErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *UobsErrorResponse
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *UobsErrorResponse
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *UobsErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *UobsErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *UobsErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -660,17 +840,28 @@ func (r UobsGetConnectorStatusUobsV1OrgsOrgIdSaasConnectorsStatusGetResponse) Co
 	return ""
 }
 
+// UobsGetConnectorUobsV1OrgsOrgIdSaasConnectorsIdentifierGetResponse contains the HTTP response and any decoded response body for UobsGetConnectorUobsV1OrgsOrgIdSaasConnectorsIdentifierGet.
 type UobsGetConnectorUobsV1OrgsOrgIdSaasConnectorsIdentifierGetResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *UobsOkResponseSaasConnectorRead
-	JSON400      *UobsErrorResponse
-	JSON401      *UobsErrorResponse
-	JSON403      *UobsErrorResponse
-	JSON404      *UobsErrorResponse
-	JSON429      *UobsErrorResponse
-	JSON500      *UobsErrorResponse
-	JSON502      *UobsErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *UobsOkResponseSaasConnectorRead
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *UobsErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *UobsErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *UobsErrorResponse
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *UobsErrorResponse
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *UobsErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *UobsErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *UobsErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -697,17 +888,28 @@ func (r UobsGetConnectorUobsV1OrgsOrgIdSaasConnectorsIdentifierGetResponse) Cont
 	return ""
 }
 
+// UobsCreateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingPostResponse contains the HTTP response and any decoded response body for UobsCreateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingPost.
 type UobsCreateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingPostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON202      *UobsOkResponseAny
-	JSON400      *UobsErrorResponse
-	JSON401      *UobsErrorResponse
-	JSON403      *UobsErrorResponse
-	JSON404      *UobsErrorResponse
-	JSON429      *UobsErrorResponse
-	JSON500      *UobsErrorResponse
-	JSON502      *UobsErrorResponse
+	// JSON202 contains the decoded response for the matching status and content type.
+	JSON202 *UobsOkResponseAny
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *UobsErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *UobsErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *UobsErrorResponse
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *UobsErrorResponse
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *UobsErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *UobsErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *UobsErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -734,17 +936,28 @@ func (r UobsCreateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingPostResponse) Conte
 	return ""
 }
 
+// UobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboardingValidatePostResponse contains the HTTP response and any decoded response body for UobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboardingValidatePost.
 type UobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboardingValidatePostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *UobsOkResponseValidationResult
-	JSON400      *UobsErrorResponse
-	JSON401      *UobsErrorResponse
-	JSON403      *UobsErrorResponse
-	JSON404      *UobsErrorResponse
-	JSON429      *UobsErrorResponse
-	JSON500      *UobsErrorResponse
-	JSON502      *UobsErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *UobsOkResponseValidationResult
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *UobsErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *UobsErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *UobsErrorResponse
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *UobsErrorResponse
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *UobsErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *UobsErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *UobsErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -771,17 +984,28 @@ func (r UobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboardingValidatePostRespo
 	return ""
 }
 
+// UobsDeleteSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdDeleteResponse contains the HTTP response and any decoded response body for UobsDeleteSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdDelete.
 type UobsDeleteSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON202      *UobsOkResponseAny
-	JSON400      *UobsErrorResponse
-	JSON401      *UobsErrorResponse
-	JSON403      *UobsErrorResponse
-	JSON404      *UobsErrorResponse
-	JSON429      *UobsErrorResponse
-	JSON500      *UobsErrorResponse
-	JSON502      *UobsErrorResponse
+	// JSON202 contains the decoded response for the matching status and content type.
+	JSON202 *UobsOkResponseAny
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *UobsErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *UobsErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *UobsErrorResponse
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *UobsErrorResponse
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *UobsErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *UobsErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *UobsErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -808,17 +1032,28 @@ func (r UobsDeleteSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdDeleteRe
 	return ""
 }
 
+// UobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdPutResponse contains the HTTP response and any decoded response body for UobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdPut.
 type UobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdPutResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON202      *UobsOkResponseAny
-	JSON400      *UobsErrorResponse
-	JSON401      *UobsErrorResponse
-	JSON403      *UobsErrorResponse
-	JSON404      *UobsErrorResponse
-	JSON429      *UobsErrorResponse
-	JSON500      *UobsErrorResponse
-	JSON502      *UobsErrorResponse
+	// JSON202 contains the decoded response for the matching status and content type.
+	JSON202 *UobsOkResponseAny
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *UobsErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *UobsErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *UobsErrorResponse
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *UobsErrorResponse
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *UobsErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *UobsErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *UobsErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -845,17 +1080,28 @@ func (r UobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdPutRespo
 	return ""
 }
 
+// UobsCollectSaasConnectorUobsV1OrgsOrgIdSaasOnboardingConnectorIdCollectPostResponse contains the HTTP response and any decoded response body for UobsCollectSaasConnectorUobsV1OrgsOrgIdSaasOnboardingConnectorIdCollectPost.
 type UobsCollectSaasConnectorUobsV1OrgsOrgIdSaasOnboardingConnectorIdCollectPostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON202      *UobsOkResponseAny
-	JSON400      *UobsErrorResponse
-	JSON401      *UobsErrorResponse
-	JSON403      *UobsErrorResponse
-	JSON404      *UobsErrorResponse
-	JSON429      *UobsErrorResponse
-	JSON500      *UobsErrorResponse
-	JSON502      *UobsErrorResponse
+	// JSON202 contains the decoded response for the matching status and content type.
+	JSON202 *UobsOkResponseAny
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *UobsErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *UobsErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *UobsErrorResponse
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *UobsErrorResponse
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *UobsErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *UobsErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *UobsErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -883,6 +1129,12 @@ func (r UobsCollectSaasConnectorUobsV1OrgsOrgIdSaasOnboardingConnectorIdCollectP
 }
 
 // UobsListConnectorsUobsV1OrgsOrgIdCloudConnectorsGetWithResponse request returning *UobsListConnectorsUobsV1OrgsOrgIdCloudConnectorsGetResponse
+//
+// # UobsListConnectorsUobsV1OrgsOrgIdCloudConnectorsGetWithResponse List connectors for cloud Accounts in the Organization
+//
+// OpenAPI documentation:
+//
+// List all connectors for the organization with optional filtering
 func (c *ClientWithResponses) UobsListConnectorsUobsV1OrgsOrgIdCloudConnectorsGetWithResponse(ctx context.Context, orgId string, params *UobsListConnectorsUobsV1OrgsOrgIdCloudConnectorsGetParams, reqEditors ...RequestEditorFn) (*UobsListConnectorsUobsV1OrgsOrgIdCloudConnectorsGetResponse, error) {
 	rsp, err := c.UobsListConnectorsUobsV1OrgsOrgIdCloudConnectorsGet(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -892,6 +1144,12 @@ func (c *ClientWithResponses) UobsListConnectorsUobsV1OrgsOrgIdCloudConnectorsGe
 }
 
 // UobsGetConnectorsCountUobsV1OrgsOrgIdCloudConnectorsCountGetWithResponse request returning *UobsGetConnectorsCountUobsV1OrgsOrgIdCloudConnectorsCountGetResponse
+//
+// # UobsGetConnectorsCountUobsV1OrgsOrgIdCloudConnectorsCountGetWithResponse Get connectors count by provider
+//
+// OpenAPI documentation:
+//
+// Get count of connectors grouped by provider for the organization
 func (c *ClientWithResponses) UobsGetConnectorsCountUobsV1OrgsOrgIdCloudConnectorsCountGetWithResponse(ctx context.Context, orgId string, reqEditors ...RequestEditorFn) (*UobsGetConnectorsCountUobsV1OrgsOrgIdCloudConnectorsCountGetResponse, error) {
 	rsp, err := c.UobsGetConnectorsCountUobsV1OrgsOrgIdCloudConnectorsCountGet(ctx, orgId, reqEditors...)
 	if err != nil {
@@ -901,6 +1159,12 @@ func (c *ClientWithResponses) UobsGetConnectorsCountUobsV1OrgsOrgIdCloudConnecto
 }
 
 // UobsGetConnectorStatusUobsV1OrgsOrgIdCloudConnectorsStatusGetWithResponse request returning *UobsGetConnectorStatusUobsV1OrgsOrgIdCloudConnectorsStatusGetResponse
+//
+// # UobsGetConnectorStatusUobsV1OrgsOrgIdCloudConnectorsStatusGetWithResponse Get status for all enabled products for a given connector
+//
+// OpenAPI documentation:
+//
+// Get status for all enabled products for a given connector along with errors, if any.
 func (c *ClientWithResponses) UobsGetConnectorStatusUobsV1OrgsOrgIdCloudConnectorsStatusGetWithResponse(ctx context.Context, orgId string, params *UobsGetConnectorStatusUobsV1OrgsOrgIdCloudConnectorsStatusGetParams, reqEditors ...RequestEditorFn) (*UobsGetConnectorStatusUobsV1OrgsOrgIdCloudConnectorsStatusGetResponse, error) {
 	rsp, err := c.UobsGetConnectorStatusUobsV1OrgsOrgIdCloudConnectorsStatusGet(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -910,6 +1174,12 @@ func (c *ClientWithResponses) UobsGetConnectorStatusUobsV1OrgsOrgIdCloudConnecto
 }
 
 // UobsGetConnectorUobsV1OrgsOrgIdCloudConnectorsIdentifierGetWithResponse request returning *UobsGetConnectorUobsV1OrgsOrgIdCloudConnectorsIdentifierGetResponse
+//
+// # UobsGetConnectorUobsV1OrgsOrgIdCloudConnectorsIdentifierGetWithResponse Get information about a onboarded connector
+//
+// OpenAPI documentation:
+//
+// Retrieve a connector by its identifier
 func (c *ClientWithResponses) UobsGetConnectorUobsV1OrgsOrgIdCloudConnectorsIdentifierGetWithResponse(ctx context.Context, orgId string, identifier string, reqEditors ...RequestEditorFn) (*UobsGetConnectorUobsV1OrgsOrgIdCloudConnectorsIdentifierGetResponse, error) {
 	rsp, err := c.UobsGetConnectorUobsV1OrgsOrgIdCloudConnectorsIdentifierGet(ctx, orgId, identifier, reqEditors...)
 	if err != nil {
@@ -919,6 +1189,12 @@ func (c *ClientWithResponses) UobsGetConnectorUobsV1OrgsOrgIdCloudConnectorsIden
 }
 
 // UobsValidateDatabricksUobsV1OrgsOrgIdCloudDatabricksValidatePostWithBodyWithResponse request with arbitrary body returning *UobsValidateDatabricksUobsV1OrgsOrgIdCloudDatabricksValidatePostResponse
+//
+// UobsValidateDatabricksUobsV1OrgsOrgIdCloudDatabricksValidatePostWithBodyWithResponse Databricks Onboarding: Validate connection
+//
+// OpenAPI documentation:
+//
+// Synchronously test **submitted** Databricks credentials and configuration. Returns HTTP 200 for every outcome: `success:true` when Databricks accepts them, otherwise `success:false` with the vendor HTTP `code` (or 502 unreachable / 504 timeout), a normalized `reason` and a specific `detail`. A malformed body is a 422.
 func (c *ClientWithResponses) UobsValidateDatabricksUobsV1OrgsOrgIdCloudDatabricksValidatePostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UobsValidateDatabricksUobsV1OrgsOrgIdCloudDatabricksValidatePostResponse, error) {
 	rsp, err := c.UobsValidateDatabricksUobsV1OrgsOrgIdCloudDatabricksValidatePostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -927,6 +1203,11 @@ func (c *ClientWithResponses) UobsValidateDatabricksUobsV1OrgsOrgIdCloudDatabric
 	return ParseUobsValidateDatabricksUobsV1OrgsOrgIdCloudDatabricksValidatePostResponse(rsp)
 }
 
+// UobsValidateDatabricksUobsV1OrgsOrgIdCloudDatabricksValidatePostWithResponse Databricks Onboarding: Validate connection
+//
+// OpenAPI documentation:
+//
+// Synchronously test **submitted** Databricks credentials and configuration. Returns HTTP 200 for every outcome: `success:true` when Databricks accepts them, otherwise `success:false` with the vendor HTTP `code` (or 502 unreachable / 504 timeout), a normalized `reason` and a specific `detail`. A malformed body is a 422.
 func (c *ClientWithResponses) UobsValidateDatabricksUobsV1OrgsOrgIdCloudDatabricksValidatePostWithResponse(ctx context.Context, orgId string, body UobsValidateDatabricksUobsV1OrgsOrgIdCloudDatabricksValidatePostJSONRequestBody, reqEditors ...RequestEditorFn) (*UobsValidateDatabricksUobsV1OrgsOrgIdCloudDatabricksValidatePostResponse, error) {
 	rsp, err := c.UobsValidateDatabricksUobsV1OrgsOrgIdCloudDatabricksValidatePost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -936,6 +1217,12 @@ func (c *ClientWithResponses) UobsValidateDatabricksUobsV1OrgsOrgIdCloudDatabric
 }
 
 // UobsTriggerOnboardingDeleteUobsV1OrgsOrgIdCloudOnboardingDeleteWithResponse request returning *UobsTriggerOnboardingDeleteUobsV1OrgsOrgIdCloudOnboardingDeleteResponse
+//
+// UobsTriggerOnboardingDeleteUobsV1OrgsOrgIdCloudOnboardingDeleteWithResponse Onboarding: Delete
+//
+// OpenAPI documentation:
+//
+// Remove an existing cloud connector for AWS, Azure, GCP, Snowflake, or Databricks.
 func (c *ClientWithResponses) UobsTriggerOnboardingDeleteUobsV1OrgsOrgIdCloudOnboardingDeleteWithResponse(ctx context.Context, orgId string, params *UobsTriggerOnboardingDeleteUobsV1OrgsOrgIdCloudOnboardingDeleteParams, reqEditors ...RequestEditorFn) (*UobsTriggerOnboardingDeleteUobsV1OrgsOrgIdCloudOnboardingDeleteResponse, error) {
 	rsp, err := c.UobsTriggerOnboardingDeleteUobsV1OrgsOrgIdCloudOnboardingDelete(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -945,6 +1232,12 @@ func (c *ClientWithResponses) UobsTriggerOnboardingDeleteUobsV1OrgsOrgIdCloudOnb
 }
 
 // UobsTriggerOnboardingPostDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksPostWithBodyWithResponse request with arbitrary body returning *UobsTriggerOnboardingPostDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksPostResponse
+//
+// UobsTriggerOnboardingPostDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksPostWithBodyWithResponse Onboarding Databricks: Create
+//
+// OpenAPI documentation:
+//
+// Onboard a new Databricks connector. The service principal client secret is stored by the subscriber and never echoed back.
 func (c *ClientWithResponses) UobsTriggerOnboardingPostDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksPostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UobsTriggerOnboardingPostDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksPostResponse, error) {
 	rsp, err := c.UobsTriggerOnboardingPostDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksPostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -953,6 +1246,11 @@ func (c *ClientWithResponses) UobsTriggerOnboardingPostDatabricksUobsV1OrgsOrgId
 	return ParseUobsTriggerOnboardingPostDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksPostResponse(rsp)
 }
 
+// UobsTriggerOnboardingPostDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksPostWithResponse Onboarding Databricks: Create
+//
+// OpenAPI documentation:
+//
+// Onboard a new Databricks connector. The service principal client secret is stored by the subscriber and never echoed back.
 func (c *ClientWithResponses) UobsTriggerOnboardingPostDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksPostWithResponse(ctx context.Context, orgId string, body UobsTriggerOnboardingPostDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksPostJSONRequestBody, reqEditors ...RequestEditorFn) (*UobsTriggerOnboardingPostDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksPostResponse, error) {
 	rsp, err := c.UobsTriggerOnboardingPostDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksPost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -962,6 +1260,12 @@ func (c *ClientWithResponses) UobsTriggerOnboardingPostDatabricksUobsV1OrgsOrgId
 }
 
 // UobsTriggerOnboardingPutDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksConnectorIdPutWithBodyWithResponse request with arbitrary body returning *UobsTriggerOnboardingPutDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksConnectorIdPutResponse
+//
+// UobsTriggerOnboardingPutDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksConnectorIdPutWithBodyWithResponse Onboarding Databricks: Update
+//
+// OpenAPI documentation:
+//
+// Update an existing Databricks connector. Supply `ClientId` and `ClientSecret` together to rotate the stored credential. `AccountId` cannot be changed.
 func (c *ClientWithResponses) UobsTriggerOnboardingPutDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksConnectorIdPutWithBodyWithResponse(ctx context.Context, orgId string, connectorId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UobsTriggerOnboardingPutDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksConnectorIdPutResponse, error) {
 	rsp, err := c.UobsTriggerOnboardingPutDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksConnectorIdPutWithBody(ctx, orgId, connectorId, contentType, body, reqEditors...)
 	if err != nil {
@@ -970,6 +1274,11 @@ func (c *ClientWithResponses) UobsTriggerOnboardingPutDatabricksUobsV1OrgsOrgIdC
 	return ParseUobsTriggerOnboardingPutDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksConnectorIdPutResponse(rsp)
 }
 
+// UobsTriggerOnboardingPutDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksConnectorIdPutWithResponse Onboarding Databricks: Update
+//
+// OpenAPI documentation:
+//
+// Update an existing Databricks connector. Supply `ClientId` and `ClientSecret` together to rotate the stored credential. `AccountId` cannot be changed.
 func (c *ClientWithResponses) UobsTriggerOnboardingPutDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksConnectorIdPutWithResponse(ctx context.Context, orgId string, connectorId string, body UobsTriggerOnboardingPutDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksConnectorIdPutJSONRequestBody, reqEditors ...RequestEditorFn) (*UobsTriggerOnboardingPutDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksConnectorIdPutResponse, error) {
 	rsp, err := c.UobsTriggerOnboardingPutDatabricksUobsV1OrgsOrgIdCloudOnboardingDatabricksConnectorIdPut(ctx, orgId, connectorId, body, reqEditors...)
 	if err != nil {
@@ -979,6 +1288,12 @@ func (c *ClientWithResponses) UobsTriggerOnboardingPutDatabricksUobsV1OrgsOrgIdC
 }
 
 // UobsTriggerOnboardingPostGcpUobsV1OrgsOrgIdCloudOnboardingGcpPostWithBodyWithResponse request with arbitrary body returning *UobsTriggerOnboardingPostGcpUobsV1OrgsOrgIdCloudOnboardingGcpPostResponse
+//
+// UobsTriggerOnboardingPostGcpUobsV1OrgsOrgIdCloudOnboardingGcpPostWithBodyWithResponse Onboarding GCP: Create
+//
+// OpenAPI documentation:
+//
+// Onboard a new GCP bill connect connector.
 func (c *ClientWithResponses) UobsTriggerOnboardingPostGcpUobsV1OrgsOrgIdCloudOnboardingGcpPostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UobsTriggerOnboardingPostGcpUobsV1OrgsOrgIdCloudOnboardingGcpPostResponse, error) {
 	rsp, err := c.UobsTriggerOnboardingPostGcpUobsV1OrgsOrgIdCloudOnboardingGcpPostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -987,6 +1302,11 @@ func (c *ClientWithResponses) UobsTriggerOnboardingPostGcpUobsV1OrgsOrgIdCloudOn
 	return ParseUobsTriggerOnboardingPostGcpUobsV1OrgsOrgIdCloudOnboardingGcpPostResponse(rsp)
 }
 
+// UobsTriggerOnboardingPostGcpUobsV1OrgsOrgIdCloudOnboardingGcpPostWithResponse Onboarding GCP: Create
+//
+// OpenAPI documentation:
+//
+// Onboard a new GCP bill connect connector.
 func (c *ClientWithResponses) UobsTriggerOnboardingPostGcpUobsV1OrgsOrgIdCloudOnboardingGcpPostWithResponse(ctx context.Context, orgId string, body UobsTriggerOnboardingPostGcpUobsV1OrgsOrgIdCloudOnboardingGcpPostJSONRequestBody, reqEditors ...RequestEditorFn) (*UobsTriggerOnboardingPostGcpUobsV1OrgsOrgIdCloudOnboardingGcpPostResponse, error) {
 	rsp, err := c.UobsTriggerOnboardingPostGcpUobsV1OrgsOrgIdCloudOnboardingGcpPost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -996,6 +1316,12 @@ func (c *ClientWithResponses) UobsTriggerOnboardingPostGcpUobsV1OrgsOrgIdCloudOn
 }
 
 // UobsTriggerOnboardingPutGcpUobsV1OrgsOrgIdCloudOnboardingGcpConnectorIdPutWithBodyWithResponse request with arbitrary body returning *UobsTriggerOnboardingPutGcpUobsV1OrgsOrgIdCloudOnboardingGcpConnectorIdPutResponse
+//
+// UobsTriggerOnboardingPutGcpUobsV1OrgsOrgIdCloudOnboardingGcpConnectorIdPutWithBodyWithResponse Onboarding GCP: Update
+//
+// OpenAPI documentation:
+//
+// Update an existing GCP bill connect connector.
 func (c *ClientWithResponses) UobsTriggerOnboardingPutGcpUobsV1OrgsOrgIdCloudOnboardingGcpConnectorIdPutWithBodyWithResponse(ctx context.Context, orgId string, connectorId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UobsTriggerOnboardingPutGcpUobsV1OrgsOrgIdCloudOnboardingGcpConnectorIdPutResponse, error) {
 	rsp, err := c.UobsTriggerOnboardingPutGcpUobsV1OrgsOrgIdCloudOnboardingGcpConnectorIdPutWithBody(ctx, orgId, connectorId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1004,6 +1330,11 @@ func (c *ClientWithResponses) UobsTriggerOnboardingPutGcpUobsV1OrgsOrgIdCloudOnb
 	return ParseUobsTriggerOnboardingPutGcpUobsV1OrgsOrgIdCloudOnboardingGcpConnectorIdPutResponse(rsp)
 }
 
+// UobsTriggerOnboardingPutGcpUobsV1OrgsOrgIdCloudOnboardingGcpConnectorIdPutWithResponse Onboarding GCP: Update
+//
+// OpenAPI documentation:
+//
+// Update an existing GCP bill connect connector.
 func (c *ClientWithResponses) UobsTriggerOnboardingPutGcpUobsV1OrgsOrgIdCloudOnboardingGcpConnectorIdPutWithResponse(ctx context.Context, orgId string, connectorId string, body UobsTriggerOnboardingPutGcpUobsV1OrgsOrgIdCloudOnboardingGcpConnectorIdPutJSONRequestBody, reqEditors ...RequestEditorFn) (*UobsTriggerOnboardingPutGcpUobsV1OrgsOrgIdCloudOnboardingGcpConnectorIdPutResponse, error) {
 	rsp, err := c.UobsTriggerOnboardingPutGcpUobsV1OrgsOrgIdCloudOnboardingGcpConnectorIdPut(ctx, orgId, connectorId, body, reqEditors...)
 	if err != nil {
@@ -1013,6 +1344,12 @@ func (c *ClientWithResponses) UobsTriggerOnboardingPutGcpUobsV1OrgsOrgIdCloudOnb
 }
 
 // UobsTriggerOnboardingPostSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakePostWithBodyWithResponse request with arbitrary body returning *UobsTriggerOnboardingPostSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakePostResponse
+//
+// UobsTriggerOnboardingPostSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakePostWithBodyWithResponse Onboarding Snowflake: Create
+//
+// OpenAPI documentation:
+//
+// Onboard a new Snowflake connector. The programmatic access token is stored by the subscriber and never echoed back.
 func (c *ClientWithResponses) UobsTriggerOnboardingPostSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakePostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UobsTriggerOnboardingPostSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakePostResponse, error) {
 	rsp, err := c.UobsTriggerOnboardingPostSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakePostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1021,6 +1358,11 @@ func (c *ClientWithResponses) UobsTriggerOnboardingPostSnowflakeUobsV1OrgsOrgIdC
 	return ParseUobsTriggerOnboardingPostSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakePostResponse(rsp)
 }
 
+// UobsTriggerOnboardingPostSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakePostWithResponse Onboarding Snowflake: Create
+//
+// OpenAPI documentation:
+//
+// Onboard a new Snowflake connector. The programmatic access token is stored by the subscriber and never echoed back.
 func (c *ClientWithResponses) UobsTriggerOnboardingPostSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakePostWithResponse(ctx context.Context, orgId string, body UobsTriggerOnboardingPostSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakePostJSONRequestBody, reqEditors ...RequestEditorFn) (*UobsTriggerOnboardingPostSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakePostResponse, error) {
 	rsp, err := c.UobsTriggerOnboardingPostSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakePost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -1030,6 +1372,12 @@ func (c *ClientWithResponses) UobsTriggerOnboardingPostSnowflakeUobsV1OrgsOrgIdC
 }
 
 // UobsTriggerOnboardingPutSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdPutWithBodyWithResponse request with arbitrary body returning *UobsTriggerOnboardingPutSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdPutResponse
+//
+// UobsTriggerOnboardingPutSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdPutWithBodyWithResponse Onboarding Snowflake: Update
+//
+// OpenAPI documentation:
+//
+// Update an existing Snowflake connector. Supply `ProgrammaticAccessToken` to rotate the stored credential. `AccountId` cannot be changed.
 func (c *ClientWithResponses) UobsTriggerOnboardingPutSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdPutWithBodyWithResponse(ctx context.Context, orgId string, connectorId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UobsTriggerOnboardingPutSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdPutResponse, error) {
 	rsp, err := c.UobsTriggerOnboardingPutSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdPutWithBody(ctx, orgId, connectorId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1038,6 +1386,11 @@ func (c *ClientWithResponses) UobsTriggerOnboardingPutSnowflakeUobsV1OrgsOrgIdCl
 	return ParseUobsTriggerOnboardingPutSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdPutResponse(rsp)
 }
 
+// UobsTriggerOnboardingPutSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdPutWithResponse Onboarding Snowflake: Update
+//
+// OpenAPI documentation:
+//
+// Update an existing Snowflake connector. Supply `ProgrammaticAccessToken` to rotate the stored credential. `AccountId` cannot be changed.
 func (c *ClientWithResponses) UobsTriggerOnboardingPutSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdPutWithResponse(ctx context.Context, orgId string, connectorId string, body UobsTriggerOnboardingPutSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdPutJSONRequestBody, reqEditors ...RequestEditorFn) (*UobsTriggerOnboardingPutSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdPutResponse, error) {
 	rsp, err := c.UobsTriggerOnboardingPutSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdPut(ctx, orgId, connectorId, body, reqEditors...)
 	if err != nil {
@@ -1047,6 +1400,12 @@ func (c *ClientWithResponses) UobsTriggerOnboardingPutSnowflakeUobsV1OrgsOrgIdCl
 }
 
 // UobsTriggerCollectSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdCollectPostWithResponse request returning *UobsTriggerCollectSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdCollectPostResponse
+//
+// UobsTriggerCollectSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdCollectPostWithResponse Onboarding Snowflake: Collect now
+//
+// OpenAPI documentation:
+//
+// Trigger an on-demand data collection for an existing Snowflake connector. Async acceptance; id-only (no credentials).
 func (c *ClientWithResponses) UobsTriggerCollectSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdCollectPostWithResponse(ctx context.Context, orgId string, connectorId string, reqEditors ...RequestEditorFn) (*UobsTriggerCollectSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdCollectPostResponse, error) {
 	rsp, err := c.UobsTriggerCollectSnowflakeUobsV1OrgsOrgIdCloudOnboardingSnowflakeConnectorIdCollectPost(ctx, orgId, connectorId, reqEditors...)
 	if err != nil {
@@ -1056,6 +1415,12 @@ func (c *ClientWithResponses) UobsTriggerCollectSnowflakeUobsV1OrgsOrgIdCloudOnb
 }
 
 // UobsValidateSnowflakeUobsV1OrgsOrgIdCloudSnowflakeValidatePostWithBodyWithResponse request with arbitrary body returning *UobsValidateSnowflakeUobsV1OrgsOrgIdCloudSnowflakeValidatePostResponse
+//
+// UobsValidateSnowflakeUobsV1OrgsOrgIdCloudSnowflakeValidatePostWithBodyWithResponse Snowflake Onboarding: Validate connection
+//
+// OpenAPI documentation:
+//
+// Synchronously test **submitted** Snowflake credentials. Returns HTTP 200 for every outcome: `success:true` when Snowflake accepts them, otherwise `success:false` with the vendor HTTP `code` (or 502 unreachable / 504 timeout), a normalized `reason` and a specific `detail`. A malformed body is a 422.
 func (c *ClientWithResponses) UobsValidateSnowflakeUobsV1OrgsOrgIdCloudSnowflakeValidatePostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UobsValidateSnowflakeUobsV1OrgsOrgIdCloudSnowflakeValidatePostResponse, error) {
 	rsp, err := c.UobsValidateSnowflakeUobsV1OrgsOrgIdCloudSnowflakeValidatePostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1064,6 +1429,11 @@ func (c *ClientWithResponses) UobsValidateSnowflakeUobsV1OrgsOrgIdCloudSnowflake
 	return ParseUobsValidateSnowflakeUobsV1OrgsOrgIdCloudSnowflakeValidatePostResponse(rsp)
 }
 
+// UobsValidateSnowflakeUobsV1OrgsOrgIdCloudSnowflakeValidatePostWithResponse Snowflake Onboarding: Validate connection
+//
+// OpenAPI documentation:
+//
+// Synchronously test **submitted** Snowflake credentials. Returns HTTP 200 for every outcome: `success:true` when Snowflake accepts them, otherwise `success:false` with the vendor HTTP `code` (or 502 unreachable / 504 timeout), a normalized `reason` and a specific `detail`. A malformed body is a 422.
 func (c *ClientWithResponses) UobsValidateSnowflakeUobsV1OrgsOrgIdCloudSnowflakeValidatePostWithResponse(ctx context.Context, orgId string, body UobsValidateSnowflakeUobsV1OrgsOrgIdCloudSnowflakeValidatePostJSONRequestBody, reqEditors ...RequestEditorFn) (*UobsValidateSnowflakeUobsV1OrgsOrgIdCloudSnowflakeValidatePostResponse, error) {
 	rsp, err := c.UobsValidateSnowflakeUobsV1OrgsOrgIdCloudSnowflakeValidatePost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -1073,6 +1443,12 @@ func (c *ClientWithResponses) UobsValidateSnowflakeUobsV1OrgsOrgIdCloudSnowflake
 }
 
 // UobsListConnectorsUobsV1OrgsOrgIdSaasConnectorsGetWithResponse request returning *UobsListConnectorsUobsV1OrgsOrgIdSaasConnectorsGetResponse
+//
+// # UobsListConnectorsUobsV1OrgsOrgIdSaasConnectorsGetWithResponse List AICM (SaaS) connectors for the Organization
+//
+// OpenAPI documentation:
+//
+// List all AICM connectors for the organization with optional filtering.
 func (c *ClientWithResponses) UobsListConnectorsUobsV1OrgsOrgIdSaasConnectorsGetWithResponse(ctx context.Context, orgId string, params *UobsListConnectorsUobsV1OrgsOrgIdSaasConnectorsGetParams, reqEditors ...RequestEditorFn) (*UobsListConnectorsUobsV1OrgsOrgIdSaasConnectorsGetResponse, error) {
 	rsp, err := c.UobsListConnectorsUobsV1OrgsOrgIdSaasConnectorsGet(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -1082,6 +1458,12 @@ func (c *ClientWithResponses) UobsListConnectorsUobsV1OrgsOrgIdSaasConnectorsGet
 }
 
 // UobsGetConnectorsCountUobsV1OrgsOrgIdSaasConnectorsCountGetWithResponse request returning *UobsGetConnectorsCountUobsV1OrgsOrgIdSaasConnectorsCountGetResponse
+//
+// # UobsGetConnectorsCountUobsV1OrgsOrgIdSaasConnectorsCountGetWithResponse Get AICM (SaaS) connector counts by provider
+//
+// OpenAPI documentation:
+//
+// Count of AICM connectors grouped by provider for the organization.
 func (c *ClientWithResponses) UobsGetConnectorsCountUobsV1OrgsOrgIdSaasConnectorsCountGetWithResponse(ctx context.Context, orgId string, reqEditors ...RequestEditorFn) (*UobsGetConnectorsCountUobsV1OrgsOrgIdSaasConnectorsCountGetResponse, error) {
 	rsp, err := c.UobsGetConnectorsCountUobsV1OrgsOrgIdSaasConnectorsCountGet(ctx, orgId, reqEditors...)
 	if err != nil {
@@ -1091,6 +1473,12 @@ func (c *ClientWithResponses) UobsGetConnectorsCountUobsV1OrgsOrgIdSaasConnector
 }
 
 // UobsGetConnectorStatusUobsV1OrgsOrgIdSaasConnectorsStatusGetWithResponse request returning *UobsGetConnectorStatusUobsV1OrgsOrgIdSaasConnectorsStatusGetResponse
+//
+// # UobsGetConnectorStatusUobsV1OrgsOrgIdSaasConnectorsStatusGetWithResponse Get status for all products of an AICM (SaaS) connector
+//
+// OpenAPI documentation:
+//
+// Get status for all products of a given AICM connector, with errors if any.
 func (c *ClientWithResponses) UobsGetConnectorStatusUobsV1OrgsOrgIdSaasConnectorsStatusGetWithResponse(ctx context.Context, orgId string, params *UobsGetConnectorStatusUobsV1OrgsOrgIdSaasConnectorsStatusGetParams, reqEditors ...RequestEditorFn) (*UobsGetConnectorStatusUobsV1OrgsOrgIdSaasConnectorsStatusGetResponse, error) {
 	rsp, err := c.UobsGetConnectorStatusUobsV1OrgsOrgIdSaasConnectorsStatusGet(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -1100,6 +1488,12 @@ func (c *ClientWithResponses) UobsGetConnectorStatusUobsV1OrgsOrgIdSaasConnector
 }
 
 // UobsGetConnectorUobsV1OrgsOrgIdSaasConnectorsIdentifierGetWithResponse request returning *UobsGetConnectorUobsV1OrgsOrgIdSaasConnectorsIdentifierGetResponse
+//
+// # UobsGetConnectorUobsV1OrgsOrgIdSaasConnectorsIdentifierGetWithResponse Get an AICM (SaaS) connector by id
+//
+// OpenAPI documentation:
+//
+// Retrieve an AICM connector by its identifier.
 func (c *ClientWithResponses) UobsGetConnectorUobsV1OrgsOrgIdSaasConnectorsIdentifierGetWithResponse(ctx context.Context, orgId string, identifier string, reqEditors ...RequestEditorFn) (*UobsGetConnectorUobsV1OrgsOrgIdSaasConnectorsIdentifierGetResponse, error) {
 	rsp, err := c.UobsGetConnectorUobsV1OrgsOrgIdSaasConnectorsIdentifierGet(ctx, orgId, identifier, reqEditors...)
 	if err != nil {
@@ -1109,6 +1503,12 @@ func (c *ClientWithResponses) UobsGetConnectorUobsV1OrgsOrgIdSaasConnectorsIdent
 }
 
 // UobsCreateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingPostWithBodyWithResponse request with arbitrary body returning *UobsCreateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingPostResponse
+//
+// UobsCreateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingPostWithBodyWithResponse SaaS Onboarding: Create
+//
+// OpenAPI documentation:
+//
+// Create a new SaaS connector. Async: stores the credential, emits the onboarding event and returns an acceptance. Generic request keyed on `provider`; the provider-specific fields are validated against the connector.
 func (c *ClientWithResponses) UobsCreateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingPostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UobsCreateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingPostResponse, error) {
 	rsp, err := c.UobsCreateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingPostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1117,6 +1517,11 @@ func (c *ClientWithResponses) UobsCreateSaasOnboardingUobsV1OrgsOrgIdSaasOnboard
 	return ParseUobsCreateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingPostResponse(rsp)
 }
 
+// UobsCreateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingPostWithResponse SaaS Onboarding: Create
+//
+// OpenAPI documentation:
+//
+// Create a new SaaS connector. Async: stores the credential, emits the onboarding event and returns an acceptance. Generic request keyed on `provider`; the provider-specific fields are validated against the connector.
 func (c *ClientWithResponses) UobsCreateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingPostWithResponse(ctx context.Context, orgId string, body UobsCreateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingPostJSONRequestBody, reqEditors ...RequestEditorFn) (*UobsCreateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingPostResponse, error) {
 	rsp, err := c.UobsCreateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingPost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -1126,6 +1531,12 @@ func (c *ClientWithResponses) UobsCreateSaasOnboardingUobsV1OrgsOrgIdSaasOnboard
 }
 
 // UobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboardingValidatePostWithBodyWithResponse request with arbitrary body returning *UobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboardingValidatePostResponse
+//
+// UobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboardingValidatePostWithBodyWithResponse SaaS Onboarding: Validate connection
+//
+// OpenAPI documentation:
+//
+// Synchronously test a SaaS connector's **submitted** credentials against the vendor. Unlike create/update this is not fire-and-forget: it returns a verdict at HTTP 200 for every outcome — `success:true` when the vendor accepts the credentials, otherwise `success:false` with the vendor's HTTP `code` (or 502 unreachable / 504 timeout), a normalized `reason` and a specific `detail`. When the credentials work but a vendor account setting blocks the connector, `code` is absent and `detail` names the setting. A malformed/missing body is a 422. Keyed on `provider`; tests submitted values only (no stored-credential testing). `connectorName` is optional and is not used or persisted by validation.
 func (c *ClientWithResponses) UobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboardingValidatePostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboardingValidatePostResponse, error) {
 	rsp, err := c.UobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboardingValidatePostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1134,6 +1545,11 @@ func (c *ClientWithResponses) UobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboa
 	return ParseUobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboardingValidatePostResponse(rsp)
 }
 
+// UobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboardingValidatePostWithResponse SaaS Onboarding: Validate connection
+//
+// OpenAPI documentation:
+//
+// Synchronously test a SaaS connector's **submitted** credentials against the vendor. Unlike create/update this is not fire-and-forget: it returns a verdict at HTTP 200 for every outcome — `success:true` when the vendor accepts the credentials, otherwise `success:false` with the vendor's HTTP `code` (or 502 unreachable / 504 timeout), a normalized `reason` and a specific `detail`. When the credentials work but a vendor account setting blocks the connector, `code` is absent and `detail` names the setting. A malformed/missing body is a 422. Keyed on `provider`; tests submitted values only (no stored-credential testing). `connectorName` is optional and is not used or persisted by validation.
 func (c *ClientWithResponses) UobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboardingValidatePostWithResponse(ctx context.Context, orgId string, body UobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboardingValidatePostJSONRequestBody, reqEditors ...RequestEditorFn) (*UobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboardingValidatePostResponse, error) {
 	rsp, err := c.UobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboardingValidatePost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -1143,6 +1559,12 @@ func (c *ClientWithResponses) UobsValidateSaasConnectionUobsV1OrgsOrgIdSaasOnboa
 }
 
 // UobsDeleteSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdDeleteWithResponse request returning *UobsDeleteSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdDeleteResponse
+//
+// UobsDeleteSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdDeleteWithResponse SaaS Onboarding: Delete
+//
+// OpenAPI documentation:
+//
+// Delete a SaaS connector and its stored credential(s). Async acceptance; id-only (the subscriber reads the provider + credential ids from the connector record).
 func (c *ClientWithResponses) UobsDeleteSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdDeleteWithResponse(ctx context.Context, orgId string, connectorId string, reqEditors ...RequestEditorFn) (*UobsDeleteSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdDeleteResponse, error) {
 	rsp, err := c.UobsDeleteSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdDelete(ctx, orgId, connectorId, reqEditors...)
 	if err != nil {
@@ -1152,6 +1574,12 @@ func (c *ClientWithResponses) UobsDeleteSaasOnboardingUobsV1OrgsOrgIdSaasOnboard
 }
 
 // UobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdPutWithBodyWithResponse request with arbitrary body returning *UobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdPutResponse
+//
+// UobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdPutWithBodyWithResponse SaaS Onboarding: Update
+//
+// OpenAPI documentation:
+//
+// Update an existing SaaS connector (partial). Supply `credentials` to rotate the stored secret. Async acceptance. Generic request keyed on `provider`.
 func (c *ClientWithResponses) UobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdPutWithBodyWithResponse(ctx context.Context, orgId string, connectorId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdPutResponse, error) {
 	rsp, err := c.UobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdPutWithBody(ctx, orgId, connectorId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1160,6 +1588,11 @@ func (c *ClientWithResponses) UobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboard
 	return ParseUobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdPutResponse(rsp)
 }
 
+// UobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdPutWithResponse SaaS Onboarding: Update
+//
+// OpenAPI documentation:
+//
+// Update an existing SaaS connector (partial). Supply `credentials` to rotate the stored secret. Async acceptance. Generic request keyed on `provider`.
 func (c *ClientWithResponses) UobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdPutWithResponse(ctx context.Context, orgId string, connectorId string, body UobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdPutJSONRequestBody, reqEditors ...RequestEditorFn) (*UobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdPutResponse, error) {
 	rsp, err := c.UobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboardingConnectorIdPut(ctx, orgId, connectorId, body, reqEditors...)
 	if err != nil {
@@ -1169,6 +1602,12 @@ func (c *ClientWithResponses) UobsUpdateSaasOnboardingUobsV1OrgsOrgIdSaasOnboard
 }
 
 // UobsCollectSaasConnectorUobsV1OrgsOrgIdSaasOnboardingConnectorIdCollectPostWithResponse request returning *UobsCollectSaasConnectorUobsV1OrgsOrgIdSaasOnboardingConnectorIdCollectPostResponse
+//
+// UobsCollectSaasConnectorUobsV1OrgsOrgIdSaasOnboardingConnectorIdCollectPostWithResponse SaaS Onboarding: Collect now
+//
+// OpenAPI documentation:
+//
+// Trigger an on-demand data collection for an existing SaaS connector. Async acceptance; id-only (no credentials). The subscriber republishes a Collect event and data-inventory runs a one-off collection — the result surfaces via the connector status (lastRunStatus/executionStatus), not this response.
 func (c *ClientWithResponses) UobsCollectSaasConnectorUobsV1OrgsOrgIdSaasOnboardingConnectorIdCollectPostWithResponse(ctx context.Context, orgId string, connectorId string, reqEditors ...RequestEditorFn) (*UobsCollectSaasConnectorUobsV1OrgsOrgIdSaasOnboardingConnectorIdCollectPostResponse, error) {
 	rsp, err := c.UobsCollectSaasConnectorUobsV1OrgsOrgIdSaasOnboardingConnectorIdCollectPost(ctx, orgId, connectorId, reqEditors...)
 	if err != nil {

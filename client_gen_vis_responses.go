@@ -19,10 +19,14 @@ type VisCreateResponseBody struct {
 	ResumeToken *string `json:"resumeToken,omitempty"`
 }
 
+// VisDeviceEstimateDeleteResponse contains the HTTP response and any decoded response body for VisDeviceEstimateDelete.
 type VisDeviceEstimateDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *[]VisFlexeraVisDeviceDeletionSummary
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *[]VisFlexeraVisDeviceDeletionSummary
 }
 
 // Status returns HTTPResponse.Status
@@ -49,10 +53,14 @@ func (r VisDeviceEstimateDeleteResponse) ContentType() string {
 	return ""
 }
 
+// VisDeviceDeleteResponse contains the HTTP response and any decoded response body for VisDeviceDelete.
 type VisDeviceDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON202      *[]VisFlexeraVisDeviceDeletionSummary
+	// JSON202 contains the decoded response for the matching status and content type.
+	JSON202 *[]VisFlexeraVisDeviceDeletionSummary
 }
 
 // Status returns HTTPResponse.Status
@@ -79,10 +87,14 @@ func (r VisDeviceDeleteResponse) ContentType() string {
 	return ""
 }
 
+// VisExportIndexResponse contains the HTTP response and any decoded response body for VisExportIndex.
 type VisExportIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *VisExportFileList
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *VisExportFileList
 }
 
 // Status returns HTTPResponse.Status
@@ -109,8 +121,11 @@ func (r VisExportIndexResponse) ContentType() string {
 	return ""
 }
 
+// VisExportDownloadResponse contains the HTTP response and any decoded response body for VisExportDownload.
 type VisExportDownloadResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -138,10 +153,14 @@ func (r VisExportDownloadResponse) ContentType() string {
 	return ""
 }
 
+// VisQueryCreateResponse contains the HTTP response and any decoded response body for VisQueryCreate.
 type VisQueryCreateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *VisCreateResponseBody
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *VisCreateResponseBody
 }
 
 // Status returns HTTPResponse.Status
@@ -168,10 +187,14 @@ func (r VisQueryCreateResponse) ContentType() string {
 	return ""
 }
 
+// VisQueryShowResponse contains the HTTP response and any decoded response body for VisQueryShow.
 type VisQueryShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *VisQueryData
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *VisQueryData
 }
 
 // Status returns HTTPResponse.Status
@@ -198,8 +221,11 @@ func (r VisQueryShowResponse) ContentType() string {
 	return ""
 }
 
+// VisQueryDownloadResponse contains the HTTP response and any decoded response body for VisQueryDownload.
 type VisQueryDownloadResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -228,6 +254,22 @@ func (r VisQueryDownloadResponse) ContentType() string {
 }
 
 // VisDeviceEstimateDeleteWithBodyWithResponse request with arbitrary body returning *VisDeviceEstimateDeleteResponse
+//
+// # VisDeviceEstimateDeleteWithBodyWithResponse Estimate device evidence deletion
+//
+// OpenAPI documentation:
+//
+// Estimates the device evidence that would be deleted for the specified device IDs, grouped by datasource.
+//
+// A datasource is included if it matches any datasource selector. If no datasource selectors are provided, evidence from every datasource associated with the specified devices is included.
+//
+// The estimate reflects the inventory available when the request is made. Because inventory may change, it does not guarantee that a later request will delete the same evidence.
+//
+// ### Client guidance
+// * Submit no more than 500 unique device IDs per request. This recommendation is not enforced, but larger requests provide no processing benefit and may increase latency or timeout risk.
+// * Split larger workloads into batches and process them sequentially. Use the same datasource selectors for every batch in one logical operation.
+// * There is currently no specific concurrency limit or hard cap in place. We recommend that customers test and tune their request volume based on their network conditions, performance requirements, and business needs.
+// * The API does not automatically retry failed estimate requests. Clients may retry transient failures using exponential backoff with jitter.
 func (c *ClientWithResponses) VisDeviceEstimateDeleteWithBodyWithResponse(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*VisDeviceEstimateDeleteResponse, error) {
 	rsp, err := c.VisDeviceEstimateDeleteWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -236,6 +278,21 @@ func (c *ClientWithResponses) VisDeviceEstimateDeleteWithBodyWithResponse(ctx co
 	return ParseVisDeviceEstimateDeleteResponse(rsp)
 }
 
+// VisDeviceEstimateDeleteWithResponse Estimate device evidence deletion
+//
+// OpenAPI documentation:
+//
+// Estimates the device evidence that would be deleted for the specified device IDs, grouped by datasource.
+//
+// A datasource is included if it matches any datasource selector. If no datasource selectors are provided, evidence from every datasource associated with the specified devices is included.
+//
+// The estimate reflects the inventory available when the request is made. Because inventory may change, it does not guarantee that a later request will delete the same evidence.
+//
+// ### Client guidance
+// * Submit no more than 500 unique device IDs per request. This recommendation is not enforced, but larger requests provide no processing benefit and may increase latency or timeout risk.
+// * Split larger workloads into batches and process them sequentially. Use the same datasource selectors for every batch in one logical operation.
+// * There is currently no specific concurrency limit or hard cap in place. We recommend that customers test and tune their request volume based on their network conditions, performance requirements, and business needs.
+// * The API does not automatically retry failed estimate requests. Clients may retry transient failures using exponential backoff with jitter.
 func (c *ClientWithResponses) VisDeviceEstimateDeleteWithResponse(ctx context.Context, orgId int, body VisDeviceEstimateDeleteJSONRequestBody, reqEditors ...RequestEditorFn) (*VisDeviceEstimateDeleteResponse, error) {
 	rsp, err := c.VisDeviceEstimateDelete(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -245,6 +302,24 @@ func (c *ClientWithResponses) VisDeviceEstimateDeleteWithResponse(ctx context.Co
 }
 
 // VisDeviceDeleteWithBodyWithResponse request with arbitrary body returning *VisDeviceDeleteResponse
+//
+// # VisDeviceDeleteWithBodyWithResponse Delete device evidence
+//
+// OpenAPI documentation:
+//
+// Submits a request to delete device evidence for the specified device IDs.
+//
+// A datasource is included if it matches any datasource selector. If no datasource selectors are provided, evidence from every datasource associated with the specified devices is included.
+//
+// Submitting a deletion request does not guarantee that all selected evidence will be deleted because inventory may change while the request is processed. If a device remains active in the environment, its evidence may reappear after new inventory data is collected.
+//
+// Repeating a deletion request is allowed and does not return an error when the selected evidence has already been deleted.
+//
+// ### Client guidance
+// * Submit no more than 500 unique device IDs per request. This recommendation is not enforced, but larger requests provide no processing benefit and may increase latency or timeout risk.
+// * Split larger workloads into batches and process one batch at a time per organization. Use the same datasource selectors for every batch in one logical operation.
+// * There is currently no specific concurrency limit or hard cap in place. We recommend that customers test and tune their request volume based on their network conditions, performance requirements, and business needs.
+// * The API does not automatically retry failed deletion requests. Clients must not automatically retry timed-out requests because inventory may change and the original deletion may already have been submitted.
 func (c *ClientWithResponses) VisDeviceDeleteWithBodyWithResponse(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*VisDeviceDeleteResponse, error) {
 	rsp, err := c.VisDeviceDeleteWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -253,6 +328,23 @@ func (c *ClientWithResponses) VisDeviceDeleteWithBodyWithResponse(ctx context.Co
 	return ParseVisDeviceDeleteResponse(rsp)
 }
 
+// VisDeviceDeleteWithResponse Delete device evidence
+//
+// OpenAPI documentation:
+//
+// Submits a request to delete device evidence for the specified device IDs.
+//
+// A datasource is included if it matches any datasource selector. If no datasource selectors are provided, evidence from every datasource associated with the specified devices is included.
+//
+// Submitting a deletion request does not guarantee that all selected evidence will be deleted because inventory may change while the request is processed. If a device remains active in the environment, its evidence may reappear after new inventory data is collected.
+//
+// Repeating a deletion request is allowed and does not return an error when the selected evidence has already been deleted.
+//
+// ### Client guidance
+// * Submit no more than 500 unique device IDs per request. This recommendation is not enforced, but larger requests provide no processing benefit and may increase latency or timeout risk.
+// * Split larger workloads into batches and process one batch at a time per organization. Use the same datasource selectors for every batch in one logical operation.
+// * There is currently no specific concurrency limit or hard cap in place. We recommend that customers test and tune their request volume based on their network conditions, performance requirements, and business needs.
+// * The API does not automatically retry failed deletion requests. Clients must not automatically retry timed-out requests because inventory may change and the original deletion may already have been submitted.
 func (c *ClientWithResponses) VisDeviceDeleteWithResponse(ctx context.Context, orgId int, body VisDeviceDeleteJSONRequestBody, reqEditors ...RequestEditorFn) (*VisDeviceDeleteResponse, error) {
 	rsp, err := c.VisDeviceDelete(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -262,6 +354,14 @@ func (c *ClientWithResponses) VisDeviceDeleteWithResponse(ctx context.Context, o
 }
 
 // VisExportIndexWithResponse request returning *VisExportIndexResponse
+//
+// # VisExportIndexWithResponse List all inventory exports
+//
+// OpenAPI documentation:
+//
+// Index returns a list of inventory exports to which an org has access.
+//
+//	Retrieves file list by filter params
 func (c *ClientWithResponses) VisExportIndexWithResponse(ctx context.Context, orgId int, params *VisExportIndexParams, reqEditors ...RequestEditorFn) (*VisExportIndexResponse, error) {
 	rsp, err := c.VisExportIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -271,6 +371,12 @@ func (c *ClientWithResponses) VisExportIndexWithResponse(ctx context.Context, or
 }
 
 // VisExportDownloadWithResponse request returning *VisExportDownloadResponse
+//
+// # VisExportDownloadWithResponse Download specified export file
+//
+// OpenAPI documentation:
+//
+// Download returns the specified export file.
 func (c *ClientWithResponses) VisExportDownloadWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*VisExportDownloadResponse, error) {
 	rsp, err := c.VisExportDownload(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -280,6 +386,12 @@ func (c *ClientWithResponses) VisExportDownloadWithResponse(ctx context.Context,
 }
 
 // VisQueryCreateWithBodyWithResponse request with arbitrary body returning *VisQueryCreateResponse
+//
+// # VisQueryCreateWithBodyWithResponse Execute a query on the delta export data
+//
+// OpenAPI documentation:
+//
+// Executes the specified query on the delta export data. Supports optional gzip compression for output files by including the query parameter "outputCompression=gzip".
 func (c *ClientWithResponses) VisQueryCreateWithBodyWithResponse(ctx context.Context, orgId int, params *VisQueryCreateParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*VisQueryCreateResponse, error) {
 	rsp, err := c.VisQueryCreateWithBody(ctx, orgId, params, contentType, body, reqEditors...)
 	if err != nil {
@@ -288,6 +400,11 @@ func (c *ClientWithResponses) VisQueryCreateWithBodyWithResponse(ctx context.Con
 	return ParseVisQueryCreateResponse(rsp)
 }
 
+// VisQueryCreateWithResponse Execute a query on the delta export data
+//
+// OpenAPI documentation:
+//
+// Executes the specified query on the delta export data. Supports optional gzip compression for output files by including the query parameter "outputCompression=gzip".
 func (c *ClientWithResponses) VisQueryCreateWithResponse(ctx context.Context, orgId int, params *VisQueryCreateParams, body VisQueryCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*VisQueryCreateResponse, error) {
 	rsp, err := c.VisQueryCreate(ctx, orgId, params, body, reqEditors...)
 	if err != nil {
@@ -297,6 +414,12 @@ func (c *ClientWithResponses) VisQueryCreateWithResponse(ctx context.Context, or
 }
 
 // VisQueryShowWithResponse request returning *VisQueryShowResponse
+//
+// # VisQueryShowWithResponse Show an executed query
+//
+// OpenAPI documentation:
+//
+// Show details of an executed query.
 func (c *ClientWithResponses) VisQueryShowWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*VisQueryShowResponse, error) {
 	rsp, err := c.VisQueryShow(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -306,6 +429,12 @@ func (c *ClientWithResponses) VisQueryShowWithResponse(ctx context.Context, orgI
 }
 
 // VisQueryDownloadWithResponse request returning *VisQueryDownloadResponse
+//
+// # VisQueryDownloadWithResponse Download query results
+//
+// OpenAPI documentation:
+//
+// Download the specified query results.
 func (c *ClientWithResponses) VisQueryDownloadWithResponse(ctx context.Context, orgId int, id string, params *VisQueryDownloadParams, reqEditors ...RequestEditorFn) (*VisQueryDownloadResponse, error) {
 	rsp, err := c.VisQueryDownload(ctx, orgId, id, params, reqEditors...)
 	if err != nil {

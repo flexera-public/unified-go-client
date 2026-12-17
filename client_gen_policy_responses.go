@@ -16,10 +16,14 @@ type PolicyCreateResponseBody struct {
 	Location string `json:"location"`
 }
 
+// PolicyCustomCatalogIndexResponse contains the HTTP response and any decoded response body for PolicyCustomCatalogIndex.
 type PolicyCustomCatalogIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *PolicyCustomCatalogTemplateList
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *PolicyCustomCatalogTemplateList
 }
 
 // Status returns HTTPResponse.Status
@@ -46,10 +50,14 @@ func (r PolicyCustomCatalogIndexResponse) ContentType() string {
 	return ""
 }
 
+// PolicyCustomCatalogShowTagResponse contains the HTTP response and any decoded response body for PolicyCustomCatalogShowTag.
 type PolicyCustomCatalogShowTagResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *PolicyFlexeraPolicyCustomCatalog
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *PolicyFlexeraPolicyCustomCatalog
 }
 
 // Status returns HTTPResponse.Status
@@ -76,8 +84,11 @@ func (r PolicyCustomCatalogShowTagResponse) ContentType() string {
 	return ""
 }
 
+// PolicyCustomCatalogUpsertTagResponse contains the HTTP response and any decoded response body for PolicyCustomCatalogUpsertTag.
 type PolicyCustomCatalogUpsertTagResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -105,10 +116,14 @@ func (r PolicyCustomCatalogUpsertTagResponse) ContentType() string {
 	return ""
 }
 
+// PolicyCustomizationTypeIndexResponse contains the HTTP response and any decoded response body for PolicyCustomizationTypeIndex.
 type PolicyCustomizationTypeIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *PolicyCustomizationTypesList
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *PolicyCustomizationTypesList
 }
 
 // Status returns HTTPResponse.Status
@@ -135,10 +150,14 @@ func (r PolicyCustomizationTypeIndexResponse) ContentType() string {
 	return ""
 }
 
+// PolicyCustomizationTypeShowResponse contains the HTTP response and any decoded response body for PolicyCustomizationTypeShow.
 type PolicyCustomizationTypeShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *PolicyCustomizationType
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *PolicyCustomizationType
 }
 
 // Status returns HTTPResponse.Status
@@ -165,10 +184,14 @@ func (r PolicyCustomizationTypeShowResponse) ContentType() string {
 	return ""
 }
 
+// PolicyCustomizationValueIndexResponse contains the HTTP response and any decoded response body for PolicyCustomizationValueIndex.
 type PolicyCustomizationValueIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *PolicyCustomizationValuesList
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *PolicyCustomizationValuesList
 }
 
 // Status returns HTTPResponse.Status
@@ -195,8 +218,11 @@ func (r PolicyCustomizationValueIndexResponse) ContentType() string {
 	return ""
 }
 
+// PolicyCustomizationValueDeleteResponse contains the HTTP response and any decoded response body for PolicyCustomizationValueDelete.
 type PolicyCustomizationValueDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -224,10 +250,14 @@ func (r PolicyCustomizationValueDeleteResponse) ContentType() string {
 	return ""
 }
 
+// PolicyCustomizationValueShowResponse contains the HTTP response and any decoded response body for PolicyCustomizationValueShow.
 type PolicyCustomizationValueShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *PolicyCustomizationValue
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *PolicyCustomizationValue
 }
 
 // Status returns HTTPResponse.Status
@@ -254,8 +284,11 @@ func (r PolicyCustomizationValueShowResponse) ContentType() string {
 	return ""
 }
 
+// PolicyCustomizationValueUpsertResponse contains the HTTP response and any decoded response body for PolicyCustomizationValueUpsert.
 type PolicyCustomizationValueUpsertResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -283,10 +316,14 @@ func (r PolicyCustomizationValueUpsertResponse) ContentType() string {
 	return ""
 }
 
+// PolicyIncidentAggregateIndexResponse contains the HTTP response and any decoded response body for PolicyIncidentAggregateIndex.
 type PolicyIncidentAggregateIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *PolicyIncidentAggregateList
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *PolicyIncidentAggregateList
 }
 
 // Status returns HTTPResponse.Status
@@ -313,10 +350,14 @@ func (r PolicyIncidentAggregateIndexResponse) ContentType() string {
 	return ""
 }
 
+// PolicyIncidentAggregateShowResponse contains the HTTP response and any decoded response body for PolicyIncidentAggregateShow.
 type PolicyIncidentAggregateShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *PolicyFlexeraPolicyIncidentAggregate
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *PolicyFlexeraPolicyIncidentAggregate
 }
 
 // Status returns HTTPResponse.Status
@@ -343,10 +384,14 @@ func (r PolicyIncidentAggregateShowResponse) ContentType() string {
 	return ""
 }
 
+// PolicyPolicyAggregateIndexResponse contains the HTTP response and any decoded response body for PolicyPolicyAggregateIndex.
 type PolicyPolicyAggregateIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *PolicyPolicyAggregateList
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *PolicyPolicyAggregateList
 }
 
 // Status returns HTTPResponse.Status
@@ -373,8 +418,11 @@ func (r PolicyPolicyAggregateIndexResponse) ContentType() string {
 	return ""
 }
 
+// PolicyPolicyAggregateCreateResponse contains the HTTP response and any decoded response body for PolicyPolicyAggregateCreate.
 type PolicyPolicyAggregateCreateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -402,8 +450,11 @@ func (r PolicyPolicyAggregateCreateResponse) ContentType() string {
 	return ""
 }
 
+// PolicyPolicyAggregateDeleteResponse contains the HTTP response and any decoded response body for PolicyPolicyAggregateDelete.
 type PolicyPolicyAggregateDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -431,10 +482,14 @@ func (r PolicyPolicyAggregateDeleteResponse) ContentType() string {
 	return ""
 }
 
+// PolicyPolicyAggregateShowResponse contains the HTTP response and any decoded response body for PolicyPolicyAggregateShow.
 type PolicyPolicyAggregateShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *PolicyFlexeraPolicyPolicyAggregate
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *PolicyFlexeraPolicyPolicyAggregate
 }
 
 // Status returns HTTPResponse.Status
@@ -461,8 +516,11 @@ func (r PolicyPolicyAggregateShowResponse) ContentType() string {
 	return ""
 }
 
+// PolicyPolicyAggregateUpdateResponse contains the HTTP response and any decoded response body for PolicyPolicyAggregateUpdate.
 type PolicyPolicyAggregateUpdateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -490,10 +548,14 @@ func (r PolicyPolicyAggregateUpdateResponse) ContentType() string {
 	return ""
 }
 
+// PolicyPolicyManagerIndexResponse contains the HTTP response and any decoded response body for PolicyPolicyManagerIndex.
 type PolicyPolicyManagerIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *PolicyPolicyManagerList
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *PolicyPolicyManagerList
 }
 
 // Status returns HTTPResponse.Status
@@ -520,8 +582,11 @@ func (r PolicyPolicyManagerIndexResponse) ContentType() string {
 	return ""
 }
 
+// PolicyPolicyManagerCreateResponse contains the HTTP response and any decoded response body for PolicyPolicyManagerCreate.
 type PolicyPolicyManagerCreateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -549,8 +614,11 @@ func (r PolicyPolicyManagerCreateResponse) ContentType() string {
 	return ""
 }
 
+// PolicyPolicyManagerDeleteResponse contains the HTTP response and any decoded response body for PolicyPolicyManagerDelete.
 type PolicyPolicyManagerDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -578,10 +646,14 @@ func (r PolicyPolicyManagerDeleteResponse) ContentType() string {
 	return ""
 }
 
+// PolicyPolicyManagerShowResponse contains the HTTP response and any decoded response body for PolicyPolicyManagerShow.
 type PolicyPolicyManagerShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *PolicyFlexeraPolicyPolicyManager
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *PolicyFlexeraPolicyPolicyManager
 }
 
 // Status returns HTTPResponse.Status
@@ -608,8 +680,11 @@ func (r PolicyPolicyManagerShowResponse) ContentType() string {
 	return ""
 }
 
+// PolicyPolicyManagerUpdateResponse contains the HTTP response and any decoded response body for PolicyPolicyManagerUpdate.
 type PolicyPolicyManagerUpdateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -637,10 +712,14 @@ func (r PolicyPolicyManagerUpdateResponse) ContentType() string {
 	return ""
 }
 
+// PolicyPolicyManagerSummaryResponse contains the HTTP response and any decoded response body for PolicyPolicyManagerSummary.
 type PolicyPolicyManagerSummaryResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *PolicySummaryList
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *PolicySummaryList
 }
 
 // Status returns HTTPResponse.Status
@@ -667,8 +746,11 @@ func (r PolicyPolicyManagerSummaryResponse) ContentType() string {
 	return ""
 }
 
+// PolicyPolicyManagerUpdateTemplateResponse contains the HTTP response and any decoded response body for PolicyPolicyManagerUpdateTemplate.
 type PolicyPolicyManagerUpdateTemplateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -696,10 +778,14 @@ func (r PolicyPolicyManagerUpdateTemplateResponse) ContentType() string {
 	return ""
 }
 
+// PolicyActionStatusIndexResponse contains the HTTP response and any decoded response body for PolicyActionStatusIndex.
 type PolicyActionStatusIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *PolicyActionStatusList
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *PolicyActionStatusList
 }
 
 // Status returns HTTPResponse.Status
@@ -726,10 +812,14 @@ func (r PolicyActionStatusIndexResponse) ContentType() string {
 	return ""
 }
 
+// PolicyActionStatusShowResponse contains the HTTP response and any decoded response body for PolicyActionStatusShow.
 type PolicyActionStatusShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *PolicyFlexeraPolicyActionStatus
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *PolicyFlexeraPolicyActionStatus
 }
 
 // Status returns HTTPResponse.Status
@@ -756,10 +846,14 @@ func (r PolicyActionStatusShowResponse) ContentType() string {
 	return ""
 }
 
+// PolicyAppliedPolicyIndexResponse contains the HTTP response and any decoded response body for PolicyAppliedPolicyIndex.
 type PolicyAppliedPolicyIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *PolicyAppliedPolicyList
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *PolicyAppliedPolicyList
 }
 
 // Status returns HTTPResponse.Status
@@ -786,10 +880,14 @@ func (r PolicyAppliedPolicyIndexResponse) ContentType() string {
 	return ""
 }
 
+// PolicyAppliedPolicyCreateResponse contains the HTTP response and any decoded response body for PolicyAppliedPolicyCreate.
 type PolicyAppliedPolicyCreateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON201      *PolicyAppliedPolicy
+	// JSON201 contains the decoded response for the matching status and content type.
+	JSON201 *PolicyAppliedPolicy
 }
 
 // Status returns HTTPResponse.Status
@@ -816,8 +914,11 @@ func (r PolicyAppliedPolicyCreateResponse) ContentType() string {
 	return ""
 }
 
+// PolicyAppliedPolicyDeleteResponse contains the HTTP response and any decoded response body for PolicyAppliedPolicyDelete.
 type PolicyAppliedPolicyDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -845,10 +946,14 @@ func (r PolicyAppliedPolicyDeleteResponse) ContentType() string {
 	return ""
 }
 
+// PolicyAppliedPolicyShowResponse contains the HTTP response and any decoded response body for PolicyAppliedPolicyShow.
 type PolicyAppliedPolicyShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *PolicyAppliedPolicy
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *PolicyAppliedPolicy
 }
 
 // Status returns HTTPResponse.Status
@@ -875,8 +980,11 @@ func (r PolicyAppliedPolicyShowResponse) ContentType() string {
 	return ""
 }
 
+// PolicyAppliedPolicyUpdateResponse contains the HTTP response and any decoded response body for PolicyAppliedPolicyUpdate.
 type PolicyAppliedPolicyUpdateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -904,8 +1012,11 @@ func (r PolicyAppliedPolicyUpdateResponse) ContentType() string {
 	return ""
 }
 
+// PolicyAppliedPolicyEvaluateResponse contains the HTTP response and any decoded response body for PolicyAppliedPolicyEvaluate.
 type PolicyAppliedPolicyEvaluateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -933,8 +1044,11 @@ func (r PolicyAppliedPolicyEvaluateResponse) ContentType() string {
 	return ""
 }
 
+// PolicyAppliedPolicyShowLogResponse contains the HTTP response and any decoded response body for PolicyAppliedPolicyShowLog.
 type PolicyAppliedPolicyShowLogResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -962,10 +1076,14 @@ func (r PolicyAppliedPolicyShowLogResponse) ContentType() string {
 	return ""
 }
 
+// PolicyAppliedPolicyShowStatusResponse contains the HTTP response and any decoded response body for PolicyAppliedPolicyShowStatus.
 type PolicyAppliedPolicyShowStatusResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *PolicyAppliedPolicyStatusDetail
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *PolicyAppliedPolicyStatusDetail
 }
 
 // Status returns HTTPResponse.Status
@@ -992,10 +1110,14 @@ func (r PolicyAppliedPolicyShowStatusResponse) ContentType() string {
 	return ""
 }
 
+// PolicyArchivedIncidentIndexResponse contains the HTTP response and any decoded response body for PolicyArchivedIncidentIndex.
 type PolicyArchivedIncidentIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *PolicyArchivedIncidentList
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *PolicyArchivedIncidentList
 }
 
 // Status returns HTTPResponse.Status
@@ -1022,10 +1144,14 @@ func (r PolicyArchivedIncidentIndexResponse) ContentType() string {
 	return ""
 }
 
+// PolicyArchivedIncidentShowResponse contains the HTTP response and any decoded response body for PolicyArchivedIncidentShow.
 type PolicyArchivedIncidentShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *PolicyRightscaleArchivedIncident
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *PolicyRightscaleArchivedIncident
 }
 
 // Status returns HTTPResponse.Status
@@ -1052,10 +1178,14 @@ func (r PolicyArchivedIncidentShowResponse) ContentType() string {
 	return ""
 }
 
+// PolicyPolicyTemplateIndexResponse contains the HTTP response and any decoded response body for PolicyPolicyTemplateIndex.
 type PolicyPolicyTemplateIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *PolicyPolicyTemplateList
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *PolicyPolicyTemplateList
 }
 
 // Status returns HTTPResponse.Status
@@ -1082,10 +1212,14 @@ func (r PolicyPolicyTemplateIndexResponse) ContentType() string {
 	return ""
 }
 
+// PolicyPolicyTemplateCreateResponse contains the HTTP response and any decoded response body for PolicyPolicyTemplateCreate.
 type PolicyPolicyTemplateCreateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON201      *PolicyCreateResponseBody
+	// JSON201 contains the decoded response for the matching status and content type.
+	JSON201 *PolicyCreateResponseBody
 }
 
 // Status returns HTTPResponse.Status
@@ -1112,8 +1246,11 @@ func (r PolicyPolicyTemplateCreateResponse) ContentType() string {
 	return ""
 }
 
+// PolicyPolicyTemplateValidateResponse contains the HTTP response and any decoded response body for PolicyPolicyTemplateValidate.
 type PolicyPolicyTemplateValidateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1141,8 +1278,11 @@ func (r PolicyPolicyTemplateValidateResponse) ContentType() string {
 	return ""
 }
 
+// PolicyPolicyTemplateDeleteResponse contains the HTTP response and any decoded response body for PolicyPolicyTemplateDelete.
 type PolicyPolicyTemplateDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1170,10 +1310,14 @@ func (r PolicyPolicyTemplateDeleteResponse) ContentType() string {
 	return ""
 }
 
+// PolicyPolicyTemplateShowResponse contains the HTTP response and any decoded response body for PolicyPolicyTemplateShow.
 type PolicyPolicyTemplateShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *PolicyFlexeraPolicyPolicyTemplate
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *PolicyFlexeraPolicyPolicyTemplate
 }
 
 // Status returns HTTPResponse.Status
@@ -1200,8 +1344,11 @@ func (r PolicyPolicyTemplateShowResponse) ContentType() string {
 	return ""
 }
 
+// PolicyPolicyTemplateUpdateResponse contains the HTTP response and any decoded response body for PolicyPolicyTemplateUpdate.
 type PolicyPolicyTemplateUpdateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1229,10 +1376,14 @@ func (r PolicyPolicyTemplateUpdateResponse) ContentType() string {
 	return ""
 }
 
+// PolicyPolicyTemplateEvaluateResponse contains the HTTP response and any decoded response body for PolicyPolicyTemplateEvaluate.
 type PolicyPolicyTemplateEvaluateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *[]PolicyFlexeraData
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *[]PolicyFlexeraData
 }
 
 // Status returns HTTPResponse.Status
@@ -1259,10 +1410,14 @@ func (r PolicyPolicyTemplateEvaluateResponse) ContentType() string {
 	return ""
 }
 
+// PolicyPublishedTemplateIndexResponse contains the HTTP response and any decoded response body for PolicyPublishedTemplateIndex.
 type PolicyPublishedTemplateIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *PolicyPublishedTemplateList
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *PolicyPublishedTemplateList
 }
 
 // Status returns HTTPResponse.Status
@@ -1289,10 +1444,14 @@ func (r PolicyPublishedTemplateIndexResponse) ContentType() string {
 	return ""
 }
 
+// PolicyPublishedTemplateCreateResponse contains the HTTP response and any decoded response body for PolicyPublishedTemplateCreate.
 type PolicyPublishedTemplateCreateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON201      *PolicyCreateResponseBody
+	// JSON201 contains the decoded response for the matching status and content type.
+	JSON201 *PolicyCreateResponseBody
 }
 
 // Status returns HTTPResponse.Status
@@ -1319,8 +1478,11 @@ func (r PolicyPublishedTemplateCreateResponse) ContentType() string {
 	return ""
 }
 
+// PolicyPublishedTemplateDeleteResponse contains the HTTP response and any decoded response body for PolicyPublishedTemplateDelete.
 type PolicyPublishedTemplateDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1348,10 +1510,14 @@ func (r PolicyPublishedTemplateDeleteResponse) ContentType() string {
 	return ""
 }
 
+// PolicyPublishedTemplateShowResponse contains the HTTP response and any decoded response body for PolicyPublishedTemplateShow.
 type PolicyPublishedTemplateShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *PolicyFlexeraPolicyPublishedTemplate
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *PolicyFlexeraPolicyPublishedTemplate
 }
 
 // Status returns HTTPResponse.Status
@@ -1378,8 +1544,11 @@ func (r PolicyPublishedTemplateShowResponse) ContentType() string {
 	return ""
 }
 
+// PolicyPublishedTemplateUpdateResponse contains the HTTP response and any decoded response body for PolicyPublishedTemplateUpdate.
 type PolicyPublishedTemplateUpdateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1407,8 +1576,11 @@ func (r PolicyPublishedTemplateUpdateResponse) ContentType() string {
 	return ""
 }
 
+// PolicyPublishedTemplateHideResponse contains the HTTP response and any decoded response body for PolicyPublishedTemplateHide.
 type PolicyPublishedTemplateHideResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1436,8 +1608,11 @@ func (r PolicyPublishedTemplateHideResponse) ContentType() string {
 	return ""
 }
 
+// PolicyPublishedTemplateUnhideResponse contains the HTTP response and any decoded response body for PolicyPublishedTemplateUnhide.
 type PolicyPublishedTemplateUnhideResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1465,10 +1640,14 @@ func (r PolicyPublishedTemplateUnhideResponse) ContentType() string {
 	return ""
 }
 
+// PolicyUnmanagedIncidentsIndexResponse contains the HTTP response and any decoded response body for PolicyUnmanagedIncidentsIndex.
 type PolicyUnmanagedIncidentsIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *PolicyIncidentAggregateUnmanaged
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *PolicyIncidentAggregateUnmanaged
 }
 
 // Status returns HTTPResponse.Status
@@ -1495,10 +1674,14 @@ func (r PolicyUnmanagedIncidentsIndexResponse) ContentType() string {
 	return ""
 }
 
+// PolicyUnmanagedAppliedPoliciesIndexResponse contains the HTTP response and any decoded response body for PolicyUnmanagedAppliedPoliciesIndex.
 type PolicyUnmanagedAppliedPoliciesIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *PolicyPolicyAggregateUnmanaged
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *PolicyPolicyAggregateUnmanaged
 }
 
 // Status returns HTTPResponse.Status
@@ -1526,6 +1709,15 @@ func (r PolicyUnmanagedAppliedPoliciesIndexResponse) ContentType() string {
 }
 
 // PolicyCustomCatalogIndexWithResponse request returning *PolicyCustomCatalogIndexResponse
+//
+// # PolicyCustomCatalogIndexWithResponse Index published templates with applied custom catalog settings
+//
+// OpenAPI documentation:
+//
+// Index returns a list of published templates which can be filtered by the catalogSource parameter.
+// The default setting only includes templates made available to all MSP child orgs.
+// Using different catalogSource value enables users to preview what templates will be available to their child orgs with other "policy-catalog-reference-org" settings.
+// This setting can be changed at the [Customization Value](https://developer.flexera.com/docs/api/policy/v1#/Customization%20Value) endpoint.
 func (c *ClientWithResponses) PolicyCustomCatalogIndexWithResponse(ctx context.Context, orgId int64, params *PolicyCustomCatalogIndexParams, reqEditors ...RequestEditorFn) (*PolicyCustomCatalogIndexResponse, error) {
 	rsp, err := c.PolicyCustomCatalogIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -1535,6 +1727,14 @@ func (c *ClientWithResponses) PolicyCustomCatalogIndexWithResponse(ctx context.C
 }
 
 // PolicyCustomCatalogShowTagWithResponse request returning *PolicyCustomCatalogShowTagResponse
+//
+// # PolicyCustomCatalogShowTagWithResponse Retrieve custom catalog tags for a published template in an organization
+//
+// OpenAPI documentation:
+//
+// ShowTag allows an MSP parent organization to retrieve the custom catalog tags associated with a published template.
+// These settings determine how the template is managed and whether child organizations can access it.
+// The response includes all relevant custom catalog metadata configured by the MSP parent.
 func (c *ClientWithResponses) PolicyCustomCatalogShowTagWithResponse(ctx context.Context, orgId int64, publishedTemplateId string, reqEditors ...RequestEditorFn) (*PolicyCustomCatalogShowTagResponse, error) {
 	rsp, err := c.PolicyCustomCatalogShowTag(ctx, orgId, publishedTemplateId, reqEditors...)
 	if err != nil {
@@ -1544,6 +1744,14 @@ func (c *ClientWithResponses) PolicyCustomCatalogShowTagWithResponse(ctx context
 }
 
 // PolicyCustomCatalogUpsertTagWithBodyWithResponse request with arbitrary body returning *PolicyCustomCatalogUpsertTagResponse
+//
+// # PolicyCustomCatalogUpsertTagWithBodyWithResponse Create or update custom catalog tags for a published template under an MSP parent organization
+//
+// OpenAPI documentation:
+//
+// Upsert enables an MSP parent organization to create or update custom catalog tags for a published template.
+// Custom catalog tags help define template visibility for child organizations, allowing MSP parents to control whether the templates are accessible to child organizations or restricted to the MSP parent itself.
+// Templates tagged as visible will only show up to child MSP organizations if the "policy-catalog-reference-org" settings for [Customization Value](https://developer.flexera.com/docs/api/policy/v1#/Customization%20Value) is set to "msp-parent" or "msp-parent|flexera-default"
 func (c *ClientWithResponses) PolicyCustomCatalogUpsertTagWithBodyWithResponse(ctx context.Context, orgId int64, publishedTemplateId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PolicyCustomCatalogUpsertTagResponse, error) {
 	rsp, err := c.PolicyCustomCatalogUpsertTagWithBody(ctx, orgId, publishedTemplateId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1552,6 +1760,13 @@ func (c *ClientWithResponses) PolicyCustomCatalogUpsertTagWithBodyWithResponse(c
 	return ParsePolicyCustomCatalogUpsertTagResponse(rsp)
 }
 
+// PolicyCustomCatalogUpsertTagWithResponse Create or update custom catalog tags for a published template under an MSP parent organization
+//
+// OpenAPI documentation:
+//
+// Upsert enables an MSP parent organization to create or update custom catalog tags for a published template.
+// Custom catalog tags help define template visibility for child organizations, allowing MSP parents to control whether the templates are accessible to child organizations or restricted to the MSP parent itself.
+// Templates tagged as visible will only show up to child MSP organizations if the "policy-catalog-reference-org" settings for [Customization Value](https://developer.flexera.com/docs/api/policy/v1#/Customization%20Value) is set to "msp-parent" or "msp-parent|flexera-default"
 func (c *ClientWithResponses) PolicyCustomCatalogUpsertTagWithResponse(ctx context.Context, orgId int64, publishedTemplateId string, body PolicyCustomCatalogUpsertTagJSONRequestBody, reqEditors ...RequestEditorFn) (*PolicyCustomCatalogUpsertTagResponse, error) {
 	rsp, err := c.PolicyCustomCatalogUpsertTag(ctx, orgId, publishedTemplateId, body, reqEditors...)
 	if err != nil {
@@ -1561,6 +1776,12 @@ func (c *ClientWithResponses) PolicyCustomCatalogUpsertTagWithResponse(ctx conte
 }
 
 // PolicyCustomizationTypeIndexWithResponse request returning *PolicyCustomizationTypeIndexResponse
+//
+// # PolicyCustomizationTypeIndexWithResponse Retrieves a collection of customization types
+//
+// OpenAPI documentation:
+//
+// Retrieves a collection of customization types in an org.
 func (c *ClientWithResponses) PolicyCustomizationTypeIndexWithResponse(ctx context.Context, orgId int64, params *PolicyCustomizationTypeIndexParams, reqEditors ...RequestEditorFn) (*PolicyCustomizationTypeIndexResponse, error) {
 	rsp, err := c.PolicyCustomizationTypeIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -1570,6 +1791,12 @@ func (c *ClientWithResponses) PolicyCustomizationTypeIndexWithResponse(ctx conte
 }
 
 // PolicyCustomizationTypeShowWithResponse request returning *PolicyCustomizationTypeShowResponse
+//
+// # PolicyCustomizationTypeShowWithResponse Retrieves a customization type
+//
+// OpenAPI documentation:
+//
+// Retrieves a customization type identified by id.
 func (c *ClientWithResponses) PolicyCustomizationTypeShowWithResponse(ctx context.Context, orgId int64, id string, reqEditors ...RequestEditorFn) (*PolicyCustomizationTypeShowResponse, error) {
 	rsp, err := c.PolicyCustomizationTypeShow(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -1579,6 +1806,12 @@ func (c *ClientWithResponses) PolicyCustomizationTypeShowWithResponse(ctx contex
 }
 
 // PolicyCustomizationValueIndexWithResponse request returning *PolicyCustomizationValueIndexResponse
+//
+// # PolicyCustomizationValueIndexWithResponse Retrieves a collection of customization values
+//
+// OpenAPI documentation:
+//
+// Retrieves a collection of customization values in an org.
 func (c *ClientWithResponses) PolicyCustomizationValueIndexWithResponse(ctx context.Context, orgId int64, params *PolicyCustomizationValueIndexParams, reqEditors ...RequestEditorFn) (*PolicyCustomizationValueIndexResponse, error) {
 	rsp, err := c.PolicyCustomizationValueIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -1588,6 +1821,12 @@ func (c *ClientWithResponses) PolicyCustomizationValueIndexWithResponse(ctx cont
 }
 
 // PolicyCustomizationValueDeleteWithResponse request returning *PolicyCustomizationValueDeleteResponse
+//
+// # PolicyCustomizationValueDeleteWithResponse Deletes a customization value
+//
+// OpenAPI documentation:
+//
+// Deletes a customization value. After deletion, the value will be removed and cannot be retrieved via Show and Index calls. Places that had previously used the custom value will revert to using the default value.
 func (c *ClientWithResponses) PolicyCustomizationValueDeleteWithResponse(ctx context.Context, orgId int64, customizationTypeId string, reqEditors ...RequestEditorFn) (*PolicyCustomizationValueDeleteResponse, error) {
 	rsp, err := c.PolicyCustomizationValueDelete(ctx, orgId, customizationTypeId, reqEditors...)
 	if err != nil {
@@ -1597,6 +1836,12 @@ func (c *ClientWithResponses) PolicyCustomizationValueDeleteWithResponse(ctx con
 }
 
 // PolicyCustomizationValueShowWithResponse request returning *PolicyCustomizationValueShowResponse
+//
+// # PolicyCustomizationValueShowWithResponse Retrieves a customization value
+//
+// OpenAPI documentation:
+//
+// Retrieves a customization value identified by customization type ID
 func (c *ClientWithResponses) PolicyCustomizationValueShowWithResponse(ctx context.Context, orgId int64, customizationTypeId string, reqEditors ...RequestEditorFn) (*PolicyCustomizationValueShowResponse, error) {
 	rsp, err := c.PolicyCustomizationValueShow(ctx, orgId, customizationTypeId, reqEditors...)
 	if err != nil {
@@ -1606,6 +1851,12 @@ func (c *ClientWithResponses) PolicyCustomizationValueShowWithResponse(ctx conte
 }
 
 // PolicyCustomizationValueUpsertWithBodyWithResponse request with arbitrary body returning *PolicyCustomizationValueUpsertResponse
+//
+// # PolicyCustomizationValueUpsertWithBodyWithResponse Creates or updates a customization value
+//
+// OpenAPI documentation:
+//
+// Creates or updates a customization value identified by customization type ID. The applied changes will take effect immediately. Some changes, such as those to the emails, will not affect existing assets, but will be applied to all items created after the fact.
 func (c *ClientWithResponses) PolicyCustomizationValueUpsertWithBodyWithResponse(ctx context.Context, orgId int64, customizationTypeId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PolicyCustomizationValueUpsertResponse, error) {
 	rsp, err := c.PolicyCustomizationValueUpsertWithBody(ctx, orgId, customizationTypeId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1614,6 +1865,11 @@ func (c *ClientWithResponses) PolicyCustomizationValueUpsertWithBodyWithResponse
 	return ParsePolicyCustomizationValueUpsertResponse(rsp)
 }
 
+// PolicyCustomizationValueUpsertWithResponse Creates or updates a customization value
+//
+// OpenAPI documentation:
+//
+// Creates or updates a customization value identified by customization type ID. The applied changes will take effect immediately. Some changes, such as those to the emails, will not affect existing assets, but will be applied to all items created after the fact.
 func (c *ClientWithResponses) PolicyCustomizationValueUpsertWithResponse(ctx context.Context, orgId int64, customizationTypeId string, body PolicyCustomizationValueUpsertJSONRequestBody, reqEditors ...RequestEditorFn) (*PolicyCustomizationValueUpsertResponse, error) {
 	rsp, err := c.PolicyCustomizationValueUpsert(ctx, orgId, customizationTypeId, body, reqEditors...)
 	if err != nil {
@@ -1623,6 +1879,12 @@ func (c *ClientWithResponses) PolicyCustomizationValueUpsertWithResponse(ctx con
 }
 
 // PolicyIncidentAggregateIndexWithResponse request returning *PolicyIncidentAggregateIndexResponse
+//
+// PolicyIncidentAggregateIndexWithResponse Index incident aggregates.
+//
+// OpenAPI documentation:
+//
+// Index retrieves the list of incident aggregates in an organization.
 func (c *ClientWithResponses) PolicyIncidentAggregateIndexWithResponse(ctx context.Context, orgId int64, params *PolicyIncidentAggregateIndexParams, reqEditors ...RequestEditorFn) (*PolicyIncidentAggregateIndexResponse, error) {
 	rsp, err := c.PolicyIncidentAggregateIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -1632,6 +1894,12 @@ func (c *ClientWithResponses) PolicyIncidentAggregateIndexWithResponse(ctx conte
 }
 
 // PolicyIncidentAggregateShowWithResponse request returning *PolicyIncidentAggregateShowResponse
+//
+// PolicyIncidentAggregateShowWithResponse Show an incident aggregate.
+//
+// OpenAPI documentation:
+//
+// Show retrieves the details of an incident aggregate.
 func (c *ClientWithResponses) PolicyIncidentAggregateShowWithResponse(ctx context.Context, orgId int64, incidentAggregateId string, params *PolicyIncidentAggregateShowParams, reqEditors ...RequestEditorFn) (*PolicyIncidentAggregateShowResponse, error) {
 	rsp, err := c.PolicyIncidentAggregateShow(ctx, orgId, incidentAggregateId, params, reqEditors...)
 	if err != nil {
@@ -1641,6 +1909,12 @@ func (c *ClientWithResponses) PolicyIncidentAggregateShowWithResponse(ctx contex
 }
 
 // PolicyPolicyAggregateIndexWithResponse request returning *PolicyPolicyAggregateIndexResponse
+//
+// # PolicyPolicyAggregateIndexWithResponse Index policy aggregates
+//
+// OpenAPI documentation:
+//
+// Index retrieves the list of policy aggregates in an org.
 func (c *ClientWithResponses) PolicyPolicyAggregateIndexWithResponse(ctx context.Context, orgId int64, params *PolicyPolicyAggregateIndexParams, reqEditors ...RequestEditorFn) (*PolicyPolicyAggregateIndexResponse, error) {
 	rsp, err := c.PolicyPolicyAggregateIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -1650,6 +1924,17 @@ func (c *ClientWithResponses) PolicyPolicyAggregateIndexWithResponse(ctx context
 }
 
 // PolicyPolicyAggregateCreateWithBodyWithResponse request with arbitrary body returning *PolicyPolicyAggregateCreateResponse
+//
+// # PolicyPolicyAggregateCreateWithBodyWithResponse Create a policy aggregate
+//
+// OpenAPI documentation:
+//
+// Creates a policy aggregate for an org which will create and manage an applied policy in each project included.
+//
+//	Changes to the list of projects will result in policies being created or terminated.
+//	The aggregate will continue to run until terminated or all projects are removed.
+//	If terminated while it is managing one or more applied policies, the aggregate will enter a "stopping" state and ensure all
+//	managed applied policies are terminated before deleting itself.
 func (c *ClientWithResponses) PolicyPolicyAggregateCreateWithBodyWithResponse(ctx context.Context, orgId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PolicyPolicyAggregateCreateResponse, error) {
 	rsp, err := c.PolicyPolicyAggregateCreateWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1658,6 +1943,16 @@ func (c *ClientWithResponses) PolicyPolicyAggregateCreateWithBodyWithResponse(ct
 	return ParsePolicyPolicyAggregateCreateResponse(rsp)
 }
 
+// PolicyPolicyAggregateCreateWithResponse Create a policy aggregate
+//
+// OpenAPI documentation:
+//
+// Creates a policy aggregate for an org which will create and manage an applied policy in each project included.
+//
+//	Changes to the list of projects will result in policies being created or terminated.
+//	The aggregate will continue to run until terminated or all projects are removed.
+//	If terminated while it is managing one or more applied policies, the aggregate will enter a "stopping" state and ensure all
+//	managed applied policies are terminated before deleting itself.
 func (c *ClientWithResponses) PolicyPolicyAggregateCreateWithResponse(ctx context.Context, orgId int64, body PolicyPolicyAggregateCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*PolicyPolicyAggregateCreateResponse, error) {
 	rsp, err := c.PolicyPolicyAggregateCreate(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -1667,6 +1962,15 @@ func (c *ClientWithResponses) PolicyPolicyAggregateCreateWithResponse(ctx contex
 }
 
 // PolicyPolicyAggregateDeleteWithResponse request returning *PolicyPolicyAggregateDeleteResponse
+//
+// # PolicyPolicyAggregateDeleteWithResponse Delete a policy aggregate
+//
+// OpenAPI documentation:
+//
+// Delete asynchronously stops and deletes a policy aggregate. The aggregate will first go into a "stopping" state.
+//
+//	Then all individual applied policies in the aggregate will be terminated.
+//	Once all of the applied polices are terminated the aggregate will terminate and be deleted.
 func (c *ClientWithResponses) PolicyPolicyAggregateDeleteWithResponse(ctx context.Context, orgId int64, policyAggregateId string, reqEditors ...RequestEditorFn) (*PolicyPolicyAggregateDeleteResponse, error) {
 	rsp, err := c.PolicyPolicyAggregateDelete(ctx, orgId, policyAggregateId, reqEditors...)
 	if err != nil {
@@ -1676,6 +1980,12 @@ func (c *ClientWithResponses) PolicyPolicyAggregateDeleteWithResponse(ctx contex
 }
 
 // PolicyPolicyAggregateShowWithResponse request returning *PolicyPolicyAggregateShowResponse
+//
+// # PolicyPolicyAggregateShowWithResponse Show a policy aggregate
+//
+// OpenAPI documentation:
+//
+// Show retrieves the details of a policy aggregate.
 func (c *ClientWithResponses) PolicyPolicyAggregateShowWithResponse(ctx context.Context, orgId int64, policyAggregateId string, params *PolicyPolicyAggregateShowParams, reqEditors ...RequestEditorFn) (*PolicyPolicyAggregateShowResponse, error) {
 	rsp, err := c.PolicyPolicyAggregateShow(ctx, orgId, policyAggregateId, params, reqEditors...)
 	if err != nil {
@@ -1685,6 +1995,16 @@ func (c *ClientWithResponses) PolicyPolicyAggregateShowWithResponse(ctx context.
 }
 
 // PolicyPolicyAggregateUpdateWithBodyWithResponse request with arbitrary body returning *PolicyPolicyAggregateUpdateResponse
+//
+// # PolicyPolicyAggregateUpdateWithBodyWithResponse Update a policy aggregate
+//
+// OpenAPI documentation:
+//
+// Update enables users to change attributes of the managed applied policies and to add or remove projects to manage
+//
+//	applied policies in. Changes to the list of projects will result in policies being created or terminated. Changes to configuration
+//	options will result in all managed policies being updated. This will happen asynchronously. Changes to the the schedule will result in
+//	applied policies being rescheduled.
 func (c *ClientWithResponses) PolicyPolicyAggregateUpdateWithBodyWithResponse(ctx context.Context, orgId int64, policyAggregateId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PolicyPolicyAggregateUpdateResponse, error) {
 	rsp, err := c.PolicyPolicyAggregateUpdateWithBody(ctx, orgId, policyAggregateId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1693,6 +2013,15 @@ func (c *ClientWithResponses) PolicyPolicyAggregateUpdateWithBodyWithResponse(ct
 	return ParsePolicyPolicyAggregateUpdateResponse(rsp)
 }
 
+// PolicyPolicyAggregateUpdateWithResponse Update a policy aggregate
+//
+// OpenAPI documentation:
+//
+// Update enables users to change attributes of the managed applied policies and to add or remove projects to manage
+//
+//	applied policies in. Changes to the list of projects will result in policies being created or terminated. Changes to configuration
+//	options will result in all managed policies being updated. This will happen asynchronously. Changes to the the schedule will result in
+//	applied policies being rescheduled.
 func (c *ClientWithResponses) PolicyPolicyAggregateUpdateWithResponse(ctx context.Context, orgId int64, policyAggregateId string, body PolicyPolicyAggregateUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*PolicyPolicyAggregateUpdateResponse, error) {
 	rsp, err := c.PolicyPolicyAggregateUpdate(ctx, orgId, policyAggregateId, body, reqEditors...)
 	if err != nil {
@@ -1702,6 +2031,12 @@ func (c *ClientWithResponses) PolicyPolicyAggregateUpdateWithResponse(ctx contex
 }
 
 // PolicyPolicyManagerIndexWithResponse request returning *PolicyPolicyManagerIndexResponse
+//
+// # PolicyPolicyManagerIndexWithResponse List policy managers
+//
+// OpenAPI documentation:
+//
+// Lists all policy managers for the given organization.
 func (c *ClientWithResponses) PolicyPolicyManagerIndexWithResponse(ctx context.Context, orgId int64, params *PolicyPolicyManagerIndexParams, reqEditors ...RequestEditorFn) (*PolicyPolicyManagerIndexResponse, error) {
 	rsp, err := c.PolicyPolicyManagerIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -1711,6 +2046,12 @@ func (c *ClientWithResponses) PolicyPolicyManagerIndexWithResponse(ctx context.C
 }
 
 // PolicyPolicyManagerCreateWithBodyWithResponse request with arbitrary body returning *PolicyPolicyManagerCreateResponse
+//
+// # PolicyPolicyManagerCreateWithBodyWithResponse Create a Policy Manager
+//
+// OpenAPI documentation:
+//
+// Creates a Policy Manager. After the manager is created an asynchronous process will start and discover which child orgs the manager will manage applied policies in. It will then create applied policies in them. The operation is asynchronous, and will continue in the background after the request is accepted. It may take some time to start. The status of the managed applied policies can be accessed by viewing the [summary](#/Policy%20Manager/Policy%20Manager%23summary) of the policy manager. This will also include information about applied policies the manager was unable to create and what the error was. An example might be the creator of the manager does not have the needed permissions in the child org to create an applied policy there.
 func (c *ClientWithResponses) PolicyPolicyManagerCreateWithBodyWithResponse(ctx context.Context, orgId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PolicyPolicyManagerCreateResponse, error) {
 	rsp, err := c.PolicyPolicyManagerCreateWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1719,6 +2060,11 @@ func (c *ClientWithResponses) PolicyPolicyManagerCreateWithBodyWithResponse(ctx 
 	return ParsePolicyPolicyManagerCreateResponse(rsp)
 }
 
+// PolicyPolicyManagerCreateWithResponse Create a Policy Manager
+//
+// OpenAPI documentation:
+//
+// Creates a Policy Manager. After the manager is created an asynchronous process will start and discover which child orgs the manager will manage applied policies in. It will then create applied policies in them. The operation is asynchronous, and will continue in the background after the request is accepted. It may take some time to start. The status of the managed applied policies can be accessed by viewing the [summary](#/Policy%20Manager/Policy%20Manager%23summary) of the policy manager. This will also include information about applied policies the manager was unable to create and what the error was. An example might be the creator of the manager does not have the needed permissions in the child org to create an applied policy there.
 func (c *ClientWithResponses) PolicyPolicyManagerCreateWithResponse(ctx context.Context, orgId int64, body PolicyPolicyManagerCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*PolicyPolicyManagerCreateResponse, error) {
 	rsp, err := c.PolicyPolicyManagerCreate(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -1728,6 +2074,12 @@ func (c *ClientWithResponses) PolicyPolicyManagerCreateWithResponse(ctx context.
 }
 
 // PolicyPolicyManagerDeleteWithResponse request returning *PolicyPolicyManagerDeleteResponse
+//
+// # PolicyPolicyManagerDeleteWithResponse Delete a policy manager
+//
+// OpenAPI documentation:
+//
+// Starts the process to delete a specific policy manager. The policy manager will enter a "terminating" after the delete request and will be fully deleted and no longer accessible after every applied policy it is managing is deleted.
 func (c *ClientWithResponses) PolicyPolicyManagerDeleteWithResponse(ctx context.Context, orgId int64, id string, reqEditors ...RequestEditorFn) (*PolicyPolicyManagerDeleteResponse, error) {
 	rsp, err := c.PolicyPolicyManagerDelete(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -1737,6 +2089,12 @@ func (c *ClientWithResponses) PolicyPolicyManagerDeleteWithResponse(ctx context.
 }
 
 // PolicyPolicyManagerShowWithResponse request returning *PolicyPolicyManagerShowResponse
+//
+// # PolicyPolicyManagerShowWithResponse Get a policy manager
+//
+// OpenAPI documentation:
+//
+// Retrieves a specific policy manager.
 func (c *ClientWithResponses) PolicyPolicyManagerShowWithResponse(ctx context.Context, orgId int64, id string, params *PolicyPolicyManagerShowParams, reqEditors ...RequestEditorFn) (*PolicyPolicyManagerShowResponse, error) {
 	rsp, err := c.PolicyPolicyManagerShow(ctx, orgId, id, params, reqEditors...)
 	if err != nil {
@@ -1746,6 +2104,12 @@ func (c *ClientWithResponses) PolicyPolicyManagerShowWithResponse(ctx context.Co
 }
 
 // PolicyPolicyManagerUpdateWithBodyWithResponse request with arbitrary body returning *PolicyPolicyManagerUpdateResponse
+//
+// # PolicyPolicyManagerUpdateWithBodyWithResponse Update a policy manager
+//
+// OpenAPI documentation:
+//
+// Updates the properties of the managed applied policies or the criteria used to determine which child orgs should have a managed applied policy running in them. These changes will be applied to manager immediately and adjustments will be made at the child org level asynchronously.
 func (c *ClientWithResponses) PolicyPolicyManagerUpdateWithBodyWithResponse(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PolicyPolicyManagerUpdateResponse, error) {
 	rsp, err := c.PolicyPolicyManagerUpdateWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -1754,6 +2118,11 @@ func (c *ClientWithResponses) PolicyPolicyManagerUpdateWithBodyWithResponse(ctx 
 	return ParsePolicyPolicyManagerUpdateResponse(rsp)
 }
 
+// PolicyPolicyManagerUpdateWithResponse Update a policy manager
+//
+// OpenAPI documentation:
+//
+// Updates the properties of the managed applied policies or the criteria used to determine which child orgs should have a managed applied policy running in them. These changes will be applied to manager immediately and adjustments will be made at the child org level asynchronously.
 func (c *ClientWithResponses) PolicyPolicyManagerUpdateWithResponse(ctx context.Context, orgId int64, id string, body PolicyPolicyManagerUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*PolicyPolicyManagerUpdateResponse, error) {
 	rsp, err := c.PolicyPolicyManagerUpdate(ctx, orgId, id, body, reqEditors...)
 	if err != nil {
@@ -1763,6 +2132,12 @@ func (c *ClientWithResponses) PolicyPolicyManagerUpdateWithResponse(ctx context.
 }
 
 // PolicyPolicyManagerSummaryWithResponse request returning *PolicyPolicyManagerSummaryResponse
+//
+// # PolicyPolicyManagerSummaryWithResponse Retrieve Summary by Organization
+//
+// OpenAPI documentation:
+//
+// Retrieves summary of policy error status by organization.
 func (c *ClientWithResponses) PolicyPolicyManagerSummaryWithResponse(ctx context.Context, orgId int64, id string, reqEditors ...RequestEditorFn) (*PolicyPolicyManagerSummaryResponse, error) {
 	rsp, err := c.PolicyPolicyManagerSummary(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -1772,6 +2147,12 @@ func (c *ClientWithResponses) PolicyPolicyManagerSummaryWithResponse(ctx context
 }
 
 // PolicyPolicyManagerUpdateTemplateWithBodyWithResponse request with arbitrary body returning *PolicyPolicyManagerUpdateTemplateResponse
+//
+// # PolicyPolicyManagerUpdateTemplateWithBodyWithResponse Update policy manager to reference the latest published template version
+//
+// OpenAPI documentation:
+//
+// Updates the policy manager to use the latest version of its associated published template. The request can also include configuration updates such as schedule, log level, dry-run mode, severity, approval behavior, credentials, and options, with only the provided fields being updated while others remain unchanged. Updates to the options and credentials may be required if the newer version of the template introduces changes that make the previous configurations incompatible. The policy manager switches to the latest template immediately, but changes are gradually rolled out to child organizations, so updates may take some time to fully apply everywhere. If the policy manager is already using the latest template version, no changes are applied and a success response is returned.
 func (c *ClientWithResponses) PolicyPolicyManagerUpdateTemplateWithBodyWithResponse(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PolicyPolicyManagerUpdateTemplateResponse, error) {
 	rsp, err := c.PolicyPolicyManagerUpdateTemplateWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -1780,6 +2161,11 @@ func (c *ClientWithResponses) PolicyPolicyManagerUpdateTemplateWithBodyWithRespo
 	return ParsePolicyPolicyManagerUpdateTemplateResponse(rsp)
 }
 
+// PolicyPolicyManagerUpdateTemplateWithResponse Update policy manager to reference the latest published template version
+//
+// OpenAPI documentation:
+//
+// Updates the policy manager to use the latest version of its associated published template. The request can also include configuration updates such as schedule, log level, dry-run mode, severity, approval behavior, credentials, and options, with only the provided fields being updated while others remain unchanged. Updates to the options and credentials may be required if the newer version of the template introduces changes that make the previous configurations incompatible. The policy manager switches to the latest template immediately, but changes are gradually rolled out to child organizations, so updates may take some time to fully apply everywhere. If the policy manager is already using the latest template version, no changes are applied and a success response is returned.
 func (c *ClientWithResponses) PolicyPolicyManagerUpdateTemplateWithResponse(ctx context.Context, orgId int64, id string, body PolicyPolicyManagerUpdateTemplateJSONRequestBody, reqEditors ...RequestEditorFn) (*PolicyPolicyManagerUpdateTemplateResponse, error) {
 	rsp, err := c.PolicyPolicyManagerUpdateTemplate(ctx, orgId, id, body, reqEditors...)
 	if err != nil {
@@ -1789,6 +2175,12 @@ func (c *ClientWithResponses) PolicyPolicyManagerUpdateTemplateWithResponse(ctx 
 }
 
 // PolicyActionStatusIndexWithResponse request returning *PolicyActionStatusIndexResponse
+//
+// PolicyActionStatusIndexWithResponse Index action statuses.
+//
+// OpenAPI documentation:
+//
+// Index retrieves a list of action statuses in a project.
 func (c *ClientWithResponses) PolicyActionStatusIndexWithResponse(ctx context.Context, orgId int64, projectId int64, params *PolicyActionStatusIndexParams, reqEditors ...RequestEditorFn) (*PolicyActionStatusIndexResponse, error) {
 	rsp, err := c.PolicyActionStatusIndex(ctx, orgId, projectId, params, reqEditors...)
 	if err != nil {
@@ -1798,6 +2190,12 @@ func (c *ClientWithResponses) PolicyActionStatusIndexWithResponse(ctx context.Co
 }
 
 // PolicyActionStatusShowWithResponse request returning *PolicyActionStatusShowResponse
+//
+// PolicyActionStatusShowWithResponse Show a single action status.
+//
+// OpenAPI documentation:
+//
+// Show retrieves the details of an action status.
 func (c *ClientWithResponses) PolicyActionStatusShowWithResponse(ctx context.Context, orgId int64, projectId int64, actionStatusId string, params *PolicyActionStatusShowParams, reqEditors ...RequestEditorFn) (*PolicyActionStatusShowResponse, error) {
 	rsp, err := c.PolicyActionStatusShow(ctx, orgId, projectId, actionStatusId, params, reqEditors...)
 	if err != nil {
@@ -1807,6 +2205,12 @@ func (c *ClientWithResponses) PolicyActionStatusShowWithResponse(ctx context.Con
 }
 
 // PolicyAppliedPolicyIndexWithResponse request returning *PolicyAppliedPolicyIndexResponse
+//
+// # PolicyAppliedPolicyIndexWithResponse Index applied policies
+//
+// OpenAPI documentation:
+//
+// Index retrieves the list of applied policies in a project.
 func (c *ClientWithResponses) PolicyAppliedPolicyIndexWithResponse(ctx context.Context, orgId int64, projectId int64, params *PolicyAppliedPolicyIndexParams, reqEditors ...RequestEditorFn) (*PolicyAppliedPolicyIndexResponse, error) {
 	rsp, err := c.PolicyAppliedPolicyIndex(ctx, orgId, projectId, params, reqEditors...)
 	if err != nil {
@@ -1816,6 +2220,12 @@ func (c *ClientWithResponses) PolicyAppliedPolicyIndexWithResponse(ctx context.C
 }
 
 // PolicyAppliedPolicyCreateWithBodyWithResponse request with arbitrary body returning *PolicyAppliedPolicyCreateResponse
+//
+// # PolicyAppliedPolicyCreateWithBodyWithResponse Create an applied policy
+//
+// OpenAPI documentation:
+//
+// Create applies a policy template to a given project. The applied policy will continually run until deleted.
 func (c *ClientWithResponses) PolicyAppliedPolicyCreateWithBodyWithResponse(ctx context.Context, orgId int64, projectId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PolicyAppliedPolicyCreateResponse, error) {
 	rsp, err := c.PolicyAppliedPolicyCreateWithBody(ctx, orgId, projectId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1824,6 +2234,11 @@ func (c *ClientWithResponses) PolicyAppliedPolicyCreateWithBodyWithResponse(ctx 
 	return ParsePolicyAppliedPolicyCreateResponse(rsp)
 }
 
+// PolicyAppliedPolicyCreateWithResponse Create an applied policy
+//
+// OpenAPI documentation:
+//
+// Create applies a policy template to a given project. The applied policy will continually run until deleted.
 func (c *ClientWithResponses) PolicyAppliedPolicyCreateWithResponse(ctx context.Context, orgId int64, projectId int64, body PolicyAppliedPolicyCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*PolicyAppliedPolicyCreateResponse, error) {
 	rsp, err := c.PolicyAppliedPolicyCreate(ctx, orgId, projectId, body, reqEditors...)
 	if err != nil {
@@ -1833,6 +2248,12 @@ func (c *ClientWithResponses) PolicyAppliedPolicyCreateWithResponse(ctx context.
 }
 
 // PolicyAppliedPolicyDeleteWithResponse request returning *PolicyAppliedPolicyDeleteResponse
+//
+// # PolicyAppliedPolicyDeleteWithResponse Delete an applied policy
+//
+// OpenAPI documentation:
+//
+// Delete stops and deletes an applied policy.
 func (c *ClientWithResponses) PolicyAppliedPolicyDeleteWithResponse(ctx context.Context, orgId int64, projectId int64, appliedPolicyId string, reqEditors ...RequestEditorFn) (*PolicyAppliedPolicyDeleteResponse, error) {
 	rsp, err := c.PolicyAppliedPolicyDelete(ctx, orgId, projectId, appliedPolicyId, reqEditors...)
 	if err != nil {
@@ -1842,6 +2263,12 @@ func (c *ClientWithResponses) PolicyAppliedPolicyDeleteWithResponse(ctx context.
 }
 
 // PolicyAppliedPolicyShowWithResponse request returning *PolicyAppliedPolicyShowResponse
+//
+// # PolicyAppliedPolicyShowWithResponse Show an applied policy
+//
+// OpenAPI documentation:
+//
+// Show retrieves the details of an applied policy.
 func (c *ClientWithResponses) PolicyAppliedPolicyShowWithResponse(ctx context.Context, orgId int64, projectId int64, appliedPolicyId string, params *PolicyAppliedPolicyShowParams, reqEditors ...RequestEditorFn) (*PolicyAppliedPolicyShowResponse, error) {
 	rsp, err := c.PolicyAppliedPolicyShow(ctx, orgId, projectId, appliedPolicyId, params, reqEditors...)
 	if err != nil {
@@ -1851,6 +2278,12 @@ func (c *ClientWithResponses) PolicyAppliedPolicyShowWithResponse(ctx context.Co
 }
 
 // PolicyAppliedPolicyUpdateWithBodyWithResponse request with arbitrary body returning *PolicyAppliedPolicyUpdateResponse
+//
+// # PolicyAppliedPolicyUpdateWithBodyWithResponse Updates an applied policy and evaluates it
+//
+// OpenAPI documentation:
+//
+// Updates attributes of an applied policy and immediately evaluates it. It only affects the normal execution schedule, if the frequency changes
 func (c *ClientWithResponses) PolicyAppliedPolicyUpdateWithBodyWithResponse(ctx context.Context, orgId int64, projectId int64, appliedPolicyId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PolicyAppliedPolicyUpdateResponse, error) {
 	rsp, err := c.PolicyAppliedPolicyUpdateWithBody(ctx, orgId, projectId, appliedPolicyId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1859,6 +2292,11 @@ func (c *ClientWithResponses) PolicyAppliedPolicyUpdateWithBodyWithResponse(ctx 
 	return ParsePolicyAppliedPolicyUpdateResponse(rsp)
 }
 
+// PolicyAppliedPolicyUpdateWithResponse Updates an applied policy and evaluates it
+//
+// OpenAPI documentation:
+//
+// Updates attributes of an applied policy and immediately evaluates it. It only affects the normal execution schedule, if the frequency changes
 func (c *ClientWithResponses) PolicyAppliedPolicyUpdateWithResponse(ctx context.Context, orgId int64, projectId int64, appliedPolicyId string, body PolicyAppliedPolicyUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*PolicyAppliedPolicyUpdateResponse, error) {
 	rsp, err := c.PolicyAppliedPolicyUpdate(ctx, orgId, projectId, appliedPolicyId, body, reqEditors...)
 	if err != nil {
@@ -1868,6 +2306,12 @@ func (c *ClientWithResponses) PolicyAppliedPolicyUpdateWithResponse(ctx context.
 }
 
 // PolicyAppliedPolicyEvaluateWithResponse request returning *PolicyAppliedPolicyEvaluateResponse
+//
+// # PolicyAppliedPolicyEvaluateWithResponse Evaluate an applied policy
+//
+// OpenAPI documentation:
+//
+// Evaluate executes an applied policy evaluation on demand. It does not affect the normal execution schedule.
 func (c *ClientWithResponses) PolicyAppliedPolicyEvaluateWithResponse(ctx context.Context, orgId int64, projectId int64, appliedPolicyId string, reqEditors ...RequestEditorFn) (*PolicyAppliedPolicyEvaluateResponse, error) {
 	rsp, err := c.PolicyAppliedPolicyEvaluate(ctx, orgId, projectId, appliedPolicyId, reqEditors...)
 	if err != nil {
@@ -1877,6 +2321,12 @@ func (c *ClientWithResponses) PolicyAppliedPolicyEvaluateWithResponse(ctx contex
 }
 
 // PolicyAppliedPolicyShowLogWithResponse request returning *PolicyAppliedPolicyShowLogResponse
+//
+// # PolicyAppliedPolicyShowLogWithResponse Show the last evaluation log of an applied policy
+//
+// OpenAPI documentation:
+//
+// Retrieves the last evaluation log of an applied policy. *The content type is "text/markdown"*.
 func (c *ClientWithResponses) PolicyAppliedPolicyShowLogWithResponse(ctx context.Context, orgId int64, projectId int64, appliedPolicyId string, params *PolicyAppliedPolicyShowLogParams, reqEditors ...RequestEditorFn) (*PolicyAppliedPolicyShowLogResponse, error) {
 	rsp, err := c.PolicyAppliedPolicyShowLog(ctx, orgId, projectId, appliedPolicyId, params, reqEditors...)
 	if err != nil {
@@ -1886,6 +2336,12 @@ func (c *ClientWithResponses) PolicyAppliedPolicyShowLogWithResponse(ctx context
 }
 
 // PolicyAppliedPolicyShowStatusWithResponse request returning *PolicyAppliedPolicyShowStatusResponse
+//
+// # PolicyAppliedPolicyShowStatusWithResponse Show the evaluation status of an applied policy
+//
+// OpenAPI documentation:
+//
+// ShowStatus retrieves the evaluation status details of an applied policy.
 func (c *ClientWithResponses) PolicyAppliedPolicyShowStatusWithResponse(ctx context.Context, orgId int64, projectId int64, appliedPolicyId string, reqEditors ...RequestEditorFn) (*PolicyAppliedPolicyShowStatusResponse, error) {
 	rsp, err := c.PolicyAppliedPolicyShowStatus(ctx, orgId, projectId, appliedPolicyId, reqEditors...)
 	if err != nil {
@@ -1895,6 +2351,12 @@ func (c *ClientWithResponses) PolicyAppliedPolicyShowStatusWithResponse(ctx cont
 }
 
 // PolicyArchivedIncidentIndexWithResponse request returning *PolicyArchivedIncidentIndexResponse
+//
+// PolicyArchivedIncidentIndexWithResponse Index archived incidents.
+//
+// OpenAPI documentation:
+//
+// Index retrieves a list of archived incidents in a project.
 func (c *ClientWithResponses) PolicyArchivedIncidentIndexWithResponse(ctx context.Context, orgId int64, projectId int64, params *PolicyArchivedIncidentIndexParams, reqEditors ...RequestEditorFn) (*PolicyArchivedIncidentIndexResponse, error) {
 	rsp, err := c.PolicyArchivedIncidentIndex(ctx, orgId, projectId, params, reqEditors...)
 	if err != nil {
@@ -1904,6 +2366,12 @@ func (c *ClientWithResponses) PolicyArchivedIncidentIndexWithResponse(ctx contex
 }
 
 // PolicyArchivedIncidentShowWithResponse request returning *PolicyArchivedIncidentShowResponse
+//
+// PolicyArchivedIncidentShowWithResponse Show a single archived incident.
+//
+// OpenAPI documentation:
+//
+// Show retrieves the details of an archived incident.
 func (c *ClientWithResponses) PolicyArchivedIncidentShowWithResponse(ctx context.Context, orgId int64, projectId int64, archivedIncidentId string, params *PolicyArchivedIncidentShowParams, reqEditors ...RequestEditorFn) (*PolicyArchivedIncidentShowResponse, error) {
 	rsp, err := c.PolicyArchivedIncidentShow(ctx, orgId, projectId, archivedIncidentId, params, reqEditors...)
 	if err != nil {
@@ -1913,6 +2381,12 @@ func (c *ClientWithResponses) PolicyArchivedIncidentShowWithResponse(ctx context
 }
 
 // PolicyPolicyTemplateIndexWithResponse request returning *PolicyPolicyTemplateIndexResponse
+//
+// # PolicyPolicyTemplateIndexWithResponse Index policy templates
+//
+// OpenAPI documentation:
+//
+// Index retrieves the list of policy templates in a project.
 func (c *ClientWithResponses) PolicyPolicyTemplateIndexWithResponse(ctx context.Context, orgId int64, projectId int64, params *PolicyPolicyTemplateIndexParams, reqEditors ...RequestEditorFn) (*PolicyPolicyTemplateIndexResponse, error) {
 	rsp, err := c.PolicyPolicyTemplateIndex(ctx, orgId, projectId, params, reqEditors...)
 	if err != nil {
@@ -1922,6 +2396,14 @@ func (c *ClientWithResponses) PolicyPolicyTemplateIndexWithResponse(ctx context.
 }
 
 // PolicyPolicyTemplateCreateWithBodyWithResponse request with arbitrary body returning *PolicyPolicyTemplateCreateResponse
+//
+// # PolicyPolicyTemplateCreateWithBodyWithResponse Create a policy template
+//
+// OpenAPI documentation:
+//
+// Creates a policy template for a project, first compiling it. On failure, an array of syntax errors will be returned.
+//
+//	The created policy template can be applied or published in the automation catalog.
 func (c *ClientWithResponses) PolicyPolicyTemplateCreateWithBodyWithResponse(ctx context.Context, orgId int64, projectId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PolicyPolicyTemplateCreateResponse, error) {
 	rsp, err := c.PolicyPolicyTemplateCreateWithBody(ctx, orgId, projectId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1930,6 +2412,13 @@ func (c *ClientWithResponses) PolicyPolicyTemplateCreateWithBodyWithResponse(ctx
 	return ParsePolicyPolicyTemplateCreateResponse(rsp)
 }
 
+// PolicyPolicyTemplateCreateWithResponse Create a policy template
+//
+// OpenAPI documentation:
+//
+// Creates a policy template for a project, first compiling it. On failure, an array of syntax errors will be returned.
+//
+//	The created policy template can be applied or published in the automation catalog.
 func (c *ClientWithResponses) PolicyPolicyTemplateCreateWithResponse(ctx context.Context, orgId int64, projectId int64, body PolicyPolicyTemplateCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*PolicyPolicyTemplateCreateResponse, error) {
 	rsp, err := c.PolicyPolicyTemplateCreate(ctx, orgId, projectId, body, reqEditors...)
 	if err != nil {
@@ -1939,6 +2428,12 @@ func (c *ClientWithResponses) PolicyPolicyTemplateCreateWithResponse(ctx context
 }
 
 // PolicyPolicyTemplateValidateWithBodyWithResponse request with arbitrary body returning *PolicyPolicyTemplateValidateResponse
+//
+// # PolicyPolicyTemplateValidateWithBodyWithResponse Validate a policy template
+//
+// OpenAPI documentation:
+//
+// Validates a policy template for a project. This is only to be used for checking the syntax of a policy template; the results are not stored.
 func (c *ClientWithResponses) PolicyPolicyTemplateValidateWithBodyWithResponse(ctx context.Context, orgId int64, projectId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PolicyPolicyTemplateValidateResponse, error) {
 	rsp, err := c.PolicyPolicyTemplateValidateWithBody(ctx, orgId, projectId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1947,6 +2442,11 @@ func (c *ClientWithResponses) PolicyPolicyTemplateValidateWithBodyWithResponse(c
 	return ParsePolicyPolicyTemplateValidateResponse(rsp)
 }
 
+// PolicyPolicyTemplateValidateWithResponse Validate a policy template
+//
+// OpenAPI documentation:
+//
+// Validates a policy template for a project. This is only to be used for checking the syntax of a policy template; the results are not stored.
 func (c *ClientWithResponses) PolicyPolicyTemplateValidateWithResponse(ctx context.Context, orgId int64, projectId int64, body PolicyPolicyTemplateValidateJSONRequestBody, reqEditors ...RequestEditorFn) (*PolicyPolicyTemplateValidateResponse, error) {
 	rsp, err := c.PolicyPolicyTemplateValidate(ctx, orgId, projectId, body, reqEditors...)
 	if err != nil {
@@ -1956,6 +2456,14 @@ func (c *ClientWithResponses) PolicyPolicyTemplateValidateWithResponse(ctx conte
 }
 
 // PolicyPolicyTemplateDeleteWithResponse request returning *PolicyPolicyTemplateDeleteResponse
+//
+// # PolicyPolicyTemplateDeleteWithResponse Delete a policy template
+//
+// OpenAPI documentation:
+//
+// Delete removes a policy template from a project. Deleting a policy template will not delete any applied policies created from the template,
+//
+//	they must be stopped explicitly.
 func (c *ClientWithResponses) PolicyPolicyTemplateDeleteWithResponse(ctx context.Context, orgId int64, projectId int64, policyTemplateId string, reqEditors ...RequestEditorFn) (*PolicyPolicyTemplateDeleteResponse, error) {
 	rsp, err := c.PolicyPolicyTemplateDelete(ctx, orgId, projectId, policyTemplateId, reqEditors...)
 	if err != nil {
@@ -1965,6 +2473,12 @@ func (c *ClientWithResponses) PolicyPolicyTemplateDeleteWithResponse(ctx context
 }
 
 // PolicyPolicyTemplateShowWithResponse request returning *PolicyPolicyTemplateShowResponse
+//
+// # PolicyPolicyTemplateShowWithResponse Show a policy template
+//
+// OpenAPI documentation:
+//
+// Show retrieves the details of a policy template.
 func (c *ClientWithResponses) PolicyPolicyTemplateShowWithResponse(ctx context.Context, orgId int64, projectId int64, policyTemplateId string, params *PolicyPolicyTemplateShowParams, reqEditors ...RequestEditorFn) (*PolicyPolicyTemplateShowResponse, error) {
 	rsp, err := c.PolicyPolicyTemplateShow(ctx, orgId, projectId, policyTemplateId, params, reqEditors...)
 	if err != nil {
@@ -1974,6 +2488,15 @@ func (c *ClientWithResponses) PolicyPolicyTemplateShowWithResponse(ctx context.C
 }
 
 // PolicyPolicyTemplateUpdateWithBodyWithResponse request with arbitrary body returning *PolicyPolicyTemplateUpdateResponse
+//
+// # PolicyPolicyTemplateUpdateWithBodyWithResponse Update a policy template
+//
+// OpenAPI documentation:
+//
+// Update modifies a policy template by replacing it in place for a project. Updating a policy template will not change the
+//
+//	behavior of existing applied policies or policy aggregates. They will continue to run using the version of the template that existed when they were applied.
+//	To update existing applied policies to use the newer version, terminate and reapply.
 func (c *ClientWithResponses) PolicyPolicyTemplateUpdateWithBodyWithResponse(ctx context.Context, orgId int64, projectId int64, policyTemplateId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PolicyPolicyTemplateUpdateResponse, error) {
 	rsp, err := c.PolicyPolicyTemplateUpdateWithBody(ctx, orgId, projectId, policyTemplateId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1982,6 +2505,14 @@ func (c *ClientWithResponses) PolicyPolicyTemplateUpdateWithBodyWithResponse(ctx
 	return ParsePolicyPolicyTemplateUpdateResponse(rsp)
 }
 
+// PolicyPolicyTemplateUpdateWithResponse Update a policy template
+//
+// OpenAPI documentation:
+//
+// Update modifies a policy template by replacing it in place for a project. Updating a policy template will not change the
+//
+//	behavior of existing applied policies or policy aggregates. They will continue to run using the version of the template that existed when they were applied.
+//	To update existing applied policies to use the newer version, terminate and reapply.
 func (c *ClientWithResponses) PolicyPolicyTemplateUpdateWithResponse(ctx context.Context, orgId int64, projectId int64, policyTemplateId string, body PolicyPolicyTemplateUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*PolicyPolicyTemplateUpdateResponse, error) {
 	rsp, err := c.PolicyPolicyTemplateUpdate(ctx, orgId, projectId, policyTemplateId, body, reqEditors...)
 	if err != nil {
@@ -1991,6 +2522,14 @@ func (c *ClientWithResponses) PolicyPolicyTemplateUpdateWithResponse(ctx context
 }
 
 // PolicyPolicyTemplateEvaluateWithBodyWithResponse request with arbitrary body returning *PolicyPolicyTemplateEvaluateResponse
+//
+// # PolicyPolicyTemplateEvaluateWithBodyWithResponse Retrieves the result from evaluating datasources or resources from a policy template
+//
+// OpenAPI documentation:
+//
+// Evaluates the datasources or resources requested and returns the result. If the datasource or resource requires parameters or
+//
+//	credentials they must be also provided if there is no default value.
 func (c *ClientWithResponses) PolicyPolicyTemplateEvaluateWithBodyWithResponse(ctx context.Context, orgId int64, projectId int64, policyTemplateId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PolicyPolicyTemplateEvaluateResponse, error) {
 	rsp, err := c.PolicyPolicyTemplateEvaluateWithBody(ctx, orgId, projectId, policyTemplateId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1999,6 +2538,13 @@ func (c *ClientWithResponses) PolicyPolicyTemplateEvaluateWithBodyWithResponse(c
 	return ParsePolicyPolicyTemplateEvaluateResponse(rsp)
 }
 
+// PolicyPolicyTemplateEvaluateWithResponse Retrieves the result from evaluating datasources or resources from a policy template
+//
+// OpenAPI documentation:
+//
+// Evaluates the datasources or resources requested and returns the result. If the datasource or resource requires parameters or
+//
+//	credentials they must be also provided if there is no default value.
 func (c *ClientWithResponses) PolicyPolicyTemplateEvaluateWithResponse(ctx context.Context, orgId int64, projectId int64, policyTemplateId string, body PolicyPolicyTemplateEvaluateJSONRequestBody, reqEditors ...RequestEditorFn) (*PolicyPolicyTemplateEvaluateResponse, error) {
 	rsp, err := c.PolicyPolicyTemplateEvaluate(ctx, orgId, projectId, policyTemplateId, body, reqEditors...)
 	if err != nil {
@@ -2008,6 +2554,12 @@ func (c *ClientWithResponses) PolicyPolicyTemplateEvaluateWithResponse(ctx conte
 }
 
 // PolicyPublishedTemplateIndexWithResponse request returning *PolicyPublishedTemplateIndexResponse
+//
+// # PolicyPublishedTemplateIndexWithResponse Index published templates
+//
+// OpenAPI documentation:
+//
+// Index retrieves the list of published templates in an organization.
 func (c *ClientWithResponses) PolicyPublishedTemplateIndexWithResponse(ctx context.Context, orgId int64, params *PolicyPublishedTemplateIndexParams, reqEditors ...RequestEditorFn) (*PolicyPublishedTemplateIndexResponse, error) {
 	rsp, err := c.PolicyPublishedTemplateIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -2017,6 +2569,12 @@ func (c *ClientWithResponses) PolicyPublishedTemplateIndexWithResponse(ctx conte
 }
 
 // PolicyPublishedTemplateCreateWithBodyWithResponse request with arbitrary body returning *PolicyPublishedTemplateCreateResponse
+//
+// # PolicyPublishedTemplateCreateWithBodyWithResponse Creates a published template
+//
+// OpenAPI documentation:
+//
+// Create creates an organization-scoped published template from a project-scoped policy template.
 func (c *ClientWithResponses) PolicyPublishedTemplateCreateWithBodyWithResponse(ctx context.Context, orgId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PolicyPublishedTemplateCreateResponse, error) {
 	rsp, err := c.PolicyPublishedTemplateCreateWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2025,6 +2583,11 @@ func (c *ClientWithResponses) PolicyPublishedTemplateCreateWithBodyWithResponse(
 	return ParsePolicyPublishedTemplateCreateResponse(rsp)
 }
 
+// PolicyPublishedTemplateCreateWithResponse Creates a published template
+//
+// OpenAPI documentation:
+//
+// Create creates an organization-scoped published template from a project-scoped policy template.
 func (c *ClientWithResponses) PolicyPublishedTemplateCreateWithResponse(ctx context.Context, orgId int64, body PolicyPublishedTemplateCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*PolicyPublishedTemplateCreateResponse, error) {
 	rsp, err := c.PolicyPublishedTemplateCreate(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -2034,6 +2597,13 @@ func (c *ClientWithResponses) PolicyPublishedTemplateCreateWithResponse(ctx cont
 }
 
 // PolicyPublishedTemplateDeleteWithResponse request returning *PolicyPublishedTemplateDeleteResponse
+//
+// # PolicyPublishedTemplateDeleteWithResponse Delete a published template
+//
+// OpenAPI documentation:
+//
+// Delete removes a published template from an organization. Deleting a published template will not delete any applied policies
+// created from the template.
 func (c *ClientWithResponses) PolicyPublishedTemplateDeleteWithResponse(ctx context.Context, orgId int64, publishedTemplateId string, reqEditors ...RequestEditorFn) (*PolicyPublishedTemplateDeleteResponse, error) {
 	rsp, err := c.PolicyPublishedTemplateDelete(ctx, orgId, publishedTemplateId, reqEditors...)
 	if err != nil {
@@ -2043,6 +2613,12 @@ func (c *ClientWithResponses) PolicyPublishedTemplateDeleteWithResponse(ctx cont
 }
 
 // PolicyPublishedTemplateShowWithResponse request returning *PolicyPublishedTemplateShowResponse
+//
+// # PolicyPublishedTemplateShowWithResponse Show a published template
+//
+// OpenAPI documentation:
+//
+// Show retrieves the details of a published template.
 func (c *ClientWithResponses) PolicyPublishedTemplateShowWithResponse(ctx context.Context, orgId int64, publishedTemplateId string, params *PolicyPublishedTemplateShowParams, reqEditors ...RequestEditorFn) (*PolicyPublishedTemplateShowResponse, error) {
 	rsp, err := c.PolicyPublishedTemplateShow(ctx, orgId, publishedTemplateId, params, reqEditors...)
 	if err != nil {
@@ -2052,6 +2628,14 @@ func (c *ClientWithResponses) PolicyPublishedTemplateShowWithResponse(ctx contex
 }
 
 // PolicyPublishedTemplateUpdateWithBodyWithResponse request with arbitrary body returning *PolicyPublishedTemplateUpdateResponse
+//
+// # PolicyPublishedTemplateUpdateWithBodyWithResponse Update a published template
+//
+// OpenAPI documentation:
+//
+// Update modifies a published template by replacing it in place for an organization. Updating a published template will not change the
+// behavior of existing applied policies or policy aggregates. They will continue to run using the version of the template that existed when they were applied.
+// To update existing applied policies to use the newer version, terminate and reapply.
 func (c *ClientWithResponses) PolicyPublishedTemplateUpdateWithBodyWithResponse(ctx context.Context, orgId int64, publishedTemplateId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PolicyPublishedTemplateUpdateResponse, error) {
 	rsp, err := c.PolicyPublishedTemplateUpdateWithBody(ctx, orgId, publishedTemplateId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2060,6 +2644,13 @@ func (c *ClientWithResponses) PolicyPublishedTemplateUpdateWithBodyWithResponse(
 	return ParsePolicyPublishedTemplateUpdateResponse(rsp)
 }
 
+// PolicyPublishedTemplateUpdateWithResponse Update a published template
+//
+// OpenAPI documentation:
+//
+// Update modifies a published template by replacing it in place for an organization. Updating a published template will not change the
+// behavior of existing applied policies or policy aggregates. They will continue to run using the version of the template that existed when they were applied.
+// To update existing applied policies to use the newer version, terminate and reapply.
 func (c *ClientWithResponses) PolicyPublishedTemplateUpdateWithResponse(ctx context.Context, orgId int64, publishedTemplateId string, body PolicyPublishedTemplateUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*PolicyPublishedTemplateUpdateResponse, error) {
 	rsp, err := c.PolicyPublishedTemplateUpdate(ctx, orgId, publishedTemplateId, body, reqEditors...)
 	if err != nil {
@@ -2069,6 +2660,13 @@ func (c *ClientWithResponses) PolicyPublishedTemplateUpdateWithResponse(ctx cont
 }
 
 // PolicyPublishedTemplateHideWithResponse request returning *PolicyPublishedTemplateHideResponse
+//
+// # PolicyPublishedTemplateHideWithResponse Hide a published template
+//
+// OpenAPI documentation:
+//
+// Hide removes a published template from appearing in default index calls. It also prevents new applied policies from being created from
+// the template.
 func (c *ClientWithResponses) PolicyPublishedTemplateHideWithResponse(ctx context.Context, orgId int64, publishedTemplateId string, reqEditors ...RequestEditorFn) (*PolicyPublishedTemplateHideResponse, error) {
 	rsp, err := c.PolicyPublishedTemplateHide(ctx, orgId, publishedTemplateId, reqEditors...)
 	if err != nil {
@@ -2078,6 +2676,12 @@ func (c *ClientWithResponses) PolicyPublishedTemplateHideWithResponse(ctx contex
 }
 
 // PolicyPublishedTemplateUnhideWithResponse request returning *PolicyPublishedTemplateUnhideResponse
+//
+// # PolicyPublishedTemplateUnhideWithResponse Unhide a published template
+//
+// OpenAPI documentation:
+//
+// Unhide enables hidden published templates to be visible in default index calls and to be used to create new applied policies.
 func (c *ClientWithResponses) PolicyPublishedTemplateUnhideWithResponse(ctx context.Context, orgId int64, publishedTemplateId string, reqEditors ...RequestEditorFn) (*PolicyPublishedTemplateUnhideResponse, error) {
 	rsp, err := c.PolicyPublishedTemplateUnhide(ctx, orgId, publishedTemplateId, reqEditors...)
 	if err != nil {
@@ -2087,6 +2691,12 @@ func (c *ClientWithResponses) PolicyPublishedTemplateUnhideWithResponse(ctx cont
 }
 
 // PolicyUnmanagedIncidentsIndexWithResponse request returning *PolicyUnmanagedIncidentsIndexResponse
+//
+// PolicyUnmanagedIncidentsIndexWithResponse Index unmanaged incidents.
+//
+// OpenAPI documentation:
+//
+// Index retrieves the list of unmanaged incidents in an organization.
 func (c *ClientWithResponses) PolicyUnmanagedIncidentsIndexWithResponse(ctx context.Context, orgId int64, params *PolicyUnmanagedIncidentsIndexParams, reqEditors ...RequestEditorFn) (*PolicyUnmanagedIncidentsIndexResponse, error) {
 	rsp, err := c.PolicyUnmanagedIncidentsIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -2096,6 +2706,16 @@ func (c *ClientWithResponses) PolicyUnmanagedIncidentsIndexWithResponse(ctx cont
 }
 
 // PolicyUnmanagedAppliedPoliciesIndexWithResponse request returning *PolicyUnmanagedAppliedPoliciesIndexResponse
+//
+// # PolicyUnmanagedAppliedPoliciesIndexWithResponse Index unmanaged applied policies
+//
+// OpenAPI documentation:
+//
+// Retrieves applied policies that are not part of a policy aggregate or meta child policies.
+//
+//	Only applied policies are applied from the project-scoped Template endpoint (as opposed to the org-wide Catalog) are part of this view.
+//	These template-based policies should largely be only used for development and testing purposes.
+//	Meta Child Policies (applied policies created by other policies passing their id as a reference) are also not included.
 func (c *ClientWithResponses) PolicyUnmanagedAppliedPoliciesIndexWithResponse(ctx context.Context, orgId int64, params *PolicyUnmanagedAppliedPoliciesIndexParams, reqEditors ...RequestEditorFn) (*PolicyUnmanagedAppliedPoliciesIndexResponse, error) {
 	rsp, err := c.PolicyUnmanagedAppliedPoliciesIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {

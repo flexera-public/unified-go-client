@@ -1215,10 +1215,14 @@ type CredShowProjectResponseBody6Kind string
 // CredShowProjectResponseBody6Scheme The name of the security scheme.
 type CredShowProjectResponseBody6Scheme string
 
+// CredCredentialIndexOrgResponse contains the HTTP response and any decoded response body for CredCredentialIndexOrg.
 type CredCredentialIndexOrgResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *CredOrganizationCredentialsList
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *CredOrganizationCredentialsList
 }
 
 // Status returns HTTPResponse.Status
@@ -1245,10 +1249,14 @@ func (r CredCredentialIndexOrgResponse) ContentType() string {
 	return ""
 }
 
+// CredAPIKeyCredentialShowOrgResponse contains the HTTP response and any decoded response body for CredAPIKeyCredentialShowOrg.
 type CredAPIKeyCredentialShowOrgResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *CredShowOrgResponseBody
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *CredShowOrgResponseBody
 }
 
 // Status returns HTTPResponse.Status
@@ -1275,8 +1283,11 @@ func (r CredAPIKeyCredentialShowOrgResponse) ContentType() string {
 	return ""
 }
 
+// CredAPIKeyCredentialUpdateOrgResponse contains the HTTP response and any decoded response body for CredAPIKeyCredentialUpdateOrg.
 type CredAPIKeyCredentialUpdateOrgResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1304,8 +1315,11 @@ func (r CredAPIKeyCredentialUpdateOrgResponse) ContentType() string {
 	return ""
 }
 
+// CredAPIKeyCredentialCreateOrgResponse contains the HTTP response and any decoded response body for CredAPIKeyCredentialCreateOrg.
 type CredAPIKeyCredentialCreateOrgResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1333,10 +1347,14 @@ func (r CredAPIKeyCredentialCreateOrgResponse) ContentType() string {
 	return ""
 }
 
+// CredAWSSTSCredentialShowOrgResponse contains the HTTP response and any decoded response body for CredAWSSTSCredentialShowOrg.
 type CredAWSSTSCredentialShowOrgResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *CredShowOrgResponseBody3
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *CredShowOrgResponseBody3
 }
 
 // Status returns HTTPResponse.Status
@@ -1363,8 +1381,11 @@ func (r CredAWSSTSCredentialShowOrgResponse) ContentType() string {
 	return ""
 }
 
+// CredAWSSTSCredentialUpdateOrgResponse contains the HTTP response and any decoded response body for CredAWSSTSCredentialUpdateOrg.
 type CredAWSSTSCredentialUpdateOrgResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1392,8 +1413,11 @@ func (r CredAWSSTSCredentialUpdateOrgResponse) ContentType() string {
 	return ""
 }
 
+// CredAWSSTSCredentialCreateOrgResponse contains the HTTP response and any decoded response body for CredAWSSTSCredentialCreateOrg.
 type CredAWSSTSCredentialCreateOrgResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1421,10 +1445,14 @@ func (r CredAWSSTSCredentialCreateOrgResponse) ContentType() string {
 	return ""
 }
 
+// CredAWSCredentialShowOrgResponse contains the HTTP response and any decoded response body for CredAWSCredentialShowOrg.
 type CredAWSCredentialShowOrgResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *CredShowOrgResponseBody2
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *CredShowOrgResponseBody2
 }
 
 // Status returns HTTPResponse.Status
@@ -1451,8 +1479,11 @@ func (r CredAWSCredentialShowOrgResponse) ContentType() string {
 	return ""
 }
 
+// CredAWSCredentialUpdateOrgResponse contains the HTTP response and any decoded response body for CredAWSCredentialUpdateOrg.
 type CredAWSCredentialUpdateOrgResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1480,8 +1511,11 @@ func (r CredAWSCredentialUpdateOrgResponse) ContentType() string {
 	return ""
 }
 
+// CredAWSCredentialCreateOrgResponse contains the HTTP response and any decoded response body for CredAWSCredentialCreateOrg.
 type CredAWSCredentialCreateOrgResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1509,10 +1543,14 @@ func (r CredAWSCredentialCreateOrgResponse) ContentType() string {
 	return ""
 }
 
+// CredBasicCredentialShowOrgResponse contains the HTTP response and any decoded response body for CredBasicCredentialShowOrg.
 type CredBasicCredentialShowOrgResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *CredShowOrgResponseBody4
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *CredShowOrgResponseBody4
 }
 
 // Status returns HTTPResponse.Status
@@ -1539,8 +1577,11 @@ func (r CredBasicCredentialShowOrgResponse) ContentType() string {
 	return ""
 }
 
+// CredBasicCredentialUpdateOrgResponse contains the HTTP response and any decoded response body for CredBasicCredentialUpdateOrg.
 type CredBasicCredentialUpdateOrgResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1568,8 +1609,11 @@ func (r CredBasicCredentialUpdateOrgResponse) ContentType() string {
 	return ""
 }
 
+// CredBasicCredentialCreateOrgResponse contains the HTTP response and any decoded response body for CredBasicCredentialCreateOrg.
 type CredBasicCredentialCreateOrgResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1597,10 +1641,14 @@ func (r CredBasicCredentialCreateOrgResponse) ContentType() string {
 	return ""
 }
 
+// CredDigestCredentialShowOrgResponse contains the HTTP response and any decoded response body for CredDigestCredentialShowOrg.
 type CredDigestCredentialShowOrgResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *CredShowOrgResponseBody4
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *CredShowOrgResponseBody4
 }
 
 // Status returns HTTPResponse.Status
@@ -1627,8 +1675,11 @@ func (r CredDigestCredentialShowOrgResponse) ContentType() string {
 	return ""
 }
 
+// CredDigestCredentialUpdateOrgResponse contains the HTTP response and any decoded response body for CredDigestCredentialUpdateOrg.
 type CredDigestCredentialUpdateOrgResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1656,8 +1707,11 @@ func (r CredDigestCredentialUpdateOrgResponse) ContentType() string {
 	return ""
 }
 
+// CredDigestCredentialCreateOrgResponse contains the HTTP response and any decoded response body for CredDigestCredentialCreateOrg.
 type CredDigestCredentialCreateOrgResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1685,10 +1739,14 @@ func (r CredDigestCredentialCreateOrgResponse) ContentType() string {
 	return ""
 }
 
+// CredNTLMCredentialShowOrgResponse contains the HTTP response and any decoded response body for CredNTLMCredentialShowOrg.
 type CredNTLMCredentialShowOrgResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *CredShowOrgResponseBody4
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *CredShowOrgResponseBody4
 }
 
 // Status returns HTTPResponse.Status
@@ -1715,8 +1773,11 @@ func (r CredNTLMCredentialShowOrgResponse) ContentType() string {
 	return ""
 }
 
+// CredNTLMCredentialUpdateOrgResponse contains the HTTP response and any decoded response body for CredNTLMCredentialUpdateOrg.
 type CredNTLMCredentialUpdateOrgResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1744,8 +1805,11 @@ func (r CredNTLMCredentialUpdateOrgResponse) ContentType() string {
 	return ""
 }
 
+// CredNTLMCredentialCreateOrgResponse contains the HTTP response and any decoded response body for CredNTLMCredentialCreateOrg.
 type CredNTLMCredentialCreateOrgResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1773,10 +1837,14 @@ func (r CredNTLMCredentialCreateOrgResponse) ContentType() string {
 	return ""
 }
 
+// CredOAuth2CredentialShowOrgResponse contains the HTTP response and any decoded response body for CredOAuth2CredentialShowOrg.
 type CredOAuth2CredentialShowOrgResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *CredShowOrgResponseBody5
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *CredShowOrgResponseBody5
 }
 
 // Status returns HTTPResponse.Status
@@ -1803,8 +1871,11 @@ func (r CredOAuth2CredentialShowOrgResponse) ContentType() string {
 	return ""
 }
 
+// CredOAuth2CredentialUpdateOrgResponse contains the HTTP response and any decoded response body for CredOAuth2CredentialUpdateOrg.
 type CredOAuth2CredentialUpdateOrgResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1832,8 +1903,11 @@ func (r CredOAuth2CredentialUpdateOrgResponse) ContentType() string {
 	return ""
 }
 
+// CredOAuth2CredentialCreateOrgResponse contains the HTTP response and any decoded response body for CredOAuth2CredentialCreateOrg.
 type CredOAuth2CredentialCreateOrgResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1861,10 +1935,14 @@ func (r CredOAuth2CredentialCreateOrgResponse) ContentType() string {
 	return ""
 }
 
+// CredOracleCredentialShowOrgResponse contains the HTTP response and any decoded response body for CredOracleCredentialShowOrg.
 type CredOracleCredentialShowOrgResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *CredShowOrgResponseBody6
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *CredShowOrgResponseBody6
 }
 
 // Status returns HTTPResponse.Status
@@ -1891,8 +1969,11 @@ func (r CredOracleCredentialShowOrgResponse) ContentType() string {
 	return ""
 }
 
+// CredOracleCredentialUpdateOrgResponse contains the HTTP response and any decoded response body for CredOracleCredentialUpdateOrg.
 type CredOracleCredentialUpdateOrgResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1920,8 +2001,11 @@ func (r CredOracleCredentialUpdateOrgResponse) ContentType() string {
 	return ""
 }
 
+// CredOracleCredentialCreateOrgResponse contains the HTTP response and any decoded response body for CredOracleCredentialCreateOrg.
 type CredOracleCredentialCreateOrgResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1949,8 +2033,11 @@ func (r CredOracleCredentialCreateOrgResponse) ContentType() string {
 	return ""
 }
 
+// CredCredentialDeleteOrgResponse contains the HTTP response and any decoded response body for CredCredentialDeleteOrg.
 type CredCredentialDeleteOrgResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1978,10 +2065,14 @@ func (r CredCredentialDeleteOrgResponse) ContentType() string {
 	return ""
 }
 
+// CredCredentialIndexProjectResponse contains the HTTP response and any decoded response body for CredCredentialIndexProject.
 type CredCredentialIndexProjectResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *CredProjectCredentialsList
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *CredProjectCredentialsList
 }
 
 // Status returns HTTPResponse.Status
@@ -2008,10 +2099,14 @@ func (r CredCredentialIndexProjectResponse) ContentType() string {
 	return ""
 }
 
+// CredAPIKeyCredentialShowProjectResponse contains the HTTP response and any decoded response body for CredAPIKeyCredentialShowProject.
 type CredAPIKeyCredentialShowProjectResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *CredShowProjectResponseBody
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *CredShowProjectResponseBody
 }
 
 // Status returns HTTPResponse.Status
@@ -2038,8 +2133,11 @@ func (r CredAPIKeyCredentialShowProjectResponse) ContentType() string {
 	return ""
 }
 
+// CredAPIKeyCredentialUpdateProjectResponse contains the HTTP response and any decoded response body for CredAPIKeyCredentialUpdateProject.
 type CredAPIKeyCredentialUpdateProjectResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -2067,8 +2165,11 @@ func (r CredAPIKeyCredentialUpdateProjectResponse) ContentType() string {
 	return ""
 }
 
+// CredAPIKeyCredentialCreateProjectResponse contains the HTTP response and any decoded response body for CredAPIKeyCredentialCreateProject.
 type CredAPIKeyCredentialCreateProjectResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -2096,10 +2197,14 @@ func (r CredAPIKeyCredentialCreateProjectResponse) ContentType() string {
 	return ""
 }
 
+// CredAWSSTSCredentialShowProjectResponse contains the HTTP response and any decoded response body for CredAWSSTSCredentialShowProject.
 type CredAWSSTSCredentialShowProjectResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *CredShowProjectResponseBody3
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *CredShowProjectResponseBody3
 }
 
 // Status returns HTTPResponse.Status
@@ -2126,8 +2231,11 @@ func (r CredAWSSTSCredentialShowProjectResponse) ContentType() string {
 	return ""
 }
 
+// CredAWSSTSCredentialUpdateProjectResponse contains the HTTP response and any decoded response body for CredAWSSTSCredentialUpdateProject.
 type CredAWSSTSCredentialUpdateProjectResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -2155,8 +2263,11 @@ func (r CredAWSSTSCredentialUpdateProjectResponse) ContentType() string {
 	return ""
 }
 
+// CredAWSSTSCredentialCreateProjectResponse contains the HTTP response and any decoded response body for CredAWSSTSCredentialCreateProject.
 type CredAWSSTSCredentialCreateProjectResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -2184,10 +2295,14 @@ func (r CredAWSSTSCredentialCreateProjectResponse) ContentType() string {
 	return ""
 }
 
+// CredAWSCredentialShowProjectResponse contains the HTTP response and any decoded response body for CredAWSCredentialShowProject.
 type CredAWSCredentialShowProjectResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *CredShowProjectResponseBody2
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *CredShowProjectResponseBody2
 }
 
 // Status returns HTTPResponse.Status
@@ -2214,8 +2329,11 @@ func (r CredAWSCredentialShowProjectResponse) ContentType() string {
 	return ""
 }
 
+// CredAWSCredentialUpdateProjectResponse contains the HTTP response and any decoded response body for CredAWSCredentialUpdateProject.
 type CredAWSCredentialUpdateProjectResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -2243,8 +2361,11 @@ func (r CredAWSCredentialUpdateProjectResponse) ContentType() string {
 	return ""
 }
 
+// CredAWSCredentialCreateProjectResponse contains the HTTP response and any decoded response body for CredAWSCredentialCreateProject.
 type CredAWSCredentialCreateProjectResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -2272,10 +2393,14 @@ func (r CredAWSCredentialCreateProjectResponse) ContentType() string {
 	return ""
 }
 
+// CredBasicCredentialShowProjectResponse contains the HTTP response and any decoded response body for CredBasicCredentialShowProject.
 type CredBasicCredentialShowProjectResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *CredShowProjectResponseBody4
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *CredShowProjectResponseBody4
 }
 
 // Status returns HTTPResponse.Status
@@ -2302,8 +2427,11 @@ func (r CredBasicCredentialShowProjectResponse) ContentType() string {
 	return ""
 }
 
+// CredBasicCredentialUpdateProjectResponse contains the HTTP response and any decoded response body for CredBasicCredentialUpdateProject.
 type CredBasicCredentialUpdateProjectResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -2331,8 +2459,11 @@ func (r CredBasicCredentialUpdateProjectResponse) ContentType() string {
 	return ""
 }
 
+// CredBasicCredentialCreateProjectResponse contains the HTTP response and any decoded response body for CredBasicCredentialCreateProject.
 type CredBasicCredentialCreateProjectResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -2360,10 +2491,14 @@ func (r CredBasicCredentialCreateProjectResponse) ContentType() string {
 	return ""
 }
 
+// CredDigestCredentialShowProjectResponse contains the HTTP response and any decoded response body for CredDigestCredentialShowProject.
 type CredDigestCredentialShowProjectResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *CredShowProjectResponseBody4
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *CredShowProjectResponseBody4
 }
 
 // Status returns HTTPResponse.Status
@@ -2390,8 +2525,11 @@ func (r CredDigestCredentialShowProjectResponse) ContentType() string {
 	return ""
 }
 
+// CredDigestCredentialUpdateProjectResponse contains the HTTP response and any decoded response body for CredDigestCredentialUpdateProject.
 type CredDigestCredentialUpdateProjectResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -2419,8 +2557,11 @@ func (r CredDigestCredentialUpdateProjectResponse) ContentType() string {
 	return ""
 }
 
+// CredDigestCredentialCreateProjectResponse contains the HTTP response and any decoded response body for CredDigestCredentialCreateProject.
 type CredDigestCredentialCreateProjectResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -2448,10 +2589,14 @@ func (r CredDigestCredentialCreateProjectResponse) ContentType() string {
 	return ""
 }
 
+// CredNTLMCredentialShowProjectResponse contains the HTTP response and any decoded response body for CredNTLMCredentialShowProject.
 type CredNTLMCredentialShowProjectResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *CredShowProjectResponseBody4
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *CredShowProjectResponseBody4
 }
 
 // Status returns HTTPResponse.Status
@@ -2478,8 +2623,11 @@ func (r CredNTLMCredentialShowProjectResponse) ContentType() string {
 	return ""
 }
 
+// CredNTLMCredentialUpdateProjectResponse contains the HTTP response and any decoded response body for CredNTLMCredentialUpdateProject.
 type CredNTLMCredentialUpdateProjectResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -2507,8 +2655,11 @@ func (r CredNTLMCredentialUpdateProjectResponse) ContentType() string {
 	return ""
 }
 
+// CredNTLMCredentialCreateProjectResponse contains the HTTP response and any decoded response body for CredNTLMCredentialCreateProject.
 type CredNTLMCredentialCreateProjectResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -2536,10 +2687,14 @@ func (r CredNTLMCredentialCreateProjectResponse) ContentType() string {
 	return ""
 }
 
+// CredOAuth2CredentialShowProjectResponse contains the HTTP response and any decoded response body for CredOAuth2CredentialShowProject.
 type CredOAuth2CredentialShowProjectResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *CredShowProjectResponseBody5
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *CredShowProjectResponseBody5
 }
 
 // Status returns HTTPResponse.Status
@@ -2566,8 +2721,11 @@ func (r CredOAuth2CredentialShowProjectResponse) ContentType() string {
 	return ""
 }
 
+// CredOAuth2CredentialUpdateProjectResponse contains the HTTP response and any decoded response body for CredOAuth2CredentialUpdateProject.
 type CredOAuth2CredentialUpdateProjectResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -2595,8 +2753,11 @@ func (r CredOAuth2CredentialUpdateProjectResponse) ContentType() string {
 	return ""
 }
 
+// CredOAuth2CredentialCreateProjectResponse contains the HTTP response and any decoded response body for CredOAuth2CredentialCreateProject.
 type CredOAuth2CredentialCreateProjectResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -2624,10 +2785,14 @@ func (r CredOAuth2CredentialCreateProjectResponse) ContentType() string {
 	return ""
 }
 
+// CredOracleCredentialShowProjectResponse contains the HTTP response and any decoded response body for CredOracleCredentialShowProject.
 type CredOracleCredentialShowProjectResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *CredShowProjectResponseBody6
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *CredShowProjectResponseBody6
 }
 
 // Status returns HTTPResponse.Status
@@ -2654,8 +2819,11 @@ func (r CredOracleCredentialShowProjectResponse) ContentType() string {
 	return ""
 }
 
+// CredOracleCredentialUpdateProjectResponse contains the HTTP response and any decoded response body for CredOracleCredentialUpdateProject.
 type CredOracleCredentialUpdateProjectResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -2683,8 +2851,11 @@ func (r CredOracleCredentialUpdateProjectResponse) ContentType() string {
 	return ""
 }
 
+// CredOracleCredentialCreateProjectResponse contains the HTTP response and any decoded response body for CredOracleCredentialCreateProject.
 type CredOracleCredentialCreateProjectResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -2712,8 +2883,11 @@ func (r CredOracleCredentialCreateProjectResponse) ContentType() string {
 	return ""
 }
 
+// CredCredentialDeleteProjectResponse contains the HTTP response and any decoded response body for CredCredentialDeleteProject.
 type CredCredentialDeleteProjectResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -2742,6 +2916,12 @@ func (r CredCredentialDeleteProjectResponse) ContentType() string {
 }
 
 // CredCredentialIndexOrgWithResponse request returning *CredCredentialIndexOrgResponse
+//
+// # CredCredentialIndexOrgWithResponse Index a list of Credentials
+//
+// OpenAPI documentation:
+//
+// Index a list of Credentials using optional filters.
 func (c *ClientWithResponses) CredCredentialIndexOrgWithResponse(ctx context.Context, orgId int64, params *CredCredentialIndexOrgParams, reqEditors ...RequestEditorFn) (*CredCredentialIndexOrgResponse, error) {
 	rsp, err := c.CredCredentialIndexOrg(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -2751,6 +2931,12 @@ func (c *ClientWithResponses) CredCredentialIndexOrgWithResponse(ctx context.Con
 }
 
 // CredAPIKeyCredentialShowOrgWithResponse request returning *CredAPIKeyCredentialShowOrgResponse
+//
+// # CredAPIKeyCredentialShowOrgWithResponse Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'API Key' scheme.
 func (c *ClientWithResponses) CredAPIKeyCredentialShowOrgWithResponse(ctx context.Context, orgId int64, id string, reqEditors ...RequestEditorFn) (*CredAPIKeyCredentialShowOrgResponse, error) {
 	rsp, err := c.CredAPIKeyCredentialShowOrg(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -2760,6 +2946,12 @@ func (c *ClientWithResponses) CredAPIKeyCredentialShowOrgWithResponse(ctx contex
 }
 
 // CredAPIKeyCredentialUpdateOrgWithBodyWithResponse request with arbitrary body returning *CredAPIKeyCredentialUpdateOrgResponse
+//
+// # CredAPIKeyCredentialUpdateOrgWithBodyWithResponse Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'API Key' scheme.
 func (c *ClientWithResponses) CredAPIKeyCredentialUpdateOrgWithBodyWithResponse(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CredAPIKeyCredentialUpdateOrgResponse, error) {
 	rsp, err := c.CredAPIKeyCredentialUpdateOrgWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -2768,6 +2960,11 @@ func (c *ClientWithResponses) CredAPIKeyCredentialUpdateOrgWithBodyWithResponse(
 	return ParseCredAPIKeyCredentialUpdateOrgResponse(rsp)
 }
 
+// CredAPIKeyCredentialUpdateOrgWithResponse Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'API Key' scheme.
 func (c *ClientWithResponses) CredAPIKeyCredentialUpdateOrgWithResponse(ctx context.Context, orgId int64, id string, body CredAPIKeyCredentialUpdateOrgJSONRequestBody, reqEditors ...RequestEditorFn) (*CredAPIKeyCredentialUpdateOrgResponse, error) {
 	rsp, err := c.CredAPIKeyCredentialUpdateOrg(ctx, orgId, id, body, reqEditors...)
 	if err != nil {
@@ -2777,6 +2974,12 @@ func (c *ClientWithResponses) CredAPIKeyCredentialUpdateOrgWithResponse(ctx cont
 }
 
 // CredAPIKeyCredentialCreateOrgWithBodyWithResponse request with arbitrary body returning *CredAPIKeyCredentialCreateOrgResponse
+//
+// # CredAPIKeyCredentialCreateOrgWithBodyWithResponse Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'API Key' scheme.
 func (c *ClientWithResponses) CredAPIKeyCredentialCreateOrgWithBodyWithResponse(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CredAPIKeyCredentialCreateOrgResponse, error) {
 	rsp, err := c.CredAPIKeyCredentialCreateOrgWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -2785,6 +2988,11 @@ func (c *ClientWithResponses) CredAPIKeyCredentialCreateOrgWithBodyWithResponse(
 	return ParseCredAPIKeyCredentialCreateOrgResponse(rsp)
 }
 
+// CredAPIKeyCredentialCreateOrgWithResponse Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'API Key' scheme.
 func (c *ClientWithResponses) CredAPIKeyCredentialCreateOrgWithResponse(ctx context.Context, orgId int64, id string, body CredAPIKeyCredentialCreateOrgJSONRequestBody, reqEditors ...RequestEditorFn) (*CredAPIKeyCredentialCreateOrgResponse, error) {
 	rsp, err := c.CredAPIKeyCredentialCreateOrg(ctx, orgId, id, body, reqEditors...)
 	if err != nil {
@@ -2794,6 +3002,12 @@ func (c *ClientWithResponses) CredAPIKeyCredentialCreateOrgWithResponse(ctx cont
 }
 
 // CredAWSSTSCredentialShowOrgWithResponse request returning *CredAWSSTSCredentialShowOrgResponse
+//
+// # CredAWSSTSCredentialShowOrgWithResponse Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'AWS STS' scheme.
 func (c *ClientWithResponses) CredAWSSTSCredentialShowOrgWithResponse(ctx context.Context, orgId int64, id string, reqEditors ...RequestEditorFn) (*CredAWSSTSCredentialShowOrgResponse, error) {
 	rsp, err := c.CredAWSSTSCredentialShowOrg(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -2803,6 +3017,12 @@ func (c *ClientWithResponses) CredAWSSTSCredentialShowOrgWithResponse(ctx contex
 }
 
 // CredAWSSTSCredentialUpdateOrgWithBodyWithResponse request with arbitrary body returning *CredAWSSTSCredentialUpdateOrgResponse
+//
+// # CredAWSSTSCredentialUpdateOrgWithBodyWithResponse Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'AWS STS' scheme.
 func (c *ClientWithResponses) CredAWSSTSCredentialUpdateOrgWithBodyWithResponse(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CredAWSSTSCredentialUpdateOrgResponse, error) {
 	rsp, err := c.CredAWSSTSCredentialUpdateOrgWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -2811,6 +3031,11 @@ func (c *ClientWithResponses) CredAWSSTSCredentialUpdateOrgWithBodyWithResponse(
 	return ParseCredAWSSTSCredentialUpdateOrgResponse(rsp)
 }
 
+// CredAWSSTSCredentialUpdateOrgWithResponse Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'AWS STS' scheme.
 func (c *ClientWithResponses) CredAWSSTSCredentialUpdateOrgWithResponse(ctx context.Context, orgId int64, id string, body CredAWSSTSCredentialUpdateOrgJSONRequestBody, reqEditors ...RequestEditorFn) (*CredAWSSTSCredentialUpdateOrgResponse, error) {
 	rsp, err := c.CredAWSSTSCredentialUpdateOrg(ctx, orgId, id, body, reqEditors...)
 	if err != nil {
@@ -2820,6 +3045,12 @@ func (c *ClientWithResponses) CredAWSSTSCredentialUpdateOrgWithResponse(ctx cont
 }
 
 // CredAWSSTSCredentialCreateOrgWithBodyWithResponse request with arbitrary body returning *CredAWSSTSCredentialCreateOrgResponse
+//
+// # CredAWSSTSCredentialCreateOrgWithBodyWithResponse Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'AWS STS' scheme.
 func (c *ClientWithResponses) CredAWSSTSCredentialCreateOrgWithBodyWithResponse(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CredAWSSTSCredentialCreateOrgResponse, error) {
 	rsp, err := c.CredAWSSTSCredentialCreateOrgWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -2828,6 +3059,11 @@ func (c *ClientWithResponses) CredAWSSTSCredentialCreateOrgWithBodyWithResponse(
 	return ParseCredAWSSTSCredentialCreateOrgResponse(rsp)
 }
 
+// CredAWSSTSCredentialCreateOrgWithResponse Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'AWS STS' scheme.
 func (c *ClientWithResponses) CredAWSSTSCredentialCreateOrgWithResponse(ctx context.Context, orgId int64, id string, body CredAWSSTSCredentialCreateOrgJSONRequestBody, reqEditors ...RequestEditorFn) (*CredAWSSTSCredentialCreateOrgResponse, error) {
 	rsp, err := c.CredAWSSTSCredentialCreateOrg(ctx, orgId, id, body, reqEditors...)
 	if err != nil {
@@ -2837,6 +3073,12 @@ func (c *ClientWithResponses) CredAWSSTSCredentialCreateOrgWithResponse(ctx cont
 }
 
 // CredAWSCredentialShowOrgWithResponse request returning *CredAWSCredentialShowOrgResponse
+//
+// # CredAWSCredentialShowOrgWithResponse Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'AWS' scheme.
 func (c *ClientWithResponses) CredAWSCredentialShowOrgWithResponse(ctx context.Context, orgId int64, id string, reqEditors ...RequestEditorFn) (*CredAWSCredentialShowOrgResponse, error) {
 	rsp, err := c.CredAWSCredentialShowOrg(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -2846,6 +3088,12 @@ func (c *ClientWithResponses) CredAWSCredentialShowOrgWithResponse(ctx context.C
 }
 
 // CredAWSCredentialUpdateOrgWithBodyWithResponse request with arbitrary body returning *CredAWSCredentialUpdateOrgResponse
+//
+// # CredAWSCredentialUpdateOrgWithBodyWithResponse Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'AWS' scheme.
 func (c *ClientWithResponses) CredAWSCredentialUpdateOrgWithBodyWithResponse(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CredAWSCredentialUpdateOrgResponse, error) {
 	rsp, err := c.CredAWSCredentialUpdateOrgWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -2854,6 +3102,11 @@ func (c *ClientWithResponses) CredAWSCredentialUpdateOrgWithBodyWithResponse(ctx
 	return ParseCredAWSCredentialUpdateOrgResponse(rsp)
 }
 
+// CredAWSCredentialUpdateOrgWithResponse Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'AWS' scheme.
 func (c *ClientWithResponses) CredAWSCredentialUpdateOrgWithResponse(ctx context.Context, orgId int64, id string, body CredAWSCredentialUpdateOrgJSONRequestBody, reqEditors ...RequestEditorFn) (*CredAWSCredentialUpdateOrgResponse, error) {
 	rsp, err := c.CredAWSCredentialUpdateOrg(ctx, orgId, id, body, reqEditors...)
 	if err != nil {
@@ -2863,6 +3116,12 @@ func (c *ClientWithResponses) CredAWSCredentialUpdateOrgWithResponse(ctx context
 }
 
 // CredAWSCredentialCreateOrgWithBodyWithResponse request with arbitrary body returning *CredAWSCredentialCreateOrgResponse
+//
+// # CredAWSCredentialCreateOrgWithBodyWithResponse Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'AWS' scheme.
 func (c *ClientWithResponses) CredAWSCredentialCreateOrgWithBodyWithResponse(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CredAWSCredentialCreateOrgResponse, error) {
 	rsp, err := c.CredAWSCredentialCreateOrgWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -2871,6 +3130,11 @@ func (c *ClientWithResponses) CredAWSCredentialCreateOrgWithBodyWithResponse(ctx
 	return ParseCredAWSCredentialCreateOrgResponse(rsp)
 }
 
+// CredAWSCredentialCreateOrgWithResponse Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'AWS' scheme.
 func (c *ClientWithResponses) CredAWSCredentialCreateOrgWithResponse(ctx context.Context, orgId int64, id string, body CredAWSCredentialCreateOrgJSONRequestBody, reqEditors ...RequestEditorFn) (*CredAWSCredentialCreateOrgResponse, error) {
 	rsp, err := c.CredAWSCredentialCreateOrg(ctx, orgId, id, body, reqEditors...)
 	if err != nil {
@@ -2880,6 +3144,12 @@ func (c *ClientWithResponses) CredAWSCredentialCreateOrgWithResponse(ctx context
 }
 
 // CredBasicCredentialShowOrgWithResponse request returning *CredBasicCredentialShowOrgResponse
+//
+// # CredBasicCredentialShowOrgWithResponse Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'Basic' scheme.
 func (c *ClientWithResponses) CredBasicCredentialShowOrgWithResponse(ctx context.Context, orgId int64, id string, reqEditors ...RequestEditorFn) (*CredBasicCredentialShowOrgResponse, error) {
 	rsp, err := c.CredBasicCredentialShowOrg(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -2889,6 +3159,12 @@ func (c *ClientWithResponses) CredBasicCredentialShowOrgWithResponse(ctx context
 }
 
 // CredBasicCredentialUpdateOrgWithBodyWithResponse request with arbitrary body returning *CredBasicCredentialUpdateOrgResponse
+//
+// # CredBasicCredentialUpdateOrgWithBodyWithResponse Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'Basic' scheme.
 func (c *ClientWithResponses) CredBasicCredentialUpdateOrgWithBodyWithResponse(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CredBasicCredentialUpdateOrgResponse, error) {
 	rsp, err := c.CredBasicCredentialUpdateOrgWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -2897,6 +3173,11 @@ func (c *ClientWithResponses) CredBasicCredentialUpdateOrgWithBodyWithResponse(c
 	return ParseCredBasicCredentialUpdateOrgResponse(rsp)
 }
 
+// CredBasicCredentialUpdateOrgWithResponse Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'Basic' scheme.
 func (c *ClientWithResponses) CredBasicCredentialUpdateOrgWithResponse(ctx context.Context, orgId int64, id string, body CredBasicCredentialUpdateOrgJSONRequestBody, reqEditors ...RequestEditorFn) (*CredBasicCredentialUpdateOrgResponse, error) {
 	rsp, err := c.CredBasicCredentialUpdateOrg(ctx, orgId, id, body, reqEditors...)
 	if err != nil {
@@ -2906,6 +3187,12 @@ func (c *ClientWithResponses) CredBasicCredentialUpdateOrgWithResponse(ctx conte
 }
 
 // CredBasicCredentialCreateOrgWithBodyWithResponse request with arbitrary body returning *CredBasicCredentialCreateOrgResponse
+//
+// # CredBasicCredentialCreateOrgWithBodyWithResponse Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'Basic' scheme.
 func (c *ClientWithResponses) CredBasicCredentialCreateOrgWithBodyWithResponse(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CredBasicCredentialCreateOrgResponse, error) {
 	rsp, err := c.CredBasicCredentialCreateOrgWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -2914,6 +3201,11 @@ func (c *ClientWithResponses) CredBasicCredentialCreateOrgWithBodyWithResponse(c
 	return ParseCredBasicCredentialCreateOrgResponse(rsp)
 }
 
+// CredBasicCredentialCreateOrgWithResponse Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'Basic' scheme.
 func (c *ClientWithResponses) CredBasicCredentialCreateOrgWithResponse(ctx context.Context, orgId int64, id string, body CredBasicCredentialCreateOrgJSONRequestBody, reqEditors ...RequestEditorFn) (*CredBasicCredentialCreateOrgResponse, error) {
 	rsp, err := c.CredBasicCredentialCreateOrg(ctx, orgId, id, body, reqEditors...)
 	if err != nil {
@@ -2923,6 +3215,12 @@ func (c *ClientWithResponses) CredBasicCredentialCreateOrgWithResponse(ctx conte
 }
 
 // CredDigestCredentialShowOrgWithResponse request returning *CredDigestCredentialShowOrgResponse
+//
+// # CredDigestCredentialShowOrgWithResponse Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'Digest' scheme.
 func (c *ClientWithResponses) CredDigestCredentialShowOrgWithResponse(ctx context.Context, orgId int64, id string, reqEditors ...RequestEditorFn) (*CredDigestCredentialShowOrgResponse, error) {
 	rsp, err := c.CredDigestCredentialShowOrg(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -2932,6 +3230,12 @@ func (c *ClientWithResponses) CredDigestCredentialShowOrgWithResponse(ctx contex
 }
 
 // CredDigestCredentialUpdateOrgWithBodyWithResponse request with arbitrary body returning *CredDigestCredentialUpdateOrgResponse
+//
+// # CredDigestCredentialUpdateOrgWithBodyWithResponse Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'Digest' scheme.
 func (c *ClientWithResponses) CredDigestCredentialUpdateOrgWithBodyWithResponse(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CredDigestCredentialUpdateOrgResponse, error) {
 	rsp, err := c.CredDigestCredentialUpdateOrgWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -2940,6 +3244,11 @@ func (c *ClientWithResponses) CredDigestCredentialUpdateOrgWithBodyWithResponse(
 	return ParseCredDigestCredentialUpdateOrgResponse(rsp)
 }
 
+// CredDigestCredentialUpdateOrgWithResponse Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'Digest' scheme.
 func (c *ClientWithResponses) CredDigestCredentialUpdateOrgWithResponse(ctx context.Context, orgId int64, id string, body CredDigestCredentialUpdateOrgJSONRequestBody, reqEditors ...RequestEditorFn) (*CredDigestCredentialUpdateOrgResponse, error) {
 	rsp, err := c.CredDigestCredentialUpdateOrg(ctx, orgId, id, body, reqEditors...)
 	if err != nil {
@@ -2949,6 +3258,12 @@ func (c *ClientWithResponses) CredDigestCredentialUpdateOrgWithResponse(ctx cont
 }
 
 // CredDigestCredentialCreateOrgWithBodyWithResponse request with arbitrary body returning *CredDigestCredentialCreateOrgResponse
+//
+// # CredDigestCredentialCreateOrgWithBodyWithResponse Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'Digest' scheme.
 func (c *ClientWithResponses) CredDigestCredentialCreateOrgWithBodyWithResponse(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CredDigestCredentialCreateOrgResponse, error) {
 	rsp, err := c.CredDigestCredentialCreateOrgWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -2957,6 +3272,11 @@ func (c *ClientWithResponses) CredDigestCredentialCreateOrgWithBodyWithResponse(
 	return ParseCredDigestCredentialCreateOrgResponse(rsp)
 }
 
+// CredDigestCredentialCreateOrgWithResponse Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'Digest' scheme.
 func (c *ClientWithResponses) CredDigestCredentialCreateOrgWithResponse(ctx context.Context, orgId int64, id string, body CredDigestCredentialCreateOrgJSONRequestBody, reqEditors ...RequestEditorFn) (*CredDigestCredentialCreateOrgResponse, error) {
 	rsp, err := c.CredDigestCredentialCreateOrg(ctx, orgId, id, body, reqEditors...)
 	if err != nil {
@@ -2966,6 +3286,12 @@ func (c *ClientWithResponses) CredDigestCredentialCreateOrgWithResponse(ctx cont
 }
 
 // CredNTLMCredentialShowOrgWithResponse request returning *CredNTLMCredentialShowOrgResponse
+//
+// # CredNTLMCredentialShowOrgWithResponse Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'NTLM' scheme.
 func (c *ClientWithResponses) CredNTLMCredentialShowOrgWithResponse(ctx context.Context, orgId int64, id string, reqEditors ...RequestEditorFn) (*CredNTLMCredentialShowOrgResponse, error) {
 	rsp, err := c.CredNTLMCredentialShowOrg(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -2975,6 +3301,12 @@ func (c *ClientWithResponses) CredNTLMCredentialShowOrgWithResponse(ctx context.
 }
 
 // CredNTLMCredentialUpdateOrgWithBodyWithResponse request with arbitrary body returning *CredNTLMCredentialUpdateOrgResponse
+//
+// # CredNTLMCredentialUpdateOrgWithBodyWithResponse Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'NTLM' scheme.
 func (c *ClientWithResponses) CredNTLMCredentialUpdateOrgWithBodyWithResponse(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CredNTLMCredentialUpdateOrgResponse, error) {
 	rsp, err := c.CredNTLMCredentialUpdateOrgWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -2983,6 +3315,11 @@ func (c *ClientWithResponses) CredNTLMCredentialUpdateOrgWithBodyWithResponse(ct
 	return ParseCredNTLMCredentialUpdateOrgResponse(rsp)
 }
 
+// CredNTLMCredentialUpdateOrgWithResponse Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'NTLM' scheme.
 func (c *ClientWithResponses) CredNTLMCredentialUpdateOrgWithResponse(ctx context.Context, orgId int64, id string, body CredNTLMCredentialUpdateOrgJSONRequestBody, reqEditors ...RequestEditorFn) (*CredNTLMCredentialUpdateOrgResponse, error) {
 	rsp, err := c.CredNTLMCredentialUpdateOrg(ctx, orgId, id, body, reqEditors...)
 	if err != nil {
@@ -2992,6 +3329,12 @@ func (c *ClientWithResponses) CredNTLMCredentialUpdateOrgWithResponse(ctx contex
 }
 
 // CredNTLMCredentialCreateOrgWithBodyWithResponse request with arbitrary body returning *CredNTLMCredentialCreateOrgResponse
+//
+// # CredNTLMCredentialCreateOrgWithBodyWithResponse Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'NTLM' scheme.
 func (c *ClientWithResponses) CredNTLMCredentialCreateOrgWithBodyWithResponse(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CredNTLMCredentialCreateOrgResponse, error) {
 	rsp, err := c.CredNTLMCredentialCreateOrgWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -3000,6 +3343,11 @@ func (c *ClientWithResponses) CredNTLMCredentialCreateOrgWithBodyWithResponse(ct
 	return ParseCredNTLMCredentialCreateOrgResponse(rsp)
 }
 
+// CredNTLMCredentialCreateOrgWithResponse Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'NTLM' scheme.
 func (c *ClientWithResponses) CredNTLMCredentialCreateOrgWithResponse(ctx context.Context, orgId int64, id string, body CredNTLMCredentialCreateOrgJSONRequestBody, reqEditors ...RequestEditorFn) (*CredNTLMCredentialCreateOrgResponse, error) {
 	rsp, err := c.CredNTLMCredentialCreateOrg(ctx, orgId, id, body, reqEditors...)
 	if err != nil {
@@ -3009,6 +3357,12 @@ func (c *ClientWithResponses) CredNTLMCredentialCreateOrgWithResponse(ctx contex
 }
 
 // CredOAuth2CredentialShowOrgWithResponse request returning *CredOAuth2CredentialShowOrgResponse
+//
+// # CredOAuth2CredentialShowOrgWithResponse Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'OAuth2' scheme.
 func (c *ClientWithResponses) CredOAuth2CredentialShowOrgWithResponse(ctx context.Context, orgId int64, id string, reqEditors ...RequestEditorFn) (*CredOAuth2CredentialShowOrgResponse, error) {
 	rsp, err := c.CredOAuth2CredentialShowOrg(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -3018,6 +3372,12 @@ func (c *ClientWithResponses) CredOAuth2CredentialShowOrgWithResponse(ctx contex
 }
 
 // CredOAuth2CredentialUpdateOrgWithBodyWithResponse request with arbitrary body returning *CredOAuth2CredentialUpdateOrgResponse
+//
+// # CredOAuth2CredentialUpdateOrgWithBodyWithResponse Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'OAuth2' scheme.
 func (c *ClientWithResponses) CredOAuth2CredentialUpdateOrgWithBodyWithResponse(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CredOAuth2CredentialUpdateOrgResponse, error) {
 	rsp, err := c.CredOAuth2CredentialUpdateOrgWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -3026,6 +3386,11 @@ func (c *ClientWithResponses) CredOAuth2CredentialUpdateOrgWithBodyWithResponse(
 	return ParseCredOAuth2CredentialUpdateOrgResponse(rsp)
 }
 
+// CredOAuth2CredentialUpdateOrgWithResponse Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'OAuth2' scheme.
 func (c *ClientWithResponses) CredOAuth2CredentialUpdateOrgWithResponse(ctx context.Context, orgId int64, id string, body CredOAuth2CredentialUpdateOrgJSONRequestBody, reqEditors ...RequestEditorFn) (*CredOAuth2CredentialUpdateOrgResponse, error) {
 	rsp, err := c.CredOAuth2CredentialUpdateOrg(ctx, orgId, id, body, reqEditors...)
 	if err != nil {
@@ -3035,6 +3400,12 @@ func (c *ClientWithResponses) CredOAuth2CredentialUpdateOrgWithResponse(ctx cont
 }
 
 // CredOAuth2CredentialCreateOrgWithBodyWithResponse request with arbitrary body returning *CredOAuth2CredentialCreateOrgResponse
+//
+// # CredOAuth2CredentialCreateOrgWithBodyWithResponse Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'OAuth2' scheme.
 func (c *ClientWithResponses) CredOAuth2CredentialCreateOrgWithBodyWithResponse(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CredOAuth2CredentialCreateOrgResponse, error) {
 	rsp, err := c.CredOAuth2CredentialCreateOrgWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -3043,6 +3414,11 @@ func (c *ClientWithResponses) CredOAuth2CredentialCreateOrgWithBodyWithResponse(
 	return ParseCredOAuth2CredentialCreateOrgResponse(rsp)
 }
 
+// CredOAuth2CredentialCreateOrgWithResponse Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'OAuth2' scheme.
 func (c *ClientWithResponses) CredOAuth2CredentialCreateOrgWithResponse(ctx context.Context, orgId int64, id string, body CredOAuth2CredentialCreateOrgJSONRequestBody, reqEditors ...RequestEditorFn) (*CredOAuth2CredentialCreateOrgResponse, error) {
 	rsp, err := c.CredOAuth2CredentialCreateOrg(ctx, orgId, id, body, reqEditors...)
 	if err != nil {
@@ -3052,6 +3428,12 @@ func (c *ClientWithResponses) CredOAuth2CredentialCreateOrgWithResponse(ctx cont
 }
 
 // CredOracleCredentialShowOrgWithResponse request returning *CredOracleCredentialShowOrgResponse
+//
+// # CredOracleCredentialShowOrgWithResponse Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'Oracle' scheme.
 func (c *ClientWithResponses) CredOracleCredentialShowOrgWithResponse(ctx context.Context, orgId int64, id string, reqEditors ...RequestEditorFn) (*CredOracleCredentialShowOrgResponse, error) {
 	rsp, err := c.CredOracleCredentialShowOrg(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -3061,6 +3443,12 @@ func (c *ClientWithResponses) CredOracleCredentialShowOrgWithResponse(ctx contex
 }
 
 // CredOracleCredentialUpdateOrgWithBodyWithResponse request with arbitrary body returning *CredOracleCredentialUpdateOrgResponse
+//
+// # CredOracleCredentialUpdateOrgWithBodyWithResponse Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'Oracle' scheme.
 func (c *ClientWithResponses) CredOracleCredentialUpdateOrgWithBodyWithResponse(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CredOracleCredentialUpdateOrgResponse, error) {
 	rsp, err := c.CredOracleCredentialUpdateOrgWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -3069,6 +3457,11 @@ func (c *ClientWithResponses) CredOracleCredentialUpdateOrgWithBodyWithResponse(
 	return ParseCredOracleCredentialUpdateOrgResponse(rsp)
 }
 
+// CredOracleCredentialUpdateOrgWithResponse Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'Oracle' scheme.
 func (c *ClientWithResponses) CredOracleCredentialUpdateOrgWithResponse(ctx context.Context, orgId int64, id string, body CredOracleCredentialUpdateOrgJSONRequestBody, reqEditors ...RequestEditorFn) (*CredOracleCredentialUpdateOrgResponse, error) {
 	rsp, err := c.CredOracleCredentialUpdateOrg(ctx, orgId, id, body, reqEditors...)
 	if err != nil {
@@ -3078,6 +3471,12 @@ func (c *ClientWithResponses) CredOracleCredentialUpdateOrgWithResponse(ctx cont
 }
 
 // CredOracleCredentialCreateOrgWithBodyWithResponse request with arbitrary body returning *CredOracleCredentialCreateOrgResponse
+//
+// # CredOracleCredentialCreateOrgWithBodyWithResponse Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'Oracle' scheme.
 func (c *ClientWithResponses) CredOracleCredentialCreateOrgWithBodyWithResponse(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CredOracleCredentialCreateOrgResponse, error) {
 	rsp, err := c.CredOracleCredentialCreateOrgWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -3086,6 +3485,11 @@ func (c *ClientWithResponses) CredOracleCredentialCreateOrgWithBodyWithResponse(
 	return ParseCredOracleCredentialCreateOrgResponse(rsp)
 }
 
+// CredOracleCredentialCreateOrgWithResponse Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'Oracle' scheme.
 func (c *ClientWithResponses) CredOracleCredentialCreateOrgWithResponse(ctx context.Context, orgId int64, id string, body CredOracleCredentialCreateOrgJSONRequestBody, reqEditors ...RequestEditorFn) (*CredOracleCredentialCreateOrgResponse, error) {
 	rsp, err := c.CredOracleCredentialCreateOrg(ctx, orgId, id, body, reqEditors...)
 	if err != nil {
@@ -3095,6 +3499,13 @@ func (c *ClientWithResponses) CredOracleCredentialCreateOrgWithResponse(ctx cont
 }
 
 // CredCredentialDeleteOrgWithResponse request returning *CredCredentialDeleteOrgResponse
+//
+// # CredCredentialDeleteOrgWithResponse Delete a Credential
+//
+// OpenAPI documentation:
+//
+// Delete a Credential that uses the given scheme.
+// If the scheme is incorrect then the API will return not found.
 func (c *ClientWithResponses) CredCredentialDeleteOrgWithResponse(ctx context.Context, orgId int64, scheme CredCredentialDeleteOrgParamsScheme, id string, reqEditors ...RequestEditorFn) (*CredCredentialDeleteOrgResponse, error) {
 	rsp, err := c.CredCredentialDeleteOrg(ctx, orgId, scheme, id, reqEditors...)
 	if err != nil {
@@ -3104,6 +3515,12 @@ func (c *ClientWithResponses) CredCredentialDeleteOrgWithResponse(ctx context.Co
 }
 
 // CredCredentialIndexProjectWithResponse request returning *CredCredentialIndexProjectResponse
+//
+// # CredCredentialIndexProjectWithResponse Index a list of Credentials
+//
+// OpenAPI documentation:
+//
+// Index a list of Credentials using optional filters.
 func (c *ClientWithResponses) CredCredentialIndexProjectWithResponse(ctx context.Context, projectId int64, params *CredCredentialIndexProjectParams, reqEditors ...RequestEditorFn) (*CredCredentialIndexProjectResponse, error) {
 	rsp, err := c.CredCredentialIndexProject(ctx, projectId, params, reqEditors...)
 	if err != nil {
@@ -3113,6 +3530,12 @@ func (c *ClientWithResponses) CredCredentialIndexProjectWithResponse(ctx context
 }
 
 // CredAPIKeyCredentialShowProjectWithResponse request returning *CredAPIKeyCredentialShowProjectResponse
+//
+// # CredAPIKeyCredentialShowProjectWithResponse Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'API Key' scheme.
 func (c *ClientWithResponses) CredAPIKeyCredentialShowProjectWithResponse(ctx context.Context, projectId int64, id string, reqEditors ...RequestEditorFn) (*CredAPIKeyCredentialShowProjectResponse, error) {
 	rsp, err := c.CredAPIKeyCredentialShowProject(ctx, projectId, id, reqEditors...)
 	if err != nil {
@@ -3122,6 +3545,12 @@ func (c *ClientWithResponses) CredAPIKeyCredentialShowProjectWithResponse(ctx co
 }
 
 // CredAPIKeyCredentialUpdateProjectWithBodyWithResponse request with arbitrary body returning *CredAPIKeyCredentialUpdateProjectResponse
+//
+// # CredAPIKeyCredentialUpdateProjectWithBodyWithResponse Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'API Key' scheme.
 func (c *ClientWithResponses) CredAPIKeyCredentialUpdateProjectWithBodyWithResponse(ctx context.Context, projectId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CredAPIKeyCredentialUpdateProjectResponse, error) {
 	rsp, err := c.CredAPIKeyCredentialUpdateProjectWithBody(ctx, projectId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -3130,6 +3559,11 @@ func (c *ClientWithResponses) CredAPIKeyCredentialUpdateProjectWithBodyWithRespo
 	return ParseCredAPIKeyCredentialUpdateProjectResponse(rsp)
 }
 
+// CredAPIKeyCredentialUpdateProjectWithResponse Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'API Key' scheme.
 func (c *ClientWithResponses) CredAPIKeyCredentialUpdateProjectWithResponse(ctx context.Context, projectId int64, id string, body CredAPIKeyCredentialUpdateProjectJSONRequestBody, reqEditors ...RequestEditorFn) (*CredAPIKeyCredentialUpdateProjectResponse, error) {
 	rsp, err := c.CredAPIKeyCredentialUpdateProject(ctx, projectId, id, body, reqEditors...)
 	if err != nil {
@@ -3139,6 +3573,12 @@ func (c *ClientWithResponses) CredAPIKeyCredentialUpdateProjectWithResponse(ctx 
 }
 
 // CredAPIKeyCredentialCreateProjectWithBodyWithResponse request with arbitrary body returning *CredAPIKeyCredentialCreateProjectResponse
+//
+// # CredAPIKeyCredentialCreateProjectWithBodyWithResponse Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'API Key' scheme.
 func (c *ClientWithResponses) CredAPIKeyCredentialCreateProjectWithBodyWithResponse(ctx context.Context, projectId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CredAPIKeyCredentialCreateProjectResponse, error) {
 	rsp, err := c.CredAPIKeyCredentialCreateProjectWithBody(ctx, projectId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -3147,6 +3587,11 @@ func (c *ClientWithResponses) CredAPIKeyCredentialCreateProjectWithBodyWithRespo
 	return ParseCredAPIKeyCredentialCreateProjectResponse(rsp)
 }
 
+// CredAPIKeyCredentialCreateProjectWithResponse Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'API Key' scheme.
 func (c *ClientWithResponses) CredAPIKeyCredentialCreateProjectWithResponse(ctx context.Context, projectId int64, id string, body CredAPIKeyCredentialCreateProjectJSONRequestBody, reqEditors ...RequestEditorFn) (*CredAPIKeyCredentialCreateProjectResponse, error) {
 	rsp, err := c.CredAPIKeyCredentialCreateProject(ctx, projectId, id, body, reqEditors...)
 	if err != nil {
@@ -3156,6 +3601,12 @@ func (c *ClientWithResponses) CredAPIKeyCredentialCreateProjectWithResponse(ctx 
 }
 
 // CredAWSSTSCredentialShowProjectWithResponse request returning *CredAWSSTSCredentialShowProjectResponse
+//
+// # CredAWSSTSCredentialShowProjectWithResponse Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'AWS STS' scheme.
 func (c *ClientWithResponses) CredAWSSTSCredentialShowProjectWithResponse(ctx context.Context, projectId int64, id string, reqEditors ...RequestEditorFn) (*CredAWSSTSCredentialShowProjectResponse, error) {
 	rsp, err := c.CredAWSSTSCredentialShowProject(ctx, projectId, id, reqEditors...)
 	if err != nil {
@@ -3165,6 +3616,12 @@ func (c *ClientWithResponses) CredAWSSTSCredentialShowProjectWithResponse(ctx co
 }
 
 // CredAWSSTSCredentialUpdateProjectWithBodyWithResponse request with arbitrary body returning *CredAWSSTSCredentialUpdateProjectResponse
+//
+// # CredAWSSTSCredentialUpdateProjectWithBodyWithResponse Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'AWS STS' scheme.
 func (c *ClientWithResponses) CredAWSSTSCredentialUpdateProjectWithBodyWithResponse(ctx context.Context, projectId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CredAWSSTSCredentialUpdateProjectResponse, error) {
 	rsp, err := c.CredAWSSTSCredentialUpdateProjectWithBody(ctx, projectId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -3173,6 +3630,11 @@ func (c *ClientWithResponses) CredAWSSTSCredentialUpdateProjectWithBodyWithRespo
 	return ParseCredAWSSTSCredentialUpdateProjectResponse(rsp)
 }
 
+// CredAWSSTSCredentialUpdateProjectWithResponse Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'AWS STS' scheme.
 func (c *ClientWithResponses) CredAWSSTSCredentialUpdateProjectWithResponse(ctx context.Context, projectId int64, id string, body CredAWSSTSCredentialUpdateProjectJSONRequestBody, reqEditors ...RequestEditorFn) (*CredAWSSTSCredentialUpdateProjectResponse, error) {
 	rsp, err := c.CredAWSSTSCredentialUpdateProject(ctx, projectId, id, body, reqEditors...)
 	if err != nil {
@@ -3182,6 +3644,12 @@ func (c *ClientWithResponses) CredAWSSTSCredentialUpdateProjectWithResponse(ctx 
 }
 
 // CredAWSSTSCredentialCreateProjectWithBodyWithResponse request with arbitrary body returning *CredAWSSTSCredentialCreateProjectResponse
+//
+// # CredAWSSTSCredentialCreateProjectWithBodyWithResponse Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'AWS STS' scheme.
 func (c *ClientWithResponses) CredAWSSTSCredentialCreateProjectWithBodyWithResponse(ctx context.Context, projectId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CredAWSSTSCredentialCreateProjectResponse, error) {
 	rsp, err := c.CredAWSSTSCredentialCreateProjectWithBody(ctx, projectId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -3190,6 +3658,11 @@ func (c *ClientWithResponses) CredAWSSTSCredentialCreateProjectWithBodyWithRespo
 	return ParseCredAWSSTSCredentialCreateProjectResponse(rsp)
 }
 
+// CredAWSSTSCredentialCreateProjectWithResponse Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'AWS STS' scheme.
 func (c *ClientWithResponses) CredAWSSTSCredentialCreateProjectWithResponse(ctx context.Context, projectId int64, id string, body CredAWSSTSCredentialCreateProjectJSONRequestBody, reqEditors ...RequestEditorFn) (*CredAWSSTSCredentialCreateProjectResponse, error) {
 	rsp, err := c.CredAWSSTSCredentialCreateProject(ctx, projectId, id, body, reqEditors...)
 	if err != nil {
@@ -3199,6 +3672,12 @@ func (c *ClientWithResponses) CredAWSSTSCredentialCreateProjectWithResponse(ctx 
 }
 
 // CredAWSCredentialShowProjectWithResponse request returning *CredAWSCredentialShowProjectResponse
+//
+// # CredAWSCredentialShowProjectWithResponse Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'AWS' scheme.
 func (c *ClientWithResponses) CredAWSCredentialShowProjectWithResponse(ctx context.Context, projectId int64, id string, reqEditors ...RequestEditorFn) (*CredAWSCredentialShowProjectResponse, error) {
 	rsp, err := c.CredAWSCredentialShowProject(ctx, projectId, id, reqEditors...)
 	if err != nil {
@@ -3208,6 +3687,12 @@ func (c *ClientWithResponses) CredAWSCredentialShowProjectWithResponse(ctx conte
 }
 
 // CredAWSCredentialUpdateProjectWithBodyWithResponse request with arbitrary body returning *CredAWSCredentialUpdateProjectResponse
+//
+// # CredAWSCredentialUpdateProjectWithBodyWithResponse Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'AWS' scheme.
 func (c *ClientWithResponses) CredAWSCredentialUpdateProjectWithBodyWithResponse(ctx context.Context, projectId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CredAWSCredentialUpdateProjectResponse, error) {
 	rsp, err := c.CredAWSCredentialUpdateProjectWithBody(ctx, projectId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -3216,6 +3701,11 @@ func (c *ClientWithResponses) CredAWSCredentialUpdateProjectWithBodyWithResponse
 	return ParseCredAWSCredentialUpdateProjectResponse(rsp)
 }
 
+// CredAWSCredentialUpdateProjectWithResponse Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'AWS' scheme.
 func (c *ClientWithResponses) CredAWSCredentialUpdateProjectWithResponse(ctx context.Context, projectId int64, id string, body CredAWSCredentialUpdateProjectJSONRequestBody, reqEditors ...RequestEditorFn) (*CredAWSCredentialUpdateProjectResponse, error) {
 	rsp, err := c.CredAWSCredentialUpdateProject(ctx, projectId, id, body, reqEditors...)
 	if err != nil {
@@ -3225,6 +3715,12 @@ func (c *ClientWithResponses) CredAWSCredentialUpdateProjectWithResponse(ctx con
 }
 
 // CredAWSCredentialCreateProjectWithBodyWithResponse request with arbitrary body returning *CredAWSCredentialCreateProjectResponse
+//
+// # CredAWSCredentialCreateProjectWithBodyWithResponse Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'AWS' scheme.
 func (c *ClientWithResponses) CredAWSCredentialCreateProjectWithBodyWithResponse(ctx context.Context, projectId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CredAWSCredentialCreateProjectResponse, error) {
 	rsp, err := c.CredAWSCredentialCreateProjectWithBody(ctx, projectId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -3233,6 +3729,11 @@ func (c *ClientWithResponses) CredAWSCredentialCreateProjectWithBodyWithResponse
 	return ParseCredAWSCredentialCreateProjectResponse(rsp)
 }
 
+// CredAWSCredentialCreateProjectWithResponse Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'AWS' scheme.
 func (c *ClientWithResponses) CredAWSCredentialCreateProjectWithResponse(ctx context.Context, projectId int64, id string, body CredAWSCredentialCreateProjectJSONRequestBody, reqEditors ...RequestEditorFn) (*CredAWSCredentialCreateProjectResponse, error) {
 	rsp, err := c.CredAWSCredentialCreateProject(ctx, projectId, id, body, reqEditors...)
 	if err != nil {
@@ -3242,6 +3743,12 @@ func (c *ClientWithResponses) CredAWSCredentialCreateProjectWithResponse(ctx con
 }
 
 // CredBasicCredentialShowProjectWithResponse request returning *CredBasicCredentialShowProjectResponse
+//
+// # CredBasicCredentialShowProjectWithResponse Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'Basic' scheme.
 func (c *ClientWithResponses) CredBasicCredentialShowProjectWithResponse(ctx context.Context, projectId int64, id string, reqEditors ...RequestEditorFn) (*CredBasicCredentialShowProjectResponse, error) {
 	rsp, err := c.CredBasicCredentialShowProject(ctx, projectId, id, reqEditors...)
 	if err != nil {
@@ -3251,6 +3758,12 @@ func (c *ClientWithResponses) CredBasicCredentialShowProjectWithResponse(ctx con
 }
 
 // CredBasicCredentialUpdateProjectWithBodyWithResponse request with arbitrary body returning *CredBasicCredentialUpdateProjectResponse
+//
+// # CredBasicCredentialUpdateProjectWithBodyWithResponse Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'Basic' scheme.
 func (c *ClientWithResponses) CredBasicCredentialUpdateProjectWithBodyWithResponse(ctx context.Context, projectId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CredBasicCredentialUpdateProjectResponse, error) {
 	rsp, err := c.CredBasicCredentialUpdateProjectWithBody(ctx, projectId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -3259,6 +3772,11 @@ func (c *ClientWithResponses) CredBasicCredentialUpdateProjectWithBodyWithRespon
 	return ParseCredBasicCredentialUpdateProjectResponse(rsp)
 }
 
+// CredBasicCredentialUpdateProjectWithResponse Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'Basic' scheme.
 func (c *ClientWithResponses) CredBasicCredentialUpdateProjectWithResponse(ctx context.Context, projectId int64, id string, body CredBasicCredentialUpdateProjectJSONRequestBody, reqEditors ...RequestEditorFn) (*CredBasicCredentialUpdateProjectResponse, error) {
 	rsp, err := c.CredBasicCredentialUpdateProject(ctx, projectId, id, body, reqEditors...)
 	if err != nil {
@@ -3268,6 +3786,12 @@ func (c *ClientWithResponses) CredBasicCredentialUpdateProjectWithResponse(ctx c
 }
 
 // CredBasicCredentialCreateProjectWithBodyWithResponse request with arbitrary body returning *CredBasicCredentialCreateProjectResponse
+//
+// # CredBasicCredentialCreateProjectWithBodyWithResponse Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'Basic' scheme.
 func (c *ClientWithResponses) CredBasicCredentialCreateProjectWithBodyWithResponse(ctx context.Context, projectId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CredBasicCredentialCreateProjectResponse, error) {
 	rsp, err := c.CredBasicCredentialCreateProjectWithBody(ctx, projectId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -3276,6 +3800,11 @@ func (c *ClientWithResponses) CredBasicCredentialCreateProjectWithBodyWithRespon
 	return ParseCredBasicCredentialCreateProjectResponse(rsp)
 }
 
+// CredBasicCredentialCreateProjectWithResponse Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'Basic' scheme.
 func (c *ClientWithResponses) CredBasicCredentialCreateProjectWithResponse(ctx context.Context, projectId int64, id string, body CredBasicCredentialCreateProjectJSONRequestBody, reqEditors ...RequestEditorFn) (*CredBasicCredentialCreateProjectResponse, error) {
 	rsp, err := c.CredBasicCredentialCreateProject(ctx, projectId, id, body, reqEditors...)
 	if err != nil {
@@ -3285,6 +3814,12 @@ func (c *ClientWithResponses) CredBasicCredentialCreateProjectWithResponse(ctx c
 }
 
 // CredDigestCredentialShowProjectWithResponse request returning *CredDigestCredentialShowProjectResponse
+//
+// # CredDigestCredentialShowProjectWithResponse Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'Digest' scheme.
 func (c *ClientWithResponses) CredDigestCredentialShowProjectWithResponse(ctx context.Context, projectId int64, id string, reqEditors ...RequestEditorFn) (*CredDigestCredentialShowProjectResponse, error) {
 	rsp, err := c.CredDigestCredentialShowProject(ctx, projectId, id, reqEditors...)
 	if err != nil {
@@ -3294,6 +3829,12 @@ func (c *ClientWithResponses) CredDigestCredentialShowProjectWithResponse(ctx co
 }
 
 // CredDigestCredentialUpdateProjectWithBodyWithResponse request with arbitrary body returning *CredDigestCredentialUpdateProjectResponse
+//
+// # CredDigestCredentialUpdateProjectWithBodyWithResponse Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'Digest' scheme.
 func (c *ClientWithResponses) CredDigestCredentialUpdateProjectWithBodyWithResponse(ctx context.Context, projectId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CredDigestCredentialUpdateProjectResponse, error) {
 	rsp, err := c.CredDigestCredentialUpdateProjectWithBody(ctx, projectId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -3302,6 +3843,11 @@ func (c *ClientWithResponses) CredDigestCredentialUpdateProjectWithBodyWithRespo
 	return ParseCredDigestCredentialUpdateProjectResponse(rsp)
 }
 
+// CredDigestCredentialUpdateProjectWithResponse Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'Digest' scheme.
 func (c *ClientWithResponses) CredDigestCredentialUpdateProjectWithResponse(ctx context.Context, projectId int64, id string, body CredDigestCredentialUpdateProjectJSONRequestBody, reqEditors ...RequestEditorFn) (*CredDigestCredentialUpdateProjectResponse, error) {
 	rsp, err := c.CredDigestCredentialUpdateProject(ctx, projectId, id, body, reqEditors...)
 	if err != nil {
@@ -3311,6 +3857,12 @@ func (c *ClientWithResponses) CredDigestCredentialUpdateProjectWithResponse(ctx 
 }
 
 // CredDigestCredentialCreateProjectWithBodyWithResponse request with arbitrary body returning *CredDigestCredentialCreateProjectResponse
+//
+// # CredDigestCredentialCreateProjectWithBodyWithResponse Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'Digest' scheme.
 func (c *ClientWithResponses) CredDigestCredentialCreateProjectWithBodyWithResponse(ctx context.Context, projectId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CredDigestCredentialCreateProjectResponse, error) {
 	rsp, err := c.CredDigestCredentialCreateProjectWithBody(ctx, projectId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -3319,6 +3871,11 @@ func (c *ClientWithResponses) CredDigestCredentialCreateProjectWithBodyWithRespo
 	return ParseCredDigestCredentialCreateProjectResponse(rsp)
 }
 
+// CredDigestCredentialCreateProjectWithResponse Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'Digest' scheme.
 func (c *ClientWithResponses) CredDigestCredentialCreateProjectWithResponse(ctx context.Context, projectId int64, id string, body CredDigestCredentialCreateProjectJSONRequestBody, reqEditors ...RequestEditorFn) (*CredDigestCredentialCreateProjectResponse, error) {
 	rsp, err := c.CredDigestCredentialCreateProject(ctx, projectId, id, body, reqEditors...)
 	if err != nil {
@@ -3328,6 +3885,12 @@ func (c *ClientWithResponses) CredDigestCredentialCreateProjectWithResponse(ctx 
 }
 
 // CredNTLMCredentialShowProjectWithResponse request returning *CredNTLMCredentialShowProjectResponse
+//
+// # CredNTLMCredentialShowProjectWithResponse Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'NTLM' scheme.
 func (c *ClientWithResponses) CredNTLMCredentialShowProjectWithResponse(ctx context.Context, projectId int64, id string, reqEditors ...RequestEditorFn) (*CredNTLMCredentialShowProjectResponse, error) {
 	rsp, err := c.CredNTLMCredentialShowProject(ctx, projectId, id, reqEditors...)
 	if err != nil {
@@ -3337,6 +3900,12 @@ func (c *ClientWithResponses) CredNTLMCredentialShowProjectWithResponse(ctx cont
 }
 
 // CredNTLMCredentialUpdateProjectWithBodyWithResponse request with arbitrary body returning *CredNTLMCredentialUpdateProjectResponse
+//
+// # CredNTLMCredentialUpdateProjectWithBodyWithResponse Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'NTLM' scheme.
 func (c *ClientWithResponses) CredNTLMCredentialUpdateProjectWithBodyWithResponse(ctx context.Context, projectId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CredNTLMCredentialUpdateProjectResponse, error) {
 	rsp, err := c.CredNTLMCredentialUpdateProjectWithBody(ctx, projectId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -3345,6 +3914,11 @@ func (c *ClientWithResponses) CredNTLMCredentialUpdateProjectWithBodyWithRespons
 	return ParseCredNTLMCredentialUpdateProjectResponse(rsp)
 }
 
+// CredNTLMCredentialUpdateProjectWithResponse Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'NTLM' scheme.
 func (c *ClientWithResponses) CredNTLMCredentialUpdateProjectWithResponse(ctx context.Context, projectId int64, id string, body CredNTLMCredentialUpdateProjectJSONRequestBody, reqEditors ...RequestEditorFn) (*CredNTLMCredentialUpdateProjectResponse, error) {
 	rsp, err := c.CredNTLMCredentialUpdateProject(ctx, projectId, id, body, reqEditors...)
 	if err != nil {
@@ -3354,6 +3928,12 @@ func (c *ClientWithResponses) CredNTLMCredentialUpdateProjectWithResponse(ctx co
 }
 
 // CredNTLMCredentialCreateProjectWithBodyWithResponse request with arbitrary body returning *CredNTLMCredentialCreateProjectResponse
+//
+// # CredNTLMCredentialCreateProjectWithBodyWithResponse Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'NTLM' scheme.
 func (c *ClientWithResponses) CredNTLMCredentialCreateProjectWithBodyWithResponse(ctx context.Context, projectId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CredNTLMCredentialCreateProjectResponse, error) {
 	rsp, err := c.CredNTLMCredentialCreateProjectWithBody(ctx, projectId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -3362,6 +3942,11 @@ func (c *ClientWithResponses) CredNTLMCredentialCreateProjectWithBodyWithRespons
 	return ParseCredNTLMCredentialCreateProjectResponse(rsp)
 }
 
+// CredNTLMCredentialCreateProjectWithResponse Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'NTLM' scheme.
 func (c *ClientWithResponses) CredNTLMCredentialCreateProjectWithResponse(ctx context.Context, projectId int64, id string, body CredNTLMCredentialCreateProjectJSONRequestBody, reqEditors ...RequestEditorFn) (*CredNTLMCredentialCreateProjectResponse, error) {
 	rsp, err := c.CredNTLMCredentialCreateProject(ctx, projectId, id, body, reqEditors...)
 	if err != nil {
@@ -3371,6 +3956,12 @@ func (c *ClientWithResponses) CredNTLMCredentialCreateProjectWithResponse(ctx co
 }
 
 // CredOAuth2CredentialShowProjectWithResponse request returning *CredOAuth2CredentialShowProjectResponse
+//
+// # CredOAuth2CredentialShowProjectWithResponse Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'OAuth2' scheme.
 func (c *ClientWithResponses) CredOAuth2CredentialShowProjectWithResponse(ctx context.Context, projectId int64, id string, reqEditors ...RequestEditorFn) (*CredOAuth2CredentialShowProjectResponse, error) {
 	rsp, err := c.CredOAuth2CredentialShowProject(ctx, projectId, id, reqEditors...)
 	if err != nil {
@@ -3380,6 +3971,12 @@ func (c *ClientWithResponses) CredOAuth2CredentialShowProjectWithResponse(ctx co
 }
 
 // CredOAuth2CredentialUpdateProjectWithBodyWithResponse request with arbitrary body returning *CredOAuth2CredentialUpdateProjectResponse
+//
+// # CredOAuth2CredentialUpdateProjectWithBodyWithResponse Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'OAuth2' scheme.
 func (c *ClientWithResponses) CredOAuth2CredentialUpdateProjectWithBodyWithResponse(ctx context.Context, projectId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CredOAuth2CredentialUpdateProjectResponse, error) {
 	rsp, err := c.CredOAuth2CredentialUpdateProjectWithBody(ctx, projectId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -3388,6 +3985,11 @@ func (c *ClientWithResponses) CredOAuth2CredentialUpdateProjectWithBodyWithRespo
 	return ParseCredOAuth2CredentialUpdateProjectResponse(rsp)
 }
 
+// CredOAuth2CredentialUpdateProjectWithResponse Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'OAuth2' scheme.
 func (c *ClientWithResponses) CredOAuth2CredentialUpdateProjectWithResponse(ctx context.Context, projectId int64, id string, body CredOAuth2CredentialUpdateProjectJSONRequestBody, reqEditors ...RequestEditorFn) (*CredOAuth2CredentialUpdateProjectResponse, error) {
 	rsp, err := c.CredOAuth2CredentialUpdateProject(ctx, projectId, id, body, reqEditors...)
 	if err != nil {
@@ -3397,6 +3999,12 @@ func (c *ClientWithResponses) CredOAuth2CredentialUpdateProjectWithResponse(ctx 
 }
 
 // CredOAuth2CredentialCreateProjectWithBodyWithResponse request with arbitrary body returning *CredOAuth2CredentialCreateProjectResponse
+//
+// # CredOAuth2CredentialCreateProjectWithBodyWithResponse Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'OAuth2' scheme.
 func (c *ClientWithResponses) CredOAuth2CredentialCreateProjectWithBodyWithResponse(ctx context.Context, projectId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CredOAuth2CredentialCreateProjectResponse, error) {
 	rsp, err := c.CredOAuth2CredentialCreateProjectWithBody(ctx, projectId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -3405,6 +4013,11 @@ func (c *ClientWithResponses) CredOAuth2CredentialCreateProjectWithBodyWithRespo
 	return ParseCredOAuth2CredentialCreateProjectResponse(rsp)
 }
 
+// CredOAuth2CredentialCreateProjectWithResponse Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'OAuth2' scheme.
 func (c *ClientWithResponses) CredOAuth2CredentialCreateProjectWithResponse(ctx context.Context, projectId int64, id string, body CredOAuth2CredentialCreateProjectJSONRequestBody, reqEditors ...RequestEditorFn) (*CredOAuth2CredentialCreateProjectResponse, error) {
 	rsp, err := c.CredOAuth2CredentialCreateProject(ctx, projectId, id, body, reqEditors...)
 	if err != nil {
@@ -3414,6 +4027,12 @@ func (c *ClientWithResponses) CredOAuth2CredentialCreateProjectWithResponse(ctx 
 }
 
 // CredOracleCredentialShowProjectWithResponse request returning *CredOracleCredentialShowProjectResponse
+//
+// # CredOracleCredentialShowProjectWithResponse Show a Credential
+//
+// OpenAPI documentation:
+//
+// Show a Credential that uses the 'Oracle' scheme.
 func (c *ClientWithResponses) CredOracleCredentialShowProjectWithResponse(ctx context.Context, projectId int64, id string, reqEditors ...RequestEditorFn) (*CredOracleCredentialShowProjectResponse, error) {
 	rsp, err := c.CredOracleCredentialShowProject(ctx, projectId, id, reqEditors...)
 	if err != nil {
@@ -3423,6 +4042,12 @@ func (c *ClientWithResponses) CredOracleCredentialShowProjectWithResponse(ctx co
 }
 
 // CredOracleCredentialUpdateProjectWithBodyWithResponse request with arbitrary body returning *CredOracleCredentialUpdateProjectResponse
+//
+// # CredOracleCredentialUpdateProjectWithBodyWithResponse Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'Oracle' scheme.
 func (c *ClientWithResponses) CredOracleCredentialUpdateProjectWithBodyWithResponse(ctx context.Context, projectId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CredOracleCredentialUpdateProjectResponse, error) {
 	rsp, err := c.CredOracleCredentialUpdateProjectWithBody(ctx, projectId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -3431,6 +4056,11 @@ func (c *ClientWithResponses) CredOracleCredentialUpdateProjectWithBodyWithRespo
 	return ParseCredOracleCredentialUpdateProjectResponse(rsp)
 }
 
+// CredOracleCredentialUpdateProjectWithResponse Update a Credential
+//
+// OpenAPI documentation:
+//
+// Update a Credential that uses the 'Oracle' scheme.
 func (c *ClientWithResponses) CredOracleCredentialUpdateProjectWithResponse(ctx context.Context, projectId int64, id string, body CredOracleCredentialUpdateProjectJSONRequestBody, reqEditors ...RequestEditorFn) (*CredOracleCredentialUpdateProjectResponse, error) {
 	rsp, err := c.CredOracleCredentialUpdateProject(ctx, projectId, id, body, reqEditors...)
 	if err != nil {
@@ -3440,6 +4070,12 @@ func (c *ClientWithResponses) CredOracleCredentialUpdateProjectWithResponse(ctx 
 }
 
 // CredOracleCredentialCreateProjectWithBodyWithResponse request with arbitrary body returning *CredOracleCredentialCreateProjectResponse
+//
+// # CredOracleCredentialCreateProjectWithBodyWithResponse Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'Oracle' scheme.
 func (c *ClientWithResponses) CredOracleCredentialCreateProjectWithBodyWithResponse(ctx context.Context, projectId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CredOracleCredentialCreateProjectResponse, error) {
 	rsp, err := c.CredOracleCredentialCreateProjectWithBody(ctx, projectId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -3448,6 +4084,11 @@ func (c *ClientWithResponses) CredOracleCredentialCreateProjectWithBodyWithRespo
 	return ParseCredOracleCredentialCreateProjectResponse(rsp)
 }
 
+// CredOracleCredentialCreateProjectWithResponse Create a Credential
+//
+// OpenAPI documentation:
+//
+// Create a Credential that uses the 'Oracle' scheme.
 func (c *ClientWithResponses) CredOracleCredentialCreateProjectWithResponse(ctx context.Context, projectId int64, id string, body CredOracleCredentialCreateProjectJSONRequestBody, reqEditors ...RequestEditorFn) (*CredOracleCredentialCreateProjectResponse, error) {
 	rsp, err := c.CredOracleCredentialCreateProject(ctx, projectId, id, body, reqEditors...)
 	if err != nil {
@@ -3457,6 +4098,13 @@ func (c *ClientWithResponses) CredOracleCredentialCreateProjectWithResponse(ctx 
 }
 
 // CredCredentialDeleteProjectWithResponse request returning *CredCredentialDeleteProjectResponse
+//
+// # CredCredentialDeleteProjectWithResponse Delete a Credential
+//
+// OpenAPI documentation:
+//
+// Delete a Credential that uses the given scheme.
+// If the scheme is incorrect then the API will return not found.
 func (c *ClientWithResponses) CredCredentialDeleteProjectWithResponse(ctx context.Context, projectId int64, scheme CredCredentialDeleteProjectParamsScheme, id string, reqEditors ...RequestEditorFn) (*CredCredentialDeleteProjectResponse, error) {
 	rsp, err := c.CredCredentialDeleteProject(ctx, projectId, scheme, id, reqEditors...)
 	if err != nil {

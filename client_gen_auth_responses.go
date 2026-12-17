@@ -54,10 +54,14 @@ type AuthTokenResponseBody struct {
 // AuthTokenResponseBodyTokenType Refers to the access_token. Always "Bearer".
 type AuthTokenResponseBodyTokenType string
 
+// AuthTokenTokenResponse contains the HTTP response and any decoded response body for AuthTokenToken.
 type AuthTokenTokenResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *AuthTokenResponseBody
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *AuthTokenResponseBody
 }
 
 // Status returns HTTPResponse.Status
@@ -85,6 +89,12 @@ func (r AuthTokenTokenResponse) ContentType() string {
 }
 
 // AuthTokenTokenWithBodyWithResponse request with arbitrary body returning *AuthTokenTokenResponse
+//
+// # AuthTokenTokenWithBodyWithResponse Generate access token
+//
+// OpenAPI documentation:
+//
+// Generate a Flexera One access token for either a service account (client_credentials) or a user refresh token (refresh_token).
 func (c *ClientWithResponses) AuthTokenTokenWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*AuthTokenTokenResponse, error) {
 	rsp, err := c.AuthTokenTokenWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
@@ -93,6 +103,11 @@ func (c *ClientWithResponses) AuthTokenTokenWithBodyWithResponse(ctx context.Con
 	return ParseAuthTokenTokenResponse(rsp)
 }
 
+// AuthTokenTokenWithFormdataBodyWithResponse Generate access token
+//
+// OpenAPI documentation:
+//
+// Generate a Flexera One access token for either a service account (client_credentials) or a user refresh token (refresh_token).
 func (c *ClientWithResponses) AuthTokenTokenWithFormdataBodyWithResponse(ctx context.Context, body AuthTokenTokenFormdataRequestBody, reqEditors ...RequestEditorFn) (*AuthTokenTokenResponse, error) {
 	rsp, err := c.AuthTokenTokenWithFormdataBody(ctx, body, reqEditors...)
 	if err != nil {

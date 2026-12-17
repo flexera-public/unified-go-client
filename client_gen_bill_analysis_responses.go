@@ -111,10 +111,14 @@ type BillAnalysisReprocessResponseAction string
 // BillAnalysisReprocessResponseStatus Overall status of the reprocess request
 type BillAnalysisReprocessResponseStatus string
 
+// BillAnalysisAdjustmentDefinitionShowResponse contains the HTTP response and any decoded response body for BillAnalysisAdjustmentDefinitionShow.
 type BillAnalysisAdjustmentDefinitionShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillAnalysisAllDatedAdjustmentLists
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillAnalysisAllDatedAdjustmentLists
 }
 
 // Status returns HTTPResponse.Status
@@ -141,8 +145,11 @@ func (r BillAnalysisAdjustmentDefinitionShowResponse) ContentType() string {
 	return ""
 }
 
+// BillAnalysisAdjustmentDefinitionUpdateResponse contains the HTTP response and any decoded response body for BillAnalysisAdjustmentDefinitionUpdate.
 type BillAnalysisAdjustmentDefinitionUpdateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -170,10 +177,14 @@ func (r BillAnalysisAdjustmentDefinitionUpdateResponse) ContentType() string {
 	return ""
 }
 
+// BillAnalysisAnomaliesReportResponse contains the HTTP response and any decoded response body for BillAnalysisAnomaliesReport.
 type BillAnalysisAnomaliesReportResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillAnalysisReportResponseBody
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillAnalysisReportResponseBody
 }
 
 // Status returns HTTPResponse.Status
@@ -200,10 +211,14 @@ func (r BillAnalysisAnomaliesReportResponse) ContentType() string {
 	return ""
 }
 
+// BillAnalysisBillMonthsSearchResponse contains the HTTP response and any decoded response body for BillAnalysisBillMonthsSearch.
 type BillAnalysisBillMonthsSearchResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillAnalysisBillMonthSearchResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillAnalysisBillMonthSearchResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -230,10 +245,14 @@ func (r BillAnalysisBillMonthsSearchResponse) ContentType() string {
 	return ""
 }
 
+// BillAnalysisBillMonthsReprocessResponse contains the HTTP response and any decoded response body for BillAnalysisBillMonthsReprocess.
 type BillAnalysisBillMonthsReprocessResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillAnalysisReprocessResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillAnalysisReprocessResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -260,8 +279,11 @@ func (r BillAnalysisBillMonthsReprocessResponse) ContentType() string {
 	return ""
 }
 
+// BillAnalysisBillMonthsDownloadResponse contains the HTTP response and any decoded response body for BillAnalysisBillMonthsDownload.
 type BillAnalysisBillMonthsDownloadResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -289,10 +311,14 @@ func (r BillAnalysisBillMonthsDownloadResponse) ContentType() string {
 	return ""
 }
 
+// BillAnalysisBillingSettingsShowResponse contains the HTTP response and any decoded response body for BillAnalysisBillingSettingsShow.
 type BillAnalysisBillingSettingsShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillAnalysisBillingSettingsResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillAnalysisBillingSettingsResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -319,10 +345,14 @@ func (r BillAnalysisBillingSettingsShowResponse) ContentType() string {
 	return ""
 }
 
+// BillAnalysisBillingSettingsUpdateResponse contains the HTTP response and any decoded response body for BillAnalysisBillingSettingsUpdate.
 type BillAnalysisBillingSettingsUpdateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillAnalysisBillingSettingsResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillAnalysisBillingSettingsResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -349,10 +379,14 @@ func (r BillAnalysisBillingSettingsUpdateResponse) ContentType() string {
 	return ""
 }
 
+// BillAnalysisCloudVendorAccountsIndexResponse contains the HTTP response and any decoded response body for BillAnalysisCloudVendorAccountsIndex.
 type BillAnalysisCloudVendorAccountsIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillAnalysisCloudVendorAccountCollection
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillAnalysisCloudVendorAccountCollection
 }
 
 // Status returns HTTPResponse.Status
@@ -379,11 +413,16 @@ func (r BillAnalysisCloudVendorAccountsIndexResponse) ContentType() string {
 	return ""
 }
 
+// BillAnalysisCostsAggregatedResponse contains the HTTP response and any decoded response body for BillAnalysisCostsAggregated.
 type BillAnalysisCostsAggregatedResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillAnalysisAnalyticsQueryResult
-	JSON202      *BillAnalysisAnalyticsQueryResult
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillAnalysisAnalyticsQueryResult
+	// JSON202 contains the decoded response for the matching status and content type.
+	JSON202 *BillAnalysisAnalyticsQueryResult
 }
 
 // Status returns HTTPResponse.Status
@@ -410,11 +449,16 @@ func (r BillAnalysisCostsAggregatedResponse) ContentType() string {
 	return ""
 }
 
+// BillAnalysisCostsDimensionsResponse contains the HTTP response and any decoded response body for BillAnalysisCostsDimensions.
 type BillAnalysisCostsDimensionsResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillAnalysisDimensionsResult
-	JSON202      *BillAnalysisDimensionsResult
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillAnalysisDimensionsResult
+	// JSON202 contains the decoded response for the matching status and content type.
+	JSON202 *BillAnalysisDimensionsResult
 }
 
 // Status returns HTTPResponse.Status
@@ -441,11 +485,16 @@ func (r BillAnalysisCostsDimensionsResponse) ContentType() string {
 	return ""
 }
 
+// BillAnalysisCostsExportSelectResponse contains the HTTP response and any decoded response body for BillAnalysisCostsExportSelect.
 type BillAnalysisCostsExportSelectResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillAnalysisExportSelectResult
-	JSON202      *BillAnalysisExportSelectResult
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillAnalysisExportSelectResult
+	// JSON202 contains the decoded response for the matching status and content type.
+	JSON202 *BillAnalysisExportSelectResult
 }
 
 // Status returns HTTPResponse.Status
@@ -472,11 +521,16 @@ func (r BillAnalysisCostsExportSelectResponse) ContentType() string {
 	return ""
 }
 
+// BillAnalysisCostsExportSelectStatusResponse contains the HTTP response and any decoded response body for BillAnalysisCostsExportSelectStatus.
 type BillAnalysisCostsExportSelectStatusResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillAnalysisExportSelectStatusResult
-	JSON202      *BillAnalysisExportSelectStatusResult
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillAnalysisExportSelectStatusResult
+	// JSON202 contains the decoded response for the matching status and content type.
+	JSON202 *BillAnalysisExportSelectStatusResult
 }
 
 // Status returns HTTPResponse.Status
@@ -503,11 +557,16 @@ func (r BillAnalysisCostsExportSelectStatusResponse) ContentType() string {
 	return ""
 }
 
+// BillAnalysisCostsMetricsResponse contains the HTTP response and any decoded response body for BillAnalysisCostsMetrics.
 type BillAnalysisCostsMetricsResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillAnalysisMetricsResult
-	JSON202      *BillAnalysisMetricsResult
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillAnalysisMetricsResult
+	// JSON202 contains the decoded response for the matching status and content type.
+	JSON202 *BillAnalysisMetricsResult
 }
 
 // Status returns HTTPResponse.Status
@@ -534,11 +593,16 @@ func (r BillAnalysisCostsMetricsResponse) ContentType() string {
 	return ""
 }
 
+// BillAnalysisCostsSelectResponse contains the HTTP response and any decoded response body for BillAnalysisCostsSelect.
 type BillAnalysisCostsSelectResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillAnalysisAnalyticsQueryResult
-	JSON202      *BillAnalysisAnalyticsQueryResult
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillAnalysisAnalyticsQueryResult
+	// JSON202 contains the decoded response for the matching status and content type.
+	JSON202 *BillAnalysisAnalyticsQueryResult
 }
 
 // Status returns HTTPResponse.Status
@@ -565,10 +629,14 @@ func (r BillAnalysisCostsSelectResponse) ContentType() string {
 	return ""
 }
 
+// BillAnalysisCustomDimensionsIndexResponse contains the HTTP response and any decoded response body for BillAnalysisCustomDimensionsIndex.
 type BillAnalysisCustomDimensionsIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillAnalysisCustomDimensionCollection
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillAnalysisCustomDimensionCollection
 }
 
 // Status returns HTTPResponse.Status
@@ -595,10 +663,14 @@ func (r BillAnalysisCustomDimensionsIndexResponse) ContentType() string {
 	return ""
 }
 
+// BillAnalysisCustomDimensionsCreateResponse contains the HTTP response and any decoded response body for BillAnalysisCustomDimensionsCreate.
 type BillAnalysisCustomDimensionsCreateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillAnalysisRightscaleCustomDimensionServiceCustomdimension
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillAnalysisRightscaleCustomDimensionServiceCustomdimension
 }
 
 // Status returns HTTPResponse.Status
@@ -625,8 +697,11 @@ func (r BillAnalysisCustomDimensionsCreateResponse) ContentType() string {
 	return ""
 }
 
+// BillAnalysisCustomDimensionsDestroyResponse contains the HTTP response and any decoded response body for BillAnalysisCustomDimensionsDestroy.
 type BillAnalysisCustomDimensionsDestroyResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -654,10 +729,14 @@ func (r BillAnalysisCustomDimensionsDestroyResponse) ContentType() string {
 	return ""
 }
 
+// BillAnalysisCustomDimensionsShowResponse contains the HTTP response and any decoded response body for BillAnalysisCustomDimensionsShow.
 type BillAnalysisCustomDimensionsShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillAnalysisRightscaleCustomDimensionServiceCustomdimension
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillAnalysisRightscaleCustomDimensionServiceCustomdimension
 }
 
 // Status returns HTTPResponse.Status
@@ -684,10 +763,14 @@ func (r BillAnalysisCustomDimensionsShowResponse) ContentType() string {
 	return ""
 }
 
+// BillAnalysisCustomDimensionsReplaceResponse contains the HTTP response and any decoded response body for BillAnalysisCustomDimensionsReplace.
 type BillAnalysisCustomDimensionsReplaceResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillAnalysisRightscaleCustomDimensionServiceCustomdimension
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillAnalysisRightscaleCustomDimensionServiceCustomdimension
 }
 
 // Status returns HTTPResponse.Status
@@ -714,10 +797,14 @@ func (r BillAnalysisCustomDimensionsReplaceResponse) ContentType() string {
 	return ""
 }
 
+// BillAnalysisOrgDashboardsIndexResponse contains the HTTP response and any decoded response body for BillAnalysisOrgDashboardsIndex.
 type BillAnalysisOrgDashboardsIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillAnalysisCustomDashboardCollection
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillAnalysisCustomDashboardCollection
 }
 
 // Status returns HTTPResponse.Status
@@ -744,10 +831,14 @@ func (r BillAnalysisOrgDashboardsIndexResponse) ContentType() string {
 	return ""
 }
 
+// BillAnalysisOrgDashboardsCreateResponse contains the HTTP response and any decoded response body for BillAnalysisOrgDashboardsCreate.
 type BillAnalysisOrgDashboardsCreateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON201      *BillAnalysisRightscaleBillAnalysisFrontServiceCustomdashboard
+	// JSON201 contains the decoded response for the matching status and content type.
+	JSON201 *BillAnalysisRightscaleBillAnalysisFrontServiceCustomdashboard
 }
 
 // Status returns HTTPResponse.Status
@@ -774,8 +865,11 @@ func (r BillAnalysisOrgDashboardsCreateResponse) ContentType() string {
 	return ""
 }
 
+// BillAnalysisOrgDashboardsDestroyResponse contains the HTTP response and any decoded response body for BillAnalysisOrgDashboardsDestroy.
 type BillAnalysisOrgDashboardsDestroyResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -803,10 +897,14 @@ func (r BillAnalysisOrgDashboardsDestroyResponse) ContentType() string {
 	return ""
 }
 
+// BillAnalysisOrgDashboardsShowResponse contains the HTTP response and any decoded response body for BillAnalysisOrgDashboardsShow.
 type BillAnalysisOrgDashboardsShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillAnalysisRightscaleBillAnalysisFrontServiceCustomdashboard
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillAnalysisRightscaleBillAnalysisFrontServiceCustomdashboard
 }
 
 // Status returns HTTPResponse.Status
@@ -833,10 +931,14 @@ func (r BillAnalysisOrgDashboardsShowResponse) ContentType() string {
 	return ""
 }
 
+// BillAnalysisOrgDashboardsReplaceResponse contains the HTTP response and any decoded response body for BillAnalysisOrgDashboardsReplace.
 type BillAnalysisOrgDashboardsReplaceResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillAnalysisRightscaleBillAnalysisFrontServiceCustomdashboard
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillAnalysisRightscaleBillAnalysisFrontServiceCustomdashboard
 }
 
 // Status returns HTTPResponse.Status
@@ -863,10 +965,14 @@ func (r BillAnalysisOrgDashboardsReplaceResponse) ContentType() string {
 	return ""
 }
 
+// BillAnalysisForecastsReportResponse contains the HTTP response and any decoded response body for BillAnalysisForecastsReport.
 type BillAnalysisForecastsReportResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillAnalysisReportResponseBody2
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillAnalysisReportResponseBody2
 }
 
 // Status returns HTTPResponse.Status
@@ -893,10 +999,14 @@ func (r BillAnalysisForecastsReportResponse) ContentType() string {
 	return ""
 }
 
+// BillAnalysisCommitmentReallocationSettingShowResponse contains the HTTP response and any decoded response body for BillAnalysisCommitmentReallocationSettingShow.
 type BillAnalysisCommitmentReallocationSettingShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillAnalysisCommitmentReallocationSettings
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillAnalysisCommitmentReallocationSettings
 }
 
 // Status returns HTTPResponse.Status
@@ -923,8 +1033,11 @@ func (r BillAnalysisCommitmentReallocationSettingShowResponse) ContentType() str
 	return ""
 }
 
+// BillAnalysisCommitmentReallocationSettingUpsertResponse contains the HTTP response and any decoded response body for BillAnalysisCommitmentReallocationSettingUpsert.
 type BillAnalysisCommitmentReallocationSettingUpsertResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -952,10 +1065,14 @@ func (r BillAnalysisCommitmentReallocationSettingUpsertResponse) ContentType() s
 	return ""
 }
 
+// BillAnalysisCurrencySettingShowResponse contains the HTTP response and any decoded response body for BillAnalysisCurrencySettingShow.
 type BillAnalysisCurrencySettingShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillAnalysisSetting
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillAnalysisSetting
 }
 
 // Status returns HTTPResponse.Status
@@ -982,8 +1099,11 @@ func (r BillAnalysisCurrencySettingShowResponse) ContentType() string {
 	return ""
 }
 
+// BillAnalysisCurrencySettingUpdateResponse contains the HTTP response and any decoded response body for BillAnalysisCurrencySettingUpdate.
 type BillAnalysisCurrencySettingUpdateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1011,10 +1131,14 @@ func (r BillAnalysisCurrencySettingUpdateResponse) ContentType() string {
 	return ""
 }
 
+// BillAnalysisCustomDashboardsIndexResponse contains the HTTP response and any decoded response body for BillAnalysisCustomDashboardsIndex.
 type BillAnalysisCustomDashboardsIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillAnalysisCustomDashboardCollection
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillAnalysisCustomDashboardCollection
 }
 
 // Status returns HTTPResponse.Status
@@ -1041,10 +1165,14 @@ func (r BillAnalysisCustomDashboardsIndexResponse) ContentType() string {
 	return ""
 }
 
+// BillAnalysisCustomDashboardsCreateResponse contains the HTTP response and any decoded response body for BillAnalysisCustomDashboardsCreate.
 type BillAnalysisCustomDashboardsCreateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON201      *BillAnalysisRightscaleBillAnalysisFrontServiceCustomdashboard
+	// JSON201 contains the decoded response for the matching status and content type.
+	JSON201 *BillAnalysisRightscaleBillAnalysisFrontServiceCustomdashboard
 }
 
 // Status returns HTTPResponse.Status
@@ -1071,8 +1199,11 @@ func (r BillAnalysisCustomDashboardsCreateResponse) ContentType() string {
 	return ""
 }
 
+// BillAnalysisCustomDashboardsDestroyResponse contains the HTTP response and any decoded response body for BillAnalysisCustomDashboardsDestroy.
 type BillAnalysisCustomDashboardsDestroyResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1100,10 +1231,14 @@ func (r BillAnalysisCustomDashboardsDestroyResponse) ContentType() string {
 	return ""
 }
 
+// BillAnalysisCustomDashboardsShowResponse contains the HTTP response and any decoded response body for BillAnalysisCustomDashboardsShow.
 type BillAnalysisCustomDashboardsShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillAnalysisRightscaleBillAnalysisFrontServiceCustomdashboard
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillAnalysisRightscaleBillAnalysisFrontServiceCustomdashboard
 }
 
 // Status returns HTTPResponse.Status
@@ -1130,10 +1265,14 @@ func (r BillAnalysisCustomDashboardsShowResponse) ContentType() string {
 	return ""
 }
 
+// BillAnalysisCustomDashboardsReplaceResponse contains the HTTP response and any decoded response body for BillAnalysisCustomDashboardsReplace.
 type BillAnalysisCustomDashboardsReplaceResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillAnalysisRightscaleBillAnalysisFrontServiceCustomdashboard
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillAnalysisRightscaleBillAnalysisFrontServiceCustomdashboard
 }
 
 // Status returns HTTPResponse.Status
@@ -1160,10 +1299,14 @@ func (r BillAnalysisCustomDashboardsReplaceResponse) ContentType() string {
 	return ""
 }
 
+// BillAnalysisAnomaliesIndexResponse contains the HTTP response and any decoded response body for BillAnalysisAnomaliesIndex.
 type BillAnalysisAnomaliesIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillAnalysisAnomalyIndexResult
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillAnalysisAnomalyIndexResult
 }
 
 // Status returns HTTPResponse.Status
@@ -1190,10 +1333,14 @@ func (r BillAnalysisAnomaliesIndexResponse) ContentType() string {
 	return ""
 }
 
+// BillAnalysisAnomaliesAggregatedResponse contains the HTTP response and any decoded response body for BillAnalysisAnomaliesAggregated.
 type BillAnalysisAnomaliesAggregatedResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillAnalysisAnomalyAggregatedResult
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillAnalysisAnomalyAggregatedResult
 }
 
 // Status returns HTTPResponse.Status
@@ -1220,10 +1367,14 @@ func (r BillAnalysisAnomaliesAggregatedResponse) ContentType() string {
 	return ""
 }
 
+// BillAnalysisAnomaliesSummaryResponse contains the HTTP response and any decoded response body for BillAnalysisAnomaliesSummary.
 type BillAnalysisAnomaliesSummaryResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillAnalysisAnomalyDetails
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillAnalysisAnomalyDetails
 }
 
 // Status returns HTTPResponse.Status
@@ -1250,10 +1401,14 @@ func (r BillAnalysisAnomaliesSummaryResponse) ContentType() string {
 	return ""
 }
 
+// BillAnalysisCustomDimensionIndexResponse contains the HTTP response and any decoded response body for BillAnalysisCustomDimensionIndex.
 type BillAnalysisCustomDimensionIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillAnalysisCustomDimensionList
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillAnalysisCustomDimensionList
 }
 
 // Status returns HTTPResponse.Status
@@ -1280,10 +1435,14 @@ func (r BillAnalysisCustomDimensionIndexResponse) ContentType() string {
 	return ""
 }
 
+// BillAnalysisCustomDimensionCreateResponse contains the HTTP response and any decoded response body for BillAnalysisCustomDimensionCreate.
 type BillAnalysisCustomDimensionCreateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON201      *BillAnalysisFlexeraOptimaCustomDimensionResults
+	// JSON201 contains the decoded response for the matching status and content type.
+	JSON201 *BillAnalysisFlexeraOptimaCustomDimensionResults
 }
 
 // Status returns HTTPResponse.Status
@@ -1310,8 +1469,11 @@ func (r BillAnalysisCustomDimensionCreateResponse) ContentType() string {
 	return ""
 }
 
+// BillAnalysisCustomDimensionDeleteResponse contains the HTTP response and any decoded response body for BillAnalysisCustomDimensionDelete.
 type BillAnalysisCustomDimensionDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1339,10 +1501,14 @@ func (r BillAnalysisCustomDimensionDeleteResponse) ContentType() string {
 	return ""
 }
 
+// BillAnalysisCustomDimensionShowResponse contains the HTTP response and any decoded response body for BillAnalysisCustomDimensionShow.
 type BillAnalysisCustomDimensionShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillAnalysisFlexeraOptimaCustomDimensionResults
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillAnalysisFlexeraOptimaCustomDimensionResults
 }
 
 // Status returns HTTPResponse.Status
@@ -1369,10 +1535,14 @@ func (r BillAnalysisCustomDimensionShowResponse) ContentType() string {
 	return ""
 }
 
+// BillAnalysisCustomDimensionUpdateResponse contains the HTTP response and any decoded response body for BillAnalysisCustomDimensionUpdate.
 type BillAnalysisCustomDimensionUpdateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillAnalysisFlexeraOptimaCustomDimensionResults
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillAnalysisFlexeraOptimaCustomDimensionResults
 }
 
 // Status returns HTTPResponse.Status
@@ -1400,6 +1570,12 @@ func (r BillAnalysisCustomDimensionUpdateResponse) ContentType() string {
 }
 
 // BillAnalysisAdjustmentDefinitionShowWithResponse request returning *BillAnalysisAdjustmentDefinitionShowResponse
+//
+// # BillAnalysisAdjustmentDefinitionShowWithResponse show adjustment-definition
+//
+// OpenAPI documentation:
+//
+// Return the adjustment program for the org.
 func (c *ClientWithResponses) BillAnalysisAdjustmentDefinitionShowWithResponse(ctx context.Context, orgId int64, reqEditors ...RequestEditorFn) (*BillAnalysisAdjustmentDefinitionShowResponse, error) {
 	rsp, err := c.BillAnalysisAdjustmentDefinitionShow(ctx, orgId, reqEditors...)
 	if err != nil {
@@ -1409,6 +1585,12 @@ func (c *ClientWithResponses) BillAnalysisAdjustmentDefinitionShowWithResponse(c
 }
 
 // BillAnalysisAdjustmentDefinitionUpdateWithBodyWithResponse request with arbitrary body returning *BillAnalysisAdjustmentDefinitionUpdateResponse
+//
+// # BillAnalysisAdjustmentDefinitionUpdateWithBodyWithResponse update adjustment-definition
+//
+// OpenAPI documentation:
+//
+// Replaces the adjustment program for the org.
 func (c *ClientWithResponses) BillAnalysisAdjustmentDefinitionUpdateWithBodyWithResponse(ctx context.Context, orgId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*BillAnalysisAdjustmentDefinitionUpdateResponse, error) {
 	rsp, err := c.BillAnalysisAdjustmentDefinitionUpdateWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1417,6 +1599,11 @@ func (c *ClientWithResponses) BillAnalysisAdjustmentDefinitionUpdateWithBodyWith
 	return ParseBillAnalysisAdjustmentDefinitionUpdateResponse(rsp)
 }
 
+// BillAnalysisAdjustmentDefinitionUpdateWithResponse update adjustment-definition
+//
+// OpenAPI documentation:
+//
+// Replaces the adjustment program for the org.
 func (c *ClientWithResponses) BillAnalysisAdjustmentDefinitionUpdateWithResponse(ctx context.Context, orgId int64, body BillAnalysisAdjustmentDefinitionUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*BillAnalysisAdjustmentDefinitionUpdateResponse, error) {
 	rsp, err := c.BillAnalysisAdjustmentDefinitionUpdate(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -1426,6 +1613,12 @@ func (c *ClientWithResponses) BillAnalysisAdjustmentDefinitionUpdateWithResponse
 }
 
 // BillAnalysisAnomaliesReportWithBodyWithResponse request with arbitrary body returning *BillAnalysisAnomaliesReportResponse
+//
+// # BillAnalysisAnomaliesReportWithBodyWithResponse report anomalies
+//
+// OpenAPI documentation:
+//
+// Generate an anomaly report for the provided dimensions
 func (c *ClientWithResponses) BillAnalysisAnomaliesReportWithBodyWithResponse(ctx context.Context, orgId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*BillAnalysisAnomaliesReportResponse, error) {
 	rsp, err := c.BillAnalysisAnomaliesReportWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1434,6 +1627,11 @@ func (c *ClientWithResponses) BillAnalysisAnomaliesReportWithBodyWithResponse(ct
 	return ParseBillAnalysisAnomaliesReportResponse(rsp)
 }
 
+// BillAnalysisAnomaliesReportWithResponse report anomalies
+//
+// OpenAPI documentation:
+//
+// Generate an anomaly report for the provided dimensions
 func (c *ClientWithResponses) BillAnalysisAnomaliesReportWithResponse(ctx context.Context, orgId int64, body BillAnalysisAnomaliesReportJSONRequestBody, reqEditors ...RequestEditorFn) (*BillAnalysisAnomaliesReportResponse, error) {
 	rsp, err := c.BillAnalysisAnomaliesReport(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -1443,6 +1641,12 @@ func (c *ClientWithResponses) BillAnalysisAnomaliesReportWithResponse(ctx contex
 }
 
 // BillAnalysisBillMonthsSearchWithResponse request returning *BillAnalysisBillMonthsSearchResponse
+//
+// # BillAnalysisBillMonthsSearchWithResponse search bill-months
+//
+// OpenAPI documentation:
+//
+// Search bill months with filters and sorting
 func (c *ClientWithResponses) BillAnalysisBillMonthsSearchWithResponse(ctx context.Context, orgId int64, params *BillAnalysisBillMonthsSearchParams, reqEditors ...RequestEditorFn) (*BillAnalysisBillMonthsSearchResponse, error) {
 	rsp, err := c.BillAnalysisBillMonthsSearch(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -1452,6 +1656,12 @@ func (c *ClientWithResponses) BillAnalysisBillMonthsSearchWithResponse(ctx conte
 }
 
 // BillAnalysisBillMonthsReprocessWithBodyWithResponse request with arbitrary body returning *BillAnalysisBillMonthsReprocessResponse
+//
+// # BillAnalysisBillMonthsReprocessWithBodyWithResponse reprocess bill-months
+//
+// OpenAPI documentation:
+//
+// Reprocess bill months, with optional unlocking
 func (c *ClientWithResponses) BillAnalysisBillMonthsReprocessWithBodyWithResponse(ctx context.Context, orgId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*BillAnalysisBillMonthsReprocessResponse, error) {
 	rsp, err := c.BillAnalysisBillMonthsReprocessWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1460,6 +1670,11 @@ func (c *ClientWithResponses) BillAnalysisBillMonthsReprocessWithBodyWithRespons
 	return ParseBillAnalysisBillMonthsReprocessResponse(rsp)
 }
 
+// BillAnalysisBillMonthsReprocessWithResponse reprocess bill-months
+//
+// OpenAPI documentation:
+//
+// Reprocess bill months, with optional unlocking
 func (c *ClientWithResponses) BillAnalysisBillMonthsReprocessWithResponse(ctx context.Context, orgId int64, body BillAnalysisBillMonthsReprocessJSONRequestBody, reqEditors ...RequestEditorFn) (*BillAnalysisBillMonthsReprocessResponse, error) {
 	rsp, err := c.BillAnalysisBillMonthsReprocess(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -1469,6 +1684,12 @@ func (c *ClientWithResponses) BillAnalysisBillMonthsReprocessWithResponse(ctx co
 }
 
 // BillAnalysisBillMonthsDownloadWithResponse request returning *BillAnalysisBillMonthsDownloadResponse
+//
+// # BillAnalysisBillMonthsDownloadWithResponse download bill-months
+//
+// OpenAPI documentation:
+//
+// Download bill months data in CSV format using a download token
 func (c *ClientWithResponses) BillAnalysisBillMonthsDownloadWithResponse(ctx context.Context, orgId int64, params *BillAnalysisBillMonthsDownloadParams, reqEditors ...RequestEditorFn) (*BillAnalysisBillMonthsDownloadResponse, error) {
 	rsp, err := c.BillAnalysisBillMonthsDownload(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -1478,6 +1699,12 @@ func (c *ClientWithResponses) BillAnalysisBillMonthsDownloadWithResponse(ctx con
 }
 
 // BillAnalysisBillingSettingsShowWithResponse request returning *BillAnalysisBillingSettingsShowResponse
+//
+// # BillAnalysisBillingSettingsShowWithResponse show billing-settings
+//
+// OpenAPI documentation:
+//
+// Get the current automatic locking settings
 func (c *ClientWithResponses) BillAnalysisBillingSettingsShowWithResponse(ctx context.Context, orgId int64, reqEditors ...RequestEditorFn) (*BillAnalysisBillingSettingsShowResponse, error) {
 	rsp, err := c.BillAnalysisBillingSettingsShow(ctx, orgId, reqEditors...)
 	if err != nil {
@@ -1487,6 +1714,12 @@ func (c *ClientWithResponses) BillAnalysisBillingSettingsShowWithResponse(ctx co
 }
 
 // BillAnalysisBillingSettingsUpdateWithBodyWithResponse request with arbitrary body returning *BillAnalysisBillingSettingsUpdateResponse
+//
+// # BillAnalysisBillingSettingsUpdateWithBodyWithResponse update billing-settings
+//
+// OpenAPI documentation:
+//
+// Update the current automatic locking settings
 func (c *ClientWithResponses) BillAnalysisBillingSettingsUpdateWithBodyWithResponse(ctx context.Context, orgId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*BillAnalysisBillingSettingsUpdateResponse, error) {
 	rsp, err := c.BillAnalysisBillingSettingsUpdateWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1495,6 +1728,11 @@ func (c *ClientWithResponses) BillAnalysisBillingSettingsUpdateWithBodyWithRespo
 	return ParseBillAnalysisBillingSettingsUpdateResponse(rsp)
 }
 
+// BillAnalysisBillingSettingsUpdateWithResponse update billing-settings
+//
+// OpenAPI documentation:
+//
+// Update the current automatic locking settings
 func (c *ClientWithResponses) BillAnalysisBillingSettingsUpdateWithResponse(ctx context.Context, orgId int64, body BillAnalysisBillingSettingsUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*BillAnalysisBillingSettingsUpdateResponse, error) {
 	rsp, err := c.BillAnalysisBillingSettingsUpdate(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -1504,6 +1742,12 @@ func (c *ClientWithResponses) BillAnalysisBillingSettingsUpdateWithResponse(ctx 
 }
 
 // BillAnalysisCloudVendorAccountsIndexWithResponse request returning *BillAnalysisCloudVendorAccountsIndexResponse
+//
+// BillAnalysisCloudVendorAccountsIndexWithResponse index cloud_vendor_accounts
+//
+// OpenAPI documentation:
+//
+// List all the cloud vendor account resources for the specified Org.
 func (c *ClientWithResponses) BillAnalysisCloudVendorAccountsIndexWithResponse(ctx context.Context, orgId int64, params *BillAnalysisCloudVendorAccountsIndexParams, reqEditors ...RequestEditorFn) (*BillAnalysisCloudVendorAccountsIndexResponse, error) {
 	rsp, err := c.BillAnalysisCloudVendorAccountsIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -1513,6 +1757,17 @@ func (c *ClientWithResponses) BillAnalysisCloudVendorAccountsIndexWithResponse(c
 }
 
 // BillAnalysisCostsAggregatedWithBodyWithResponse request with arbitrary body returning *BillAnalysisCostsAggregatedResponse
+//
+// # BillAnalysisCostsAggregatedWithBodyWithResponse aggregated costs
+//
+// OpenAPI documentation:
+//
+// Queries the costs stored at the given granularity, filtered by the BillingCenterIDs provided.
+// Returns aggregated costs grouped by the specified dimensions.<br/>
+// See also: the `costs/select` action.<br/>
+// For month granularity, the start_at and end_at times are specified in YYYY-MM format, and can cover no more than 24 months.
+// For day granularity, the start_at and end_at times are specified in YYYY-MM-DD format, and can cover no more than 31 days.
+// User must have the 'optima:billing_center:show' privilege on the billing center(s) to make this call.
 func (c *ClientWithResponses) BillAnalysisCostsAggregatedWithBodyWithResponse(ctx context.Context, orgId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*BillAnalysisCostsAggregatedResponse, error) {
 	rsp, err := c.BillAnalysisCostsAggregatedWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1521,6 +1776,16 @@ func (c *ClientWithResponses) BillAnalysisCostsAggregatedWithBodyWithResponse(ct
 	return ParseBillAnalysisCostsAggregatedResponse(rsp)
 }
 
+// BillAnalysisCostsAggregatedWithResponse aggregated costs
+//
+// OpenAPI documentation:
+//
+// Queries the costs stored at the given granularity, filtered by the BillingCenterIDs provided.
+// Returns aggregated costs grouped by the specified dimensions.<br/>
+// See also: the `costs/select` action.<br/>
+// For month granularity, the start_at and end_at times are specified in YYYY-MM format, and can cover no more than 24 months.
+// For day granularity, the start_at and end_at times are specified in YYYY-MM-DD format, and can cover no more than 31 days.
+// User must have the 'optima:billing_center:show' privilege on the billing center(s) to make this call.
 func (c *ClientWithResponses) BillAnalysisCostsAggregatedWithResponse(ctx context.Context, orgId int64, body BillAnalysisCostsAggregatedJSONRequestBody, reqEditors ...RequestEditorFn) (*BillAnalysisCostsAggregatedResponse, error) {
 	rsp, err := c.BillAnalysisCostsAggregated(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -1530,6 +1795,12 @@ func (c *ClientWithResponses) BillAnalysisCostsAggregatedWithResponse(ctx contex
 }
 
 // BillAnalysisCostsDimensionsWithResponse request returning *BillAnalysisCostsDimensionsResponse
+//
+// # BillAnalysisCostsDimensionsWithResponse dimensions costs
+//
+// OpenAPI documentation:
+//
+// Returns the dimensions available to use in the `costs/aggregated` and `costs/select` actions.
 func (c *ClientWithResponses) BillAnalysisCostsDimensionsWithResponse(ctx context.Context, orgId int64, reqEditors ...RequestEditorFn) (*BillAnalysisCostsDimensionsResponse, error) {
 	rsp, err := c.BillAnalysisCostsDimensions(ctx, orgId, reqEditors...)
 	if err != nil {
@@ -1539,6 +1810,12 @@ func (c *ClientWithResponses) BillAnalysisCostsDimensionsWithResponse(ctx contex
 }
 
 // BillAnalysisCostsExportSelectWithBodyWithResponse request with arbitrary body returning *BillAnalysisCostsExportSelectResponse
+//
+// # BillAnalysisCostsExportSelectWithBodyWithResponse exportSelect costs
+//
+// OpenAPI documentation:
+//
+// Initiates an export of cost data and returns a unique export ID for tracking the export status.
 func (c *ClientWithResponses) BillAnalysisCostsExportSelectWithBodyWithResponse(ctx context.Context, orgId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*BillAnalysisCostsExportSelectResponse, error) {
 	rsp, err := c.BillAnalysisCostsExportSelectWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1547,6 +1824,11 @@ func (c *ClientWithResponses) BillAnalysisCostsExportSelectWithBodyWithResponse(
 	return ParseBillAnalysisCostsExportSelectResponse(rsp)
 }
 
+// BillAnalysisCostsExportSelectWithResponse exportSelect costs
+//
+// OpenAPI documentation:
+//
+// Initiates an export of cost data and returns a unique export ID for tracking the export status.
 func (c *ClientWithResponses) BillAnalysisCostsExportSelectWithResponse(ctx context.Context, orgId int64, body BillAnalysisCostsExportSelectJSONRequestBody, reqEditors ...RequestEditorFn) (*BillAnalysisCostsExportSelectResponse, error) {
 	rsp, err := c.BillAnalysisCostsExportSelect(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -1556,6 +1838,13 @@ func (c *ClientWithResponses) BillAnalysisCostsExportSelectWithResponse(ctx cont
 }
 
 // BillAnalysisCostsExportSelectStatusWithResponse request returning *BillAnalysisCostsExportSelectStatusResponse
+//
+// # BillAnalysisCostsExportSelectStatusWithResponse exportSelectStatus costs
+//
+// OpenAPI documentation:
+//
+// Checks the status of an export initiated by the `costs/exportSelect` action.
+// Returns the status of the export, and if it is complete, a link to download the results.
 func (c *ClientWithResponses) BillAnalysisCostsExportSelectStatusWithResponse(ctx context.Context, orgId int64, exportId string, reqEditors ...RequestEditorFn) (*BillAnalysisCostsExportSelectStatusResponse, error) {
 	rsp, err := c.BillAnalysisCostsExportSelectStatus(ctx, orgId, exportId, reqEditors...)
 	if err != nil {
@@ -1565,6 +1854,12 @@ func (c *ClientWithResponses) BillAnalysisCostsExportSelectStatusWithResponse(ct
 }
 
 // BillAnalysisCostsMetricsWithResponse request returning *BillAnalysisCostsMetricsResponse
+//
+// # BillAnalysisCostsMetricsWithResponse metrics costs
+//
+// OpenAPI documentation:
+//
+// Returns the metrics available to use in the `costs/aggregated` and `costs/select` actions.
 func (c *ClientWithResponses) BillAnalysisCostsMetricsWithResponse(ctx context.Context, orgId int64, reqEditors ...RequestEditorFn) (*BillAnalysisCostsMetricsResponse, error) {
 	rsp, err := c.BillAnalysisCostsMetrics(ctx, orgId, reqEditors...)
 	if err != nil {
@@ -1574,6 +1869,17 @@ func (c *ClientWithResponses) BillAnalysisCostsMetricsWithResponse(ctx context.C
 }
 
 // BillAnalysisCostsSelectWithBodyWithResponse request with arbitrary body returning *BillAnalysisCostsSelectResponse
+//
+// # BillAnalysisCostsSelectWithBodyWithResponse select costs
+//
+// OpenAPI documentation:
+//
+// Queries the costs stored at the given granularity, filtered by the BillingCenters provided.<br/>
+// This action is nearly identical to `costs/aggregated` except this returns the stored costs unmodified, with no group-by aggregation performed. So it can quickly return results (up to the max row `limit`) even for queries that would otherwise produce a very large response.
+// Additionally, it supports returning the `resource_id` dimension.<br/>
+// For month granularity, the start_at and end_at times are specified in YYYY-MM format, and can cover no more than 24 months.
+// For day granularity, the start_at and end_at times are specified in YYYY-MM-DD format, and can cover no more than 31 days.
+// User must have the 'optima:billing_center:show' privilege on the billing center(s) to make this call.
 func (c *ClientWithResponses) BillAnalysisCostsSelectWithBodyWithResponse(ctx context.Context, orgId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*BillAnalysisCostsSelectResponse, error) {
 	rsp, err := c.BillAnalysisCostsSelectWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1582,6 +1888,16 @@ func (c *ClientWithResponses) BillAnalysisCostsSelectWithBodyWithResponse(ctx co
 	return ParseBillAnalysisCostsSelectResponse(rsp)
 }
 
+// BillAnalysisCostsSelectWithResponse select costs
+//
+// OpenAPI documentation:
+//
+// Queries the costs stored at the given granularity, filtered by the BillingCenters provided.<br/>
+// This action is nearly identical to `costs/aggregated` except this returns the stored costs unmodified, with no group-by aggregation performed. So it can quickly return results (up to the max row `limit`) even for queries that would otherwise produce a very large response.
+// Additionally, it supports returning the `resource_id` dimension.<br/>
+// For month granularity, the start_at and end_at times are specified in YYYY-MM format, and can cover no more than 24 months.
+// For day granularity, the start_at and end_at times are specified in YYYY-MM-DD format, and can cover no more than 31 days.
+// User must have the 'optima:billing_center:show' privilege on the billing center(s) to make this call.
 func (c *ClientWithResponses) BillAnalysisCostsSelectWithResponse(ctx context.Context, orgId int64, body BillAnalysisCostsSelectJSONRequestBody, reqEditors ...RequestEditorFn) (*BillAnalysisCostsSelectResponse, error) {
 	rsp, err := c.BillAnalysisCostsSelect(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -1591,6 +1907,12 @@ func (c *ClientWithResponses) BillAnalysisCostsSelectWithResponse(ctx context.Co
 }
 
 // BillAnalysisCustomDimensionsIndexWithResponse request returning *BillAnalysisCustomDimensionsIndexResponse
+//
+// BillAnalysisCustomDimensionsIndexWithResponse index custom_dimensions
+//
+// OpenAPI documentation:
+//
+// Lists all Dimensions in a given Org.
 func (c *ClientWithResponses) BillAnalysisCustomDimensionsIndexWithResponse(ctx context.Context, orgId int64, reqEditors ...RequestEditorFn) (*BillAnalysisCustomDimensionsIndexResponse, error) {
 	rsp, err := c.BillAnalysisCustomDimensionsIndex(ctx, orgId, reqEditors...)
 	if err != nil {
@@ -1600,6 +1922,12 @@ func (c *ClientWithResponses) BillAnalysisCustomDimensionsIndexWithResponse(ctx 
 }
 
 // BillAnalysisCustomDimensionsCreateWithBodyWithResponse request with arbitrary body returning *BillAnalysisCustomDimensionsCreateResponse
+//
+// BillAnalysisCustomDimensionsCreateWithBodyWithResponse create custom_dimensions
+//
+// OpenAPI documentation:
+//
+// Creates a Dimensions in a given Org.
 func (c *ClientWithResponses) BillAnalysisCustomDimensionsCreateWithBodyWithResponse(ctx context.Context, orgId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*BillAnalysisCustomDimensionsCreateResponse, error) {
 	rsp, err := c.BillAnalysisCustomDimensionsCreateWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1608,6 +1936,11 @@ func (c *ClientWithResponses) BillAnalysisCustomDimensionsCreateWithBodyWithResp
 	return ParseBillAnalysisCustomDimensionsCreateResponse(rsp)
 }
 
+// BillAnalysisCustomDimensionsCreateWithResponse create custom_dimensions
+//
+// OpenAPI documentation:
+//
+// Creates a Dimensions in a given Org.
 func (c *ClientWithResponses) BillAnalysisCustomDimensionsCreateWithResponse(ctx context.Context, orgId int64, body BillAnalysisCustomDimensionsCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*BillAnalysisCustomDimensionsCreateResponse, error) {
 	rsp, err := c.BillAnalysisCustomDimensionsCreate(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -1617,6 +1950,12 @@ func (c *ClientWithResponses) BillAnalysisCustomDimensionsCreateWithResponse(ctx
 }
 
 // BillAnalysisCustomDimensionsDestroyWithResponse request returning *BillAnalysisCustomDimensionsDestroyResponse
+//
+// BillAnalysisCustomDimensionsDestroyWithResponse destroy custom_dimensions
+//
+// OpenAPI documentation:
+//
+// Destroys a non-Default Dimension from a given Org.
 func (c *ClientWithResponses) BillAnalysisCustomDimensionsDestroyWithResponse(ctx context.Context, orgId int64, id string, reqEditors ...RequestEditorFn) (*BillAnalysisCustomDimensionsDestroyResponse, error) {
 	rsp, err := c.BillAnalysisCustomDimensionsDestroy(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -1626,6 +1965,12 @@ func (c *ClientWithResponses) BillAnalysisCustomDimensionsDestroyWithResponse(ct
 }
 
 // BillAnalysisCustomDimensionsShowWithResponse request returning *BillAnalysisCustomDimensionsShowResponse
+//
+// BillAnalysisCustomDimensionsShowWithResponse show custom_dimensions
+//
+// OpenAPI documentation:
+//
+// Shows a specified Dimension in a given Org.
 func (c *ClientWithResponses) BillAnalysisCustomDimensionsShowWithResponse(ctx context.Context, orgId int64, id string, reqEditors ...RequestEditorFn) (*BillAnalysisCustomDimensionsShowResponse, error) {
 	rsp, err := c.BillAnalysisCustomDimensionsShow(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -1635,6 +1980,12 @@ func (c *ClientWithResponses) BillAnalysisCustomDimensionsShowWithResponse(ctx c
 }
 
 // BillAnalysisCustomDimensionsReplaceWithBodyWithResponse request with arbitrary body returning *BillAnalysisCustomDimensionsReplaceResponse
+//
+// BillAnalysisCustomDimensionsReplaceWithBodyWithResponse replace custom_dimensions
+//
+// OpenAPI documentation:
+//
+// Replaces a non-Default Dimension in a given Org.
 func (c *ClientWithResponses) BillAnalysisCustomDimensionsReplaceWithBodyWithResponse(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*BillAnalysisCustomDimensionsReplaceResponse, error) {
 	rsp, err := c.BillAnalysisCustomDimensionsReplaceWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -1643,6 +1994,11 @@ func (c *ClientWithResponses) BillAnalysisCustomDimensionsReplaceWithBodyWithRes
 	return ParseBillAnalysisCustomDimensionsReplaceResponse(rsp)
 }
 
+// BillAnalysisCustomDimensionsReplaceWithResponse replace custom_dimensions
+//
+// OpenAPI documentation:
+//
+// Replaces a non-Default Dimension in a given Org.
 func (c *ClientWithResponses) BillAnalysisCustomDimensionsReplaceWithResponse(ctx context.Context, orgId int64, id string, body BillAnalysisCustomDimensionsReplaceJSONRequestBody, reqEditors ...RequestEditorFn) (*BillAnalysisCustomDimensionsReplaceResponse, error) {
 	rsp, err := c.BillAnalysisCustomDimensionsReplace(ctx, orgId, id, body, reqEditors...)
 	if err != nil {
@@ -1652,6 +2008,13 @@ func (c *ClientWithResponses) BillAnalysisCustomDimensionsReplaceWithResponse(ct
 }
 
 // BillAnalysisOrgDashboardsIndexWithResponse request returning *BillAnalysisOrgDashboardsIndexResponse
+//
+// BillAnalysisOrgDashboardsIndexWithResponse index org_dashboards
+//
+// OpenAPI documentation:
+//
+// Lists all Dashboards for a given Org.
+// Requires user to have `optima:public_dashboard:index` on a billing center within the org.
 func (c *ClientWithResponses) BillAnalysisOrgDashboardsIndexWithResponse(ctx context.Context, orgId int64, params *BillAnalysisOrgDashboardsIndexParams, reqEditors ...RequestEditorFn) (*BillAnalysisOrgDashboardsIndexResponse, error) {
 	rsp, err := c.BillAnalysisOrgDashboardsIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -1661,6 +2024,12 @@ func (c *ClientWithResponses) BillAnalysisOrgDashboardsIndexWithResponse(ctx con
 }
 
 // BillAnalysisOrgDashboardsCreateWithBodyWithResponse request with arbitrary body returning *BillAnalysisOrgDashboardsCreateResponse
+//
+// BillAnalysisOrgDashboardsCreateWithBodyWithResponse create org_dashboards
+//
+// OpenAPI documentation:
+//
+// Creates a Dashboard for a given Org.
 func (c *ClientWithResponses) BillAnalysisOrgDashboardsCreateWithBodyWithResponse(ctx context.Context, orgId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*BillAnalysisOrgDashboardsCreateResponse, error) {
 	rsp, err := c.BillAnalysisOrgDashboardsCreateWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1669,6 +2038,11 @@ func (c *ClientWithResponses) BillAnalysisOrgDashboardsCreateWithBodyWithRespons
 	return ParseBillAnalysisOrgDashboardsCreateResponse(rsp)
 }
 
+// BillAnalysisOrgDashboardsCreateWithResponse create org_dashboards
+//
+// OpenAPI documentation:
+//
+// Creates a Dashboard for a given Org.
 func (c *ClientWithResponses) BillAnalysisOrgDashboardsCreateWithResponse(ctx context.Context, orgId int64, body BillAnalysisOrgDashboardsCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*BillAnalysisOrgDashboardsCreateResponse, error) {
 	rsp, err := c.BillAnalysisOrgDashboardsCreate(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -1678,6 +2052,12 @@ func (c *ClientWithResponses) BillAnalysisOrgDashboardsCreateWithResponse(ctx co
 }
 
 // BillAnalysisOrgDashboardsDestroyWithResponse request returning *BillAnalysisOrgDashboardsDestroyResponse
+//
+// BillAnalysisOrgDashboardsDestroyWithResponse destroy org_dashboards
+//
+// OpenAPI documentation:
+//
+// Destroys a Dashboard for a given Org.
 func (c *ClientWithResponses) BillAnalysisOrgDashboardsDestroyWithResponse(ctx context.Context, orgId int64, id string, reqEditors ...RequestEditorFn) (*BillAnalysisOrgDashboardsDestroyResponse, error) {
 	rsp, err := c.BillAnalysisOrgDashboardsDestroy(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -1687,6 +2067,13 @@ func (c *ClientWithResponses) BillAnalysisOrgDashboardsDestroyWithResponse(ctx c
 }
 
 // BillAnalysisOrgDashboardsShowWithResponse request returning *BillAnalysisOrgDashboardsShowResponse
+//
+// BillAnalysisOrgDashboardsShowWithResponse show org_dashboards
+//
+// OpenAPI documentation:
+//
+// Shows a Dashboard for a given Org.
+// Requires user to have `optima:public_dashboard:show` on a billing center within the org.
 func (c *ClientWithResponses) BillAnalysisOrgDashboardsShowWithResponse(ctx context.Context, orgId int64, id string, reqEditors ...RequestEditorFn) (*BillAnalysisOrgDashboardsShowResponse, error) {
 	rsp, err := c.BillAnalysisOrgDashboardsShow(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -1696,6 +2083,12 @@ func (c *ClientWithResponses) BillAnalysisOrgDashboardsShowWithResponse(ctx cont
 }
 
 // BillAnalysisOrgDashboardsReplaceWithBodyWithResponse request with arbitrary body returning *BillAnalysisOrgDashboardsReplaceResponse
+//
+// BillAnalysisOrgDashboardsReplaceWithBodyWithResponse replace org_dashboards
+//
+// OpenAPI documentation:
+//
+// Replaces a specific Dashboard for a given Org.
 func (c *ClientWithResponses) BillAnalysisOrgDashboardsReplaceWithBodyWithResponse(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*BillAnalysisOrgDashboardsReplaceResponse, error) {
 	rsp, err := c.BillAnalysisOrgDashboardsReplaceWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -1704,6 +2097,11 @@ func (c *ClientWithResponses) BillAnalysisOrgDashboardsReplaceWithBodyWithRespon
 	return ParseBillAnalysisOrgDashboardsReplaceResponse(rsp)
 }
 
+// BillAnalysisOrgDashboardsReplaceWithResponse replace org_dashboards
+//
+// OpenAPI documentation:
+//
+// Replaces a specific Dashboard for a given Org.
 func (c *ClientWithResponses) BillAnalysisOrgDashboardsReplaceWithResponse(ctx context.Context, orgId int64, id string, body BillAnalysisOrgDashboardsReplaceJSONRequestBody, reqEditors ...RequestEditorFn) (*BillAnalysisOrgDashboardsReplaceResponse, error) {
 	rsp, err := c.BillAnalysisOrgDashboardsReplace(ctx, orgId, id, body, reqEditors...)
 	if err != nil {
@@ -1713,6 +2111,12 @@ func (c *ClientWithResponses) BillAnalysisOrgDashboardsReplaceWithResponse(ctx c
 }
 
 // BillAnalysisForecastsReportWithBodyWithResponse request with arbitrary body returning *BillAnalysisForecastsReportResponse
+//
+// # BillAnalysisForecastsReportWithBodyWithResponse report forecasts
+//
+// OpenAPI documentation:
+//
+// Generate a forecast report for the provided dimensions
 func (c *ClientWithResponses) BillAnalysisForecastsReportWithBodyWithResponse(ctx context.Context, orgId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*BillAnalysisForecastsReportResponse, error) {
 	rsp, err := c.BillAnalysisForecastsReportWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1721,6 +2125,11 @@ func (c *ClientWithResponses) BillAnalysisForecastsReportWithBodyWithResponse(ct
 	return ParseBillAnalysisForecastsReportResponse(rsp)
 }
 
+// BillAnalysisForecastsReportWithResponse report forecasts
+//
+// OpenAPI documentation:
+//
+// Generate a forecast report for the provided dimensions
 func (c *ClientWithResponses) BillAnalysisForecastsReportWithResponse(ctx context.Context, orgId int64, body BillAnalysisForecastsReportJSONRequestBody, reqEditors ...RequestEditorFn) (*BillAnalysisForecastsReportResponse, error) {
 	rsp, err := c.BillAnalysisForecastsReport(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -1730,6 +2139,12 @@ func (c *ClientWithResponses) BillAnalysisForecastsReportWithResponse(ctx contex
 }
 
 // BillAnalysisCommitmentReallocationSettingShowWithResponse request returning *BillAnalysisCommitmentReallocationSettingShowResponse
+//
+// BillAnalysisCommitmentReallocationSettingShowWithResponse show commitment_reallocation_setting
+//
+// OpenAPI documentation:
+//
+// Retrieve the commitment reallocation settings for the org.
 func (c *ClientWithResponses) BillAnalysisCommitmentReallocationSettingShowWithResponse(ctx context.Context, orgId int64, reqEditors ...RequestEditorFn) (*BillAnalysisCommitmentReallocationSettingShowResponse, error) {
 	rsp, err := c.BillAnalysisCommitmentReallocationSettingShow(ctx, orgId, reqEditors...)
 	if err != nil {
@@ -1739,6 +2154,12 @@ func (c *ClientWithResponses) BillAnalysisCommitmentReallocationSettingShowWithR
 }
 
 // BillAnalysisCommitmentReallocationSettingUpsertWithBodyWithResponse request with arbitrary body returning *BillAnalysisCommitmentReallocationSettingUpsertResponse
+//
+// BillAnalysisCommitmentReallocationSettingUpsertWithBodyWithResponse upsert commitment_reallocation_setting
+//
+// OpenAPI documentation:
+//
+// Creates or update the commitment reallocation settings for the org.
 func (c *ClientWithResponses) BillAnalysisCommitmentReallocationSettingUpsertWithBodyWithResponse(ctx context.Context, orgId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*BillAnalysisCommitmentReallocationSettingUpsertResponse, error) {
 	rsp, err := c.BillAnalysisCommitmentReallocationSettingUpsertWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1747,6 +2168,11 @@ func (c *ClientWithResponses) BillAnalysisCommitmentReallocationSettingUpsertWit
 	return ParseBillAnalysisCommitmentReallocationSettingUpsertResponse(rsp)
 }
 
+// BillAnalysisCommitmentReallocationSettingUpsertWithResponse upsert commitment_reallocation_setting
+//
+// OpenAPI documentation:
+//
+// Creates or update the commitment reallocation settings for the org.
 func (c *ClientWithResponses) BillAnalysisCommitmentReallocationSettingUpsertWithResponse(ctx context.Context, orgId int64, body BillAnalysisCommitmentReallocationSettingUpsertJSONRequestBody, reqEditors ...RequestEditorFn) (*BillAnalysisCommitmentReallocationSettingUpsertResponse, error) {
 	rsp, err := c.BillAnalysisCommitmentReallocationSettingUpsert(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -1756,6 +2182,13 @@ func (c *ClientWithResponses) BillAnalysisCommitmentReallocationSettingUpsertWit
 }
 
 // BillAnalysisCurrencySettingShowWithResponse request returning *BillAnalysisCurrencySettingShowResponse
+//
+// BillAnalysisCurrencySettingShowWithResponse show currency_setting
+//
+// OpenAPI documentation:
+//
+// Retrieve the [ISO-4217 currency code](https://en.wikipedia.org/wiki/ISO_4217) for the org.
+// See the [currency setting documentation](https://docs.flexera.com/flexera/EN/Optima/Currency_Support.htm) for more details.
 func (c *ClientWithResponses) BillAnalysisCurrencySettingShowWithResponse(ctx context.Context, orgId int64, reqEditors ...RequestEditorFn) (*BillAnalysisCurrencySettingShowResponse, error) {
 	rsp, err := c.BillAnalysisCurrencySettingShow(ctx, orgId, reqEditors...)
 	if err != nil {
@@ -1765,6 +2198,13 @@ func (c *ClientWithResponses) BillAnalysisCurrencySettingShowWithResponse(ctx co
 }
 
 // BillAnalysisCurrencySettingUpdateWithBodyWithResponse request with arbitrary body returning *BillAnalysisCurrencySettingUpdateResponse
+//
+// BillAnalysisCurrencySettingUpdateWithBodyWithResponse update currency_setting
+//
+// OpenAPI documentation:
+//
+// Update the [ISO-4217 currency code](https://en.wikipedia.org/wiki/ISO_4217) for the org.
+// See the [currency setting documentation](https://docs.flexera.com/flexera/EN/Optima/Currency_Support.htm) for more details.
 func (c *ClientWithResponses) BillAnalysisCurrencySettingUpdateWithBodyWithResponse(ctx context.Context, orgId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*BillAnalysisCurrencySettingUpdateResponse, error) {
 	rsp, err := c.BillAnalysisCurrencySettingUpdateWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1773,6 +2213,12 @@ func (c *ClientWithResponses) BillAnalysisCurrencySettingUpdateWithBodyWithRespo
 	return ParseBillAnalysisCurrencySettingUpdateResponse(rsp)
 }
 
+// BillAnalysisCurrencySettingUpdateWithResponse update currency_setting
+//
+// OpenAPI documentation:
+//
+// Update the [ISO-4217 currency code](https://en.wikipedia.org/wiki/ISO_4217) for the org.
+// See the [currency setting documentation](https://docs.flexera.com/flexera/EN/Optima/Currency_Support.htm) for more details.
 func (c *ClientWithResponses) BillAnalysisCurrencySettingUpdateWithResponse(ctx context.Context, orgId int64, body BillAnalysisCurrencySettingUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*BillAnalysisCurrencySettingUpdateResponse, error) {
 	rsp, err := c.BillAnalysisCurrencySettingUpdate(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -1782,6 +2228,12 @@ func (c *ClientWithResponses) BillAnalysisCurrencySettingUpdateWithResponse(ctx 
 }
 
 // BillAnalysisCustomDashboardsIndexWithResponse request returning *BillAnalysisCustomDashboardsIndexResponse
+//
+// BillAnalysisCustomDashboardsIndexWithResponse index custom_dashboards
+//
+// OpenAPI documentation:
+//
+// Lists all Dashboards for a given Org and User.
 func (c *ClientWithResponses) BillAnalysisCustomDashboardsIndexWithResponse(ctx context.Context, orgId int64, user int64, params *BillAnalysisCustomDashboardsIndexParams, reqEditors ...RequestEditorFn) (*BillAnalysisCustomDashboardsIndexResponse, error) {
 	rsp, err := c.BillAnalysisCustomDashboardsIndex(ctx, orgId, user, params, reqEditors...)
 	if err != nil {
@@ -1791,6 +2243,12 @@ func (c *ClientWithResponses) BillAnalysisCustomDashboardsIndexWithResponse(ctx 
 }
 
 // BillAnalysisCustomDashboardsCreateWithBodyWithResponse request with arbitrary body returning *BillAnalysisCustomDashboardsCreateResponse
+//
+// BillAnalysisCustomDashboardsCreateWithBodyWithResponse create custom_dashboards
+//
+// OpenAPI documentation:
+//
+// Creates a Dashboard for a given Org and User.
 func (c *ClientWithResponses) BillAnalysisCustomDashboardsCreateWithBodyWithResponse(ctx context.Context, orgId int64, user int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*BillAnalysisCustomDashboardsCreateResponse, error) {
 	rsp, err := c.BillAnalysisCustomDashboardsCreateWithBody(ctx, orgId, user, contentType, body, reqEditors...)
 	if err != nil {
@@ -1799,6 +2257,11 @@ func (c *ClientWithResponses) BillAnalysisCustomDashboardsCreateWithBodyWithResp
 	return ParseBillAnalysisCustomDashboardsCreateResponse(rsp)
 }
 
+// BillAnalysisCustomDashboardsCreateWithResponse create custom_dashboards
+//
+// OpenAPI documentation:
+//
+// Creates a Dashboard for a given Org and User.
 func (c *ClientWithResponses) BillAnalysisCustomDashboardsCreateWithResponse(ctx context.Context, orgId int64, user int64, body BillAnalysisCustomDashboardsCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*BillAnalysisCustomDashboardsCreateResponse, error) {
 	rsp, err := c.BillAnalysisCustomDashboardsCreate(ctx, orgId, user, body, reqEditors...)
 	if err != nil {
@@ -1808,6 +2271,12 @@ func (c *ClientWithResponses) BillAnalysisCustomDashboardsCreateWithResponse(ctx
 }
 
 // BillAnalysisCustomDashboardsDestroyWithResponse request returning *BillAnalysisCustomDashboardsDestroyResponse
+//
+// BillAnalysisCustomDashboardsDestroyWithResponse destroy custom_dashboards
+//
+// OpenAPI documentation:
+//
+// Destroys a Dashboard for a given Org and User.
 func (c *ClientWithResponses) BillAnalysisCustomDashboardsDestroyWithResponse(ctx context.Context, orgId int64, user int64, id string, reqEditors ...RequestEditorFn) (*BillAnalysisCustomDashboardsDestroyResponse, error) {
 	rsp, err := c.BillAnalysisCustomDashboardsDestroy(ctx, orgId, user, id, reqEditors...)
 	if err != nil {
@@ -1817,6 +2286,12 @@ func (c *ClientWithResponses) BillAnalysisCustomDashboardsDestroyWithResponse(ct
 }
 
 // BillAnalysisCustomDashboardsShowWithResponse request returning *BillAnalysisCustomDashboardsShowResponse
+//
+// BillAnalysisCustomDashboardsShowWithResponse show custom_dashboards
+//
+// OpenAPI documentation:
+//
+// Shows a Dashboard for a given Org and User.
 func (c *ClientWithResponses) BillAnalysisCustomDashboardsShowWithResponse(ctx context.Context, orgId int64, user int64, id string, reqEditors ...RequestEditorFn) (*BillAnalysisCustomDashboardsShowResponse, error) {
 	rsp, err := c.BillAnalysisCustomDashboardsShow(ctx, orgId, user, id, reqEditors...)
 	if err != nil {
@@ -1826,6 +2301,12 @@ func (c *ClientWithResponses) BillAnalysisCustomDashboardsShowWithResponse(ctx c
 }
 
 // BillAnalysisCustomDashboardsReplaceWithBodyWithResponse request with arbitrary body returning *BillAnalysisCustomDashboardsReplaceResponse
+//
+// BillAnalysisCustomDashboardsReplaceWithBodyWithResponse replace custom_dashboards
+//
+// OpenAPI documentation:
+//
+// Replaces a specific Dashboard for a given Org and User.
 func (c *ClientWithResponses) BillAnalysisCustomDashboardsReplaceWithBodyWithResponse(ctx context.Context, orgId int64, user int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*BillAnalysisCustomDashboardsReplaceResponse, error) {
 	rsp, err := c.BillAnalysisCustomDashboardsReplaceWithBody(ctx, orgId, user, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -1834,6 +2315,11 @@ func (c *ClientWithResponses) BillAnalysisCustomDashboardsReplaceWithBodyWithRes
 	return ParseBillAnalysisCustomDashboardsReplaceResponse(rsp)
 }
 
+// BillAnalysisCustomDashboardsReplaceWithResponse replace custom_dashboards
+//
+// OpenAPI documentation:
+//
+// Replaces a specific Dashboard for a given Org and User.
 func (c *ClientWithResponses) BillAnalysisCustomDashboardsReplaceWithResponse(ctx context.Context, orgId int64, user int64, id string, body BillAnalysisCustomDashboardsReplaceJSONRequestBody, reqEditors ...RequestEditorFn) (*BillAnalysisCustomDashboardsReplaceResponse, error) {
 	rsp, err := c.BillAnalysisCustomDashboardsReplace(ctx, orgId, user, id, body, reqEditors...)
 	if err != nil {
@@ -1843,6 +2329,12 @@ func (c *ClientWithResponses) BillAnalysisCustomDashboardsReplaceWithResponse(ct
 }
 
 // BillAnalysisAnomaliesIndexWithBodyWithResponse request with arbitrary body returning *BillAnalysisAnomaliesIndexResponse
+//
+// # BillAnalysisAnomaliesIndexWithBodyWithResponse index anomalies
+//
+// OpenAPI documentation:
+//
+// List all anomalies for a given org, filtered by the supported dimensions and metric. The startAt and endAt times are specified in YYYY-MM-DD format. User must have the 'common:org:own' privilege to make this call.
 func (c *ClientWithResponses) BillAnalysisAnomaliesIndexWithBodyWithResponse(ctx context.Context, orgId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*BillAnalysisAnomaliesIndexResponse, error) {
 	rsp, err := c.BillAnalysisAnomaliesIndexWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1851,6 +2343,11 @@ func (c *ClientWithResponses) BillAnalysisAnomaliesIndexWithBodyWithResponse(ctx
 	return ParseBillAnalysisAnomaliesIndexResponse(rsp)
 }
 
+// BillAnalysisAnomaliesIndexWithResponse index anomalies
+//
+// OpenAPI documentation:
+//
+// List all anomalies for a given org, filtered by the supported dimensions and metric. The startAt and endAt times are specified in YYYY-MM-DD format. User must have the 'common:org:own' privilege to make this call.
 func (c *ClientWithResponses) BillAnalysisAnomaliesIndexWithResponse(ctx context.Context, orgId int64, body BillAnalysisAnomaliesIndexJSONRequestBody, reqEditors ...RequestEditorFn) (*BillAnalysisAnomaliesIndexResponse, error) {
 	rsp, err := c.BillAnalysisAnomaliesIndex(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -1860,6 +2357,12 @@ func (c *ClientWithResponses) BillAnalysisAnomaliesIndexWithResponse(ctx context
 }
 
 // BillAnalysisAnomaliesAggregatedWithBodyWithResponse request with arbitrary body returning *BillAnalysisAnomaliesAggregatedResponse
+//
+// # BillAnalysisAnomaliesAggregatedWithBodyWithResponse aggregated anomalies
+//
+// OpenAPI documentation:
+//
+// List aggregated anomaly metrics for a given org, filtered by the supported dimensions and metric. The startAt and endAt times are specified in YYYY-MM-DD format. User must have the 'common:org:own' privilege to make this call.
 func (c *ClientWithResponses) BillAnalysisAnomaliesAggregatedWithBodyWithResponse(ctx context.Context, orgId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*BillAnalysisAnomaliesAggregatedResponse, error) {
 	rsp, err := c.BillAnalysisAnomaliesAggregatedWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1868,6 +2371,11 @@ func (c *ClientWithResponses) BillAnalysisAnomaliesAggregatedWithBodyWithRespons
 	return ParseBillAnalysisAnomaliesAggregatedResponse(rsp)
 }
 
+// BillAnalysisAnomaliesAggregatedWithResponse aggregated anomalies
+//
+// OpenAPI documentation:
+//
+// List aggregated anomaly metrics for a given org, filtered by the supported dimensions and metric. The startAt and endAt times are specified in YYYY-MM-DD format. User must have the 'common:org:own' privilege to make this call.
 func (c *ClientWithResponses) BillAnalysisAnomaliesAggregatedWithResponse(ctx context.Context, orgId int64, body BillAnalysisAnomaliesAggregatedJSONRequestBody, reqEditors ...RequestEditorFn) (*BillAnalysisAnomaliesAggregatedResponse, error) {
 	rsp, err := c.BillAnalysisAnomaliesAggregated(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -1877,6 +2385,12 @@ func (c *ClientWithResponses) BillAnalysisAnomaliesAggregatedWithResponse(ctx co
 }
 
 // BillAnalysisAnomaliesSummaryWithResponse request returning *BillAnalysisAnomaliesSummaryResponse
+//
+// # BillAnalysisAnomaliesSummaryWithResponse summary anomalies
+//
+// OpenAPI documentation:
+//
+// Fetch details and time series data for a given org and anomaly ID
 func (c *ClientWithResponses) BillAnalysisAnomaliesSummaryWithResponse(ctx context.Context, orgId int64, id string, reqEditors ...RequestEditorFn) (*BillAnalysisAnomaliesSummaryResponse, error) {
 	rsp, err := c.BillAnalysisAnomaliesSummary(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -1886,6 +2400,12 @@ func (c *ClientWithResponses) BillAnalysisAnomaliesSummaryWithResponse(ctx conte
 }
 
 // BillAnalysisCustomDimensionIndexWithResponse request returning *BillAnalysisCustomDimensionIndexResponse
+//
+// # BillAnalysisCustomDimensionIndexWithResponse Index custom dimensions
+//
+// OpenAPI documentation:
+//
+// Lists all custom dimensions in a given organization.
 func (c *ClientWithResponses) BillAnalysisCustomDimensionIndexWithResponse(ctx context.Context, orgId int64, reqEditors ...RequestEditorFn) (*BillAnalysisCustomDimensionIndexResponse, error) {
 	rsp, err := c.BillAnalysisCustomDimensionIndex(ctx, orgId, reqEditors...)
 	if err != nil {
@@ -1895,6 +2415,12 @@ func (c *ClientWithResponses) BillAnalysisCustomDimensionIndexWithResponse(ctx c
 }
 
 // BillAnalysisCustomDimensionCreateWithBodyWithResponse request with arbitrary body returning *BillAnalysisCustomDimensionCreateResponse
+//
+// # BillAnalysisCustomDimensionCreateWithBodyWithResponse Creates a custom dimension
+//
+// OpenAPI documentation:
+//
+// Creates a custom dimension in a given organization.
 func (c *ClientWithResponses) BillAnalysisCustomDimensionCreateWithBodyWithResponse(ctx context.Context, orgId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*BillAnalysisCustomDimensionCreateResponse, error) {
 	rsp, err := c.BillAnalysisCustomDimensionCreateWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1903,6 +2429,11 @@ func (c *ClientWithResponses) BillAnalysisCustomDimensionCreateWithBodyWithRespo
 	return ParseBillAnalysisCustomDimensionCreateResponse(rsp)
 }
 
+// BillAnalysisCustomDimensionCreateWithResponse Creates a custom dimension
+//
+// OpenAPI documentation:
+//
+// Creates a custom dimension in a given organization.
 func (c *ClientWithResponses) BillAnalysisCustomDimensionCreateWithResponse(ctx context.Context, orgId int64, body BillAnalysisCustomDimensionCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*BillAnalysisCustomDimensionCreateResponse, error) {
 	rsp, err := c.BillAnalysisCustomDimensionCreate(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -1912,6 +2443,12 @@ func (c *ClientWithResponses) BillAnalysisCustomDimensionCreateWithResponse(ctx 
 }
 
 // BillAnalysisCustomDimensionDeleteWithResponse request returning *BillAnalysisCustomDimensionDeleteResponse
+//
+// # BillAnalysisCustomDimensionDeleteWithResponse Destroys a custom dimension
+//
+// OpenAPI documentation:
+//
+// Destroys a non-default custom dimension in a given organization.
 func (c *ClientWithResponses) BillAnalysisCustomDimensionDeleteWithResponse(ctx context.Context, orgId int64, id string, reqEditors ...RequestEditorFn) (*BillAnalysisCustomDimensionDeleteResponse, error) {
 	rsp, err := c.BillAnalysisCustomDimensionDelete(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -1921,6 +2458,12 @@ func (c *ClientWithResponses) BillAnalysisCustomDimensionDeleteWithResponse(ctx 
 }
 
 // BillAnalysisCustomDimensionShowWithResponse request returning *BillAnalysisCustomDimensionShowResponse
+//
+// # BillAnalysisCustomDimensionShowWithResponse Show a custom dimension result
+//
+// OpenAPI documentation:
+//
+// Shows a specified custom dimension in a given organization.
 func (c *ClientWithResponses) BillAnalysisCustomDimensionShowWithResponse(ctx context.Context, orgId int64, id string, reqEditors ...RequestEditorFn) (*BillAnalysisCustomDimensionShowResponse, error) {
 	rsp, err := c.BillAnalysisCustomDimensionShow(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -1930,6 +2473,12 @@ func (c *ClientWithResponses) BillAnalysisCustomDimensionShowWithResponse(ctx co
 }
 
 // BillAnalysisCustomDimensionUpdateWithBodyWithResponse request with arbitrary body returning *BillAnalysisCustomDimensionUpdateResponse
+//
+// # BillAnalysisCustomDimensionUpdateWithBodyWithResponse Updates a custom dimension
+//
+// OpenAPI documentation:
+//
+// Updates a non-default custom dimension in a given organization.
 func (c *ClientWithResponses) BillAnalysisCustomDimensionUpdateWithBodyWithResponse(ctx context.Context, orgId int64, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*BillAnalysisCustomDimensionUpdateResponse, error) {
 	rsp, err := c.BillAnalysisCustomDimensionUpdateWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -1938,6 +2487,11 @@ func (c *ClientWithResponses) BillAnalysisCustomDimensionUpdateWithBodyWithRespo
 	return ParseBillAnalysisCustomDimensionUpdateResponse(rsp)
 }
 
+// BillAnalysisCustomDimensionUpdateWithResponse Updates a custom dimension
+//
+// OpenAPI documentation:
+//
+// Updates a non-default custom dimension in a given organization.
 func (c *ClientWithResponses) BillAnalysisCustomDimensionUpdateWithResponse(ctx context.Context, orgId int64, id string, body BillAnalysisCustomDimensionUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*BillAnalysisCustomDimensionUpdateResponse, error) {
 	rsp, err := c.BillAnalysisCustomDimensionUpdate(ctx, orgId, id, body, reqEditors...)
 	if err != nil {

@@ -1390,6 +1390,11 @@ type IamSCIMUserUpdateJSONRequestBody = IamUpdateRequestBody4
 // IamSCIMUserReplaceJSONRequestBody defines body for IamSCIMUserReplace for application/json ContentType.
 type IamSCIMUserReplaceJSONRequestBody = IamReplaceRequestBody2
 
+// IamUserInvitationIndex Index user invitations
+//
+// OpenAPI documentation:
+//
+// Index all invitations belonging to a user.
 func (c *Client) IamUserInvitationIndex(ctx context.Context, params *IamUserInvitationIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamUserInvitationIndexRequest(c.Server, params)
 	if err != nil {
@@ -1402,6 +1407,11 @@ func (c *Client) IamUserInvitationIndex(ctx context.Context, params *IamUserInvi
 	return c.Client.Do(req)
 }
 
+// IamUserInvitationShow Show an invitation
+//
+// OpenAPI documentation:
+//
+// Show an invitation belonging to a user.
 func (c *Client) IamUserInvitationShow(ctx context.Context, id string, params *IamUserInvitationShowParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamUserInvitationShowRequest(c.Server, id, params)
 	if err != nil {
@@ -1414,6 +1424,11 @@ func (c *Client) IamUserInvitationShow(ctx context.Context, id string, params *I
 	return c.Client.Do(req)
 }
 
+// IamUserInvitationAcceptInvitation Accept an invitation
+//
+// OpenAPI documentation:
+//
+// Accept an invitation, granting access to the org which issues the invitation.
 func (c *Client) IamUserInvitationAcceptInvitation(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamUserInvitationAcceptInvitationRequest(c.Server, id)
 	if err != nil {
@@ -1426,6 +1441,11 @@ func (c *Client) IamUserInvitationAcceptInvitation(ctx context.Context, id strin
 	return c.Client.Do(req)
 }
 
+// IamUserInvitationDeclineInvitation Decline an invitation
+//
+// OpenAPI documentation:
+//
+// Decline an invitation, which does not grant the user any access to the org that issues the invitation.
 func (c *Client) IamUserInvitationDeclineInvitation(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamUserInvitationDeclineInvitationRequest(c.Server, id)
 	if err != nil {
@@ -1438,6 +1458,11 @@ func (c *Client) IamUserInvitationDeclineInvitation(ctx context.Context, id stri
 	return c.Client.Do(req)
 }
 
+// IamOrganizationShow Show an org
+//
+// OpenAPI documentation:
+//
+// Returns details for a specific org.
 func (c *Client) IamOrganizationShow(ctx context.Context, orgId int, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamOrganizationShowRequest(c.Server, orgId)
 	if err != nil {
@@ -1450,6 +1475,11 @@ func (c *Client) IamOrganizationShow(ctx context.Context, orgId int, reqEditors 
 	return c.Client.Do(req)
 }
 
+// IamAccessPolicyIndex List all access policies for an organization
+//
+// OpenAPI documentation:
+//
+// List all access policies for an organization.
 func (c *Client) IamAccessPolicyIndex(ctx context.Context, orgId int, params *IamAccessPolicyIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamAccessPolicyIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -1462,6 +1492,11 @@ func (c *Client) IamAccessPolicyIndex(ctx context.Context, orgId int, params *Ia
 	return c.Client.Do(req)
 }
 
+// IamAccessPolicyCreateWithBody Create a new access policy
+//
+// OpenAPI documentation:
+//
+// Create a new access policy.
 func (c *Client) IamAccessPolicyCreateWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamAccessPolicyCreateRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1474,6 +1509,11 @@ func (c *Client) IamAccessPolicyCreateWithBody(ctx context.Context, orgId int, c
 	return c.Client.Do(req)
 }
 
+// IamAccessPolicyCreate Create a new access policy
+//
+// OpenAPI documentation:
+//
+// Create a new access policy.
 func (c *Client) IamAccessPolicyCreate(ctx context.Context, orgId int, body IamAccessPolicyCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamAccessPolicyCreateRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1486,6 +1526,11 @@ func (c *Client) IamAccessPolicyCreate(ctx context.Context, orgId int, body IamA
 	return c.Client.Do(req)
 }
 
+// IamAccessPolicyGetUserAccessPolicies Get all access policies for a specific user
+//
+// OpenAPI documentation:
+//
+// Retrieve all access policies for a specific user based on their group memberships. Only returns policies with DataAccess permissions.
 func (c *Client) IamAccessPolicyGetUserAccessPolicies(ctx context.Context, orgId int, userId int, params *IamAccessPolicyGetUserAccessPoliciesParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamAccessPolicyGetUserAccessPoliciesRequest(c.Server, orgId, userId, params)
 	if err != nil {
@@ -1498,6 +1543,11 @@ func (c *Client) IamAccessPolicyGetUserAccessPolicies(ctx context.Context, orgId
 	return c.Client.Do(req)
 }
 
+// IamAccessPolicyDelete delete Access Policy
+//
+// OpenAPI documentation:
+//
+// Delete an access policy.
 func (c *Client) IamAccessPolicyDelete(ctx context.Context, orgId int, accessPolicyId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamAccessPolicyDeleteRequest(c.Server, orgId, accessPolicyId)
 	if err != nil {
@@ -1510,6 +1560,11 @@ func (c *Client) IamAccessPolicyDelete(ctx context.Context, orgId int, accessPol
 	return c.Client.Do(req)
 }
 
+// IamAccessPolicyShow Get an access policy by ID.
+//
+// OpenAPI documentation:
+//
+// Get an access policy by ID
 func (c *Client) IamAccessPolicyShow(ctx context.Context, orgId int, accessPolicyId string, params *IamAccessPolicyShowParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamAccessPolicyShowRequest(c.Server, orgId, accessPolicyId, params)
 	if err != nil {
@@ -1522,6 +1577,11 @@ func (c *Client) IamAccessPolicyShow(ctx context.Context, orgId int, accessPolic
 	return c.Client.Do(req)
 }
 
+// IamAccessPolicyUpdateWithBody Update an access policy
+//
+// OpenAPI documentation:
+//
+// Update an access policy.
 func (c *Client) IamAccessPolicyUpdateWithBody(ctx context.Context, orgId int, accessPolicyId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamAccessPolicyUpdateRequestWithBody(c.Server, orgId, accessPolicyId, contentType, body)
 	if err != nil {
@@ -1534,6 +1594,11 @@ func (c *Client) IamAccessPolicyUpdateWithBody(ctx context.Context, orgId int, a
 	return c.Client.Do(req)
 }
 
+// IamAccessPolicyUpdate Update an access policy
+//
+// OpenAPI documentation:
+//
+// Update an access policy.
 func (c *Client) IamAccessPolicyUpdate(ctx context.Context, orgId int, accessPolicyId string, body IamAccessPolicyUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamAccessPolicyUpdateRequest(c.Server, orgId, accessPolicyId, body)
 	if err != nil {
@@ -1546,6 +1611,11 @@ func (c *Client) IamAccessPolicyUpdate(ctx context.Context, orgId int, accessPol
 	return c.Client.Do(req)
 }
 
+// IamAccessRuleIndex List access rules
+//
+// OpenAPI documentation:
+//
+// Retrieve an organization's access rules.
 func (c *Client) IamAccessRuleIndex(ctx context.Context, orgId int, params *IamAccessRuleIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamAccessRuleIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -1558,6 +1628,11 @@ func (c *Client) IamAccessRuleIndex(ctx context.Context, orgId int, params *IamA
 	return c.Client.Do(req)
 }
 
+// IamAccessRuleGrantWithBody Create an access rule
+//
+// OpenAPI documentation:
+//
+// Idempotently creates an access rule.
 func (c *Client) IamAccessRuleGrantWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamAccessRuleGrantRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1570,6 +1645,11 @@ func (c *Client) IamAccessRuleGrantWithBody(ctx context.Context, orgId int, cont
 	return c.Client.Do(req)
 }
 
+// IamAccessRuleGrant Create an access rule
+//
+// OpenAPI documentation:
+//
+// Idempotently creates an access rule.
 func (c *Client) IamAccessRuleGrant(ctx context.Context, orgId int, body IamAccessRuleGrantJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamAccessRuleGrantRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1582,6 +1662,11 @@ func (c *Client) IamAccessRuleGrant(ctx context.Context, orgId int, body IamAcce
 	return c.Client.Do(req)
 }
 
+// IamAccessRuleRevokeWithBody Remove an access rule
+//
+// OpenAPI documentation:
+//
+// Idempotently deletes an access rule.
 func (c *Client) IamAccessRuleRevokeWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamAccessRuleRevokeRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1594,6 +1679,11 @@ func (c *Client) IamAccessRuleRevokeWithBody(ctx context.Context, orgId int, con
 	return c.Client.Do(req)
 }
 
+// IamAccessRuleRevoke Remove an access rule
+//
+// OpenAPI documentation:
+//
+// Idempotently deletes an access rule.
 func (c *Client) IamAccessRuleRevoke(ctx context.Context, orgId int, body IamAccessRuleRevokeJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamAccessRuleRevokeRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1606,6 +1696,28 @@ func (c *Client) IamAccessRuleRevoke(ctx context.Context, orgId int, body IamAcc
 	return c.Client.Do(req)
 }
 
+// IamAPIEventIndex Index an org's API events
+//
+// OpenAPI documentation:
+//
+// Index returns a collection of API events which occurred within an organization, ordered from oldest
+// to newest.
+//
+// ### Pagination
+//
+// If the "filter" expression includes an end timestamp (e.g. "timestamp le {date}"), this endpoint will return a
+// paginated list of events which occurred before the end timestamp. After all events matching the filter have been
+// returned, the response will not include a "nextPage" attribute. However, if the request does not include a filter
+// expression or the filter expression does not set an end timestamp, then an empty page indicates that all available
+// events have been read. In this case, responses will continue to include a "nextPage" attribute to allow the reader
+// to keep their place while polling for new events.
+//
+// Standard Flexera [rate limits](https://developer.flexera.com/docs/page/rate-limiting) apply.
+//
+// ### Retention
+//
+// By default, API events are retained for 3 months. Events older than 3 months will not be returned by this API. To request
+// a longer retention policy, please contact Flexera Customer Support.
 func (c *Client) IamAPIEventIndex(ctx context.Context, orgId int, params *IamAPIEventIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamAPIEventIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -1618,6 +1730,11 @@ func (c *Client) IamAPIEventIndex(ctx context.Context, orgId int, params *IamAPI
 	return c.Client.Do(req)
 }
 
+// IamCapabilityIndex Index an org's capabilities
+//
+// OpenAPI documentation:
+//
+// Index returns a list of Capabilities to which an org has access.
 func (c *Client) IamCapabilityIndex(ctx context.Context, orgId int, params *IamCapabilityIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamCapabilityIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -1630,6 +1747,11 @@ func (c *Client) IamCapabilityIndex(ctx context.Context, orgId int, params *IamC
 	return c.Client.Do(req)
 }
 
+// IamCapabilityShow Show an org's capability
+//
+// OpenAPI documentation:
+//
+// Show an org's access to a capability.
 func (c *Client) IamCapabilityShow(ctx context.Context, orgId int, capabilityName string, params *IamCapabilityShowParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamCapabilityShowRequest(c.Server, orgId, capabilityName, params)
 	if err != nil {
@@ -1642,6 +1764,29 @@ func (c *Client) IamCapabilityShow(ctx context.Context, orgId int, capabilityNam
 	return c.Client.Do(req)
 }
 
+// IamContractsIndex Index an org's contracts
+//
+// OpenAPI documentation:
+//
+// Retrieve a list of contracts with the following filtering options:
+//
+//   - **Only orgId**:
+//
+//   - Returns all contracts where orgId is either initiator or target
+//
+//   - **init and target parameters**:
+//
+//   - If both init and target are provided → returns only contracts between those two organizations.
+//
+//   - If only target is provided → returns contracts between orgId (as initiator) and the target.
+//
+//   - If only init is provided → returns contracts between orgId (as target) and the init.
+//
+//   - **latest_only parameter**:
+//
+//   - When set to true with init or target  → returns only the most recent contract between those two orgs.
+//
+//   - When set to true with only orgId → returns the latest contract for each pair involving that org.
 func (c *Client) IamContractsIndex(ctx context.Context, orgId string, params *IamContractsIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamContractsIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -1654,6 +1799,11 @@ func (c *Client) IamContractsIndex(ctx context.Context, orgId string, params *Ia
 	return c.Client.Do(req)
 }
 
+// IamContractsCreateWithBody Creates a contract
+//
+// OpenAPI documentation:
+//
+// Creates a new contract between two organizations. if there is an existing contract between the two organizations, it will be updated
 func (c *Client) IamContractsCreateWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamContractsCreateRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1666,6 +1816,11 @@ func (c *Client) IamContractsCreateWithBody(ctx context.Context, orgId string, c
 	return c.Client.Do(req)
 }
 
+// IamContractsCreate Creates a contract
+//
+// OpenAPI documentation:
+//
+// Creates a new contract between two organizations. if there is an existing contract between the two organizations, it will be updated
 func (c *Client) IamContractsCreate(ctx context.Context, orgId string, body IamContractsCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamContractsCreateRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1678,6 +1833,11 @@ func (c *Client) IamContractsCreate(ctx context.Context, orgId string, body IamC
 	return c.Client.Do(req)
 }
 
+// IamContractsDelete Deletes a contract
+//
+// OpenAPI documentation:
+//
+// Delete a contract
 func (c *Client) IamContractsDelete(ctx context.Context, orgId string, id int, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamContractsDeleteRequest(c.Server, orgId, id)
 	if err != nil {
@@ -1690,6 +1850,11 @@ func (c *Client) IamContractsDelete(ctx context.Context, orgId string, id int, r
 	return c.Client.Do(req)
 }
 
+// IamContractsShow Shows an org's contract details
+//
+// OpenAPI documentation:
+//
+// Shows a single contract
 func (c *Client) IamContractsShow(ctx context.Context, orgId string, id int, params *IamContractsShowParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamContractsShowRequest(c.Server, orgId, id, params)
 	if err != nil {
@@ -1702,6 +1867,11 @@ func (c *Client) IamContractsShow(ctx context.Context, orgId string, id int, par
 	return c.Client.Do(req)
 }
 
+// IamContractsUpdateWithBody Updates the last seen date of the contract
+//
+// OpenAPI documentation:
+//
+// Updates the last seen date of the contract
 func (c *Client) IamContractsUpdateWithBody(ctx context.Context, orgId string, id int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamContractsUpdateRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -1714,6 +1884,11 @@ func (c *Client) IamContractsUpdateWithBody(ctx context.Context, orgId string, i
 	return c.Client.Do(req)
 }
 
+// IamContractsUpdate Updates the last seen date of the contract
+//
+// OpenAPI documentation:
+//
+// Updates the last seen date of the contract
 func (c *Client) IamContractsUpdate(ctx context.Context, orgId string, id int, body IamContractsUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamContractsUpdateRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -1726,6 +1901,11 @@ func (c *Client) IamContractsUpdate(ctx context.Context, orgId string, id int, b
 	return c.Client.Do(req)
 }
 
+// IamContractsActivationWithBody Enable or disable a contract
+//
+// OpenAPI documentation:
+//
+// Enable or disable a contract
 func (c *Client) IamContractsActivationWithBody(ctx context.Context, orgId string, id int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamContractsActivationRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -1738,6 +1918,11 @@ func (c *Client) IamContractsActivationWithBody(ctx context.Context, orgId strin
 	return c.Client.Do(req)
 }
 
+// IamContractsActivation Enable or disable a contract
+//
+// OpenAPI documentation:
+//
+// Enable or disable a contract
 func (c *Client) IamContractsActivation(ctx context.Context, orgId string, id int, body IamContractsActivationJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamContractsActivationRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -1750,6 +1935,11 @@ func (c *Client) IamContractsActivation(ctx context.Context, orgId string, id in
 	return c.Client.Do(req)
 }
 
+// IamCustomizationTypeIndex Returns types of customizations that are available to an org
+//
+// OpenAPI documentation:
+//
+// Get available customization types.
 func (c *Client) IamCustomizationTypeIndex(ctx context.Context, orgId int, params *IamCustomizationTypeIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamCustomizationTypeIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -1762,6 +1952,11 @@ func (c *Client) IamCustomizationTypeIndex(ctx context.Context, orgId int, param
 	return c.Client.Do(req)
 }
 
+// IamCustomizationTypeShow Returns a specific customization type
+//
+// OpenAPI documentation:
+//
+// Get one available customization type.
 func (c *Client) IamCustomizationTypeShow(ctx context.Context, orgId int, id string, params *IamCustomizationTypeShowParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamCustomizationTypeShowRequest(c.Server, orgId, id, params)
 	if err != nil {
@@ -1774,6 +1969,11 @@ func (c *Client) IamCustomizationTypeShow(ctx context.Context, orgId int, id str
 	return c.Client.Do(req)
 }
 
+// IamCustomizationIndex Index customizations which have been applied to an org
+//
+// OpenAPI documentation:
+//
+// Index customizations for an org. Returns the org's own customizations merged with any inheritable customizations from the parent org (partner or MSP), where the child's own values always take precedence. Parent customizations are only included when shouldInherit is true (or unset) on the parent's record. Results are sorted by id and support pagination.
 func (c *Client) IamCustomizationIndex(ctx context.Context, orgId int, params *IamCustomizationIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamCustomizationIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -1786,6 +1986,11 @@ func (c *Client) IamCustomizationIndex(ctx context.Context, orgId int, params *I
 	return c.Client.Do(req)
 }
 
+// IamCustomizationUpdateWithBody Creates, updates, or removes a number of customizations
+//
+// OpenAPI documentation:
+//
+// Updates this org's customizations. Provide only the items to change: one of urlValue, stringValue, integerValue, or booleanValue creates or updates the customization; omitting all value fields and omitting shouldInherit removes it; shouldInherit can only be modified when providing a value field; omitting shouldInherit leaves it unchanged.
 func (c *Client) IamCustomizationUpdateWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamCustomizationUpdateRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1798,6 +2003,11 @@ func (c *Client) IamCustomizationUpdateWithBody(ctx context.Context, orgId int, 
 	return c.Client.Do(req)
 }
 
+// IamCustomizationUpdate Creates, updates, or removes a number of customizations
+//
+// OpenAPI documentation:
+//
+// Updates this org's customizations. Provide only the items to change: one of urlValue, stringValue, integerValue, or booleanValue creates or updates the customization; omitting all value fields and omitting shouldInherit removes it; shouldInherit can only be modified when providing a value field; omitting shouldInherit leaves it unchanged.
 func (c *Client) IamCustomizationUpdate(ctx context.Context, orgId int, body IamCustomizationUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamCustomizationUpdateRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1810,6 +2020,11 @@ func (c *Client) IamCustomizationUpdate(ctx context.Context, orgId int, body Iam
 	return c.Client.Do(req)
 }
 
+// IamCustomizationShow Show an org's customization
+//
+// OpenAPI documentation:
+//
+// Returns the effective customization for an org. If the org has its own value, that is returned (source: "child"). If the org has no value but a parent org (partner or MSP) has one with shouldInherit=true (or unset), the parent's value is returned (source: "parent"). Returns 404 if no effective value exists for the org (no child override and no inheritable parent value).
 func (c *Client) IamCustomizationShow(ctx context.Context, orgId int, id string, params *IamCustomizationShowParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamCustomizationShowRequest(c.Server, orgId, id, params)
 	if err != nil {
@@ -1822,6 +2037,28 @@ func (c *Client) IamCustomizationShow(ctx context.Context, orgId int, id string,
 	return c.Client.Do(req)
 }
 
+// IamEventIndex Index an org's events
+//
+// OpenAPI documentation:
+//
+// Index returns a collection of events which occurred within an organization, ordered from oldest to
+// newest.
+//
+// ### Pagination
+//
+// If the "filter" expression includes an end timestamp (e.g. "timestamp le {date}"), this endpoint will return a
+// paginated list of events which occurred before the end timestamp. After all events matching the filter have been
+// returned, the response will not include a "nextPage" attribute. However, if the request does not include a filter
+// expression or the filter expression does not set an end timestamp, then an empty page indicates that all available
+// events have been read. In this case, responses will continue to include a "nextPage" attribute to allow the reader
+// to keep their place while polling for new events.
+//
+// Standard Flexera [rate limits](https://developer.flexera.com/docs/page/rate-limiting) apply.
+//
+// ### Retention
+//
+// By default, events are retained for 3 months. Events older than 3 months will not be returned by this API. To request
+// a longer retention policy, please contact Flexera Customer Support.
 func (c *Client) IamEventIndex(ctx context.Context, orgId int, params *IamEventIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamEventIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -1834,6 +2071,11 @@ func (c *Client) IamEventIndex(ctx context.Context, orgId int, params *IamEventI
 	return c.Client.Do(req)
 }
 
+// IamGroupIndex Index an org's groups
+//
+// OpenAPI documentation:
+//
+// Lists all Groups in an Org.
 func (c *Client) IamGroupIndex(ctx context.Context, orgId int, params *IamGroupIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamGroupIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -1846,6 +2088,11 @@ func (c *Client) IamGroupIndex(ctx context.Context, orgId int, params *IamGroupI
 	return c.Client.Do(req)
 }
 
+// IamGroupCreateWithBody Create an org's group
+//
+// OpenAPI documentation:
+//
+// Creates a new Group in an Org.
 func (c *Client) IamGroupCreateWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamGroupCreateRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1858,6 +2105,11 @@ func (c *Client) IamGroupCreateWithBody(ctx context.Context, orgId int, contentT
 	return c.Client.Do(req)
 }
 
+// IamGroupCreate Create an org's group
+//
+// OpenAPI documentation:
+//
+// Creates a new Group in an Org.
 func (c *Client) IamGroupCreate(ctx context.Context, orgId int, body IamGroupCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamGroupCreateRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1870,6 +2122,11 @@ func (c *Client) IamGroupCreate(ctx context.Context, orgId int, body IamGroupCre
 	return c.Client.Do(req)
 }
 
+// IamGroupMembershipIndex Index user memberships of a group in an organization
+//
+// OpenAPI documentation:
+//
+// Lists user memberships of a group in an organization.
 func (c *Client) IamGroupMembershipIndex(ctx context.Context, orgId int, groupId int, params *IamGroupMembershipIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamGroupMembershipIndexRequest(c.Server, orgId, groupId, params)
 	if err != nil {
@@ -1882,6 +2139,11 @@ func (c *Client) IamGroupMembershipIndex(ctx context.Context, orgId int, groupId
 	return c.Client.Do(req)
 }
 
+// IamGroupMembershipCreateWithBody Add users to a group
+//
+// OpenAPI documentation:
+//
+// Add users to a group.
 func (c *Client) IamGroupMembershipCreateWithBody(ctx context.Context, orgId int, groupId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamGroupMembershipCreateRequestWithBody(c.Server, orgId, groupId, contentType, body)
 	if err != nil {
@@ -1894,6 +2156,11 @@ func (c *Client) IamGroupMembershipCreateWithBody(ctx context.Context, orgId int
 	return c.Client.Do(req)
 }
 
+// IamGroupMembershipCreate Add users to a group
+//
+// OpenAPI documentation:
+//
+// Add users to a group.
 func (c *Client) IamGroupMembershipCreate(ctx context.Context, orgId int, groupId int, body IamGroupMembershipCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamGroupMembershipCreateRequest(c.Server, orgId, groupId, body)
 	if err != nil {
@@ -1906,6 +2173,11 @@ func (c *Client) IamGroupMembershipCreate(ctx context.Context, orgId int, groupI
 	return c.Client.Do(req)
 }
 
+// IamGroupMembershipReplaceWithBody Replace users in a group
+//
+// OpenAPI documentation:
+//
+// Replaces the full user membership set of a group. Any existing users not in userIds are removed.
 func (c *Client) IamGroupMembershipReplaceWithBody(ctx context.Context, orgId int, groupId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamGroupMembershipReplaceRequestWithBody(c.Server, orgId, groupId, contentType, body)
 	if err != nil {
@@ -1918,6 +2190,11 @@ func (c *Client) IamGroupMembershipReplaceWithBody(ctx context.Context, orgId in
 	return c.Client.Do(req)
 }
 
+// IamGroupMembershipReplace Replace users in a group
+//
+// OpenAPI documentation:
+//
+// Replaces the full user membership set of a group. Any existing users not in userIds are removed.
 func (c *Client) IamGroupMembershipReplace(ctx context.Context, orgId int, groupId int, body IamGroupMembershipReplaceJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamGroupMembershipReplaceRequest(c.Server, orgId, groupId, body)
 	if err != nil {
@@ -1930,6 +2207,11 @@ func (c *Client) IamGroupMembershipReplace(ctx context.Context, orgId int, group
 	return c.Client.Do(req)
 }
 
+// IamGroupMembershipDelete Delete user membership of a group
+//
+// OpenAPI documentation:
+//
+// Delete user membership of a group.
 func (c *Client) IamGroupMembershipDelete(ctx context.Context, orgId int, groupId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamGroupMembershipDeleteRequest(c.Server, orgId, groupId, id)
 	if err != nil {
@@ -1942,6 +2224,11 @@ func (c *Client) IamGroupMembershipDelete(ctx context.Context, orgId int, groupI
 	return c.Client.Do(req)
 }
 
+// IamGroupDelete Delete an org's group
+//
+// OpenAPI documentation:
+//
+// Delete removes an org's group
 func (c *Client) IamGroupDelete(ctx context.Context, orgId int, id int, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamGroupDeleteRequest(c.Server, orgId, id)
 	if err != nil {
@@ -1954,6 +2241,11 @@ func (c *Client) IamGroupDelete(ctx context.Context, orgId int, id int, reqEdito
 	return c.Client.Do(req)
 }
 
+// IamGroupShow Show an org's group
+//
+// OpenAPI documentation:
+//
+// Shows a single Group in an Org.
 func (c *Client) IamGroupShow(ctx context.Context, orgId int, id int, params *IamGroupShowParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamGroupShowRequest(c.Server, orgId, id, params)
 	if err != nil {
@@ -1966,6 +2258,11 @@ func (c *Client) IamGroupShow(ctx context.Context, orgId int, id int, params *Ia
 	return c.Client.Do(req)
 }
 
+// IamGroupUpdateWithBody Update an org's group
+//
+// OpenAPI documentation:
+//
+// Updates an existing Group in an Org.
 func (c *Client) IamGroupUpdateWithBody(ctx context.Context, orgId int, id int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamGroupUpdateRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -1978,6 +2275,11 @@ func (c *Client) IamGroupUpdateWithBody(ctx context.Context, orgId int, id int, 
 	return c.Client.Do(req)
 }
 
+// IamGroupUpdate Update an org's group
+//
+// OpenAPI documentation:
+//
+// Updates an existing Group in an Org.
 func (c *Client) IamGroupUpdate(ctx context.Context, orgId int, id int, body IamGroupUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamGroupUpdateRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -1990,6 +2292,11 @@ func (c *Client) IamGroupUpdate(ctx context.Context, orgId int, id int, body Iam
 	return c.Client.Do(req)
 }
 
+// IamSAML2SingleIdentityProviderShow Show a public identity provider id
+//
+// OpenAPI documentation:
+//
+// Show an existing identity provider. If the organization has more than one IDP, or if the IDP does not have at least one verified domain, an error will be returned.
 func (c *Client) IamSAML2SingleIdentityProviderShow(ctx context.Context, orgId int, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSAML2SingleIdentityProviderShowRequest(c.Server, orgId)
 	if err != nil {
@@ -2002,6 +2309,11 @@ func (c *Client) IamSAML2SingleIdentityProviderShow(ctx context.Context, orgId i
 	return c.Client.Do(req)
 }
 
+// IamSAML2IdentityProviderIndex Index an org's identity providers
+//
+// OpenAPI documentation:
+//
+// List identity providers for an org.
 func (c *Client) IamSAML2IdentityProviderIndex(ctx context.Context, orgId int, params *IamSAML2IdentityProviderIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSAML2IdentityProviderIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -2014,6 +2326,11 @@ func (c *Client) IamSAML2IdentityProviderIndex(ctx context.Context, orgId int, p
 	return c.Client.Do(req)
 }
 
+// IamSAML2IdentityProviderCreateWithBody Create an identity provider
+//
+// OpenAPI documentation:
+//
+// Create an identity provider that can be used to authenticate users.
 func (c *Client) IamSAML2IdentityProviderCreateWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSAML2IdentityProviderCreateRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -2026,6 +2343,11 @@ func (c *Client) IamSAML2IdentityProviderCreateWithBody(ctx context.Context, org
 	return c.Client.Do(req)
 }
 
+// IamSAML2IdentityProviderCreate Create an identity provider
+//
+// OpenAPI documentation:
+//
+// Create an identity provider that can be used to authenticate users.
 func (c *Client) IamSAML2IdentityProviderCreate(ctx context.Context, orgId int, body IamSAML2IdentityProviderCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSAML2IdentityProviderCreateRequest(c.Server, orgId, body)
 	if err != nil {
@@ -2038,6 +2360,11 @@ func (c *Client) IamSAML2IdentityProviderCreate(ctx context.Context, orgId int, 
 	return c.Client.Do(req)
 }
 
+// IamSAML2DomainIndex Index an IdP's domains
+//
+// OpenAPI documentation:
+//
+// List existing domains associated with an IdP.
 func (c *Client) IamSAML2DomainIndex(ctx context.Context, orgId int, identityProviderId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSAML2DomainIndexRequest(c.Server, orgId, identityProviderId)
 	if err != nil {
@@ -2050,6 +2377,11 @@ func (c *Client) IamSAML2DomainIndex(ctx context.Context, orgId int, identityPro
 	return c.Client.Do(req)
 }
 
+// IamSAML2DomainRegisterWithBody Register a new IdP domain
+//
+// OpenAPI documentation:
+//
+// Register a new, unverified domain over which an IdP will have authority, after domain verification.
 func (c *Client) IamSAML2DomainRegisterWithBody(ctx context.Context, orgId int, identityProviderId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSAML2DomainRegisterRequestWithBody(c.Server, orgId, identityProviderId, contentType, body)
 	if err != nil {
@@ -2062,6 +2394,11 @@ func (c *Client) IamSAML2DomainRegisterWithBody(ctx context.Context, orgId int, 
 	return c.Client.Do(req)
 }
 
+// IamSAML2DomainRegister Register a new IdP domain
+//
+// OpenAPI documentation:
+//
+// Register a new, unverified domain over which an IdP will have authority, after domain verification.
 func (c *Client) IamSAML2DomainRegister(ctx context.Context, orgId int, identityProviderId string, body IamSAML2DomainRegisterJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSAML2DomainRegisterRequest(c.Server, orgId, identityProviderId, body)
 	if err != nil {
@@ -2074,6 +2411,11 @@ func (c *Client) IamSAML2DomainRegister(ctx context.Context, orgId int, identity
 	return c.Client.Do(req)
 }
 
+// IamSAML2DomainDelete Delete an IdP's domain
+//
+// OpenAPI documentation:
+//
+// Delete an existing domain associated with an IdP.
 func (c *Client) IamSAML2DomainDelete(ctx context.Context, orgId int, identityProviderId string, name string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSAML2DomainDeleteRequest(c.Server, orgId, identityProviderId, name)
 	if err != nil {
@@ -2086,6 +2428,11 @@ func (c *Client) IamSAML2DomainDelete(ctx context.Context, orgId int, identityPr
 	return c.Client.Do(req)
 }
 
+// IamSAML2DomainShow Show an IdP's domain
+//
+// OpenAPI documentation:
+//
+// Show an existing domain belonging to an IDP.
 func (c *Client) IamSAML2DomainShow(ctx context.Context, orgId int, identityProviderId string, name string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSAML2DomainShowRequest(c.Server, orgId, identityProviderId, name)
 	if err != nil {
@@ -2098,6 +2445,11 @@ func (c *Client) IamSAML2DomainShow(ctx context.Context, orgId int, identityProv
 	return c.Client.Do(req)
 }
 
+// IamSAML2DomainVerify Verify an IdP's domain
+//
+// OpenAPI documentation:
+//
+// Verify an IdP's existing domain, which has already been registered.
 func (c *Client) IamSAML2DomainVerify(ctx context.Context, orgId int, identityProviderId string, name string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSAML2DomainVerifyRequest(c.Server, orgId, identityProviderId, name)
 	if err != nil {
@@ -2110,6 +2462,11 @@ func (c *Client) IamSAML2DomainVerify(ctx context.Context, orgId int, identityPr
 	return c.Client.Do(req)
 }
 
+// IamSAML2IdentityProviderSigningKeyIndex Index an IdP's signing keys
+//
+// OpenAPI documentation:
+//
+// List signing keys associated with an IdP.
 func (c *Client) IamSAML2IdentityProviderSigningKeyIndex(ctx context.Context, orgId int, identityProviderId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSAML2IdentityProviderSigningKeyIndexRequest(c.Server, orgId, identityProviderId)
 	if err != nil {
@@ -2122,6 +2479,12 @@ func (c *Client) IamSAML2IdentityProviderSigningKeyIndex(ctx context.Context, or
 	return c.Client.Do(req)
 }
 
+// IamSAML2IdentityProviderSigningKeyGenerateWithBody Generate a new signing key
+//
+// OpenAPI documentation:
+//
+// Generate a new signing key for the IdP to use when signing as part of key rotation.
+// The IdP additionally needs to be updated to make the new signing key active.
 func (c *Client) IamSAML2IdentityProviderSigningKeyGenerateWithBody(ctx context.Context, orgId int, identityProviderId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSAML2IdentityProviderSigningKeyGenerateRequestWithBody(c.Server, orgId, identityProviderId, contentType, body)
 	if err != nil {
@@ -2134,6 +2497,12 @@ func (c *Client) IamSAML2IdentityProviderSigningKeyGenerateWithBody(ctx context.
 	return c.Client.Do(req)
 }
 
+// IamSAML2IdentityProviderSigningKeyGenerate Generate a new signing key
+//
+// OpenAPI documentation:
+//
+// Generate a new signing key for the IdP to use when signing as part of key rotation.
+// The IdP additionally needs to be updated to make the new signing key active.
 func (c *Client) IamSAML2IdentityProviderSigningKeyGenerate(ctx context.Context, orgId int, identityProviderId string, body IamSAML2IdentityProviderSigningKeyGenerateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSAML2IdentityProviderSigningKeyGenerateRequest(c.Server, orgId, identityProviderId, body)
 	if err != nil {
@@ -2146,6 +2515,11 @@ func (c *Client) IamSAML2IdentityProviderSigningKeyGenerate(ctx context.Context,
 	return c.Client.Do(req)
 }
 
+// IamSAML2IdentityProviderSigningKeyShow Show a signing key
+//
+// OpenAPI documentation:
+//
+// Show an existing signing key belonging to an IdP.
 func (c *Client) IamSAML2IdentityProviderSigningKeyShow(ctx context.Context, orgId int, identityProviderId string, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSAML2IdentityProviderSigningKeyShowRequest(c.Server, orgId, identityProviderId, id)
 	if err != nil {
@@ -2158,6 +2532,11 @@ func (c *Client) IamSAML2IdentityProviderSigningKeyShow(ctx context.Context, org
 	return c.Client.Do(req)
 }
 
+// IamSAML2IdentityProviderDelete Delete an identity provider
+//
+// OpenAPI documentation:
+//
+// Delete an existing identity provider.
 func (c *Client) IamSAML2IdentityProviderDelete(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSAML2IdentityProviderDeleteRequest(c.Server, orgId, id)
 	if err != nil {
@@ -2170,6 +2549,11 @@ func (c *Client) IamSAML2IdentityProviderDelete(ctx context.Context, orgId int, 
 	return c.Client.Do(req)
 }
 
+// IamSAML2IdentityProviderShow Show an identity provider
+//
+// OpenAPI documentation:
+//
+// Show an existing identity provider.
 func (c *Client) IamSAML2IdentityProviderShow(ctx context.Context, orgId int, id string, params *IamSAML2IdentityProviderShowParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSAML2IdentityProviderShowRequest(c.Server, orgId, id, params)
 	if err != nil {
@@ -2182,6 +2566,11 @@ func (c *Client) IamSAML2IdentityProviderShow(ctx context.Context, orgId int, id
 	return c.Client.Do(req)
 }
 
+// IamSAML2IdentityProviderUpdateWithBody Update an identity provider
+//
+// OpenAPI documentation:
+//
+// Update the given properties of an existing identity provider.
 func (c *Client) IamSAML2IdentityProviderUpdateWithBody(ctx context.Context, orgId int, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSAML2IdentityProviderUpdateRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -2194,6 +2583,11 @@ func (c *Client) IamSAML2IdentityProviderUpdateWithBody(ctx context.Context, org
 	return c.Client.Do(req)
 }
 
+// IamSAML2IdentityProviderUpdate Update an identity provider
+//
+// OpenAPI documentation:
+//
+// Update the given properties of an existing identity provider.
 func (c *Client) IamSAML2IdentityProviderUpdate(ctx context.Context, orgId int, id string, body IamSAML2IdentityProviderUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSAML2IdentityProviderUpdateRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -2206,6 +2600,11 @@ func (c *Client) IamSAML2IdentityProviderUpdate(ctx context.Context, orgId int, 
 	return c.Client.Do(req)
 }
 
+// IamSAML2IdentityProviderMetadata Get identity provider metadata
+//
+// OpenAPI documentation:
+//
+// Show an existing identity provider's metadata in XML format.
 func (c *Client) IamSAML2IdentityProviderMetadata(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSAML2IdentityProviderMetadataRequest(c.Server, orgId, id)
 	if err != nil {
@@ -2218,6 +2617,11 @@ func (c *Client) IamSAML2IdentityProviderMetadata(ctx context.Context, orgId int
 	return c.Client.Do(req)
 }
 
+// IamOrganizationInvitationIndex Index invitations to an org
+//
+// OpenAPI documentation:
+//
+// Index all invitations in an organization.
 func (c *Client) IamOrganizationInvitationIndex(ctx context.Context, orgId int, params *IamOrganizationInvitationIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamOrganizationInvitationIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -2230,6 +2634,12 @@ func (c *Client) IamOrganizationInvitationIndex(ctx context.Context, orgId int, 
 	return c.Client.Do(req)
 }
 
+// IamOrganizationInvitationCreateWithBody Create an invitation to an org
+//
+// OpenAPI documentation:
+//
+// Create an invitation to an organization, which granting roles or membership to groups within an org.
+// The invitation may also grant access to select projects within the org.
 func (c *Client) IamOrganizationInvitationCreateWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamOrganizationInvitationCreateRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -2242,6 +2652,12 @@ func (c *Client) IamOrganizationInvitationCreateWithBody(ctx context.Context, or
 	return c.Client.Do(req)
 }
 
+// IamOrganizationInvitationCreate Create an invitation to an org
+//
+// OpenAPI documentation:
+//
+// Create an invitation to an organization, which granting roles or membership to groups within an org.
+// The invitation may also grant access to select projects within the org.
 func (c *Client) IamOrganizationInvitationCreate(ctx context.Context, orgId int, body IamOrganizationInvitationCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamOrganizationInvitationCreateRequest(c.Server, orgId, body)
 	if err != nil {
@@ -2254,6 +2670,11 @@ func (c *Client) IamOrganizationInvitationCreate(ctx context.Context, orgId int,
 	return c.Client.Do(req)
 }
 
+// IamOrganizationInvitationDelete Delete an invitation to an org
+//
+// OpenAPI documentation:
+//
+// Delete an invitation to an org, preventing the recipient from accepting it if they have not already.
 func (c *Client) IamOrganizationInvitationDelete(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamOrganizationInvitationDeleteRequest(c.Server, orgId, id)
 	if err != nil {
@@ -2266,6 +2687,11 @@ func (c *Client) IamOrganizationInvitationDelete(ctx context.Context, orgId int,
 	return c.Client.Do(req)
 }
 
+// IamOrganizationInvitationShow Show an invitation
+//
+// OpenAPI documentation:
+//
+// Show an invitation.
 func (c *Client) IamOrganizationInvitationShow(ctx context.Context, orgId int, id string, params *IamOrganizationInvitationShowParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamOrganizationInvitationShowRequest(c.Server, orgId, id, params)
 	if err != nil {
@@ -2278,6 +2704,11 @@ func (c *Client) IamOrganizationInvitationShow(ctx context.Context, orgId int, i
 	return c.Client.Do(req)
 }
 
+// IamOrganizationInvitationResend Resend an invitation to an org
+//
+// OpenAPI documentation:
+//
+// Resend an invitation created in an org if original invitation expired or was lost.
 func (c *Client) IamOrganizationInvitationResend(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamOrganizationInvitationResendRequest(c.Server, orgId, id)
 	if err != nil {
@@ -2290,6 +2721,11 @@ func (c *Client) IamOrganizationInvitationResend(ctx context.Context, orgId int,
 	return c.Client.Do(req)
 }
 
+// IamIPAccessControlIndexRules Index IP access control rules
+//
+// OpenAPI documentation:
+//
+// Returns the list of IP access control rules for the organization.
 func (c *Client) IamIPAccessControlIndexRules(ctx context.Context, orgId int, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamIPAccessControlIndexRulesRequest(c.Server, orgId)
 	if err != nil {
@@ -2302,6 +2738,15 @@ func (c *Client) IamIPAccessControlIndexRules(ctx context.Context, orgId int, re
 	return c.Client.Do(req)
 }
 
+// IamIPAccessControlReplaceRulesWithBody Replace IP access control rules
+//
+// OpenAPI documentation:
+//
+// Replaces the current list of rules with a new list. The rules in the new list are effective
+// immediately.
+// If the rules list in the payload is empty it removes all existing rules which means connections from any IP address will be allowed.
+// To prevent accidental misconfiguration, an error will be returned if the current user's IP address is not
+// allowed by the new rules list.
 func (c *Client) IamIPAccessControlReplaceRulesWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamIPAccessControlReplaceRulesRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -2314,6 +2759,15 @@ func (c *Client) IamIPAccessControlReplaceRulesWithBody(ctx context.Context, org
 	return c.Client.Do(req)
 }
 
+// IamIPAccessControlReplaceRules Replace IP access control rules
+//
+// OpenAPI documentation:
+//
+// Replaces the current list of rules with a new list. The rules in the new list are effective
+// immediately.
+// If the rules list in the payload is empty it removes all existing rules which means connections from any IP address will be allowed.
+// To prevent accidental misconfiguration, an error will be returned if the current user's IP address is not
+// allowed by the new rules list.
 func (c *Client) IamIPAccessControlReplaceRules(ctx context.Context, orgId int, body IamIPAccessControlReplaceRulesJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamIPAccessControlReplaceRulesRequest(c.Server, orgId, body)
 	if err != nil {
@@ -2326,6 +2780,11 @@ func (c *Client) IamIPAccessControlReplaceRules(ctx context.Context, orgId int, 
 	return c.Client.Do(req)
 }
 
+// IamOrgLoginPolicyShow Show an org's login policy
+//
+// OpenAPI documentation:
+//
+// Show an org's login policy.
 func (c *Client) IamOrgLoginPolicyShow(ctx context.Context, orgId int, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamOrgLoginPolicyShowRequest(c.Server, orgId)
 	if err != nil {
@@ -2338,6 +2797,11 @@ func (c *Client) IamOrgLoginPolicyShow(ctx context.Context, orgId int, reqEditor
 	return c.Client.Do(req)
 }
 
+// IamOrgLoginPolicyUpdateWithBody Update an org's login policy
+//
+// OpenAPI documentation:
+//
+// Update an org's login policy.
 func (c *Client) IamOrgLoginPolicyUpdateWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamOrgLoginPolicyUpdateRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -2350,6 +2814,11 @@ func (c *Client) IamOrgLoginPolicyUpdateWithBody(ctx context.Context, orgId int,
 	return c.Client.Do(req)
 }
 
+// IamOrgLoginPolicyUpdate Update an org's login policy
+//
+// OpenAPI documentation:
+//
+// Update an org's login policy.
 func (c *Client) IamOrgLoginPolicyUpdate(ctx context.Context, orgId int, body IamOrgLoginPolicyUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamOrgLoginPolicyUpdateRequest(c.Server, orgId, body)
 	if err != nil {
@@ -2362,6 +2831,11 @@ func (c *Client) IamOrgLoginPolicyUpdate(ctx context.Context, orgId int, body Ia
 	return c.Client.Do(req)
 }
 
+// IamOrganizationShowMsp Show an MSP org
+//
+// OpenAPI documentation:
+//
+// Returns details for a specific org only if it is an MSP org
 func (c *Client) IamOrganizationShowMsp(ctx context.Context, orgId int, targetOrgId int, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamOrganizationShowMspRequest(c.Server, orgId, targetOrgId)
 	if err != nil {
@@ -2374,6 +2848,11 @@ func (c *Client) IamOrganizationShowMsp(ctx context.Context, orgId int, targetOr
 	return c.Client.Do(req)
 }
 
+// IamProjectIndex Index an org's projects
+//
+// OpenAPI documentation:
+//
+// Index returns all projects in an org.
 func (c *Client) IamProjectIndex(ctx context.Context, orgId int, params *IamProjectIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamProjectIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -2386,6 +2865,11 @@ func (c *Client) IamProjectIndex(ctx context.Context, orgId int, params *IamProj
 	return c.Client.Do(req)
 }
 
+// IamRoleIndex Index an org's roles
+//
+// OpenAPI documentation:
+//
+// Index returns a list of roles for an org
 func (c *Client) IamRoleIndex(ctx context.Context, orgId int, params *IamRoleIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamRoleIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -2398,6 +2882,11 @@ func (c *Client) IamRoleIndex(ctx context.Context, orgId int, params *IamRoleInd
 	return c.Client.Do(req)
 }
 
+// IamRoleShow Show an org's role
+//
+// OpenAPI documentation:
+//
+// Show a role in an org
 func (c *Client) IamRoleShow(ctx context.Context, orgId int, id int, params *IamRoleShowParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamRoleShowRequest(c.Server, orgId, id, params)
 	if err != nil {
@@ -2410,6 +2899,11 @@ func (c *Client) IamRoleShow(ctx context.Context, orgId int, id int, params *Iam
 	return c.Client.Do(req)
 }
 
+// IamServiceAccountIndex Index an org's service accounts
+//
+// OpenAPI documentation:
+//
+// Index returns all service accounts in an org.
 func (c *Client) IamServiceAccountIndex(ctx context.Context, orgId int, params *IamServiceAccountIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamServiceAccountIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -2422,6 +2916,12 @@ func (c *Client) IamServiceAccountIndex(ctx context.Context, orgId int, params *
 	return c.Client.Do(req)
 }
 
+// IamServiceAccountCreateWithBody Create a service account
+//
+// OpenAPI documentation:
+//
+// Create adds a new service account to an org. A maximum of 20 service accounts may exist in an org at
+// any one time.
 func (c *Client) IamServiceAccountCreateWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamServiceAccountCreateRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -2434,6 +2934,12 @@ func (c *Client) IamServiceAccountCreateWithBody(ctx context.Context, orgId int,
 	return c.Client.Do(req)
 }
 
+// IamServiceAccountCreate Create a service account
+//
+// OpenAPI documentation:
+//
+// Create adds a new service account to an org. A maximum of 20 service accounts may exist in an org at
+// any one time.
 func (c *Client) IamServiceAccountCreate(ctx context.Context, orgId int, body IamServiceAccountCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamServiceAccountCreateRequest(c.Server, orgId, body)
 	if err != nil {
@@ -2446,6 +2952,11 @@ func (c *Client) IamServiceAccountCreate(ctx context.Context, orgId int, body Ia
 	return c.Client.Do(req)
 }
 
+// IamServiceAccountDelete Delete a service account
+//
+// OpenAPI documentation:
+//
+// Delete removes a service account, invalidating all the service account's clients.
 func (c *Client) IamServiceAccountDelete(ctx context.Context, orgId int, id int, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamServiceAccountDeleteRequest(c.Server, orgId, id)
 	if err != nil {
@@ -2458,6 +2969,11 @@ func (c *Client) IamServiceAccountDelete(ctx context.Context, orgId int, id int,
 	return c.Client.Do(req)
 }
 
+// IamServiceAccountShow Show an org's service account
+//
+// OpenAPI documentation:
+//
+// Show returns detail for a specific service account.
 func (c *Client) IamServiceAccountShow(ctx context.Context, orgId int, id int, params *IamServiceAccountShowParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamServiceAccountShowRequest(c.Server, orgId, id, params)
 	if err != nil {
@@ -2470,6 +2986,11 @@ func (c *Client) IamServiceAccountShow(ctx context.Context, orgId int, id int, p
 	return c.Client.Do(req)
 }
 
+// IamServiceAccountUpdateWithBody Update a service account
+//
+// OpenAPI documentation:
+//
+// Update modifies a service account.
 func (c *Client) IamServiceAccountUpdateWithBody(ctx context.Context, orgId int, id int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamServiceAccountUpdateRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -2482,6 +3003,11 @@ func (c *Client) IamServiceAccountUpdateWithBody(ctx context.Context, orgId int,
 	return c.Client.Do(req)
 }
 
+// IamServiceAccountUpdate Update a service account
+//
+// OpenAPI documentation:
+//
+// Update modifies a service account.
 func (c *Client) IamServiceAccountUpdate(ctx context.Context, orgId int, id int, body IamServiceAccountUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamServiceAccountUpdateRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -2494,6 +3020,11 @@ func (c *Client) IamServiceAccountUpdate(ctx context.Context, orgId int, id int,
 	return c.Client.Do(req)
 }
 
+// IamServiceAccountClientIndex Index a service account's clients
+//
+// OpenAPI documentation:
+//
+// Index returns all clients for a service account.
 func (c *Client) IamServiceAccountClientIndex(ctx context.Context, orgId int, serviceAccountId int, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamServiceAccountClientIndexRequest(c.Server, orgId, serviceAccountId)
 	if err != nil {
@@ -2506,6 +3037,13 @@ func (c *Client) IamServiceAccountClientIndex(ctx context.Context, orgId int, se
 	return c.Client.Do(req)
 }
 
+// IamServiceAccountClientCreate Create a service account client
+//
+// OpenAPI documentation:
+//
+// Create adds a new service account client. The create response is the only time
+// that the sensitive client secret is available. A maximum of 2 service account clients may exist
+// for each service account at any one time.
 func (c *Client) IamServiceAccountClientCreate(ctx context.Context, orgId int, serviceAccountId int, params *IamServiceAccountClientCreateParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamServiceAccountClientCreateRequest(c.Server, orgId, serviceAccountId, params)
 	if err != nil {
@@ -2518,6 +3056,12 @@ func (c *Client) IamServiceAccountClientCreate(ctx context.Context, orgId int, s
 	return c.Client.Do(req)
 }
 
+// IamServiceAccountClientDelete Delete a service account client
+//
+// OpenAPI documentation:
+//
+// Delete removes a service account client, invalidating the client's ID and secret. Other
+// clients belonging to the service account are unaffected.
 func (c *Client) IamServiceAccountClientDelete(ctx context.Context, orgId int, serviceAccountId int, clientId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamServiceAccountClientDeleteRequest(c.Server, orgId, serviceAccountId, clientId)
 	if err != nil {
@@ -2530,6 +3074,11 @@ func (c *Client) IamServiceAccountClientDelete(ctx context.Context, orgId int, s
 	return c.Client.Do(req)
 }
 
+// IamServiceAccountClientShow Show service account client details
+//
+// OpenAPI documentation:
+//
+// Show returns detail for a specific client.
 func (c *Client) IamServiceAccountClientShow(ctx context.Context, orgId int, serviceAccountId int, clientId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamServiceAccountClientShowRequest(c.Server, orgId, serviceAccountId, clientId)
 	if err != nil {
@@ -2542,6 +3091,12 @@ func (c *Client) IamServiceAccountClientShow(ctx context.Context, orgId int, ser
 	return c.Client.Do(req)
 }
 
+// IamServiceAccountClientDeleteOldSecret Delete old service account client secret
+//
+// OpenAPI documentation:
+//
+// DeleteOldSecret removes the older active client secret for an existing service account client.
+// The newest secret remains active.
 func (c *Client) IamServiceAccountClientDeleteOldSecret(ctx context.Context, orgId int, serviceAccountId int, clientId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamServiceAccountClientDeleteOldSecretRequest(c.Server, orgId, serviceAccountId, clientId)
 	if err != nil {
@@ -2554,6 +3109,13 @@ func (c *Client) IamServiceAccountClientDeleteOldSecret(ctx context.Context, org
 	return c.Client.Do(req)
 }
 
+// IamServiceAccountClientRotate Rotate a service account client secret
+//
+// OpenAPI documentation:
+//
+// Rotate creates a new client secret for an existing service account client.
+// The response is returned in the same shape as create, and may return the secret encrypted
+// when recipientPublicKey is provided.
 func (c *Client) IamServiceAccountClientRotate(ctx context.Context, orgId int, serviceAccountId int, clientId string, params *IamServiceAccountClientRotateParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamServiceAccountClientRotateRequest(c.Server, orgId, serviceAccountId, clientId, params)
 	if err != nil {
@@ -2566,6 +3128,11 @@ func (c *Client) IamServiceAccountClientRotate(ctx context.Context, orgId int, s
 	return c.Client.Do(req)
 }
 
+// IamServiceAccountClientIndexClientSecrets Index a service account client's secrets
+//
+// OpenAPI documentation:
+//
+// IndexClientSecrets returns masked secret details for a service account client.
 func (c *Client) IamServiceAccountClientIndexClientSecrets(ctx context.Context, orgId int, serviceAccountId int, clientId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamServiceAccountClientIndexClientSecretsRequest(c.Server, orgId, serviceAccountId, clientId)
 	if err != nil {
@@ -2578,6 +3145,11 @@ func (c *Client) IamServiceAccountClientIndexClientSecrets(ctx context.Context, 
 	return c.Client.Do(req)
 }
 
+// IamUserIndex Index an org's users
+//
+// OpenAPI documentation:
+//
+// Returns the list of users who are affiliated to the org.
 func (c *Client) IamUserIndex(ctx context.Context, orgId int, params *IamUserIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamUserIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -2590,6 +3162,13 @@ func (c *Client) IamUserIndex(ctx context.Context, orgId int, params *IamUserInd
 	return c.Client.Do(req)
 }
 
+// IamUserCreateWithBody Create and affiliate a user to an org
+//
+// OpenAPI documentation:
+//
+// Creates and affiliates a user to an org. The user's email domain must match a verified domain in the organization's Identity Providers.
+// If the user already exists, they are affiliated with the organization. Only user's email is required.
+// If the user does not exist, a new user is created and affiliated to the organization. In this case, User's email, first name and last name are required.
 func (c *Client) IamUserCreateWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamUserCreateRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -2602,6 +3181,13 @@ func (c *Client) IamUserCreateWithBody(ctx context.Context, orgId int, contentTy
 	return c.Client.Do(req)
 }
 
+// IamUserCreate Create and affiliate a user to an org
+//
+// OpenAPI documentation:
+//
+// Creates and affiliates a user to an org. The user's email domain must match a verified domain in the organization's Identity Providers.
+// If the user already exists, they are affiliated with the organization. Only user's email is required.
+// If the user does not exist, a new user is created and affiliated to the organization. In this case, User's email, first name and last name are required.
 func (c *Client) IamUserCreate(ctx context.Context, orgId int, body IamUserCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamUserCreateRequest(c.Server, orgId, body)
 	if err != nil {
@@ -2614,6 +3200,11 @@ func (c *Client) IamUserCreate(ctx context.Context, orgId int, body IamUserCreat
 	return c.Client.Do(req)
 }
 
+// IamUserDelete Delete user
+//
+// OpenAPI documentation:
+//
+// Delete removes a user from an org
 func (c *Client) IamUserDelete(ctx context.Context, orgId int, id int, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamUserDeleteRequest(c.Server, orgId, id)
 	if err != nil {
@@ -2626,6 +3217,11 @@ func (c *Client) IamUserDelete(ctx context.Context, orgId int, id int, reqEditor
 	return c.Client.Do(req)
 }
 
+// IamUserShow Show an individual org user
+//
+// OpenAPI documentation:
+//
+// Returns details for a specific user affiliated to an org.
 func (c *Client) IamUserShow(ctx context.Context, orgId int, id int, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamUserShowRequest(c.Server, orgId, id)
 	if err != nil {
@@ -2638,6 +3234,28 @@ func (c *Client) IamUserShow(ctx context.Context, orgId int, id int, reqEditors 
 	return c.Client.Do(req)
 }
 
+// IamUserUpdateWithBody Update user name
+//
+// OpenAPI documentation:
+//
+// Updates the first name and/or last name of a user affiliated to an org.
+//
+// **Required privilege**: iam:org_user:update (org_owner or equivalent).
+//
+// **Multi-org security**: The caller must have admin access in *every* org the target user
+// belongs to. If the user is affiliated with orgs A, B, and C, the caller needs access
+// in all three — not just the org specified in the request. This prevents an admin in one
+// org from modifying a shared user's name without consent from admins in other orgs.
+//
+// **Sync guard**: A successful update sets an internal `updated_by` marker
+// (`admin:{callerID}`) on the user record. The User Management Service uses this
+// marker to reject subsequent AD/SAML sync writes that would overwrite the manually-set
+// name. The marker is cleared when the IdP profile master sync next runs with a value
+// that matches the current name.
+//
+// **isNameManagedByIDP**: The response includes this flag. When `true`, the org's SAML
+// IDP has profile-master enabled, meaning the name edit may be overridden on the user's
+// next SSO login if the AD/SAML attribute mapping still points to a different value.
 func (c *Client) IamUserUpdateWithBody(ctx context.Context, orgId int, id int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamUserUpdateRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -2650,6 +3268,28 @@ func (c *Client) IamUserUpdateWithBody(ctx context.Context, orgId int, id int, c
 	return c.Client.Do(req)
 }
 
+// IamUserUpdate Update user name
+//
+// OpenAPI documentation:
+//
+// Updates the first name and/or last name of a user affiliated to an org.
+//
+// **Required privilege**: iam:org_user:update (org_owner or equivalent).
+//
+// **Multi-org security**: The caller must have admin access in *every* org the target user
+// belongs to. If the user is affiliated with orgs A, B, and C, the caller needs access
+// in all three — not just the org specified in the request. This prevents an admin in one
+// org from modifying a shared user's name without consent from admins in other orgs.
+//
+// **Sync guard**: A successful update sets an internal `updated_by` marker
+// (`admin:{callerID}`) on the user record. The User Management Service uses this
+// marker to reject subsequent AD/SAML sync writes that would overwrite the manually-set
+// name. The marker is cleared when the IdP profile master sync next runs with a value
+// that matches the current name.
+//
+// **isNameManagedByIDP**: The response includes this flag. When `true`, the org's SAML
+// IDP has profile-master enabled, meaning the name edit may be overridden on the user's
+// next SSO login if the AD/SAML attribute mapping still points to a different value.
 func (c *Client) IamUserUpdate(ctx context.Context, orgId int, id int, body IamUserUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamUserUpdateRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -2662,6 +3302,11 @@ func (c *Client) IamUserUpdate(ctx context.Context, orgId int, id int, body IamU
 	return c.Client.Do(req)
 }
 
+// IamUserUserGroups Get user groups
+//
+// OpenAPI documentation:
+//
+// Returns the list of groups that the user belongs to within the organization.
 func (c *Client) IamUserUserGroups(ctx context.Context, orgId int, id int, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamUserUserGroupsRequest(c.Server, orgId, id)
 	if err != nil {
@@ -2674,6 +3319,13 @@ func (c *Client) IamUserUserGroups(ctx context.Context, orgId int, id int, reqEd
 	return c.Client.Do(req)
 }
 
+// IamRefreshTokenRevokeAll Revoke all user refresh tokens
+//
+// OpenAPI documentation:
+//
+// Revoke all refresh tokens belonging to a user. Supports optional query parameters orgId and userId.
+// Org owners can revoke all refresh tokens for a specific user by providing both orgId and userId in the query.
+// Note that org owners cannot revoke tokens for users who are affiliated with other organizations.
 func (c *Client) IamRefreshTokenRevokeAll(ctx context.Context, params *IamRefreshTokenRevokeAllParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamRefreshTokenRevokeAllRequest(c.Server, params)
 	if err != nil {
@@ -2686,6 +3338,13 @@ func (c *Client) IamRefreshTokenRevokeAll(ctx context.Context, params *IamRefres
 	return c.Client.Do(req)
 }
 
+// IamRefreshTokenIndex Index a user's refresh tokens
+//
+// OpenAPI documentation:
+//
+// Index refresh tokens belonging to a user. Supports optional query parameters orgId and userId.
+// Org owners can list refresh tokens for a specific user by providing both orgId and userId in the query.
+// The isDeletable flag in the token response tells the org owner whether they can delete the user token or not.
 func (c *Client) IamRefreshTokenIndex(ctx context.Context, params *IamRefreshTokenIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamRefreshTokenIndexRequest(c.Server, params)
 	if err != nil {
@@ -2698,6 +3357,13 @@ func (c *Client) IamRefreshTokenIndex(ctx context.Context, params *IamRefreshTok
 	return c.Client.Do(req)
 }
 
+// IamRefreshTokenRevoke Revoke a refresh token
+//
+// OpenAPI documentation:
+//
+// Revoke a refresh token. Supports optional query parameters orgId and userId.
+// Org owners can revoke refresh token for a specific user by providing both orgId and userId in the query.
+// Note that org owners cannot revoke tokens for users who are affiliated with other organizations.
 func (c *Client) IamRefreshTokenRevoke(ctx context.Context, id string, params *IamRefreshTokenRevokeParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamRefreshTokenRevokeRequest(c.Server, id, params)
 	if err != nil {
@@ -2710,6 +3376,11 @@ func (c *Client) IamRefreshTokenRevoke(ctx context.Context, id string, params *I
 	return c.Client.Do(req)
 }
 
+// IamRefreshTokenShow Show a refresh token
+//
+// OpenAPI documentation:
+//
+// Show a refresh token
 func (c *Client) IamRefreshTokenShow(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamRefreshTokenShowRequest(c.Server, id)
 	if err != nil {
@@ -2722,6 +3393,20 @@ func (c *Client) IamRefreshTokenShow(ctx context.Context, id string, reqEditors 
 	return c.Client.Do(req)
 }
 
+// IamUserProfileShow Show current user's profile
+//
+// OpenAPI documentation:
+//
+// Returns the profile of the currently authenticated user.
+//
+// **isNameManagedByIDP**: When `true`, the user last authenticated via an external SSO/SAML
+// identity provider. This means name edits made via PATCH /iam/v1/users/me may be overridden
+// on the user's next SSO login if the IdP attribute mapping still points to different values.
+// The UI should display a warning when this flag is true.
+//
+// **Authentication**: Only the authenticated user's own profile is returned. There is no
+// admin variant of this endpoint — use GET /iam/v1/orgs/{orgId}/users/{id} for viewing
+// another user's profile.
 func (c *Client) IamUserProfileShow(ctx context.Context, params *IamUserProfileShowParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamUserProfileShowRequest(c.Server, params)
 	if err != nil {
@@ -2734,6 +3419,23 @@ func (c *Client) IamUserProfileShow(ctx context.Context, params *IamUserProfileS
 	return c.Client.Do(req)
 }
 
+// IamUserProfileUpdateWithBody Update current user's name
+//
+// OpenAPI documentation:
+//
+// Updates the first name and/or last name of the currently authenticated user.
+// Only fields provided in the request body are updated — omitting a field leaves it unchanged.
+//
+// **Sync guard**: A successful update sets an internal `updated_by` marker
+// (`user:{callerID}`) on the user record in UMS. The User Management Service uses this
+// marker to reject subsequent AD/SAML sync writes that would overwrite the manually-set
+// name. This protects users whose IdP has incorrect or stale attribute mappings from having
+// their name reverted every time they log in via SSO.
+//
+// **No org context required**: The update applies globally to the user record, regardless
+// of which org they are editing from. The change is reflected in all org contexts.
+//
+// **Response**: Returns 200 OK with the updated profile on success.
 func (c *Client) IamUserProfileUpdateWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamUserProfileUpdateRequestWithBody(c.Server, contentType, body)
 	if err != nil {
@@ -2746,6 +3448,23 @@ func (c *Client) IamUserProfileUpdateWithBody(ctx context.Context, contentType s
 	return c.Client.Do(req)
 }
 
+// IamUserProfileUpdate Update current user's name
+//
+// OpenAPI documentation:
+//
+// Updates the first name and/or last name of the currently authenticated user.
+// Only fields provided in the request body are updated — omitting a field leaves it unchanged.
+//
+// **Sync guard**: A successful update sets an internal `updated_by` marker
+// (`user:{callerID}`) on the user record in UMS. The User Management Service uses this
+// marker to reject subsequent AD/SAML sync writes that would overwrite the manually-set
+// name. This protects users whose IdP has incorrect or stale attribute mappings from having
+// their name reverted every time they log in via SSO.
+//
+// **No org context required**: The update applies globally to the user record, regardless
+// of which org they are editing from. The change is reflected in all org contexts.
+//
+// **Response**: Returns 200 OK with the updated profile on success.
 func (c *Client) IamUserProfileUpdate(ctx context.Context, body IamUserProfileUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamUserProfileUpdateRequest(c.Server, body)
 	if err != nil {
@@ -2758,6 +3477,11 @@ func (c *Client) IamUserProfileUpdate(ctx context.Context, body IamUserProfileUp
 	return c.Client.Do(req)
 }
 
+// IamUserSettingBlobRetriveGetUrl Generates a signed URL to retrieve a user settings object from a specified key, which may represent a page ID, a combination of page ID and prefix ID, or another identifier for accessing user-specific settings
+//
+// OpenAPI documentation:
+//
+// Retrieves a signed URL to access a user settings object associated with a specified key, which may represent a page ID, a combination of page ID and prefix ID, or another identifier.
 func (c *Client) IamUserSettingBlobRetriveGetUrl(ctx context.Context, params *IamUserSettingBlobRetriveGetUrlParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamUserSettingBlobRetriveGetUrlRequest(c.Server, params)
 	if err != nil {
@@ -2770,6 +3494,11 @@ func (c *Client) IamUserSettingBlobRetriveGetUrl(ctx context.Context, params *Ia
 	return c.Client.Do(req)
 }
 
+// IamUserSettingBlobRetrivePutUrlWithBody Generates a signed URL to store a user settings object at a specified key, which may represent a page ID or a combination of page ID and prefix ID, used for retrieving user-specific settings.
+//
+// OpenAPI documentation:
+//
+// Retrieves a signed URL for saving a user settings object at a specified key, which may represent a page ID, a combination of page ID and prefix ID, or another identifier for user-specific settings.
 func (c *Client) IamUserSettingBlobRetrivePutUrlWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamUserSettingBlobRetrivePutUrlRequestWithBody(c.Server, contentType, body)
 	if err != nil {
@@ -2782,6 +3511,11 @@ func (c *Client) IamUserSettingBlobRetrivePutUrlWithBody(ctx context.Context, co
 	return c.Client.Do(req)
 }
 
+// IamUserSettingBlobRetrivePutUrl Generates a signed URL to store a user settings object at a specified key, which may represent a page ID or a combination of page ID and prefix ID, used for retrieving user-specific settings.
+//
+// OpenAPI documentation:
+//
+// Retrieves a signed URL for saving a user settings object at a specified key, which may represent a page ID, a combination of page ID and prefix ID, or another identifier for user-specific settings.
 func (c *Client) IamUserSettingBlobRetrivePutUrl(ctx context.Context, body IamUserSettingBlobRetrivePutUrlJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamUserSettingBlobRetrivePutUrlRequest(c.Server, body)
 	if err != nil {
@@ -2794,6 +3528,11 @@ func (c *Client) IamUserSettingBlobRetrivePutUrl(ctx context.Context, body IamUs
 	return c.Client.Do(req)
 }
 
+// IamUserMembershipsIndex Index a user's organizations
+//
+// OpenAPI documentation:
+//
+// Returns the list of organizations that the user belongs to.
 func (c *Client) IamUserMembershipsIndex(ctx context.Context, id int, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamUserMembershipsIndexRequest(c.Server, id)
 	if err != nil {
@@ -2806,6 +3545,11 @@ func (c *Client) IamUserMembershipsIndex(ctx context.Context, id int, reqEditors
 	return c.Client.Do(req)
 }
 
+// IamUserMembershipsShowPrivilegesReport Show a user's privileges report
+//
+// OpenAPI documentation:
+//
+// Returns a detailed report of the user's privileges across requested scopes (organizations and projects). This allows a user to discover what privileges they have been granted through various roles across different scopes.
 func (c *Client) IamUserMembershipsShowPrivilegesReport(ctx context.Context, id int, params *IamUserMembershipsShowPrivilegesReportParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamUserMembershipsShowPrivilegesReportRequest(c.Server, id, params)
 	if err != nil {
@@ -2818,6 +3562,11 @@ func (c *Client) IamUserMembershipsShowPrivilegesReport(ctx context.Context, id 
 	return c.Client.Do(req)
 }
 
+// IamUserMembershipsIndexProjects Index a user's projects
+//
+// OpenAPI documentation:
+//
+// Returns the list of projects that the user belongs to.
 func (c *Client) IamUserMembershipsIndexProjects(ctx context.Context, id int, params *IamUserMembershipsIndexProjectsParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamUserMembershipsIndexProjectsRequest(c.Server, id, params)
 	if err != nil {
@@ -2830,6 +3579,11 @@ func (c *Client) IamUserMembershipsIndexProjects(ctx context.Context, id int, pa
 	return c.Client.Do(req)
 }
 
+// IamMSPCustomerIndex Index an MSP's customers
+//
+// OpenAPI documentation:
+//
+// Index a managed service provider's list of customer tenants.
 func (c *Client) IamMSPCustomerIndex(ctx context.Context, orgId int, params *IamMSPCustomerIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamMSPCustomerIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -2842,6 +3596,11 @@ func (c *Client) IamMSPCustomerIndex(ctx context.Context, orgId int, params *Iam
 	return c.Client.Do(req)
 }
 
+// IamMSPCustomerCreateWithBody Create a new MSP customer
+//
+// OpenAPI documentation:
+//
+// Create provisions a new customer tenant for a managed service provider.
 func (c *Client) IamMSPCustomerCreateWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamMSPCustomerCreateRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -2854,6 +3613,11 @@ func (c *Client) IamMSPCustomerCreateWithBody(ctx context.Context, orgId int, co
 	return c.Client.Do(req)
 }
 
+// IamMSPCustomerCreate Create a new MSP customer
+//
+// OpenAPI documentation:
+//
+// Create provisions a new customer tenant for a managed service provider.
 func (c *Client) IamMSPCustomerCreate(ctx context.Context, orgId int, body IamMSPCustomerCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamMSPCustomerCreateRequest(c.Server, orgId, body)
 	if err != nil {
@@ -2866,6 +3630,11 @@ func (c *Client) IamMSPCustomerCreate(ctx context.Context, orgId int, body IamMS
 	return c.Client.Do(req)
 }
 
+// IamMSPCustomerTagIndexCustomers Index an MSP's customers based on tag filter
+//
+// OpenAPI documentation:
+//
+// Index a managed service provider's customers based on tag(s).
 func (c *Client) IamMSPCustomerTagIndexCustomers(ctx context.Context, orgId int, params *IamMSPCustomerTagIndexCustomersParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamMSPCustomerTagIndexCustomersRequest(c.Server, orgId, params)
 	if err != nil {
@@ -2878,6 +3647,11 @@ func (c *Client) IamMSPCustomerTagIndexCustomers(ctx context.Context, orgId int,
 	return c.Client.Do(req)
 }
 
+// IamMSPCustomerDelete Delete an MSP's customer
+//
+// OpenAPI documentation:
+//
+// Delete removes a managed service provider's customer tenant, including all data and access to the tenant.
 func (c *Client) IamMSPCustomerDelete(ctx context.Context, orgId int, customerId int, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamMSPCustomerDeleteRequest(c.Server, orgId, customerId)
 	if err != nil {
@@ -2890,6 +3664,11 @@ func (c *Client) IamMSPCustomerDelete(ctx context.Context, orgId int, customerId
 	return c.Client.Do(req)
 }
 
+// IamMSPCustomerShow Index an MSP's customer
+//
+// OpenAPI documentation:
+//
+// Show details for a managed service provider's customer tenant.
 func (c *Client) IamMSPCustomerShow(ctx context.Context, orgId int, customerId int, params *IamMSPCustomerShowParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamMSPCustomerShowRequest(c.Server, orgId, customerId, params)
 	if err != nil {
@@ -2902,6 +3681,11 @@ func (c *Client) IamMSPCustomerShow(ctx context.Context, orgId int, customerId i
 	return c.Client.Do(req)
 }
 
+// IamMSPCustomerUpdateWithBody Update an MSP's customer
+//
+// OpenAPI documentation:
+//
+// Update modifies a managed service provider's customer tenant.
 func (c *Client) IamMSPCustomerUpdateWithBody(ctx context.Context, orgId int, customerId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamMSPCustomerUpdateRequestWithBody(c.Server, orgId, customerId, contentType, body)
 	if err != nil {
@@ -2914,6 +3698,11 @@ func (c *Client) IamMSPCustomerUpdateWithBody(ctx context.Context, orgId int, cu
 	return c.Client.Do(req)
 }
 
+// IamMSPCustomerUpdate Update an MSP's customer
+//
+// OpenAPI documentation:
+//
+// Update modifies a managed service provider's customer tenant.
 func (c *Client) IamMSPCustomerUpdate(ctx context.Context, orgId int, customerId int, body IamMSPCustomerUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamMSPCustomerUpdateRequest(c.Server, orgId, customerId, body)
 	if err != nil {
@@ -2926,6 +3715,11 @@ func (c *Client) IamMSPCustomerUpdate(ctx context.Context, orgId int, customerId
 	return c.Client.Do(req)
 }
 
+// IamMSPCustomerDomainVerify Verify an MSP's customer's IdP's domain
+//
+// OpenAPI documentation:
+//
+// Verify an MSP's customer's IdP's domain, which has already been verified in the MSP and registered in the customer org.
 func (c *Client) IamMSPCustomerDomainVerify(ctx context.Context, orgId int, customerId int, identityProviderId string, name string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamMSPCustomerDomainVerifyRequest(c.Server, orgId, customerId, identityProviderId, name)
 	if err != nil {
@@ -2938,6 +3732,11 @@ func (c *Client) IamMSPCustomerDomainVerify(ctx context.Context, orgId int, cust
 	return c.Client.Do(req)
 }
 
+// IamMSPCustomerTagShow Show the tags for an MSP's customer
+//
+// OpenAPI documentation:
+//
+// Show the tags for a managed service provider's customer tenant.
 func (c *Client) IamMSPCustomerTagShow(ctx context.Context, orgId int, customerId int, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamMSPCustomerTagShowRequest(c.Server, orgId, customerId)
 	if err != nil {
@@ -2950,6 +3749,11 @@ func (c *Client) IamMSPCustomerTagShow(ctx context.Context, orgId int, customerI
 	return c.Client.Do(req)
 }
 
+// IamMSPCustomerTagCreateWithBody Sets a tag on an MSP's customer
+//
+// OpenAPI documentation:
+//
+// Create sets a tag on a customer tenant for a managed service provider.
 func (c *Client) IamMSPCustomerTagCreateWithBody(ctx context.Context, orgId int, customerId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamMSPCustomerTagCreateRequestWithBody(c.Server, orgId, customerId, contentType, body)
 	if err != nil {
@@ -2962,6 +3766,11 @@ func (c *Client) IamMSPCustomerTagCreateWithBody(ctx context.Context, orgId int,
 	return c.Client.Do(req)
 }
 
+// IamMSPCustomerTagCreate Sets a tag on an MSP's customer
+//
+// OpenAPI documentation:
+//
+// Create sets a tag on a customer tenant for a managed service provider.
 func (c *Client) IamMSPCustomerTagCreate(ctx context.Context, orgId int, customerId int, body IamMSPCustomerTagCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamMSPCustomerTagCreateRequest(c.Server, orgId, customerId, body)
 	if err != nil {
@@ -2974,6 +3783,11 @@ func (c *Client) IamMSPCustomerTagCreate(ctx context.Context, orgId int, custome
 	return c.Client.Do(req)
 }
 
+// IamMSPCustomerTagDelete Delete a tag for an MSP's customer
+//
+// OpenAPI documentation:
+//
+// Delete removes a tag from the managed service provider's customer tenant.
 func (c *Client) IamMSPCustomerTagDelete(ctx context.Context, orgId int, customerId int, tag string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamMSPCustomerTagDeleteRequest(c.Server, orgId, customerId, tag)
 	if err != nil {
@@ -2986,6 +3800,14 @@ func (c *Client) IamMSPCustomerTagDelete(ctx context.Context, orgId int, custome
 	return c.Client.Do(req)
 }
 
+// IamMSPCustomerV2IndexV2 Index an MSP's customers (v2)
+//
+// OpenAPI documentation:
+//
+// Index a managed service provider's list of customer tenants.
+//
+// V2 API enhancements over v1:
+// * Includes numberOfCustomers field for each customer, showing the count of direct children
 func (c *Client) IamMSPCustomerV2IndexV2(ctx context.Context, orgId int, params *IamMSPCustomerV2IndexV2Params, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamMSPCustomerV2IndexV2Request(c.Server, orgId, params)
 	if err != nil {
@@ -2998,6 +3820,24 @@ func (c *Client) IamMSPCustomerV2IndexV2(ctx context.Context, orgId int, params 
 	return c.Client.Do(req)
 }
 
+// IamMSPCustomerV2CreateV2WithBody Create a new MSP customer (v2)
+//
+// OpenAPI documentation:
+//
+// Create provisions a new customer tenant for a managed service provider.
+//
+// This endpoint creates a new customer organization under the specified MSP parent organization.
+// The newly created organization is immediately available and functional. Owners specified in the request
+// are granted administrator access to the new customer organization.
+//
+// V2 API enhancements over v1:
+// * Validates MSP capability hierarchy constraints (max_depth, max_width) before creation
+// * Enforces hierarchy depth limits - prevents creating MSP children if parent's max_depth is 0
+// * Enforces hierarchy width limits - prevents creation if parent has reached max_width children
+// * Returns specific error codes for constraint violations to help diagnose issues
+//
+// Note: Capabilities granted to the customer organization must be a subset of the capabilities
+// available to the MSP parent organization.
 func (c *Client) IamMSPCustomerV2CreateV2WithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamMSPCustomerV2CreateV2RequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -3010,6 +3850,24 @@ func (c *Client) IamMSPCustomerV2CreateV2WithBody(ctx context.Context, orgId int
 	return c.Client.Do(req)
 }
 
+// IamMSPCustomerV2CreateV2 Create a new MSP customer (v2)
+//
+// OpenAPI documentation:
+//
+// Create provisions a new customer tenant for a managed service provider.
+//
+// This endpoint creates a new customer organization under the specified MSP parent organization.
+// The newly created organization is immediately available and functional. Owners specified in the request
+// are granted administrator access to the new customer organization.
+//
+// V2 API enhancements over v1:
+// * Validates MSP capability hierarchy constraints (max_depth, max_width) before creation
+// * Enforces hierarchy depth limits - prevents creating MSP children if parent's max_depth is 0
+// * Enforces hierarchy width limits - prevents creation if parent has reached max_width children
+// * Returns specific error codes for constraint violations to help diagnose issues
+//
+// Note: Capabilities granted to the customer organization must be a subset of the capabilities
+// available to the MSP parent organization.
 func (c *Client) IamMSPCustomerV2CreateV2(ctx context.Context, orgId int, body IamMSPCustomerV2CreateV2JSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamMSPCustomerV2CreateV2Request(c.Server, orgId, body)
 	if err != nil {
@@ -3022,6 +3880,28 @@ func (c *Client) IamMSPCustomerV2CreateV2(ctx context.Context, orgId int, body I
 	return c.Client.Do(req)
 }
 
+// IamMSPCustomerV2BulkCreateV2WithBody Bulk create MSP customers (v2)
+//
+// OpenAPI documentation:
+//
+// BulkCreate provisions multiple customer tenants for a managed service provider in a single request.
+// This operation is limited to 100 customers in a single request.
+// Individual customer creation attempts can succeed or fail independently. The response includes detailed
+// status information for each customer creation attempt, along with summary statistics.
+//
+// Use the optional 'status' query parameter to filter which results are included in the response:
+// - Without filter: returns all results (both successful and failed)
+// - status=success: returns only successfully created customers
+// - status=failed: returns only failed customer creation attempts
+//
+// V2 API enhancements over v1:
+// * Validates MSP capability hierarchy constraints (max_depth, max_width) for each customer during creation
+// * Enforces hierarchy depth limits - prevents creating MSP children if parent's max_depth is 0
+// * Enforces hierarchy width limits - prevents creation if parent has reached max_width children
+// * Returns specific error codes for constraint violations in individual results
+//
+// Note: Capabilities granted to each customer organization must be a subset of the capabilities
+// available to the MSP parent organization.
 func (c *Client) IamMSPCustomerV2BulkCreateV2WithBody(ctx context.Context, orgId int, params *IamMSPCustomerV2BulkCreateV2Params, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamMSPCustomerV2BulkCreateV2RequestWithBody(c.Server, orgId, params, contentType, body)
 	if err != nil {
@@ -3034,6 +3914,28 @@ func (c *Client) IamMSPCustomerV2BulkCreateV2WithBody(ctx context.Context, orgId
 	return c.Client.Do(req)
 }
 
+// IamMSPCustomerV2BulkCreateV2 Bulk create MSP customers (v2)
+//
+// OpenAPI documentation:
+//
+// BulkCreate provisions multiple customer tenants for a managed service provider in a single request.
+// This operation is limited to 100 customers in a single request.
+// Individual customer creation attempts can succeed or fail independently. The response includes detailed
+// status information for each customer creation attempt, along with summary statistics.
+//
+// Use the optional 'status' query parameter to filter which results are included in the response:
+// - Without filter: returns all results (both successful and failed)
+// - status=success: returns only successfully created customers
+// - status=failed: returns only failed customer creation attempts
+//
+// V2 API enhancements over v1:
+// * Validates MSP capability hierarchy constraints (max_depth, max_width) for each customer during creation
+// * Enforces hierarchy depth limits - prevents creating MSP children if parent's max_depth is 0
+// * Enforces hierarchy width limits - prevents creation if parent has reached max_width children
+// * Returns specific error codes for constraint violations in individual results
+//
+// Note: Capabilities granted to each customer organization must be a subset of the capabilities
+// available to the MSP parent organization.
 func (c *Client) IamMSPCustomerV2BulkCreateV2(ctx context.Context, orgId int, params *IamMSPCustomerV2BulkCreateV2Params, body IamMSPCustomerV2BulkCreateV2JSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamMSPCustomerV2BulkCreateV2Request(c.Server, orgId, params, body)
 	if err != nil {
@@ -3046,6 +3948,24 @@ func (c *Client) IamMSPCustomerV2BulkCreateV2(ctx context.Context, orgId int, pa
 	return c.Client.Do(req)
 }
 
+// IamMSPCustomerV2BulkDeleteV2WithBody Bulk delete MSP customers (v2)
+//
+// OpenAPI documentation:
+//
+// BulkDelete removes multiple managed service provider customer tenants in a single request.
+// This operation is limited to 100 customers in a single request.
+// Individual customer deletion attempts can succeed or fail independently. The response includes detailed
+// status information for each customer deletion attempt, along with summary statistics.
+//
+// Use the optional 'status' query parameter to filter which results are included in the response:
+// - Without filter: returns all results (both successful and failed)
+// - status=success: returns only successfully deleted customers
+// - status=failed: returns only failed customer deletion attempts
+//
+// V2 API enhancements over v1:
+// * Validates that each organization has no child organizations before deletion
+// * Returns specific error codes for constraint violations in individual results
+// * Allows partial success - some deletions may succeed while others fail
 func (c *Client) IamMSPCustomerV2BulkDeleteV2WithBody(ctx context.Context, orgId int, params *IamMSPCustomerV2BulkDeleteV2Params, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamMSPCustomerV2BulkDeleteV2RequestWithBody(c.Server, orgId, params, contentType, body)
 	if err != nil {
@@ -3058,6 +3978,24 @@ func (c *Client) IamMSPCustomerV2BulkDeleteV2WithBody(ctx context.Context, orgId
 	return c.Client.Do(req)
 }
 
+// IamMSPCustomerV2BulkDeleteV2 Bulk delete MSP customers (v2)
+//
+// OpenAPI documentation:
+//
+// BulkDelete removes multiple managed service provider customer tenants in a single request.
+// This operation is limited to 100 customers in a single request.
+// Individual customer deletion attempts can succeed or fail independently. The response includes detailed
+// status information for each customer deletion attempt, along with summary statistics.
+//
+// Use the optional 'status' query parameter to filter which results are included in the response:
+// - Without filter: returns all results (both successful and failed)
+// - status=success: returns only successfully deleted customers
+// - status=failed: returns only failed customer deletion attempts
+//
+// V2 API enhancements over v1:
+// * Validates that each organization has no child organizations before deletion
+// * Returns specific error codes for constraint violations in individual results
+// * Allows partial success - some deletions may succeed while others fail
 func (c *Client) IamMSPCustomerV2BulkDeleteV2(ctx context.Context, orgId int, params *IamMSPCustomerV2BulkDeleteV2Params, body IamMSPCustomerV2BulkDeleteV2JSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamMSPCustomerV2BulkDeleteV2Request(c.Server, orgId, params, body)
 	if err != nil {
@@ -3070,6 +4008,19 @@ func (c *Client) IamMSPCustomerV2BulkDeleteV2(ctx context.Context, orgId int, pa
 	return c.Client.Do(req)
 }
 
+// IamMSPCustomerV2DeleteV2 Delete an MSP's customer (v2)
+//
+// OpenAPI documentation:
+//
+// Delete removes a managed service provider's customer tenant, including all data and access to the tenant.
+//
+// V2 API enhancements over v1:
+// * Validates that the organization has no child organizations before deletion
+// * Requires bottom-up deletion strategy - child organizations must be deleted first
+// * Returns specific error code when deletion is blocked due to existing children
+//
+// Important: Organizations with child organizations cannot be deleted. You must delete all child
+// organizations first, starting from the deepest level of the hierarchy and working upward.
 func (c *Client) IamMSPCustomerV2DeleteV2(ctx context.Context, orgId int, customerId int, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamMSPCustomerV2DeleteV2Request(c.Server, orgId, customerId)
 	if err != nil {
@@ -3082,6 +4033,15 @@ func (c *Client) IamMSPCustomerV2DeleteV2(ctx context.Context, orgId int, custom
 	return c.Client.Do(req)
 }
 
+// IamMSPCustomerV2ShowV2 Show an MSP's customer (v2)
+//
+// OpenAPI documentation:
+//
+// Show details for a managed service provider's customer tenant.
+//
+// V2 API enhancements over v1:
+// * Includes numberOfCustomers field showing the count of direct children
+// * Added inUseByCustomers field in capabilities to indicate whether this capability is currently being used by any child customer organizations
 func (c *Client) IamMSPCustomerV2ShowV2(ctx context.Context, orgId int, customerId int, params *IamMSPCustomerV2ShowV2Params, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamMSPCustomerV2ShowV2Request(c.Server, orgId, customerId, params)
 	if err != nil {
@@ -3094,6 +4054,21 @@ func (c *Client) IamMSPCustomerV2ShowV2(ctx context.Context, orgId int, customer
 	return c.Client.Do(req)
 }
 
+// IamMSPCustomerV2UpdateV2WithBody Update an MSP's customer (v2)
+//
+// OpenAPI documentation:
+//
+// Update modifies a managed service provider's customer tenant.
+//
+// V2 API enhancements over v1:
+// * Validates MSP capability hierarchy constraints when adding or modifying MSP capability
+// * Prevents removal of capabilities if any child organizations currently have those capabilities
+// * Returns specific error codes indicating which constraints were violated
+// * Ensures hierarchy integrity is maintained across all updates
+//
+// Important: Capabilities can only be removed if no child organizations currently depend on them.
+// If you need to remove a capability that children have, you must first remove it from all children
+// or delete the child organizations.
 func (c *Client) IamMSPCustomerV2UpdateV2WithBody(ctx context.Context, orgId int, customerId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamMSPCustomerV2UpdateV2RequestWithBody(c.Server, orgId, customerId, contentType, body)
 	if err != nil {
@@ -3106,6 +4081,21 @@ func (c *Client) IamMSPCustomerV2UpdateV2WithBody(ctx context.Context, orgId int
 	return c.Client.Do(req)
 }
 
+// IamMSPCustomerV2UpdateV2 Update an MSP's customer (v2)
+//
+// OpenAPI documentation:
+//
+// Update modifies a managed service provider's customer tenant.
+//
+// V2 API enhancements over v1:
+// * Validates MSP capability hierarchy constraints when adding or modifying MSP capability
+// * Prevents removal of capabilities if any child organizations currently have those capabilities
+// * Returns specific error codes indicating which constraints were violated
+// * Ensures hierarchy integrity is maintained across all updates
+//
+// Important: Capabilities can only be removed if no child organizations currently depend on them.
+// If you need to remove a capability that children have, you must first remove it from all children
+// or delete the child organizations.
 func (c *Client) IamMSPCustomerV2UpdateV2(ctx context.Context, orgId int, customerId int, body IamMSPCustomerV2UpdateV2JSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamMSPCustomerV2UpdateV2Request(c.Server, orgId, customerId, body)
 	if err != nil {
@@ -3118,6 +4108,13 @@ func (c *Client) IamMSPCustomerV2UpdateV2(ctx context.Context, orgId int, custom
 	return c.Client.Do(req)
 }
 
+// IamSCIMGroupIndex Index an org's groups.
+//
+// OpenAPI documentation:
+//
+// Index returns a list of groups for an org.
+//
+// This API returns the members attribute as an empty array in index responses. To retrieve members, call GET /scim/v2/orgs/{orgId}/Groups/{id}.
 func (c *Client) IamSCIMGroupIndex(ctx context.Context, orgId int, params *IamSCIMGroupIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSCIMGroupIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -3130,6 +4127,11 @@ func (c *Client) IamSCIMGroupIndex(ctx context.Context, orgId int, params *IamSC
 	return c.Client.Do(req)
 }
 
+// IamSCIMGroupCreateWithBody Create a group in an org.
+//
+// OpenAPI documentation:
+//
+// Creates a new group in an org.
 func (c *Client) IamSCIMGroupCreateWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSCIMGroupCreateRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -3142,6 +4144,11 @@ func (c *Client) IamSCIMGroupCreateWithBody(ctx context.Context, orgId int, cont
 	return c.Client.Do(req)
 }
 
+// IamSCIMGroupCreate Create a group in an org.
+//
+// OpenAPI documentation:
+//
+// Creates a new group in an org.
 func (c *Client) IamSCIMGroupCreate(ctx context.Context, orgId int, body IamSCIMGroupCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSCIMGroupCreateRequest(c.Server, orgId, body)
 	if err != nil {
@@ -3154,6 +4161,11 @@ func (c *Client) IamSCIMGroupCreate(ctx context.Context, orgId int, body IamSCIM
 	return c.Client.Do(req)
 }
 
+// IamSCIMGroupDelete Delete a group.
+//
+// OpenAPI documentation:
+//
+// Delete removes a group from an org.
 func (c *Client) IamSCIMGroupDelete(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSCIMGroupDeleteRequest(c.Server, orgId, id)
 	if err != nil {
@@ -3166,6 +4178,11 @@ func (c *Client) IamSCIMGroupDelete(ctx context.Context, orgId int, id string, r
 	return c.Client.Do(req)
 }
 
+// IamSCIMGroupShow Shows a group's details.
+//
+// OpenAPI documentation:
+//
+// Shows the details of a group.
 func (c *Client) IamSCIMGroupShow(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSCIMGroupShowRequest(c.Server, orgId, id)
 	if err != nil {
@@ -3178,6 +4195,11 @@ func (c *Client) IamSCIMGroupShow(ctx context.Context, orgId int, id string, req
 	return c.Client.Do(req)
 }
 
+// IamSCIMGroupUpdateWithBody Update a group's attributes
+//
+// OpenAPI documentation:
+//
+// Update modifies a group's attributes in an org.
 func (c *Client) IamSCIMGroupUpdateWithBody(ctx context.Context, orgId int, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSCIMGroupUpdateRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -3190,6 +4212,11 @@ func (c *Client) IamSCIMGroupUpdateWithBody(ctx context.Context, orgId int, id s
 	return c.Client.Do(req)
 }
 
+// IamSCIMGroupUpdate Update a group's attributes
+//
+// OpenAPI documentation:
+//
+// Update modifies a group's attributes in an org.
 func (c *Client) IamSCIMGroupUpdate(ctx context.Context, orgId int, id string, body IamSCIMGroupUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSCIMGroupUpdateRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -3202,6 +4229,11 @@ func (c *Client) IamSCIMGroupUpdate(ctx context.Context, orgId int, id string, b
 	return c.Client.Do(req)
 }
 
+// IamSCIMGroupReplaceWithBody Replace a group's attributes
+//
+// OpenAPI documentation:
+//
+// Replaces a group's attributes in an org.
 func (c *Client) IamSCIMGroupReplaceWithBody(ctx context.Context, orgId int, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSCIMGroupReplaceRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -3214,6 +4246,11 @@ func (c *Client) IamSCIMGroupReplaceWithBody(ctx context.Context, orgId int, id 
 	return c.Client.Do(req)
 }
 
+// IamSCIMGroupReplace Replace a group's attributes
+//
+// OpenAPI documentation:
+//
+// Replaces a group's attributes in an org.
 func (c *Client) IamSCIMGroupReplace(ctx context.Context, orgId int, id string, body IamSCIMGroupReplaceJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSCIMGroupReplaceRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -3226,6 +4263,11 @@ func (c *Client) IamSCIMGroupReplace(ctx context.Context, orgId int, id string, 
 	return c.Client.Do(req)
 }
 
+// IamSCIMConfigIndexResourceTypes Returns a list of supported resource types for an org.
+//
+// OpenAPI documentation:
+//
+// Index returns a list of supported resource types for an org.
 func (c *Client) IamSCIMConfigIndexResourceTypes(ctx context.Context, orgId int, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSCIMConfigIndexResourceTypesRequest(c.Server, orgId)
 	if err != nil {
@@ -3238,6 +4280,11 @@ func (c *Client) IamSCIMConfigIndexResourceTypes(ctx context.Context, orgId int,
 	return c.Client.Do(req)
 }
 
+// IamSCIMConfigShowResourceType Shows a supported resource type for an org.
+//
+// OpenAPI documentation:
+//
+// Show returns a supported resource type for an org.
 func (c *Client) IamSCIMConfigShowResourceType(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSCIMConfigShowResourceTypeRequest(c.Server, orgId, id)
 	if err != nil {
@@ -3250,6 +4297,11 @@ func (c *Client) IamSCIMConfigShowResourceType(ctx context.Context, orgId int, i
 	return c.Client.Do(req)
 }
 
+// IamSCIMConfigIndexSchemas Returns a list of supported schemas for an org.
+//
+// OpenAPI documentation:
+//
+// Index returns a list of supported schemas for an org.
 func (c *Client) IamSCIMConfigIndexSchemas(ctx context.Context, orgId int, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSCIMConfigIndexSchemasRequest(c.Server, orgId)
 	if err != nil {
@@ -3262,6 +4314,11 @@ func (c *Client) IamSCIMConfigIndexSchemas(ctx context.Context, orgId int, reqEd
 	return c.Client.Do(req)
 }
 
+// IamSCIMConfigShowSchema Shows a supported schema for an org.
+//
+// OpenAPI documentation:
+//
+// Show returns a supported schema for an org.
 func (c *Client) IamSCIMConfigShowSchema(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSCIMConfigShowSchemaRequest(c.Server, orgId, id)
 	if err != nil {
@@ -3274,6 +4331,11 @@ func (c *Client) IamSCIMConfigShowSchema(ctx context.Context, orgId int, id stri
 	return c.Client.Do(req)
 }
 
+// IamSCIMConfigIndexServiceProviderConfig Index an org's service provider configuration
+//
+// OpenAPI documentation:
+//
+// Index returns a list of service provider configurations for an org.
 func (c *Client) IamSCIMConfigIndexServiceProviderConfig(ctx context.Context, orgId int, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSCIMConfigIndexServiceProviderConfigRequest(c.Server, orgId)
 	if err != nil {
@@ -3286,6 +4348,11 @@ func (c *Client) IamSCIMConfigIndexServiceProviderConfig(ctx context.Context, or
 	return c.Client.Do(req)
 }
 
+// IamSCIMUserIndex Index an org's users.
+//
+// OpenAPI documentation:
+//
+// Index returns a list of users for an org.
 func (c *Client) IamSCIMUserIndex(ctx context.Context, orgId int, params *IamSCIMUserIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSCIMUserIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -3298,6 +4365,11 @@ func (c *Client) IamSCIMUserIndex(ctx context.Context, orgId int, params *IamSCI
 	return c.Client.Do(req)
 }
 
+// IamSCIMUserCreateWithBody Create a user
+//
+// OpenAPI documentation:
+//
+// Creates a new user in an org.
 func (c *Client) IamSCIMUserCreateWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSCIMUserCreateRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -3310,6 +4382,11 @@ func (c *Client) IamSCIMUserCreateWithBody(ctx context.Context, orgId int, conte
 	return c.Client.Do(req)
 }
 
+// IamSCIMUserCreate Create a user
+//
+// OpenAPI documentation:
+//
+// Creates a new user in an org.
 func (c *Client) IamSCIMUserCreate(ctx context.Context, orgId int, body IamSCIMUserCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSCIMUserCreateRequest(c.Server, orgId, body)
 	if err != nil {
@@ -3322,6 +4399,11 @@ func (c *Client) IamSCIMUserCreate(ctx context.Context, orgId int, body IamSCIMU
 	return c.Client.Do(req)
 }
 
+// IamSCIMUserDelete Delete a user.
+//
+// OpenAPI documentation:
+//
+// Delete removes a user from an org.
 func (c *Client) IamSCIMUserDelete(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSCIMUserDeleteRequest(c.Server, orgId, id)
 	if err != nil {
@@ -3334,6 +4416,11 @@ func (c *Client) IamSCIMUserDelete(ctx context.Context, orgId int, id string, re
 	return c.Client.Do(req)
 }
 
+// IamSCIMUserShow Shows a user's details.
+//
+// OpenAPI documentation:
+//
+// Shows the details of a user.
 func (c *Client) IamSCIMUserShow(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSCIMUserShowRequest(c.Server, orgId, id)
 	if err != nil {
@@ -3346,6 +4433,11 @@ func (c *Client) IamSCIMUserShow(ctx context.Context, orgId int, id string, reqE
 	return c.Client.Do(req)
 }
 
+// IamSCIMUserUpdateWithBody Update a user's attributes
+//
+// OpenAPI documentation:
+//
+// Update modifies a user's attributes in an org.
 func (c *Client) IamSCIMUserUpdateWithBody(ctx context.Context, orgId int, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSCIMUserUpdateRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -3358,6 +4450,11 @@ func (c *Client) IamSCIMUserUpdateWithBody(ctx context.Context, orgId int, id st
 	return c.Client.Do(req)
 }
 
+// IamSCIMUserUpdate Update a user's attributes
+//
+// OpenAPI documentation:
+//
+// Update modifies a user's attributes in an org.
 func (c *Client) IamSCIMUserUpdate(ctx context.Context, orgId int, id string, body IamSCIMUserUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSCIMUserUpdateRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -3370,6 +4467,11 @@ func (c *Client) IamSCIMUserUpdate(ctx context.Context, orgId int, id string, bo
 	return c.Client.Do(req)
 }
 
+// IamSCIMUserReplaceWithBody Replace a user's attributes
+//
+// OpenAPI documentation:
+//
+// Replaces a user's attributes in an org.
 func (c *Client) IamSCIMUserReplaceWithBody(ctx context.Context, orgId int, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSCIMUserReplaceRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -3382,6 +4484,11 @@ func (c *Client) IamSCIMUserReplaceWithBody(ctx context.Context, orgId int, id s
 	return c.Client.Do(req)
 }
 
+// IamSCIMUserReplace Replace a user's attributes
+//
+// OpenAPI documentation:
+//
+// Replaces a user's attributes in an org.
 func (c *Client) IamSCIMUserReplace(ctx context.Context, orgId int, id string, body IamSCIMUserReplaceJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewIamSCIMUserReplaceRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -3395,6 +4502,12 @@ func (c *Client) IamSCIMUserReplace(ctx context.Context, orgId int, id string, b
 }
 
 // NewIamUserInvitationIndexRequest generates requests for IamUserInvitationIndex
+//
+// # NewIamUserInvitationIndexRequest Index user invitations
+//
+// OpenAPI documentation:
+//
+// Index all invitations belonging to a user.
 func NewIamUserInvitationIndexRequest(server string, params *IamUserInvitationIndexParams) (*http.Request, error) {
 	var err error
 
@@ -3461,6 +4574,12 @@ func NewIamUserInvitationIndexRequest(server string, params *IamUserInvitationIn
 }
 
 // NewIamUserInvitationShowRequest generates requests for IamUserInvitationShow
+//
+// # NewIamUserInvitationShowRequest Show an invitation
+//
+// OpenAPI documentation:
+//
+// Show an invitation belonging to a user.
 func NewIamUserInvitationShowRequest(server string, id string, params *IamUserInvitationShowParams) (*http.Request, error) {
 	var err error
 
@@ -3522,6 +4641,12 @@ func NewIamUserInvitationShowRequest(server string, id string, params *IamUserIn
 }
 
 // NewIamUserInvitationAcceptInvitationRequest generates requests for IamUserInvitationAcceptInvitation
+//
+// # NewIamUserInvitationAcceptInvitationRequest Accept an invitation
+//
+// OpenAPI documentation:
+//
+// Accept an invitation, granting access to the org which issues the invitation.
 func NewIamUserInvitationAcceptInvitationRequest(server string, id string) (*http.Request, error) {
 	var err error
 
@@ -3556,6 +4681,12 @@ func NewIamUserInvitationAcceptInvitationRequest(server string, id string) (*htt
 }
 
 // NewIamUserInvitationDeclineInvitationRequest generates requests for IamUserInvitationDeclineInvitation
+//
+// # NewIamUserInvitationDeclineInvitationRequest Decline an invitation
+//
+// OpenAPI documentation:
+//
+// Decline an invitation, which does not grant the user any access to the org that issues the invitation.
 func NewIamUserInvitationDeclineInvitationRequest(server string, id string) (*http.Request, error) {
 	var err error
 
@@ -3590,6 +4721,12 @@ func NewIamUserInvitationDeclineInvitationRequest(server string, id string) (*ht
 }
 
 // NewIamOrganizationShowRequest generates requests for IamOrganizationShow
+//
+// # NewIamOrganizationShowRequest Show an org
+//
+// OpenAPI documentation:
+//
+// Returns details for a specific org.
 func NewIamOrganizationShowRequest(server string, orgId int) (*http.Request, error) {
 	var err error
 
@@ -3624,6 +4761,12 @@ func NewIamOrganizationShowRequest(server string, orgId int) (*http.Request, err
 }
 
 // NewIamAccessPolicyIndexRequest generates requests for IamAccessPolicyIndex
+//
+// # NewIamAccessPolicyIndexRequest List all access policies for an organization
+//
+// OpenAPI documentation:
+//
+// List all access policies for an organization.
 func NewIamAccessPolicyIndexRequest(server string, orgId int, params *IamAccessPolicyIndexParams) (*http.Request, error) {
 	var err error
 
@@ -3697,6 +4840,12 @@ func NewIamAccessPolicyIndexRequest(server string, orgId int, params *IamAccessP
 }
 
 // NewIamAccessPolicyCreateRequest calls the generic IamAccessPolicyCreate builder with application/json body
+//
+// # NewIamAccessPolicyCreateRequest Create a new access policy
+//
+// OpenAPI documentation:
+//
+// Create a new access policy.
 func NewIamAccessPolicyCreateRequest(server string, orgId int, body IamAccessPolicyCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3708,6 +4857,12 @@ func NewIamAccessPolicyCreateRequest(server string, orgId int, body IamAccessPol
 }
 
 // NewIamAccessPolicyCreateRequestWithBody generates requests for IamAccessPolicyCreate with any type of body
+//
+// # NewIamAccessPolicyCreateRequestWithBody Create a new access policy
+//
+// OpenAPI documentation:
+//
+// Create a new access policy.
 func NewIamAccessPolicyCreateRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3744,6 +4899,12 @@ func NewIamAccessPolicyCreateRequestWithBody(server string, orgId int, contentTy
 }
 
 // NewIamAccessPolicyGetUserAccessPoliciesRequest generates requests for IamAccessPolicyGetUserAccessPolicies
+//
+// # NewIamAccessPolicyGetUserAccessPoliciesRequest Get all access policies for a specific user
+//
+// OpenAPI documentation:
+//
+// Retrieve all access policies for a specific user based on their group memberships. Only returns policies with DataAccess permissions.
 func NewIamAccessPolicyGetUserAccessPoliciesRequest(server string, orgId int, userId int, params *IamAccessPolicyGetUserAccessPoliciesParams) (*http.Request, error) {
 	var err error
 
@@ -3812,6 +4973,12 @@ func NewIamAccessPolicyGetUserAccessPoliciesRequest(server string, orgId int, us
 }
 
 // NewIamAccessPolicyDeleteRequest generates requests for IamAccessPolicyDelete
+//
+// # NewIamAccessPolicyDeleteRequest delete Access Policy
+//
+// OpenAPI documentation:
+//
+// Delete an access policy.
 func NewIamAccessPolicyDeleteRequest(server string, orgId int, accessPolicyId string) (*http.Request, error) {
 	var err error
 
@@ -3853,6 +5020,12 @@ func NewIamAccessPolicyDeleteRequest(server string, orgId int, accessPolicyId st
 }
 
 // NewIamAccessPolicyShowRequest generates requests for IamAccessPolicyShow
+//
+// NewIamAccessPolicyShowRequest Get an access policy by ID.
+//
+// OpenAPI documentation:
+//
+// Get an access policy by ID
 func NewIamAccessPolicyShowRequest(server string, orgId int, accessPolicyId string, params *IamAccessPolicyShowParams) (*http.Request, error) {
 	var err error
 
@@ -3921,6 +5094,12 @@ func NewIamAccessPolicyShowRequest(server string, orgId int, accessPolicyId stri
 }
 
 // NewIamAccessPolicyUpdateRequest calls the generic IamAccessPolicyUpdate builder with application/json body
+//
+// # NewIamAccessPolicyUpdateRequest Update an access policy
+//
+// OpenAPI documentation:
+//
+// Update an access policy.
 func NewIamAccessPolicyUpdateRequest(server string, orgId int, accessPolicyId string, body IamAccessPolicyUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3932,6 +5111,12 @@ func NewIamAccessPolicyUpdateRequest(server string, orgId int, accessPolicyId st
 }
 
 // NewIamAccessPolicyUpdateRequestWithBody generates requests for IamAccessPolicyUpdate with any type of body
+//
+// # NewIamAccessPolicyUpdateRequestWithBody Update an access policy
+//
+// OpenAPI documentation:
+//
+// Update an access policy.
 func NewIamAccessPolicyUpdateRequestWithBody(server string, orgId int, accessPolicyId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3975,6 +5160,12 @@ func NewIamAccessPolicyUpdateRequestWithBody(server string, orgId int, accessPol
 }
 
 // NewIamAccessRuleIndexRequest generates requests for IamAccessRuleIndex
+//
+// # NewIamAccessRuleIndexRequest List access rules
+//
+// OpenAPI documentation:
+//
+// Retrieve an organization's access rules.
 func NewIamAccessRuleIndexRequest(server string, orgId int, params *IamAccessRuleIndexParams) (*http.Request, error) {
 	var err error
 
@@ -4048,6 +5239,12 @@ func NewIamAccessRuleIndexRequest(server string, orgId int, params *IamAccessRul
 }
 
 // NewIamAccessRuleGrantRequest calls the generic IamAccessRuleGrant builder with application/json body
+//
+// # NewIamAccessRuleGrantRequest Create an access rule
+//
+// OpenAPI documentation:
+//
+// Idempotently creates an access rule.
 func NewIamAccessRuleGrantRequest(server string, orgId int, body IamAccessRuleGrantJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -4059,6 +5256,12 @@ func NewIamAccessRuleGrantRequest(server string, orgId int, body IamAccessRuleGr
 }
 
 // NewIamAccessRuleGrantRequestWithBody generates requests for IamAccessRuleGrant with any type of body
+//
+// # NewIamAccessRuleGrantRequestWithBody Create an access rule
+//
+// OpenAPI documentation:
+//
+// Idempotently creates an access rule.
 func NewIamAccessRuleGrantRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -4095,6 +5298,12 @@ func NewIamAccessRuleGrantRequestWithBody(server string, orgId int, contentType 
 }
 
 // NewIamAccessRuleRevokeRequest calls the generic IamAccessRuleRevoke builder with application/json body
+//
+// # NewIamAccessRuleRevokeRequest Remove an access rule
+//
+// OpenAPI documentation:
+//
+// Idempotently deletes an access rule.
 func NewIamAccessRuleRevokeRequest(server string, orgId int, body IamAccessRuleRevokeJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -4106,6 +5315,12 @@ func NewIamAccessRuleRevokeRequest(server string, orgId int, body IamAccessRuleR
 }
 
 // NewIamAccessRuleRevokeRequestWithBody generates requests for IamAccessRuleRevoke with any type of body
+//
+// # NewIamAccessRuleRevokeRequestWithBody Remove an access rule
+//
+// OpenAPI documentation:
+//
+// Idempotently deletes an access rule.
 func NewIamAccessRuleRevokeRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -4142,6 +5357,29 @@ func NewIamAccessRuleRevokeRequestWithBody(server string, orgId int, contentType
 }
 
 // NewIamAPIEventIndexRequest generates requests for IamAPIEventIndex
+//
+// # NewIamAPIEventIndexRequest Index an org's API events
+//
+// OpenAPI documentation:
+//
+// Index returns a collection of API events which occurred within an organization, ordered from oldest
+// to newest.
+//
+// ### Pagination
+//
+// If the "filter" expression includes an end timestamp (e.g. "timestamp le {date}"), this endpoint will return a
+// paginated list of events which occurred before the end timestamp. After all events matching the filter have been
+// returned, the response will not include a "nextPage" attribute. However, if the request does not include a filter
+// expression or the filter expression does not set an end timestamp, then an empty page indicates that all available
+// events have been read. In this case, responses will continue to include a "nextPage" attribute to allow the reader
+// to keep their place while polling for new events.
+//
+// Standard Flexera [rate limits](https://developer.flexera.com/docs/page/rate-limiting) apply.
+//
+// ### Retention
+//
+// By default, API events are retained for 3 months. Events older than 3 months will not be returned by this API. To request
+// a longer retention policy, please contact Flexera Customer Support.
 func NewIamAPIEventIndexRequest(server string, orgId int, params *IamAPIEventIndexParams) (*http.Request, error) {
 	var err error
 
@@ -4227,6 +5465,12 @@ func NewIamAPIEventIndexRequest(server string, orgId int, params *IamAPIEventInd
 }
 
 // NewIamCapabilityIndexRequest generates requests for IamCapabilityIndex
+//
+// # NewIamCapabilityIndexRequest Index an org's capabilities
+//
+// OpenAPI documentation:
+//
+// Index returns a list of Capabilities to which an org has access.
 func NewIamCapabilityIndexRequest(server string, orgId int, params *IamCapabilityIndexParams) (*http.Request, error) {
 	var err error
 
@@ -4288,6 +5532,12 @@ func NewIamCapabilityIndexRequest(server string, orgId int, params *IamCapabilit
 }
 
 // NewIamCapabilityShowRequest generates requests for IamCapabilityShow
+//
+// # NewIamCapabilityShowRequest Show an org's capability
+//
+// OpenAPI documentation:
+//
+// Show an org's access to a capability.
 func NewIamCapabilityShowRequest(server string, orgId int, capabilityName string, params *IamCapabilityShowParams) (*http.Request, error) {
 	var err error
 
@@ -4356,6 +5606,30 @@ func NewIamCapabilityShowRequest(server string, orgId int, capabilityName string
 }
 
 // NewIamContractsIndexRequest generates requests for IamContractsIndex
+//
+// # NewIamContractsIndexRequest Index an org's contracts
+//
+// OpenAPI documentation:
+//
+// Retrieve a list of contracts with the following filtering options:
+//
+//   - **Only orgId**:
+//
+//   - Returns all contracts where orgId is either initiator or target
+//
+//   - **init and target parameters**:
+//
+//   - If both init and target are provided → returns only contracts between those two organizations.
+//
+//   - If only target is provided → returns contracts between orgId (as initiator) and the target.
+//
+//   - If only init is provided → returns contracts between orgId (as target) and the init.
+//
+//   - **latest_only parameter**:
+//
+//   - When set to true with init or target  → returns only the most recent contract between those two orgs.
+//
+//   - When set to true with only orgId → returns the latest contract for each pair involving that org.
 func NewIamContractsIndexRequest(server string, orgId string, params *IamContractsIndexParams) (*http.Request, error) {
 	var err error
 
@@ -4453,6 +5727,12 @@ func NewIamContractsIndexRequest(server string, orgId string, params *IamContrac
 }
 
 // NewIamContractsCreateRequest calls the generic IamContractsCreate builder with application/json body
+//
+// # NewIamContractsCreateRequest Creates a contract
+//
+// OpenAPI documentation:
+//
+// Creates a new contract between two organizations. if there is an existing contract between the two organizations, it will be updated
 func NewIamContractsCreateRequest(server string, orgId string, body IamContractsCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -4464,6 +5744,12 @@ func NewIamContractsCreateRequest(server string, orgId string, body IamContracts
 }
 
 // NewIamContractsCreateRequestWithBody generates requests for IamContractsCreate with any type of body
+//
+// # NewIamContractsCreateRequestWithBody Creates a contract
+//
+// OpenAPI documentation:
+//
+// Creates a new contract between two organizations. if there is an existing contract between the two organizations, it will be updated
 func NewIamContractsCreateRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -4500,6 +5786,12 @@ func NewIamContractsCreateRequestWithBody(server string, orgId string, contentTy
 }
 
 // NewIamContractsDeleteRequest generates requests for IamContractsDelete
+//
+// # NewIamContractsDeleteRequest Deletes a contract
+//
+// OpenAPI documentation:
+//
+// Delete a contract
 func NewIamContractsDeleteRequest(server string, orgId string, id int) (*http.Request, error) {
 	var err error
 
@@ -4541,6 +5833,12 @@ func NewIamContractsDeleteRequest(server string, orgId string, id int) (*http.Re
 }
 
 // NewIamContractsShowRequest generates requests for IamContractsShow
+//
+// # NewIamContractsShowRequest Shows an org's contract details
+//
+// OpenAPI documentation:
+//
+// Shows a single contract
 func NewIamContractsShowRequest(server string, orgId string, id int, params *IamContractsShowParams) (*http.Request, error) {
 	var err error
 
@@ -4609,6 +5907,12 @@ func NewIamContractsShowRequest(server string, orgId string, id int, params *Iam
 }
 
 // NewIamContractsUpdateRequest calls the generic IamContractsUpdate builder with application/json body
+//
+// # NewIamContractsUpdateRequest Updates the last seen date of the contract
+//
+// OpenAPI documentation:
+//
+// Updates the last seen date of the contract
 func NewIamContractsUpdateRequest(server string, orgId string, id int, body IamContractsUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -4620,6 +5924,12 @@ func NewIamContractsUpdateRequest(server string, orgId string, id int, body IamC
 }
 
 // NewIamContractsUpdateRequestWithBody generates requests for IamContractsUpdate with any type of body
+//
+// # NewIamContractsUpdateRequestWithBody Updates the last seen date of the contract
+//
+// OpenAPI documentation:
+//
+// Updates the last seen date of the contract
 func NewIamContractsUpdateRequestWithBody(server string, orgId string, id int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -4663,6 +5973,12 @@ func NewIamContractsUpdateRequestWithBody(server string, orgId string, id int, c
 }
 
 // NewIamContractsActivationRequest calls the generic IamContractsActivation builder with application/json body
+//
+// # NewIamContractsActivationRequest Enable or disable a contract
+//
+// OpenAPI documentation:
+//
+// Enable or disable a contract
 func NewIamContractsActivationRequest(server string, orgId string, id int, body IamContractsActivationJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -4674,6 +5990,12 @@ func NewIamContractsActivationRequest(server string, orgId string, id int, body 
 }
 
 // NewIamContractsActivationRequestWithBody generates requests for IamContractsActivation with any type of body
+//
+// # NewIamContractsActivationRequestWithBody Enable or disable a contract
+//
+// OpenAPI documentation:
+//
+// Enable or disable a contract
 func NewIamContractsActivationRequestWithBody(server string, orgId string, id int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -4717,6 +6039,12 @@ func NewIamContractsActivationRequestWithBody(server string, orgId string, id in
 }
 
 // NewIamCustomizationTypeIndexRequest generates requests for IamCustomizationTypeIndex
+//
+// # NewIamCustomizationTypeIndexRequest Returns types of customizations that are available to an org
+//
+// OpenAPI documentation:
+//
+// Get available customization types.
 func NewIamCustomizationTypeIndexRequest(server string, orgId int, params *IamCustomizationTypeIndexParams) (*http.Request, error) {
 	var err error
 
@@ -4802,6 +6130,12 @@ func NewIamCustomizationTypeIndexRequest(server string, orgId int, params *IamCu
 }
 
 // NewIamCustomizationTypeShowRequest generates requests for IamCustomizationTypeShow
+//
+// # NewIamCustomizationTypeShowRequest Returns a specific customization type
+//
+// OpenAPI documentation:
+//
+// Get one available customization type.
 func NewIamCustomizationTypeShowRequest(server string, orgId int, id string, params *IamCustomizationTypeShowParams) (*http.Request, error) {
 	var err error
 
@@ -4870,6 +6204,12 @@ func NewIamCustomizationTypeShowRequest(server string, orgId int, id string, par
 }
 
 // NewIamCustomizationIndexRequest generates requests for IamCustomizationIndex
+//
+// # NewIamCustomizationIndexRequest Index customizations which have been applied to an org
+//
+// OpenAPI documentation:
+//
+// Index customizations for an org. Returns the org's own customizations merged with any inheritable customizations from the parent org (partner or MSP), where the child's own values always take precedence. Parent customizations are only included when shouldInherit is true (or unset) on the parent's record. Results are sorted by id and support pagination.
 func NewIamCustomizationIndexRequest(server string, orgId int, params *IamCustomizationIndexParams) (*http.Request, error) {
 	var err error
 
@@ -4955,6 +6295,12 @@ func NewIamCustomizationIndexRequest(server string, orgId int, params *IamCustom
 }
 
 // NewIamCustomizationUpdateRequest calls the generic IamCustomizationUpdate builder with application/json body
+//
+// # NewIamCustomizationUpdateRequest Creates, updates, or removes a number of customizations
+//
+// OpenAPI documentation:
+//
+// Updates this org's customizations. Provide only the items to change: one of urlValue, stringValue, integerValue, or booleanValue creates or updates the customization; omitting all value fields and omitting shouldInherit removes it; shouldInherit can only be modified when providing a value field; omitting shouldInherit leaves it unchanged.
 func NewIamCustomizationUpdateRequest(server string, orgId int, body IamCustomizationUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -4966,6 +6312,12 @@ func NewIamCustomizationUpdateRequest(server string, orgId int, body IamCustomiz
 }
 
 // NewIamCustomizationUpdateRequestWithBody generates requests for IamCustomizationUpdate with any type of body
+//
+// # NewIamCustomizationUpdateRequestWithBody Creates, updates, or removes a number of customizations
+//
+// OpenAPI documentation:
+//
+// Updates this org's customizations. Provide only the items to change: one of urlValue, stringValue, integerValue, or booleanValue creates or updates the customization; omitting all value fields and omitting shouldInherit removes it; shouldInherit can only be modified when providing a value field; omitting shouldInherit leaves it unchanged.
 func NewIamCustomizationUpdateRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -5002,6 +6354,12 @@ func NewIamCustomizationUpdateRequestWithBody(server string, orgId int, contentT
 }
 
 // NewIamCustomizationShowRequest generates requests for IamCustomizationShow
+//
+// # NewIamCustomizationShowRequest Show an org's customization
+//
+// OpenAPI documentation:
+//
+// Returns the effective customization for an org. If the org has its own value, that is returned (source: "child"). If the org has no value but a parent org (partner or MSP) has one with shouldInherit=true (or unset), the parent's value is returned (source: "parent"). Returns 404 if no effective value exists for the org (no child override and no inheritable parent value).
 func NewIamCustomizationShowRequest(server string, orgId int, id string, params *IamCustomizationShowParams) (*http.Request, error) {
 	var err error
 
@@ -5070,6 +6428,29 @@ func NewIamCustomizationShowRequest(server string, orgId int, id string, params 
 }
 
 // NewIamEventIndexRequest generates requests for IamEventIndex
+//
+// # NewIamEventIndexRequest Index an org's events
+//
+// OpenAPI documentation:
+//
+// Index returns a collection of events which occurred within an organization, ordered from oldest to
+// newest.
+//
+// ### Pagination
+//
+// If the "filter" expression includes an end timestamp (e.g. "timestamp le {date}"), this endpoint will return a
+// paginated list of events which occurred before the end timestamp. After all events matching the filter have been
+// returned, the response will not include a "nextPage" attribute. However, if the request does not include a filter
+// expression or the filter expression does not set an end timestamp, then an empty page indicates that all available
+// events have been read. In this case, responses will continue to include a "nextPage" attribute to allow the reader
+// to keep their place while polling for new events.
+//
+// Standard Flexera [rate limits](https://developer.flexera.com/docs/page/rate-limiting) apply.
+//
+// ### Retention
+//
+// By default, events are retained for 3 months. Events older than 3 months will not be returned by this API. To request
+// a longer retention policy, please contact Flexera Customer Support.
 func NewIamEventIndexRequest(server string, orgId int, params *IamEventIndexParams) (*http.Request, error) {
 	var err error
 
@@ -5155,6 +6536,12 @@ func NewIamEventIndexRequest(server string, orgId int, params *IamEventIndexPara
 }
 
 // NewIamGroupIndexRequest generates requests for IamGroupIndex
+//
+// # NewIamGroupIndexRequest Index an org's groups
+//
+// OpenAPI documentation:
+//
+// Lists all Groups in an Org.
 func NewIamGroupIndexRequest(server string, orgId int, params *IamGroupIndexParams) (*http.Request, error) {
 	var err error
 
@@ -5216,6 +6603,12 @@ func NewIamGroupIndexRequest(server string, orgId int, params *IamGroupIndexPara
 }
 
 // NewIamGroupCreateRequest calls the generic IamGroupCreate builder with application/json body
+//
+// # NewIamGroupCreateRequest Create an org's group
+//
+// OpenAPI documentation:
+//
+// Creates a new Group in an Org.
 func NewIamGroupCreateRequest(server string, orgId int, body IamGroupCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -5227,6 +6620,12 @@ func NewIamGroupCreateRequest(server string, orgId int, body IamGroupCreateJSONR
 }
 
 // NewIamGroupCreateRequestWithBody generates requests for IamGroupCreate with any type of body
+//
+// # NewIamGroupCreateRequestWithBody Create an org's group
+//
+// OpenAPI documentation:
+//
+// Creates a new Group in an Org.
 func NewIamGroupCreateRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -5263,6 +6662,12 @@ func NewIamGroupCreateRequestWithBody(server string, orgId int, contentType stri
 }
 
 // NewIamGroupMembershipIndexRequest generates requests for IamGroupMembershipIndex
+//
+// # NewIamGroupMembershipIndexRequest Index user memberships of a group in an organization
+//
+// OpenAPI documentation:
+//
+// Lists user memberships of a group in an organization.
 func NewIamGroupMembershipIndexRequest(server string, orgId int, groupId int, params *IamGroupMembershipIndexParams) (*http.Request, error) {
 	var err error
 
@@ -5331,6 +6736,12 @@ func NewIamGroupMembershipIndexRequest(server string, orgId int, groupId int, pa
 }
 
 // NewIamGroupMembershipCreateRequest calls the generic IamGroupMembershipCreate builder with application/json body
+//
+// # NewIamGroupMembershipCreateRequest Add users to a group
+//
+// OpenAPI documentation:
+//
+// Add users to a group.
 func NewIamGroupMembershipCreateRequest(server string, orgId int, groupId int, body IamGroupMembershipCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -5342,6 +6753,12 @@ func NewIamGroupMembershipCreateRequest(server string, orgId int, groupId int, b
 }
 
 // NewIamGroupMembershipCreateRequestWithBody generates requests for IamGroupMembershipCreate with any type of body
+//
+// # NewIamGroupMembershipCreateRequestWithBody Add users to a group
+//
+// OpenAPI documentation:
+//
+// Add users to a group.
 func NewIamGroupMembershipCreateRequestWithBody(server string, orgId int, groupId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -5385,6 +6802,12 @@ func NewIamGroupMembershipCreateRequestWithBody(server string, orgId int, groupI
 }
 
 // NewIamGroupMembershipReplaceRequest calls the generic IamGroupMembershipReplace builder with application/json body
+//
+// # NewIamGroupMembershipReplaceRequest Replace users in a group
+//
+// OpenAPI documentation:
+//
+// Replaces the full user membership set of a group. Any existing users not in userIds are removed.
 func NewIamGroupMembershipReplaceRequest(server string, orgId int, groupId int, body IamGroupMembershipReplaceJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -5396,6 +6819,12 @@ func NewIamGroupMembershipReplaceRequest(server string, orgId int, groupId int, 
 }
 
 // NewIamGroupMembershipReplaceRequestWithBody generates requests for IamGroupMembershipReplace with any type of body
+//
+// # NewIamGroupMembershipReplaceRequestWithBody Replace users in a group
+//
+// OpenAPI documentation:
+//
+// Replaces the full user membership set of a group. Any existing users not in userIds are removed.
 func NewIamGroupMembershipReplaceRequestWithBody(server string, orgId int, groupId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -5439,6 +6868,12 @@ func NewIamGroupMembershipReplaceRequestWithBody(server string, orgId int, group
 }
 
 // NewIamGroupMembershipDeleteRequest generates requests for IamGroupMembershipDelete
+//
+// # NewIamGroupMembershipDeleteRequest Delete user membership of a group
+//
+// OpenAPI documentation:
+//
+// Delete user membership of a group.
 func NewIamGroupMembershipDeleteRequest(server string, orgId int, groupId int, id string) (*http.Request, error) {
 	var err error
 
@@ -5487,6 +6922,12 @@ func NewIamGroupMembershipDeleteRequest(server string, orgId int, groupId int, i
 }
 
 // NewIamGroupDeleteRequest generates requests for IamGroupDelete
+//
+// # NewIamGroupDeleteRequest Delete an org's group
+//
+// OpenAPI documentation:
+//
+// Delete removes an org's group
 func NewIamGroupDeleteRequest(server string, orgId int, id int) (*http.Request, error) {
 	var err error
 
@@ -5528,6 +6969,12 @@ func NewIamGroupDeleteRequest(server string, orgId int, id int) (*http.Request, 
 }
 
 // NewIamGroupShowRequest generates requests for IamGroupShow
+//
+// # NewIamGroupShowRequest Show an org's group
+//
+// OpenAPI documentation:
+//
+// Shows a single Group in an Org.
 func NewIamGroupShowRequest(server string, orgId int, id int, params *IamGroupShowParams) (*http.Request, error) {
 	var err error
 
@@ -5596,6 +7043,12 @@ func NewIamGroupShowRequest(server string, orgId int, id int, params *IamGroupSh
 }
 
 // NewIamGroupUpdateRequest calls the generic IamGroupUpdate builder with application/json body
+//
+// # NewIamGroupUpdateRequest Update an org's group
+//
+// OpenAPI documentation:
+//
+// Updates an existing Group in an Org.
 func NewIamGroupUpdateRequest(server string, orgId int, id int, body IamGroupUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -5607,6 +7060,12 @@ func NewIamGroupUpdateRequest(server string, orgId int, id int, body IamGroupUpd
 }
 
 // NewIamGroupUpdateRequestWithBody generates requests for IamGroupUpdate with any type of body
+//
+// # NewIamGroupUpdateRequestWithBody Update an org's group
+//
+// OpenAPI documentation:
+//
+// Updates an existing Group in an Org.
 func NewIamGroupUpdateRequestWithBody(server string, orgId int, id int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -5650,6 +7109,12 @@ func NewIamGroupUpdateRequestWithBody(server string, orgId int, id int, contentT
 }
 
 // NewIamSAML2SingleIdentityProviderShowRequest generates requests for IamSAML2SingleIdentityProviderShow
+//
+// # NewIamSAML2SingleIdentityProviderShowRequest Show a public identity provider id
+//
+// OpenAPI documentation:
+//
+// Show an existing identity provider. If the organization has more than one IDP, or if the IDP does not have at least one verified domain, an error will be returned.
 func NewIamSAML2SingleIdentityProviderShowRequest(server string, orgId int) (*http.Request, error) {
 	var err error
 
@@ -5684,6 +7149,12 @@ func NewIamSAML2SingleIdentityProviderShowRequest(server string, orgId int) (*ht
 }
 
 // NewIamSAML2IdentityProviderIndexRequest generates requests for IamSAML2IdentityProviderIndex
+//
+// # NewIamSAML2IdentityProviderIndexRequest Index an org's identity providers
+//
+// OpenAPI documentation:
+//
+// List identity providers for an org.
 func NewIamSAML2IdentityProviderIndexRequest(server string, orgId int, params *IamSAML2IdentityProviderIndexParams) (*http.Request, error) {
 	var err error
 
@@ -5745,6 +7216,12 @@ func NewIamSAML2IdentityProviderIndexRequest(server string, orgId int, params *I
 }
 
 // NewIamSAML2IdentityProviderCreateRequest calls the generic IamSAML2IdentityProviderCreate builder with application/json body
+//
+// # NewIamSAML2IdentityProviderCreateRequest Create an identity provider
+//
+// OpenAPI documentation:
+//
+// Create an identity provider that can be used to authenticate users.
 func NewIamSAML2IdentityProviderCreateRequest(server string, orgId int, body IamSAML2IdentityProviderCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -5756,6 +7233,12 @@ func NewIamSAML2IdentityProviderCreateRequest(server string, orgId int, body Iam
 }
 
 // NewIamSAML2IdentityProviderCreateRequestWithBody generates requests for IamSAML2IdentityProviderCreate with any type of body
+//
+// # NewIamSAML2IdentityProviderCreateRequestWithBody Create an identity provider
+//
+// OpenAPI documentation:
+//
+// Create an identity provider that can be used to authenticate users.
 func NewIamSAML2IdentityProviderCreateRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -5792,6 +7275,12 @@ func NewIamSAML2IdentityProviderCreateRequestWithBody(server string, orgId int, 
 }
 
 // NewIamSAML2DomainIndexRequest generates requests for IamSAML2DomainIndex
+//
+// # NewIamSAML2DomainIndexRequest Index an IdP's domains
+//
+// OpenAPI documentation:
+//
+// List existing domains associated with an IdP.
 func NewIamSAML2DomainIndexRequest(server string, orgId int, identityProviderId string) (*http.Request, error) {
 	var err error
 
@@ -5833,6 +7322,12 @@ func NewIamSAML2DomainIndexRequest(server string, orgId int, identityProviderId 
 }
 
 // NewIamSAML2DomainRegisterRequest calls the generic IamSAML2DomainRegister builder with application/json body
+//
+// # NewIamSAML2DomainRegisterRequest Register a new IdP domain
+//
+// OpenAPI documentation:
+//
+// Register a new, unverified domain over which an IdP will have authority, after domain verification.
 func NewIamSAML2DomainRegisterRequest(server string, orgId int, identityProviderId string, body IamSAML2DomainRegisterJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -5844,6 +7339,12 @@ func NewIamSAML2DomainRegisterRequest(server string, orgId int, identityProvider
 }
 
 // NewIamSAML2DomainRegisterRequestWithBody generates requests for IamSAML2DomainRegister with any type of body
+//
+// # NewIamSAML2DomainRegisterRequestWithBody Register a new IdP domain
+//
+// OpenAPI documentation:
+//
+// Register a new, unverified domain over which an IdP will have authority, after domain verification.
 func NewIamSAML2DomainRegisterRequestWithBody(server string, orgId int, identityProviderId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -5887,6 +7388,12 @@ func NewIamSAML2DomainRegisterRequestWithBody(server string, orgId int, identity
 }
 
 // NewIamSAML2DomainDeleteRequest generates requests for IamSAML2DomainDelete
+//
+// # NewIamSAML2DomainDeleteRequest Delete an IdP's domain
+//
+// OpenAPI documentation:
+//
+// Delete an existing domain associated with an IdP.
 func NewIamSAML2DomainDeleteRequest(server string, orgId int, identityProviderId string, name string) (*http.Request, error) {
 	var err error
 
@@ -5935,6 +7442,12 @@ func NewIamSAML2DomainDeleteRequest(server string, orgId int, identityProviderId
 }
 
 // NewIamSAML2DomainShowRequest generates requests for IamSAML2DomainShow
+//
+// # NewIamSAML2DomainShowRequest Show an IdP's domain
+//
+// OpenAPI documentation:
+//
+// Show an existing domain belonging to an IDP.
 func NewIamSAML2DomainShowRequest(server string, orgId int, identityProviderId string, name string) (*http.Request, error) {
 	var err error
 
@@ -5983,6 +7496,12 @@ func NewIamSAML2DomainShowRequest(server string, orgId int, identityProviderId s
 }
 
 // NewIamSAML2DomainVerifyRequest generates requests for IamSAML2DomainVerify
+//
+// # NewIamSAML2DomainVerifyRequest Verify an IdP's domain
+//
+// OpenAPI documentation:
+//
+// Verify an IdP's existing domain, which has already been registered.
 func NewIamSAML2DomainVerifyRequest(server string, orgId int, identityProviderId string, name string) (*http.Request, error) {
 	var err error
 
@@ -6031,6 +7550,12 @@ func NewIamSAML2DomainVerifyRequest(server string, orgId int, identityProviderId
 }
 
 // NewIamSAML2IdentityProviderSigningKeyIndexRequest generates requests for IamSAML2IdentityProviderSigningKeyIndex
+//
+// # NewIamSAML2IdentityProviderSigningKeyIndexRequest Index an IdP's signing keys
+//
+// OpenAPI documentation:
+//
+// List signing keys associated with an IdP.
 func NewIamSAML2IdentityProviderSigningKeyIndexRequest(server string, orgId int, identityProviderId string) (*http.Request, error) {
 	var err error
 
@@ -6072,6 +7597,13 @@ func NewIamSAML2IdentityProviderSigningKeyIndexRequest(server string, orgId int,
 }
 
 // NewIamSAML2IdentityProviderSigningKeyGenerateRequest calls the generic IamSAML2IdentityProviderSigningKeyGenerate builder with application/json body
+//
+// # NewIamSAML2IdentityProviderSigningKeyGenerateRequest Generate a new signing key
+//
+// OpenAPI documentation:
+//
+// Generate a new signing key for the IdP to use when signing as part of key rotation.
+// The IdP additionally needs to be updated to make the new signing key active.
 func NewIamSAML2IdentityProviderSigningKeyGenerateRequest(server string, orgId int, identityProviderId string, body IamSAML2IdentityProviderSigningKeyGenerateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -6083,6 +7615,13 @@ func NewIamSAML2IdentityProviderSigningKeyGenerateRequest(server string, orgId i
 }
 
 // NewIamSAML2IdentityProviderSigningKeyGenerateRequestWithBody generates requests for IamSAML2IdentityProviderSigningKeyGenerate with any type of body
+//
+// # NewIamSAML2IdentityProviderSigningKeyGenerateRequestWithBody Generate a new signing key
+//
+// OpenAPI documentation:
+//
+// Generate a new signing key for the IdP to use when signing as part of key rotation.
+// The IdP additionally needs to be updated to make the new signing key active.
 func NewIamSAML2IdentityProviderSigningKeyGenerateRequestWithBody(server string, orgId int, identityProviderId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -6126,6 +7665,12 @@ func NewIamSAML2IdentityProviderSigningKeyGenerateRequestWithBody(server string,
 }
 
 // NewIamSAML2IdentityProviderSigningKeyShowRequest generates requests for IamSAML2IdentityProviderSigningKeyShow
+//
+// # NewIamSAML2IdentityProviderSigningKeyShowRequest Show a signing key
+//
+// OpenAPI documentation:
+//
+// Show an existing signing key belonging to an IdP.
 func NewIamSAML2IdentityProviderSigningKeyShowRequest(server string, orgId int, identityProviderId string, id string) (*http.Request, error) {
 	var err error
 
@@ -6174,6 +7719,12 @@ func NewIamSAML2IdentityProviderSigningKeyShowRequest(server string, orgId int, 
 }
 
 // NewIamSAML2IdentityProviderDeleteRequest generates requests for IamSAML2IdentityProviderDelete
+//
+// # NewIamSAML2IdentityProviderDeleteRequest Delete an identity provider
+//
+// OpenAPI documentation:
+//
+// Delete an existing identity provider.
 func NewIamSAML2IdentityProviderDeleteRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -6215,6 +7766,12 @@ func NewIamSAML2IdentityProviderDeleteRequest(server string, orgId int, id strin
 }
 
 // NewIamSAML2IdentityProviderShowRequest generates requests for IamSAML2IdentityProviderShow
+//
+// # NewIamSAML2IdentityProviderShowRequest Show an identity provider
+//
+// OpenAPI documentation:
+//
+// Show an existing identity provider.
 func NewIamSAML2IdentityProviderShowRequest(server string, orgId int, id string, params *IamSAML2IdentityProviderShowParams) (*http.Request, error) {
 	var err error
 
@@ -6283,6 +7840,12 @@ func NewIamSAML2IdentityProviderShowRequest(server string, orgId int, id string,
 }
 
 // NewIamSAML2IdentityProviderUpdateRequest calls the generic IamSAML2IdentityProviderUpdate builder with application/json body
+//
+// # NewIamSAML2IdentityProviderUpdateRequest Update an identity provider
+//
+// OpenAPI documentation:
+//
+// Update the given properties of an existing identity provider.
 func NewIamSAML2IdentityProviderUpdateRequest(server string, orgId int, id string, body IamSAML2IdentityProviderUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -6294,6 +7857,12 @@ func NewIamSAML2IdentityProviderUpdateRequest(server string, orgId int, id strin
 }
 
 // NewIamSAML2IdentityProviderUpdateRequestWithBody generates requests for IamSAML2IdentityProviderUpdate with any type of body
+//
+// # NewIamSAML2IdentityProviderUpdateRequestWithBody Update an identity provider
+//
+// OpenAPI documentation:
+//
+// Update the given properties of an existing identity provider.
 func NewIamSAML2IdentityProviderUpdateRequestWithBody(server string, orgId int, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -6337,6 +7906,12 @@ func NewIamSAML2IdentityProviderUpdateRequestWithBody(server string, orgId int, 
 }
 
 // NewIamSAML2IdentityProviderMetadataRequest generates requests for IamSAML2IdentityProviderMetadata
+//
+// # NewIamSAML2IdentityProviderMetadataRequest Get identity provider metadata
+//
+// OpenAPI documentation:
+//
+// Show an existing identity provider's metadata in XML format.
 func NewIamSAML2IdentityProviderMetadataRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -6378,6 +7953,12 @@ func NewIamSAML2IdentityProviderMetadataRequest(server string, orgId int, id str
 }
 
 // NewIamOrganizationInvitationIndexRequest generates requests for IamOrganizationInvitationIndex
+//
+// # NewIamOrganizationInvitationIndexRequest Index invitations to an org
+//
+// OpenAPI documentation:
+//
+// Index all invitations in an organization.
 func NewIamOrganizationInvitationIndexRequest(server string, orgId int, params *IamOrganizationInvitationIndexParams) (*http.Request, error) {
 	var err error
 
@@ -6451,6 +8032,13 @@ func NewIamOrganizationInvitationIndexRequest(server string, orgId int, params *
 }
 
 // NewIamOrganizationInvitationCreateRequest calls the generic IamOrganizationInvitationCreate builder with application/json body
+//
+// # NewIamOrganizationInvitationCreateRequest Create an invitation to an org
+//
+// OpenAPI documentation:
+//
+// Create an invitation to an organization, which granting roles or membership to groups within an org.
+// The invitation may also grant access to select projects within the org.
 func NewIamOrganizationInvitationCreateRequest(server string, orgId int, body IamOrganizationInvitationCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -6462,6 +8050,13 @@ func NewIamOrganizationInvitationCreateRequest(server string, orgId int, body Ia
 }
 
 // NewIamOrganizationInvitationCreateRequestWithBody generates requests for IamOrganizationInvitationCreate with any type of body
+//
+// # NewIamOrganizationInvitationCreateRequestWithBody Create an invitation to an org
+//
+// OpenAPI documentation:
+//
+// Create an invitation to an organization, which granting roles or membership to groups within an org.
+// The invitation may also grant access to select projects within the org.
 func NewIamOrganizationInvitationCreateRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -6498,6 +8093,12 @@ func NewIamOrganizationInvitationCreateRequestWithBody(server string, orgId int,
 }
 
 // NewIamOrganizationInvitationDeleteRequest generates requests for IamOrganizationInvitationDelete
+//
+// # NewIamOrganizationInvitationDeleteRequest Delete an invitation to an org
+//
+// OpenAPI documentation:
+//
+// Delete an invitation to an org, preventing the recipient from accepting it if they have not already.
 func NewIamOrganizationInvitationDeleteRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -6539,6 +8140,12 @@ func NewIamOrganizationInvitationDeleteRequest(server string, orgId int, id stri
 }
 
 // NewIamOrganizationInvitationShowRequest generates requests for IamOrganizationInvitationShow
+//
+// # NewIamOrganizationInvitationShowRequest Show an invitation
+//
+// OpenAPI documentation:
+//
+// Show an invitation.
 func NewIamOrganizationInvitationShowRequest(server string, orgId int, id string, params *IamOrganizationInvitationShowParams) (*http.Request, error) {
 	var err error
 
@@ -6607,6 +8214,12 @@ func NewIamOrganizationInvitationShowRequest(server string, orgId int, id string
 }
 
 // NewIamOrganizationInvitationResendRequest generates requests for IamOrganizationInvitationResend
+//
+// # NewIamOrganizationInvitationResendRequest Resend an invitation to an org
+//
+// OpenAPI documentation:
+//
+// Resend an invitation created in an org if original invitation expired or was lost.
 func NewIamOrganizationInvitationResendRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -6648,6 +8261,12 @@ func NewIamOrganizationInvitationResendRequest(server string, orgId int, id stri
 }
 
 // NewIamIPAccessControlIndexRulesRequest generates requests for IamIPAccessControlIndexRules
+//
+// # NewIamIPAccessControlIndexRulesRequest Index IP access control rules
+//
+// OpenAPI documentation:
+//
+// Returns the list of IP access control rules for the organization.
 func NewIamIPAccessControlIndexRulesRequest(server string, orgId int) (*http.Request, error) {
 	var err error
 
@@ -6682,6 +8301,16 @@ func NewIamIPAccessControlIndexRulesRequest(server string, orgId int) (*http.Req
 }
 
 // NewIamIPAccessControlReplaceRulesRequest calls the generic IamIPAccessControlReplaceRules builder with application/json body
+//
+// # NewIamIPAccessControlReplaceRulesRequest Replace IP access control rules
+//
+// OpenAPI documentation:
+//
+// Replaces the current list of rules with a new list. The rules in the new list are effective
+// immediately.
+// If the rules list in the payload is empty it removes all existing rules which means connections from any IP address will be allowed.
+// To prevent accidental misconfiguration, an error will be returned if the current user's IP address is not
+// allowed by the new rules list.
 func NewIamIPAccessControlReplaceRulesRequest(server string, orgId int, body IamIPAccessControlReplaceRulesJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -6693,6 +8322,16 @@ func NewIamIPAccessControlReplaceRulesRequest(server string, orgId int, body Iam
 }
 
 // NewIamIPAccessControlReplaceRulesRequestWithBody generates requests for IamIPAccessControlReplaceRules with any type of body
+//
+// # NewIamIPAccessControlReplaceRulesRequestWithBody Replace IP access control rules
+//
+// OpenAPI documentation:
+//
+// Replaces the current list of rules with a new list. The rules in the new list are effective
+// immediately.
+// If the rules list in the payload is empty it removes all existing rules which means connections from any IP address will be allowed.
+// To prevent accidental misconfiguration, an error will be returned if the current user's IP address is not
+// allowed by the new rules list.
 func NewIamIPAccessControlReplaceRulesRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -6729,6 +8368,12 @@ func NewIamIPAccessControlReplaceRulesRequestWithBody(server string, orgId int, 
 }
 
 // NewIamOrgLoginPolicyShowRequest generates requests for IamOrgLoginPolicyShow
+//
+// # NewIamOrgLoginPolicyShowRequest Show an org's login policy
+//
+// OpenAPI documentation:
+//
+// Show an org's login policy.
 func NewIamOrgLoginPolicyShowRequest(server string, orgId int) (*http.Request, error) {
 	var err error
 
@@ -6763,6 +8408,12 @@ func NewIamOrgLoginPolicyShowRequest(server string, orgId int) (*http.Request, e
 }
 
 // NewIamOrgLoginPolicyUpdateRequest calls the generic IamOrgLoginPolicyUpdate builder with application/json body
+//
+// # NewIamOrgLoginPolicyUpdateRequest Update an org's login policy
+//
+// OpenAPI documentation:
+//
+// Update an org's login policy.
 func NewIamOrgLoginPolicyUpdateRequest(server string, orgId int, body IamOrgLoginPolicyUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -6774,6 +8425,12 @@ func NewIamOrgLoginPolicyUpdateRequest(server string, orgId int, body IamOrgLogi
 }
 
 // NewIamOrgLoginPolicyUpdateRequestWithBody generates requests for IamOrgLoginPolicyUpdate with any type of body
+//
+// # NewIamOrgLoginPolicyUpdateRequestWithBody Update an org's login policy
+//
+// OpenAPI documentation:
+//
+// Update an org's login policy.
 func NewIamOrgLoginPolicyUpdateRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -6810,6 +8467,12 @@ func NewIamOrgLoginPolicyUpdateRequestWithBody(server string, orgId int, content
 }
 
 // NewIamOrganizationShowMspRequest generates requests for IamOrganizationShowMsp
+//
+// # NewIamOrganizationShowMspRequest Show an MSP org
+//
+// OpenAPI documentation:
+//
+// Returns details for a specific org only if it is an MSP org
 func NewIamOrganizationShowMspRequest(server string, orgId int, targetOrgId int) (*http.Request, error) {
 	var err error
 
@@ -6851,6 +8514,12 @@ func NewIamOrganizationShowMspRequest(server string, orgId int, targetOrgId int)
 }
 
 // NewIamProjectIndexRequest generates requests for IamProjectIndex
+//
+// # NewIamProjectIndexRequest Index an org's projects
+//
+// OpenAPI documentation:
+//
+// Index returns all projects in an org.
 func NewIamProjectIndexRequest(server string, orgId int, params *IamProjectIndexParams) (*http.Request, error) {
 	var err error
 
@@ -6912,6 +8581,12 @@ func NewIamProjectIndexRequest(server string, orgId int, params *IamProjectIndex
 }
 
 // NewIamRoleIndexRequest generates requests for IamRoleIndex
+//
+// # NewIamRoleIndexRequest Index an org's roles
+//
+// OpenAPI documentation:
+//
+// Index returns a list of roles for an org
 func NewIamRoleIndexRequest(server string, orgId int, params *IamRoleIndexParams) (*http.Request, error) {
 	var err error
 
@@ -6973,6 +8648,12 @@ func NewIamRoleIndexRequest(server string, orgId int, params *IamRoleIndexParams
 }
 
 // NewIamRoleShowRequest generates requests for IamRoleShow
+//
+// # NewIamRoleShowRequest Show an org's role
+//
+// OpenAPI documentation:
+//
+// Show a role in an org
 func NewIamRoleShowRequest(server string, orgId int, id int, params *IamRoleShowParams) (*http.Request, error) {
 	var err error
 
@@ -7041,6 +8722,12 @@ func NewIamRoleShowRequest(server string, orgId int, id int, params *IamRoleShow
 }
 
 // NewIamServiceAccountIndexRequest generates requests for IamServiceAccountIndex
+//
+// # NewIamServiceAccountIndexRequest Index an org's service accounts
+//
+// OpenAPI documentation:
+//
+// Index returns all service accounts in an org.
 func NewIamServiceAccountIndexRequest(server string, orgId int, params *IamServiceAccountIndexParams) (*http.Request, error) {
 	var err error
 
@@ -7102,6 +8789,13 @@ func NewIamServiceAccountIndexRequest(server string, orgId int, params *IamServi
 }
 
 // NewIamServiceAccountCreateRequest calls the generic IamServiceAccountCreate builder with application/json body
+//
+// # NewIamServiceAccountCreateRequest Create a service account
+//
+// OpenAPI documentation:
+//
+// Create adds a new service account to an org. A maximum of 20 service accounts may exist in an org at
+// any one time.
 func NewIamServiceAccountCreateRequest(server string, orgId int, body IamServiceAccountCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -7113,6 +8807,13 @@ func NewIamServiceAccountCreateRequest(server string, orgId int, body IamService
 }
 
 // NewIamServiceAccountCreateRequestWithBody generates requests for IamServiceAccountCreate with any type of body
+//
+// # NewIamServiceAccountCreateRequestWithBody Create a service account
+//
+// OpenAPI documentation:
+//
+// Create adds a new service account to an org. A maximum of 20 service accounts may exist in an org at
+// any one time.
 func NewIamServiceAccountCreateRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -7149,6 +8850,12 @@ func NewIamServiceAccountCreateRequestWithBody(server string, orgId int, content
 }
 
 // NewIamServiceAccountDeleteRequest generates requests for IamServiceAccountDelete
+//
+// # NewIamServiceAccountDeleteRequest Delete a service account
+//
+// OpenAPI documentation:
+//
+// Delete removes a service account, invalidating all the service account's clients.
 func NewIamServiceAccountDeleteRequest(server string, orgId int, id int) (*http.Request, error) {
 	var err error
 
@@ -7190,6 +8897,12 @@ func NewIamServiceAccountDeleteRequest(server string, orgId int, id int) (*http.
 }
 
 // NewIamServiceAccountShowRequest generates requests for IamServiceAccountShow
+//
+// # NewIamServiceAccountShowRequest Show an org's service account
+//
+// OpenAPI documentation:
+//
+// Show returns detail for a specific service account.
 func NewIamServiceAccountShowRequest(server string, orgId int, id int, params *IamServiceAccountShowParams) (*http.Request, error) {
 	var err error
 
@@ -7258,6 +8971,12 @@ func NewIamServiceAccountShowRequest(server string, orgId int, id int, params *I
 }
 
 // NewIamServiceAccountUpdateRequest calls the generic IamServiceAccountUpdate builder with application/json body
+//
+// # NewIamServiceAccountUpdateRequest Update a service account
+//
+// OpenAPI documentation:
+//
+// Update modifies a service account.
 func NewIamServiceAccountUpdateRequest(server string, orgId int, id int, body IamServiceAccountUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -7269,6 +8988,12 @@ func NewIamServiceAccountUpdateRequest(server string, orgId int, id int, body Ia
 }
 
 // NewIamServiceAccountUpdateRequestWithBody generates requests for IamServiceAccountUpdate with any type of body
+//
+// # NewIamServiceAccountUpdateRequestWithBody Update a service account
+//
+// OpenAPI documentation:
+//
+// Update modifies a service account.
 func NewIamServiceAccountUpdateRequestWithBody(server string, orgId int, id int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -7312,6 +9037,12 @@ func NewIamServiceAccountUpdateRequestWithBody(server string, orgId int, id int,
 }
 
 // NewIamServiceAccountClientIndexRequest generates requests for IamServiceAccountClientIndex
+//
+// # NewIamServiceAccountClientIndexRequest Index a service account's clients
+//
+// OpenAPI documentation:
+//
+// Index returns all clients for a service account.
 func NewIamServiceAccountClientIndexRequest(server string, orgId int, serviceAccountId int) (*http.Request, error) {
 	var err error
 
@@ -7353,6 +9084,14 @@ func NewIamServiceAccountClientIndexRequest(server string, orgId int, serviceAcc
 }
 
 // NewIamServiceAccountClientCreateRequest generates requests for IamServiceAccountClientCreate
+//
+// # NewIamServiceAccountClientCreateRequest Create a service account client
+//
+// OpenAPI documentation:
+//
+// Create adds a new service account client. The create response is the only time
+// that the sensitive client secret is available. A maximum of 2 service account clients may exist
+// for each service account at any one time.
 func NewIamServiceAccountClientCreateRequest(server string, orgId int, serviceAccountId int, params *IamServiceAccountClientCreateParams) (*http.Request, error) {
 	var err error
 
@@ -7409,6 +9148,13 @@ func NewIamServiceAccountClientCreateRequest(server string, orgId int, serviceAc
 }
 
 // NewIamServiceAccountClientDeleteRequest generates requests for IamServiceAccountClientDelete
+//
+// # NewIamServiceAccountClientDeleteRequest Delete a service account client
+//
+// OpenAPI documentation:
+//
+// Delete removes a service account client, invalidating the client's ID and secret. Other
+// clients belonging to the service account are unaffected.
 func NewIamServiceAccountClientDeleteRequest(server string, orgId int, serviceAccountId int, clientId string) (*http.Request, error) {
 	var err error
 
@@ -7457,6 +9203,12 @@ func NewIamServiceAccountClientDeleteRequest(server string, orgId int, serviceAc
 }
 
 // NewIamServiceAccountClientShowRequest generates requests for IamServiceAccountClientShow
+//
+// # NewIamServiceAccountClientShowRequest Show service account client details
+//
+// OpenAPI documentation:
+//
+// Show returns detail for a specific client.
 func NewIamServiceAccountClientShowRequest(server string, orgId int, serviceAccountId int, clientId string) (*http.Request, error) {
 	var err error
 
@@ -7505,6 +9257,13 @@ func NewIamServiceAccountClientShowRequest(server string, orgId int, serviceAcco
 }
 
 // NewIamServiceAccountClientDeleteOldSecretRequest generates requests for IamServiceAccountClientDeleteOldSecret
+//
+// # NewIamServiceAccountClientDeleteOldSecretRequest Delete old service account client secret
+//
+// OpenAPI documentation:
+//
+// DeleteOldSecret removes the older active client secret for an existing service account client.
+// The newest secret remains active.
 func NewIamServiceAccountClientDeleteOldSecretRequest(server string, orgId int, serviceAccountId int, clientId string) (*http.Request, error) {
 	var err error
 
@@ -7553,6 +9312,14 @@ func NewIamServiceAccountClientDeleteOldSecretRequest(server string, orgId int, 
 }
 
 // NewIamServiceAccountClientRotateRequest generates requests for IamServiceAccountClientRotate
+//
+// # NewIamServiceAccountClientRotateRequest Rotate a service account client secret
+//
+// OpenAPI documentation:
+//
+// Rotate creates a new client secret for an existing service account client.
+// The response is returned in the same shape as create, and may return the secret encrypted
+// when recipientPublicKey is provided.
 func NewIamServiceAccountClientRotateRequest(server string, orgId int, serviceAccountId int, clientId string, params *IamServiceAccountClientRotateParams) (*http.Request, error) {
 	var err error
 
@@ -7616,6 +9383,12 @@ func NewIamServiceAccountClientRotateRequest(server string, orgId int, serviceAc
 }
 
 // NewIamServiceAccountClientIndexClientSecretsRequest generates requests for IamServiceAccountClientIndexClientSecrets
+//
+// # NewIamServiceAccountClientIndexClientSecretsRequest Index a service account client's secrets
+//
+// OpenAPI documentation:
+//
+// IndexClientSecrets returns masked secret details for a service account client.
 func NewIamServiceAccountClientIndexClientSecretsRequest(server string, orgId int, serviceAccountId int, clientId string) (*http.Request, error) {
 	var err error
 
@@ -7664,6 +9437,12 @@ func NewIamServiceAccountClientIndexClientSecretsRequest(server string, orgId in
 }
 
 // NewIamUserIndexRequest generates requests for IamUserIndex
+//
+// # NewIamUserIndexRequest Index an org's users
+//
+// OpenAPI documentation:
+//
+// Returns the list of users who are affiliated to the org.
 func NewIamUserIndexRequest(server string, orgId int, params *IamUserIndexParams) (*http.Request, error) {
 	var err error
 
@@ -7773,6 +9552,14 @@ func NewIamUserIndexRequest(server string, orgId int, params *IamUserIndexParams
 }
 
 // NewIamUserCreateRequest calls the generic IamUserCreate builder with application/json body
+//
+// # NewIamUserCreateRequest Create and affiliate a user to an org
+//
+// OpenAPI documentation:
+//
+// Creates and affiliates a user to an org. The user's email domain must match a verified domain in the organization's Identity Providers.
+// If the user already exists, they are affiliated with the organization. Only user's email is required.
+// If the user does not exist, a new user is created and affiliated to the organization. In this case, User's email, first name and last name are required.
 func NewIamUserCreateRequest(server string, orgId int, body IamUserCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -7784,6 +9571,14 @@ func NewIamUserCreateRequest(server string, orgId int, body IamUserCreateJSONReq
 }
 
 // NewIamUserCreateRequestWithBody generates requests for IamUserCreate with any type of body
+//
+// # NewIamUserCreateRequestWithBody Create and affiliate a user to an org
+//
+// OpenAPI documentation:
+//
+// Creates and affiliates a user to an org. The user's email domain must match a verified domain in the organization's Identity Providers.
+// If the user already exists, they are affiliated with the organization. Only user's email is required.
+// If the user does not exist, a new user is created and affiliated to the organization. In this case, User's email, first name and last name are required.
 func NewIamUserCreateRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -7820,6 +9615,12 @@ func NewIamUserCreateRequestWithBody(server string, orgId int, contentType strin
 }
 
 // NewIamUserDeleteRequest generates requests for IamUserDelete
+//
+// # NewIamUserDeleteRequest Delete user
+//
+// OpenAPI documentation:
+//
+// Delete removes a user from an org
 func NewIamUserDeleteRequest(server string, orgId int, id int) (*http.Request, error) {
 	var err error
 
@@ -7861,6 +9662,12 @@ func NewIamUserDeleteRequest(server string, orgId int, id int) (*http.Request, e
 }
 
 // NewIamUserShowRequest generates requests for IamUserShow
+//
+// # NewIamUserShowRequest Show an individual org user
+//
+// OpenAPI documentation:
+//
+// Returns details for a specific user affiliated to an org.
 func NewIamUserShowRequest(server string, orgId int, id int) (*http.Request, error) {
 	var err error
 
@@ -7902,6 +9709,29 @@ func NewIamUserShowRequest(server string, orgId int, id int) (*http.Request, err
 }
 
 // NewIamUserUpdateRequest calls the generic IamUserUpdate builder with application/json body
+//
+// # NewIamUserUpdateRequest Update user name
+//
+// OpenAPI documentation:
+//
+// Updates the first name and/or last name of a user affiliated to an org.
+//
+// **Required privilege**: iam:org_user:update (org_owner or equivalent).
+//
+// **Multi-org security**: The caller must have admin access in *every* org the target user
+// belongs to. If the user is affiliated with orgs A, B, and C, the caller needs access
+// in all three — not just the org specified in the request. This prevents an admin in one
+// org from modifying a shared user's name without consent from admins in other orgs.
+//
+// **Sync guard**: A successful update sets an internal `updated_by` marker
+// (`admin:{callerID}`) on the user record. The User Management Service uses this
+// marker to reject subsequent AD/SAML sync writes that would overwrite the manually-set
+// name. The marker is cleared when the IdP profile master sync next runs with a value
+// that matches the current name.
+//
+// **isNameManagedByIDP**: The response includes this flag. When `true`, the org's SAML
+// IDP has profile-master enabled, meaning the name edit may be overridden on the user's
+// next SSO login if the AD/SAML attribute mapping still points to a different value.
 func NewIamUserUpdateRequest(server string, orgId int, id int, body IamUserUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -7913,6 +9743,29 @@ func NewIamUserUpdateRequest(server string, orgId int, id int, body IamUserUpdat
 }
 
 // NewIamUserUpdateRequestWithBody generates requests for IamUserUpdate with any type of body
+//
+// # NewIamUserUpdateRequestWithBody Update user name
+//
+// OpenAPI documentation:
+//
+// Updates the first name and/or last name of a user affiliated to an org.
+//
+// **Required privilege**: iam:org_user:update (org_owner or equivalent).
+//
+// **Multi-org security**: The caller must have admin access in *every* org the target user
+// belongs to. If the user is affiliated with orgs A, B, and C, the caller needs access
+// in all three — not just the org specified in the request. This prevents an admin in one
+// org from modifying a shared user's name without consent from admins in other orgs.
+//
+// **Sync guard**: A successful update sets an internal `updated_by` marker
+// (`admin:{callerID}`) on the user record. The User Management Service uses this
+// marker to reject subsequent AD/SAML sync writes that would overwrite the manually-set
+// name. The marker is cleared when the IdP profile master sync next runs with a value
+// that matches the current name.
+//
+// **isNameManagedByIDP**: The response includes this flag. When `true`, the org's SAML
+// IDP has profile-master enabled, meaning the name edit may be overridden on the user's
+// next SSO login if the AD/SAML attribute mapping still points to a different value.
 func NewIamUserUpdateRequestWithBody(server string, orgId int, id int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -7956,6 +9809,12 @@ func NewIamUserUpdateRequestWithBody(server string, orgId int, id int, contentTy
 }
 
 // NewIamUserUserGroupsRequest generates requests for IamUserUserGroups
+//
+// # NewIamUserUserGroupsRequest Get user groups
+//
+// OpenAPI documentation:
+//
+// Returns the list of groups that the user belongs to within the organization.
 func NewIamUserUserGroupsRequest(server string, orgId int, id int) (*http.Request, error) {
 	var err error
 
@@ -7997,6 +9856,14 @@ func NewIamUserUserGroupsRequest(server string, orgId int, id int) (*http.Reques
 }
 
 // NewIamRefreshTokenRevokeAllRequest generates requests for IamRefreshTokenRevokeAll
+//
+// # NewIamRefreshTokenRevokeAllRequest Revoke all user refresh tokens
+//
+// OpenAPI documentation:
+//
+// Revoke all refresh tokens belonging to a user. Supports optional query parameters orgId and userId.
+// Org owners can revoke all refresh tokens for a specific user by providing both orgId and userId in the query.
+// Note that org owners cannot revoke tokens for users who are affiliated with other organizations.
 func NewIamRefreshTokenRevokeAllRequest(server string, params *IamRefreshTokenRevokeAllParams) (*http.Request, error) {
 	var err error
 
@@ -8063,6 +9930,14 @@ func NewIamRefreshTokenRevokeAllRequest(server string, params *IamRefreshTokenRe
 }
 
 // NewIamRefreshTokenIndexRequest generates requests for IamRefreshTokenIndex
+//
+// # NewIamRefreshTokenIndexRequest Index a user's refresh tokens
+//
+// OpenAPI documentation:
+//
+// Index refresh tokens belonging to a user. Supports optional query parameters orgId and userId.
+// Org owners can list refresh tokens for a specific user by providing both orgId and userId in the query.
+// The isDeletable flag in the token response tells the org owner whether they can delete the user token or not.
 func NewIamRefreshTokenIndexRequest(server string, params *IamRefreshTokenIndexParams) (*http.Request, error) {
 	var err error
 
@@ -8129,6 +10004,14 @@ func NewIamRefreshTokenIndexRequest(server string, params *IamRefreshTokenIndexP
 }
 
 // NewIamRefreshTokenRevokeRequest generates requests for IamRefreshTokenRevoke
+//
+// # NewIamRefreshTokenRevokeRequest Revoke a refresh token
+//
+// OpenAPI documentation:
+//
+// Revoke a refresh token. Supports optional query parameters orgId and userId.
+// Org owners can revoke refresh token for a specific user by providing both orgId and userId in the query.
+// Note that org owners cannot revoke tokens for users who are affiliated with other organizations.
 func NewIamRefreshTokenRevokeRequest(server string, id string, params *IamRefreshTokenRevokeParams) (*http.Request, error) {
 	var err error
 
@@ -8202,6 +10085,12 @@ func NewIamRefreshTokenRevokeRequest(server string, id string, params *IamRefres
 }
 
 // NewIamRefreshTokenShowRequest generates requests for IamRefreshTokenShow
+//
+// # NewIamRefreshTokenShowRequest Show a refresh token
+//
+// OpenAPI documentation:
+//
+// Show a refresh token
 func NewIamRefreshTokenShowRequest(server string, id string) (*http.Request, error) {
 	var err error
 
@@ -8236,6 +10125,21 @@ func NewIamRefreshTokenShowRequest(server string, id string) (*http.Request, err
 }
 
 // NewIamUserProfileShowRequest generates requests for IamUserProfileShow
+//
+// # NewIamUserProfileShowRequest Show current user's profile
+//
+// OpenAPI documentation:
+//
+// Returns the profile of the currently authenticated user.
+//
+// **isNameManagedByIDP**: When `true`, the user last authenticated via an external SSO/SAML
+// identity provider. This means name edits made via PATCH /iam/v1/users/me may be overridden
+// on the user's next SSO login if the IdP attribute mapping still points to different values.
+// The UI should display a warning when this flag is true.
+//
+// **Authentication**: Only the authenticated user's own profile is returned. There is no
+// admin variant of this endpoint — use GET /iam/v1/orgs/{orgId}/users/{id} for viewing
+// another user's profile.
 func NewIamUserProfileShowRequest(server string, params *IamUserProfileShowParams) (*http.Request, error) {
 	var err error
 
@@ -8290,6 +10194,24 @@ func NewIamUserProfileShowRequest(server string, params *IamUserProfileShowParam
 }
 
 // NewIamUserProfileUpdateRequest calls the generic IamUserProfileUpdate builder with application/json body
+//
+// # NewIamUserProfileUpdateRequest Update current user's name
+//
+// OpenAPI documentation:
+//
+// Updates the first name and/or last name of the currently authenticated user.
+// Only fields provided in the request body are updated — omitting a field leaves it unchanged.
+//
+// **Sync guard**: A successful update sets an internal `updated_by` marker
+// (`user:{callerID}`) on the user record in UMS. The User Management Service uses this
+// marker to reject subsequent AD/SAML sync writes that would overwrite the manually-set
+// name. This protects users whose IdP has incorrect or stale attribute mappings from having
+// their name reverted every time they log in via SSO.
+//
+// **No org context required**: The update applies globally to the user record, regardless
+// of which org they are editing from. The change is reflected in all org contexts.
+//
+// **Response**: Returns 200 OK with the updated profile on success.
 func NewIamUserProfileUpdateRequest(server string, body IamUserProfileUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -8301,6 +10223,24 @@ func NewIamUserProfileUpdateRequest(server string, body IamUserProfileUpdateJSON
 }
 
 // NewIamUserProfileUpdateRequestWithBody generates requests for IamUserProfileUpdate with any type of body
+//
+// # NewIamUserProfileUpdateRequestWithBody Update current user's name
+//
+// OpenAPI documentation:
+//
+// Updates the first name and/or last name of the currently authenticated user.
+// Only fields provided in the request body are updated — omitting a field leaves it unchanged.
+//
+// **Sync guard**: A successful update sets an internal `updated_by` marker
+// (`user:{callerID}`) on the user record in UMS. The User Management Service uses this
+// marker to reject subsequent AD/SAML sync writes that would overwrite the manually-set
+// name. This protects users whose IdP has incorrect or stale attribute mappings from having
+// their name reverted every time they log in via SSO.
+//
+// **No org context required**: The update applies globally to the user record, regardless
+// of which org they are editing from. The change is reflected in all org contexts.
+//
+// **Response**: Returns 200 OK with the updated profile on success.
 func NewIamUserProfileUpdateRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -8330,6 +10270,12 @@ func NewIamUserProfileUpdateRequestWithBody(server string, contentType string, b
 }
 
 // NewIamUserSettingBlobRetriveGetUrlRequest generates requests for IamUserSettingBlobRetriveGetUrl
+//
+// # NewIamUserSettingBlobRetriveGetUrlRequest Generates a signed URL to retrieve a user settings object from a specified key, which may represent a page ID, a combination of page ID and prefix ID, or another identifier for accessing user-specific settings
+//
+// OpenAPI documentation:
+//
+// Retrieves a signed URL to access a user settings object associated with a specified key, which may represent a page ID, a combination of page ID and prefix ID, or another identifier.
 func NewIamUserSettingBlobRetriveGetUrlRequest(server string, params *IamUserSettingBlobRetriveGetUrlParams) (*http.Request, error) {
 	var err error
 
@@ -8412,6 +10358,12 @@ func NewIamUserSettingBlobRetriveGetUrlRequest(server string, params *IamUserSet
 }
 
 // NewIamUserSettingBlobRetrivePutUrlRequest calls the generic IamUserSettingBlobRetrivePutUrl builder with application/json body
+//
+// NewIamUserSettingBlobRetrivePutUrlRequest Generates a signed URL to store a user settings object at a specified key, which may represent a page ID or a combination of page ID and prefix ID, used for retrieving user-specific settings.
+//
+// OpenAPI documentation:
+//
+// Retrieves a signed URL for saving a user settings object at a specified key, which may represent a page ID, a combination of page ID and prefix ID, or another identifier for user-specific settings.
 func NewIamUserSettingBlobRetrivePutUrlRequest(server string, body IamUserSettingBlobRetrivePutUrlJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -8423,6 +10375,12 @@ func NewIamUserSettingBlobRetrivePutUrlRequest(server string, body IamUserSettin
 }
 
 // NewIamUserSettingBlobRetrivePutUrlRequestWithBody generates requests for IamUserSettingBlobRetrivePutUrl with any type of body
+//
+// NewIamUserSettingBlobRetrivePutUrlRequestWithBody Generates a signed URL to store a user settings object at a specified key, which may represent a page ID or a combination of page ID and prefix ID, used for retrieving user-specific settings.
+//
+// OpenAPI documentation:
+//
+// Retrieves a signed URL for saving a user settings object at a specified key, which may represent a page ID, a combination of page ID and prefix ID, or another identifier for user-specific settings.
 func NewIamUserSettingBlobRetrivePutUrlRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -8452,6 +10410,12 @@ func NewIamUserSettingBlobRetrivePutUrlRequestWithBody(server string, contentTyp
 }
 
 // NewIamUserMembershipsIndexRequest generates requests for IamUserMembershipsIndex
+//
+// # NewIamUserMembershipsIndexRequest Index a user's organizations
+//
+// OpenAPI documentation:
+//
+// Returns the list of organizations that the user belongs to.
 func NewIamUserMembershipsIndexRequest(server string, id int) (*http.Request, error) {
 	var err error
 
@@ -8486,6 +10450,12 @@ func NewIamUserMembershipsIndexRequest(server string, id int) (*http.Request, er
 }
 
 // NewIamUserMembershipsShowPrivilegesReportRequest generates requests for IamUserMembershipsShowPrivilegesReport
+//
+// # NewIamUserMembershipsShowPrivilegesReportRequest Show a user's privileges report
+//
+// OpenAPI documentation:
+//
+// Returns a detailed report of the user's privileges across requested scopes (organizations and projects). This allows a user to discover what privileges they have been granted through various roles across different scopes.
 func NewIamUserMembershipsShowPrivilegesReportRequest(server string, id int, params *IamUserMembershipsShowPrivilegesReportParams) (*http.Request, error) {
 	var err error
 
@@ -8571,6 +10541,12 @@ func NewIamUserMembershipsShowPrivilegesReportRequest(server string, id int, par
 }
 
 // NewIamUserMembershipsIndexProjectsRequest generates requests for IamUserMembershipsIndexProjects
+//
+// # NewIamUserMembershipsIndexProjectsRequest Index a user's projects
+//
+// OpenAPI documentation:
+//
+// Returns the list of projects that the user belongs to.
 func NewIamUserMembershipsIndexProjectsRequest(server string, id int, params *IamUserMembershipsIndexProjectsParams) (*http.Request, error) {
 	var err error
 
@@ -8632,6 +10608,12 @@ func NewIamUserMembershipsIndexProjectsRequest(server string, id int, params *Ia
 }
 
 // NewIamMSPCustomerIndexRequest generates requests for IamMSPCustomerIndex
+//
+// # NewIamMSPCustomerIndexRequest Index an MSP's customers
+//
+// OpenAPI documentation:
+//
+// Index a managed service provider's list of customer tenants.
 func NewIamMSPCustomerIndexRequest(server string, orgId int, params *IamMSPCustomerIndexParams) (*http.Request, error) {
 	var err error
 
@@ -8693,6 +10675,12 @@ func NewIamMSPCustomerIndexRequest(server string, orgId int, params *IamMSPCusto
 }
 
 // NewIamMSPCustomerCreateRequest calls the generic IamMSPCustomerCreate builder with application/json body
+//
+// # NewIamMSPCustomerCreateRequest Create a new MSP customer
+//
+// OpenAPI documentation:
+//
+// Create provisions a new customer tenant for a managed service provider.
 func NewIamMSPCustomerCreateRequest(server string, orgId int, body IamMSPCustomerCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -8704,6 +10692,12 @@ func NewIamMSPCustomerCreateRequest(server string, orgId int, body IamMSPCustome
 }
 
 // NewIamMSPCustomerCreateRequestWithBody generates requests for IamMSPCustomerCreate with any type of body
+//
+// # NewIamMSPCustomerCreateRequestWithBody Create a new MSP customer
+//
+// OpenAPI documentation:
+//
+// Create provisions a new customer tenant for a managed service provider.
 func NewIamMSPCustomerCreateRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -8740,6 +10734,12 @@ func NewIamMSPCustomerCreateRequestWithBody(server string, orgId int, contentTyp
 }
 
 // NewIamMSPCustomerTagIndexCustomersRequest generates requests for IamMSPCustomerTagIndexCustomers
+//
+// # NewIamMSPCustomerTagIndexCustomersRequest Index an MSP's customers based on tag filter
+//
+// OpenAPI documentation:
+//
+// Index a managed service provider's customers based on tag(s).
 func NewIamMSPCustomerTagIndexCustomersRequest(server string, orgId int, params *IamMSPCustomerTagIndexCustomersParams) (*http.Request, error) {
 	var err error
 
@@ -8813,6 +10813,12 @@ func NewIamMSPCustomerTagIndexCustomersRequest(server string, orgId int, params 
 }
 
 // NewIamMSPCustomerDeleteRequest generates requests for IamMSPCustomerDelete
+//
+// # NewIamMSPCustomerDeleteRequest Delete an MSP's customer
+//
+// OpenAPI documentation:
+//
+// Delete removes a managed service provider's customer tenant, including all data and access to the tenant.
 func NewIamMSPCustomerDeleteRequest(server string, orgId int, customerId int) (*http.Request, error) {
 	var err error
 
@@ -8854,6 +10860,12 @@ func NewIamMSPCustomerDeleteRequest(server string, orgId int, customerId int) (*
 }
 
 // NewIamMSPCustomerShowRequest generates requests for IamMSPCustomerShow
+//
+// # NewIamMSPCustomerShowRequest Index an MSP's customer
+//
+// OpenAPI documentation:
+//
+// Show details for a managed service provider's customer tenant.
 func NewIamMSPCustomerShowRequest(server string, orgId int, customerId int, params *IamMSPCustomerShowParams) (*http.Request, error) {
 	var err error
 
@@ -8922,6 +10934,12 @@ func NewIamMSPCustomerShowRequest(server string, orgId int, customerId int, para
 }
 
 // NewIamMSPCustomerUpdateRequest calls the generic IamMSPCustomerUpdate builder with application/json body
+//
+// # NewIamMSPCustomerUpdateRequest Update an MSP's customer
+//
+// OpenAPI documentation:
+//
+// Update modifies a managed service provider's customer tenant.
 func NewIamMSPCustomerUpdateRequest(server string, orgId int, customerId int, body IamMSPCustomerUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -8933,6 +10951,12 @@ func NewIamMSPCustomerUpdateRequest(server string, orgId int, customerId int, bo
 }
 
 // NewIamMSPCustomerUpdateRequestWithBody generates requests for IamMSPCustomerUpdate with any type of body
+//
+// # NewIamMSPCustomerUpdateRequestWithBody Update an MSP's customer
+//
+// OpenAPI documentation:
+//
+// Update modifies a managed service provider's customer tenant.
 func NewIamMSPCustomerUpdateRequestWithBody(server string, orgId int, customerId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -8976,6 +11000,12 @@ func NewIamMSPCustomerUpdateRequestWithBody(server string, orgId int, customerId
 }
 
 // NewIamMSPCustomerDomainVerifyRequest generates requests for IamMSPCustomerDomainVerify
+//
+// # NewIamMSPCustomerDomainVerifyRequest Verify an MSP's customer's IdP's domain
+//
+// OpenAPI documentation:
+//
+// Verify an MSP's customer's IdP's domain, which has already been verified in the MSP and registered in the customer org.
 func NewIamMSPCustomerDomainVerifyRequest(server string, orgId int, customerId int, identityProviderId string, name string) (*http.Request, error) {
 	var err error
 
@@ -9031,6 +11061,12 @@ func NewIamMSPCustomerDomainVerifyRequest(server string, orgId int, customerId i
 }
 
 // NewIamMSPCustomerTagShowRequest generates requests for IamMSPCustomerTagShow
+//
+// # NewIamMSPCustomerTagShowRequest Show the tags for an MSP's customer
+//
+// OpenAPI documentation:
+//
+// Show the tags for a managed service provider's customer tenant.
 func NewIamMSPCustomerTagShowRequest(server string, orgId int, customerId int) (*http.Request, error) {
 	var err error
 
@@ -9072,6 +11108,12 @@ func NewIamMSPCustomerTagShowRequest(server string, orgId int, customerId int) (
 }
 
 // NewIamMSPCustomerTagCreateRequest calls the generic IamMSPCustomerTagCreate builder with application/json body
+//
+// # NewIamMSPCustomerTagCreateRequest Sets a tag on an MSP's customer
+//
+// OpenAPI documentation:
+//
+// Create sets a tag on a customer tenant for a managed service provider.
 func NewIamMSPCustomerTagCreateRequest(server string, orgId int, customerId int, body IamMSPCustomerTagCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -9083,6 +11125,12 @@ func NewIamMSPCustomerTagCreateRequest(server string, orgId int, customerId int,
 }
 
 // NewIamMSPCustomerTagCreateRequestWithBody generates requests for IamMSPCustomerTagCreate with any type of body
+//
+// # NewIamMSPCustomerTagCreateRequestWithBody Sets a tag on an MSP's customer
+//
+// OpenAPI documentation:
+//
+// Create sets a tag on a customer tenant for a managed service provider.
 func NewIamMSPCustomerTagCreateRequestWithBody(server string, orgId int, customerId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -9126,6 +11174,12 @@ func NewIamMSPCustomerTagCreateRequestWithBody(server string, orgId int, custome
 }
 
 // NewIamMSPCustomerTagDeleteRequest generates requests for IamMSPCustomerTagDelete
+//
+// # NewIamMSPCustomerTagDeleteRequest Delete a tag for an MSP's customer
+//
+// OpenAPI documentation:
+//
+// Delete removes a tag from the managed service provider's customer tenant.
 func NewIamMSPCustomerTagDeleteRequest(server string, orgId int, customerId int, tag string) (*http.Request, error) {
 	var err error
 
@@ -9174,6 +11228,15 @@ func NewIamMSPCustomerTagDeleteRequest(server string, orgId int, customerId int,
 }
 
 // NewIamMSPCustomerV2IndexV2Request generates requests for IamMSPCustomerV2IndexV2
+//
+// NewIamMSPCustomerV2IndexV2Request Index an MSP's customers (v2)
+//
+// OpenAPI documentation:
+//
+// Index a managed service provider's list of customer tenants.
+//
+// V2 API enhancements over v1:
+// * Includes numberOfCustomers field for each customer, showing the count of direct children
 func NewIamMSPCustomerV2IndexV2Request(server string, orgId int, params *IamMSPCustomerV2IndexV2Params) (*http.Request, error) {
 	var err error
 
@@ -9235,6 +11298,25 @@ func NewIamMSPCustomerV2IndexV2Request(server string, orgId int, params *IamMSPC
 }
 
 // NewIamMSPCustomerV2CreateV2Request calls the generic IamMSPCustomerV2CreateV2 builder with application/json body
+//
+// NewIamMSPCustomerV2CreateV2Request Create a new MSP customer (v2)
+//
+// OpenAPI documentation:
+//
+// Create provisions a new customer tenant for a managed service provider.
+//
+// This endpoint creates a new customer organization under the specified MSP parent organization.
+// The newly created organization is immediately available and functional. Owners specified in the request
+// are granted administrator access to the new customer organization.
+//
+// V2 API enhancements over v1:
+// * Validates MSP capability hierarchy constraints (max_depth, max_width) before creation
+// * Enforces hierarchy depth limits - prevents creating MSP children if parent's max_depth is 0
+// * Enforces hierarchy width limits - prevents creation if parent has reached max_width children
+// * Returns specific error codes for constraint violations to help diagnose issues
+//
+// Note: Capabilities granted to the customer organization must be a subset of the capabilities
+// available to the MSP parent organization.
 func NewIamMSPCustomerV2CreateV2Request(server string, orgId int, body IamMSPCustomerV2CreateV2JSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -9246,6 +11328,25 @@ func NewIamMSPCustomerV2CreateV2Request(server string, orgId int, body IamMSPCus
 }
 
 // NewIamMSPCustomerV2CreateV2RequestWithBody generates requests for IamMSPCustomerV2CreateV2 with any type of body
+//
+// NewIamMSPCustomerV2CreateV2RequestWithBody Create a new MSP customer (v2)
+//
+// OpenAPI documentation:
+//
+// Create provisions a new customer tenant for a managed service provider.
+//
+// This endpoint creates a new customer organization under the specified MSP parent organization.
+// The newly created organization is immediately available and functional. Owners specified in the request
+// are granted administrator access to the new customer organization.
+//
+// V2 API enhancements over v1:
+// * Validates MSP capability hierarchy constraints (max_depth, max_width) before creation
+// * Enforces hierarchy depth limits - prevents creating MSP children if parent's max_depth is 0
+// * Enforces hierarchy width limits - prevents creation if parent has reached max_width children
+// * Returns specific error codes for constraint violations to help diagnose issues
+//
+// Note: Capabilities granted to the customer organization must be a subset of the capabilities
+// available to the MSP parent organization.
 func NewIamMSPCustomerV2CreateV2RequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -9282,6 +11383,29 @@ func NewIamMSPCustomerV2CreateV2RequestWithBody(server string, orgId int, conten
 }
 
 // NewIamMSPCustomerV2BulkCreateV2Request calls the generic IamMSPCustomerV2BulkCreateV2 builder with application/json body
+//
+// NewIamMSPCustomerV2BulkCreateV2Request Bulk create MSP customers (v2)
+//
+// OpenAPI documentation:
+//
+// BulkCreate provisions multiple customer tenants for a managed service provider in a single request.
+// This operation is limited to 100 customers in a single request.
+// Individual customer creation attempts can succeed or fail independently. The response includes detailed
+// status information for each customer creation attempt, along with summary statistics.
+//
+// Use the optional 'status' query parameter to filter which results are included in the response:
+// - Without filter: returns all results (both successful and failed)
+// - status=success: returns only successfully created customers
+// - status=failed: returns only failed customer creation attempts
+//
+// V2 API enhancements over v1:
+// * Validates MSP capability hierarchy constraints (max_depth, max_width) for each customer during creation
+// * Enforces hierarchy depth limits - prevents creating MSP children if parent's max_depth is 0
+// * Enforces hierarchy width limits - prevents creation if parent has reached max_width children
+// * Returns specific error codes for constraint violations in individual results
+//
+// Note: Capabilities granted to each customer organization must be a subset of the capabilities
+// available to the MSP parent organization.
 func NewIamMSPCustomerV2BulkCreateV2Request(server string, orgId int, params *IamMSPCustomerV2BulkCreateV2Params, body IamMSPCustomerV2BulkCreateV2JSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -9293,6 +11417,29 @@ func NewIamMSPCustomerV2BulkCreateV2Request(server string, orgId int, params *Ia
 }
 
 // NewIamMSPCustomerV2BulkCreateV2RequestWithBody generates requests for IamMSPCustomerV2BulkCreateV2 with any type of body
+//
+// NewIamMSPCustomerV2BulkCreateV2RequestWithBody Bulk create MSP customers (v2)
+//
+// OpenAPI documentation:
+//
+// BulkCreate provisions multiple customer tenants for a managed service provider in a single request.
+// This operation is limited to 100 customers in a single request.
+// Individual customer creation attempts can succeed or fail independently. The response includes detailed
+// status information for each customer creation attempt, along with summary statistics.
+//
+// Use the optional 'status' query parameter to filter which results are included in the response:
+// - Without filter: returns all results (both successful and failed)
+// - status=success: returns only successfully created customers
+// - status=failed: returns only failed customer creation attempts
+//
+// V2 API enhancements over v1:
+// * Validates MSP capability hierarchy constraints (max_depth, max_width) for each customer during creation
+// * Enforces hierarchy depth limits - prevents creating MSP children if parent's max_depth is 0
+// * Enforces hierarchy width limits - prevents creation if parent has reached max_width children
+// * Returns specific error codes for constraint violations in individual results
+//
+// Note: Capabilities granted to each customer organization must be a subset of the capabilities
+// available to the MSP parent organization.
 func NewIamMSPCustomerV2BulkCreateV2RequestWithBody(server string, orgId int, params *IamMSPCustomerV2BulkCreateV2Params, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -9356,6 +11503,25 @@ func NewIamMSPCustomerV2BulkCreateV2RequestWithBody(server string, orgId int, pa
 }
 
 // NewIamMSPCustomerV2BulkDeleteV2Request calls the generic IamMSPCustomerV2BulkDeleteV2 builder with application/json body
+//
+// NewIamMSPCustomerV2BulkDeleteV2Request Bulk delete MSP customers (v2)
+//
+// OpenAPI documentation:
+//
+// BulkDelete removes multiple managed service provider customer tenants in a single request.
+// This operation is limited to 100 customers in a single request.
+// Individual customer deletion attempts can succeed or fail independently. The response includes detailed
+// status information for each customer deletion attempt, along with summary statistics.
+//
+// Use the optional 'status' query parameter to filter which results are included in the response:
+// - Without filter: returns all results (both successful and failed)
+// - status=success: returns only successfully deleted customers
+// - status=failed: returns only failed customer deletion attempts
+//
+// V2 API enhancements over v1:
+// * Validates that each organization has no child organizations before deletion
+// * Returns specific error codes for constraint violations in individual results
+// * Allows partial success - some deletions may succeed while others fail
 func NewIamMSPCustomerV2BulkDeleteV2Request(server string, orgId int, params *IamMSPCustomerV2BulkDeleteV2Params, body IamMSPCustomerV2BulkDeleteV2JSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -9367,6 +11533,25 @@ func NewIamMSPCustomerV2BulkDeleteV2Request(server string, orgId int, params *Ia
 }
 
 // NewIamMSPCustomerV2BulkDeleteV2RequestWithBody generates requests for IamMSPCustomerV2BulkDeleteV2 with any type of body
+//
+// NewIamMSPCustomerV2BulkDeleteV2RequestWithBody Bulk delete MSP customers (v2)
+//
+// OpenAPI documentation:
+//
+// BulkDelete removes multiple managed service provider customer tenants in a single request.
+// This operation is limited to 100 customers in a single request.
+// Individual customer deletion attempts can succeed or fail independently. The response includes detailed
+// status information for each customer deletion attempt, along with summary statistics.
+//
+// Use the optional 'status' query parameter to filter which results are included in the response:
+// - Without filter: returns all results (both successful and failed)
+// - status=success: returns only successfully deleted customers
+// - status=failed: returns only failed customer deletion attempts
+//
+// V2 API enhancements over v1:
+// * Validates that each organization has no child organizations before deletion
+// * Returns specific error codes for constraint violations in individual results
+// * Allows partial success - some deletions may succeed while others fail
 func NewIamMSPCustomerV2BulkDeleteV2RequestWithBody(server string, orgId int, params *IamMSPCustomerV2BulkDeleteV2Params, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -9430,6 +11615,20 @@ func NewIamMSPCustomerV2BulkDeleteV2RequestWithBody(server string, orgId int, pa
 }
 
 // NewIamMSPCustomerV2DeleteV2Request generates requests for IamMSPCustomerV2DeleteV2
+//
+// NewIamMSPCustomerV2DeleteV2Request Delete an MSP's customer (v2)
+//
+// OpenAPI documentation:
+//
+// Delete removes a managed service provider's customer tenant, including all data and access to the tenant.
+//
+// V2 API enhancements over v1:
+// * Validates that the organization has no child organizations before deletion
+// * Requires bottom-up deletion strategy - child organizations must be deleted first
+// * Returns specific error code when deletion is blocked due to existing children
+//
+// Important: Organizations with child organizations cannot be deleted. You must delete all child
+// organizations first, starting from the deepest level of the hierarchy and working upward.
 func NewIamMSPCustomerV2DeleteV2Request(server string, orgId int, customerId int) (*http.Request, error) {
 	var err error
 
@@ -9471,6 +11670,16 @@ func NewIamMSPCustomerV2DeleteV2Request(server string, orgId int, customerId int
 }
 
 // NewIamMSPCustomerV2ShowV2Request generates requests for IamMSPCustomerV2ShowV2
+//
+// NewIamMSPCustomerV2ShowV2Request Show an MSP's customer (v2)
+//
+// OpenAPI documentation:
+//
+// Show details for a managed service provider's customer tenant.
+//
+// V2 API enhancements over v1:
+// * Includes numberOfCustomers field showing the count of direct children
+// * Added inUseByCustomers field in capabilities to indicate whether this capability is currently being used by any child customer organizations
 func NewIamMSPCustomerV2ShowV2Request(server string, orgId int, customerId int, params *IamMSPCustomerV2ShowV2Params) (*http.Request, error) {
 	var err error
 
@@ -9539,6 +11748,22 @@ func NewIamMSPCustomerV2ShowV2Request(server string, orgId int, customerId int, 
 }
 
 // NewIamMSPCustomerV2UpdateV2Request calls the generic IamMSPCustomerV2UpdateV2 builder with application/json body
+//
+// NewIamMSPCustomerV2UpdateV2Request Update an MSP's customer (v2)
+//
+// OpenAPI documentation:
+//
+// Update modifies a managed service provider's customer tenant.
+//
+// V2 API enhancements over v1:
+// * Validates MSP capability hierarchy constraints when adding or modifying MSP capability
+// * Prevents removal of capabilities if any child organizations currently have those capabilities
+// * Returns specific error codes indicating which constraints were violated
+// * Ensures hierarchy integrity is maintained across all updates
+//
+// Important: Capabilities can only be removed if no child organizations currently depend on them.
+// If you need to remove a capability that children have, you must first remove it from all children
+// or delete the child organizations.
 func NewIamMSPCustomerV2UpdateV2Request(server string, orgId int, customerId int, body IamMSPCustomerV2UpdateV2JSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -9550,6 +11775,22 @@ func NewIamMSPCustomerV2UpdateV2Request(server string, orgId int, customerId int
 }
 
 // NewIamMSPCustomerV2UpdateV2RequestWithBody generates requests for IamMSPCustomerV2UpdateV2 with any type of body
+//
+// NewIamMSPCustomerV2UpdateV2RequestWithBody Update an MSP's customer (v2)
+//
+// OpenAPI documentation:
+//
+// Update modifies a managed service provider's customer tenant.
+//
+// V2 API enhancements over v1:
+// * Validates MSP capability hierarchy constraints when adding or modifying MSP capability
+// * Prevents removal of capabilities if any child organizations currently have those capabilities
+// * Returns specific error codes indicating which constraints were violated
+// * Ensures hierarchy integrity is maintained across all updates
+//
+// Important: Capabilities can only be removed if no child organizations currently depend on them.
+// If you need to remove a capability that children have, you must first remove it from all children
+// or delete the child organizations.
 func NewIamMSPCustomerV2UpdateV2RequestWithBody(server string, orgId int, customerId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -9593,6 +11834,14 @@ func NewIamMSPCustomerV2UpdateV2RequestWithBody(server string, orgId int, custom
 }
 
 // NewIamSCIMGroupIndexRequest generates requests for IamSCIMGroupIndex
+//
+// NewIamSCIMGroupIndexRequest Index an org's groups.
+//
+// OpenAPI documentation:
+//
+// Index returns a list of groups for an org.
+//
+// This API returns the members attribute as an empty array in index responses. To retrieve members, call GET /scim/v2/orgs/{orgId}/Groups/{id}.
 func NewIamSCIMGroupIndexRequest(server string, orgId int, params *IamSCIMGroupIndexParams) (*http.Request, error) {
 	var err error
 
@@ -9654,6 +11903,12 @@ func NewIamSCIMGroupIndexRequest(server string, orgId int, params *IamSCIMGroupI
 }
 
 // NewIamSCIMGroupCreateRequest calls the generic IamSCIMGroupCreate builder with application/json body
+//
+// NewIamSCIMGroupCreateRequest Create a group in an org.
+//
+// OpenAPI documentation:
+//
+// Creates a new group in an org.
 func NewIamSCIMGroupCreateRequest(server string, orgId int, body IamSCIMGroupCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -9665,6 +11920,12 @@ func NewIamSCIMGroupCreateRequest(server string, orgId int, body IamSCIMGroupCre
 }
 
 // NewIamSCIMGroupCreateRequestWithBody generates requests for IamSCIMGroupCreate with any type of body
+//
+// NewIamSCIMGroupCreateRequestWithBody Create a group in an org.
+//
+// OpenAPI documentation:
+//
+// Creates a new group in an org.
 func NewIamSCIMGroupCreateRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -9701,6 +11962,12 @@ func NewIamSCIMGroupCreateRequestWithBody(server string, orgId int, contentType 
 }
 
 // NewIamSCIMGroupDeleteRequest generates requests for IamSCIMGroupDelete
+//
+// NewIamSCIMGroupDeleteRequest Delete a group.
+//
+// OpenAPI documentation:
+//
+// Delete removes a group from an org.
 func NewIamSCIMGroupDeleteRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -9742,6 +12009,12 @@ func NewIamSCIMGroupDeleteRequest(server string, orgId int, id string) (*http.Re
 }
 
 // NewIamSCIMGroupShowRequest generates requests for IamSCIMGroupShow
+//
+// NewIamSCIMGroupShowRequest Shows a group's details.
+//
+// OpenAPI documentation:
+//
+// Shows the details of a group.
 func NewIamSCIMGroupShowRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -9783,6 +12056,12 @@ func NewIamSCIMGroupShowRequest(server string, orgId int, id string) (*http.Requ
 }
 
 // NewIamSCIMGroupUpdateRequest calls the generic IamSCIMGroupUpdate builder with application/json body
+//
+// # NewIamSCIMGroupUpdateRequest Update a group's attributes
+//
+// OpenAPI documentation:
+//
+// Update modifies a group's attributes in an org.
 func NewIamSCIMGroupUpdateRequest(server string, orgId int, id string, body IamSCIMGroupUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -9794,6 +12073,12 @@ func NewIamSCIMGroupUpdateRequest(server string, orgId int, id string, body IamS
 }
 
 // NewIamSCIMGroupUpdateRequestWithBody generates requests for IamSCIMGroupUpdate with any type of body
+//
+// # NewIamSCIMGroupUpdateRequestWithBody Update a group's attributes
+//
+// OpenAPI documentation:
+//
+// Update modifies a group's attributes in an org.
 func NewIamSCIMGroupUpdateRequestWithBody(server string, orgId int, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -9837,6 +12122,12 @@ func NewIamSCIMGroupUpdateRequestWithBody(server string, orgId int, id string, c
 }
 
 // NewIamSCIMGroupReplaceRequest calls the generic IamSCIMGroupReplace builder with application/json body
+//
+// # NewIamSCIMGroupReplaceRequest Replace a group's attributes
+//
+// OpenAPI documentation:
+//
+// Replaces a group's attributes in an org.
 func NewIamSCIMGroupReplaceRequest(server string, orgId int, id string, body IamSCIMGroupReplaceJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -9848,6 +12139,12 @@ func NewIamSCIMGroupReplaceRequest(server string, orgId int, id string, body Iam
 }
 
 // NewIamSCIMGroupReplaceRequestWithBody generates requests for IamSCIMGroupReplace with any type of body
+//
+// # NewIamSCIMGroupReplaceRequestWithBody Replace a group's attributes
+//
+// OpenAPI documentation:
+//
+// Replaces a group's attributes in an org.
 func NewIamSCIMGroupReplaceRequestWithBody(server string, orgId int, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -9891,6 +12188,12 @@ func NewIamSCIMGroupReplaceRequestWithBody(server string, orgId int, id string, 
 }
 
 // NewIamSCIMConfigIndexResourceTypesRequest generates requests for IamSCIMConfigIndexResourceTypes
+//
+// NewIamSCIMConfigIndexResourceTypesRequest Returns a list of supported resource types for an org.
+//
+// OpenAPI documentation:
+//
+// Index returns a list of supported resource types for an org.
 func NewIamSCIMConfigIndexResourceTypesRequest(server string, orgId int) (*http.Request, error) {
 	var err error
 
@@ -9925,6 +12228,12 @@ func NewIamSCIMConfigIndexResourceTypesRequest(server string, orgId int) (*http.
 }
 
 // NewIamSCIMConfigShowResourceTypeRequest generates requests for IamSCIMConfigShowResourceType
+//
+// NewIamSCIMConfigShowResourceTypeRequest Shows a supported resource type for an org.
+//
+// OpenAPI documentation:
+//
+// Show returns a supported resource type for an org.
 func NewIamSCIMConfigShowResourceTypeRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -9966,6 +12275,12 @@ func NewIamSCIMConfigShowResourceTypeRequest(server string, orgId int, id string
 }
 
 // NewIamSCIMConfigIndexSchemasRequest generates requests for IamSCIMConfigIndexSchemas
+//
+// NewIamSCIMConfigIndexSchemasRequest Returns a list of supported schemas for an org.
+//
+// OpenAPI documentation:
+//
+// Index returns a list of supported schemas for an org.
 func NewIamSCIMConfigIndexSchemasRequest(server string, orgId int) (*http.Request, error) {
 	var err error
 
@@ -10000,6 +12315,12 @@ func NewIamSCIMConfigIndexSchemasRequest(server string, orgId int) (*http.Reques
 }
 
 // NewIamSCIMConfigShowSchemaRequest generates requests for IamSCIMConfigShowSchema
+//
+// NewIamSCIMConfigShowSchemaRequest Shows a supported schema for an org.
+//
+// OpenAPI documentation:
+//
+// Show returns a supported schema for an org.
 func NewIamSCIMConfigShowSchemaRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -10041,6 +12362,12 @@ func NewIamSCIMConfigShowSchemaRequest(server string, orgId int, id string) (*ht
 }
 
 // NewIamSCIMConfigIndexServiceProviderConfigRequest generates requests for IamSCIMConfigIndexServiceProviderConfig
+//
+// # NewIamSCIMConfigIndexServiceProviderConfigRequest Index an org's service provider configuration
+//
+// OpenAPI documentation:
+//
+// Index returns a list of service provider configurations for an org.
 func NewIamSCIMConfigIndexServiceProviderConfigRequest(server string, orgId int) (*http.Request, error) {
 	var err error
 
@@ -10075,6 +12402,12 @@ func NewIamSCIMConfigIndexServiceProviderConfigRequest(server string, orgId int)
 }
 
 // NewIamSCIMUserIndexRequest generates requests for IamSCIMUserIndex
+//
+// NewIamSCIMUserIndexRequest Index an org's users.
+//
+// OpenAPI documentation:
+//
+// Index returns a list of users for an org.
 func NewIamSCIMUserIndexRequest(server string, orgId int, params *IamSCIMUserIndexParams) (*http.Request, error) {
 	var err error
 
@@ -10136,6 +12469,12 @@ func NewIamSCIMUserIndexRequest(server string, orgId int, params *IamSCIMUserInd
 }
 
 // NewIamSCIMUserCreateRequest calls the generic IamSCIMUserCreate builder with application/json body
+//
+// # NewIamSCIMUserCreateRequest Create a user
+//
+// OpenAPI documentation:
+//
+// Creates a new user in an org.
 func NewIamSCIMUserCreateRequest(server string, orgId int, body IamSCIMUserCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -10147,6 +12486,12 @@ func NewIamSCIMUserCreateRequest(server string, orgId int, body IamSCIMUserCreat
 }
 
 // NewIamSCIMUserCreateRequestWithBody generates requests for IamSCIMUserCreate with any type of body
+//
+// # NewIamSCIMUserCreateRequestWithBody Create a user
+//
+// OpenAPI documentation:
+//
+// Creates a new user in an org.
 func NewIamSCIMUserCreateRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -10183,6 +12528,12 @@ func NewIamSCIMUserCreateRequestWithBody(server string, orgId int, contentType s
 }
 
 // NewIamSCIMUserDeleteRequest generates requests for IamSCIMUserDelete
+//
+// NewIamSCIMUserDeleteRequest Delete a user.
+//
+// OpenAPI documentation:
+//
+// Delete removes a user from an org.
 func NewIamSCIMUserDeleteRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -10224,6 +12575,12 @@ func NewIamSCIMUserDeleteRequest(server string, orgId int, id string) (*http.Req
 }
 
 // NewIamSCIMUserShowRequest generates requests for IamSCIMUserShow
+//
+// NewIamSCIMUserShowRequest Shows a user's details.
+//
+// OpenAPI documentation:
+//
+// Shows the details of a user.
 func NewIamSCIMUserShowRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -10265,6 +12622,12 @@ func NewIamSCIMUserShowRequest(server string, orgId int, id string) (*http.Reque
 }
 
 // NewIamSCIMUserUpdateRequest calls the generic IamSCIMUserUpdate builder with application/json body
+//
+// # NewIamSCIMUserUpdateRequest Update a user's attributes
+//
+// OpenAPI documentation:
+//
+// Update modifies a user's attributes in an org.
 func NewIamSCIMUserUpdateRequest(server string, orgId int, id string, body IamSCIMUserUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -10276,6 +12639,12 @@ func NewIamSCIMUserUpdateRequest(server string, orgId int, id string, body IamSC
 }
 
 // NewIamSCIMUserUpdateRequestWithBody generates requests for IamSCIMUserUpdate with any type of body
+//
+// # NewIamSCIMUserUpdateRequestWithBody Update a user's attributes
+//
+// OpenAPI documentation:
+//
+// Update modifies a user's attributes in an org.
 func NewIamSCIMUserUpdateRequestWithBody(server string, orgId int, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -10319,6 +12688,12 @@ func NewIamSCIMUserUpdateRequestWithBody(server string, orgId int, id string, co
 }
 
 // NewIamSCIMUserReplaceRequest calls the generic IamSCIMUserReplace builder with application/json body
+//
+// # NewIamSCIMUserReplaceRequest Replace a user's attributes
+//
+// OpenAPI documentation:
+//
+// Replaces a user's attributes in an org.
 func NewIamSCIMUserReplaceRequest(server string, orgId int, id string, body IamSCIMUserReplaceJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -10330,6 +12705,12 @@ func NewIamSCIMUserReplaceRequest(server string, orgId int, id string, body IamS
 }
 
 // NewIamSCIMUserReplaceRequestWithBody generates requests for IamSCIMUserReplace with any type of body
+//
+// # NewIamSCIMUserReplaceRequestWithBody Replace a user's attributes
+//
+// OpenAPI documentation:
+//
+// Replaces a user's attributes in an org.
 func NewIamSCIMUserReplaceRequestWithBody(server string, orgId int, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 

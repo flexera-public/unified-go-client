@@ -1202,15 +1202,24 @@ type OptimaRecommendationsUsageReductionSavingsStatusResponseBody struct {
 // OptimaRecommendationsUsageReductionSavingsStatusResponseBodyStatus The recommendation status.
 type OptimaRecommendationsUsageReductionSavingsStatusResponseBodyStatus string
 
+// OptimaRecommendationsRecommendationsIndexResponse contains the HTTP response and any decoded response body for OptimaRecommendationsRecommendationsIndex.
 type OptimaRecommendationsRecommendationsIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *OptimaRecommendationsRecommendationsRecommendationResultResponseCollection
-	JSON400      *OptimaRecommendationsRecommendationsIndexBadRequestResponseBody
-	JSON403      *OptimaRecommendationsRecommendationsIndexForbiddenResponseBody
-	JSON404      *OptimaRecommendationsRecommendationsIndexNotFoundResponseBody
-	JSON409      *OptimaRecommendationsRecommendationsIndexConflictResponseBody
-	JSON502      *OptimaRecommendationsRecommendationsIndexBadGatewayResponseBody
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *OptimaRecommendationsRecommendationsRecommendationResultResponseCollection
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *OptimaRecommendationsRecommendationsIndexBadRequestResponseBody
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *OptimaRecommendationsRecommendationsIndexForbiddenResponseBody
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *OptimaRecommendationsRecommendationsIndexNotFoundResponseBody
+	// JSON409 contains the decoded response for the matching status and content type.
+	JSON409 *OptimaRecommendationsRecommendationsIndexConflictResponseBody
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *OptimaRecommendationsRecommendationsIndexBadGatewayResponseBody
 }
 
 // Status returns HTTPResponse.Status
@@ -1237,14 +1246,22 @@ func (r OptimaRecommendationsRecommendationsIndexResponse) ContentType() string 
 	return ""
 }
 
+// OptimaRecommendationsRecommendationsExportResponse contains the HTTP response and any decoded response body for OptimaRecommendationsRecommendationsExport.
 type OptimaRecommendationsRecommendationsExportResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON400      *OptimaRecommendationsRecommendationsExportBadRequestResponseBody
-	JSON403      *OptimaRecommendationsRecommendationsExportForbiddenResponseBody
-	JSON404      *OptimaRecommendationsRecommendationsExportNotFoundResponseBody
-	JSON409      *OptimaRecommendationsRecommendationsExportConflictResponseBody
-	JSON502      *OptimaRecommendationsRecommendationsExportBadGatewayResponseBody
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *OptimaRecommendationsRecommendationsExportBadRequestResponseBody
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *OptimaRecommendationsRecommendationsExportForbiddenResponseBody
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *OptimaRecommendationsRecommendationsExportNotFoundResponseBody
+	// JSON409 contains the decoded response for the matching status and content type.
+	JSON409 *OptimaRecommendationsRecommendationsExportConflictResponseBody
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *OptimaRecommendationsRecommendationsExportBadGatewayResponseBody
 }
 
 // Status returns HTTPResponse.Status
@@ -1271,15 +1288,24 @@ func (r OptimaRecommendationsRecommendationsExportResponse) ContentType() string
 	return ""
 }
 
+// OptimaRecommendationsRecommendationsGroupTreeResponse contains the HTTP response and any decoded response body for OptimaRecommendationsRecommendationsGroupTree.
 type OptimaRecommendationsRecommendationsGroupTreeResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *OptimaRecommendationsRecommendationsGroupTreeResponseBody
-	JSON400      *OptimaRecommendationsRecommendationsGroupTreeBadRequestResponseBody
-	JSON403      *OptimaRecommendationsRecommendationsGroupTreeForbiddenResponseBody
-	JSON404      *OptimaRecommendationsRecommendationsGroupTreeNotFoundResponseBody
-	JSON409      *OptimaRecommendationsRecommendationsGroupTreeConflictResponseBody
-	JSON502      *OptimaRecommendationsRecommendationsGroupTreeBadGatewayResponseBody
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *OptimaRecommendationsRecommendationsGroupTreeResponseBody
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *OptimaRecommendationsRecommendationsGroupTreeBadRequestResponseBody
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *OptimaRecommendationsRecommendationsGroupTreeForbiddenResponseBody
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *OptimaRecommendationsRecommendationsGroupTreeNotFoundResponseBody
+	// JSON409 contains the decoded response for the matching status and content type.
+	JSON409 *OptimaRecommendationsRecommendationsGroupTreeConflictResponseBody
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *OptimaRecommendationsRecommendationsGroupTreeBadGatewayResponseBody
 }
 
 // Status returns HTTPResponse.Status
@@ -1306,15 +1332,24 @@ func (r OptimaRecommendationsRecommendationsGroupTreeResponse) ContentType() str
 	return ""
 }
 
+// OptimaRecommendationsRecommendationsRecommendationsPagedResponse contains the HTTP response and any decoded response body for OptimaRecommendationsRecommendationsRecommendationsPaged.
 type OptimaRecommendationsRecommendationsRecommendationsPagedResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *OptimaRecommendationsRecommendationsRecommendationsPagedResponseBody
-	JSON400      *OptimaRecommendationsRecommendationsRecommendationsPagedBadRequestResponseBody
-	JSON403      *OptimaRecommendationsRecommendationsRecommendationsPagedForbiddenResponseBody
-	JSON404      *OptimaRecommendationsRecommendationsRecommendationsPagedNotFoundResponseBody
-	JSON409      *OptimaRecommendationsRecommendationsRecommendationsPagedConflictResponseBody
-	JSON502      *OptimaRecommendationsRecommendationsRecommendationsPagedBadGatewayResponseBody
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *OptimaRecommendationsRecommendationsRecommendationsPagedResponseBody
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *OptimaRecommendationsRecommendationsRecommendationsPagedBadRequestResponseBody
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *OptimaRecommendationsRecommendationsRecommendationsPagedForbiddenResponseBody
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *OptimaRecommendationsRecommendationsRecommendationsPagedNotFoundResponseBody
+	// JSON409 contains the decoded response for the matching status and content type.
+	JSON409 *OptimaRecommendationsRecommendationsRecommendationsPagedConflictResponseBody
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *OptimaRecommendationsRecommendationsRecommendationsPagedBadGatewayResponseBody
 }
 
 // Status returns HTTPResponse.Status
@@ -1341,15 +1376,24 @@ func (r OptimaRecommendationsRecommendationsRecommendationsPagedResponse) Conten
 	return ""
 }
 
+// OptimaRecommendationsRecommendationsSavingsSummaryResponse contains the HTTP response and any decoded response body for OptimaRecommendationsRecommendationsSavingsSummary.
 type OptimaRecommendationsRecommendationsSavingsSummaryResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *OptimaRecommendationsRecommendationsSavingsSummaryResponseBody
-	JSON400      *OptimaRecommendationsRecommendationsSavingsSummaryBadRequestResponseBody
-	JSON403      *OptimaRecommendationsRecommendationsSavingsSummaryForbiddenResponseBody
-	JSON404      *OptimaRecommendationsRecommendationsSavingsSummaryNotFoundResponseBody
-	JSON409      *OptimaRecommendationsRecommendationsSavingsSummaryConflictResponseBody
-	JSON502      *OptimaRecommendationsRecommendationsSavingsSummaryBadGatewayResponseBody
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *OptimaRecommendationsRecommendationsSavingsSummaryResponseBody
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *OptimaRecommendationsRecommendationsSavingsSummaryBadRequestResponseBody
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *OptimaRecommendationsRecommendationsSavingsSummaryForbiddenResponseBody
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *OptimaRecommendationsRecommendationsSavingsSummaryNotFoundResponseBody
+	// JSON409 contains the decoded response for the matching status and content type.
+	JSON409 *OptimaRecommendationsRecommendationsSavingsSummaryConflictResponseBody
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *OptimaRecommendationsRecommendationsSavingsSummaryBadGatewayResponseBody
 }
 
 // Status returns HTTPResponse.Status
@@ -1376,14 +1420,22 @@ func (r OptimaRecommendationsRecommendationsSavingsSummaryResponse) ContentType(
 	return ""
 }
 
+// OptimaRecommendationsRecommendationsUpdateStatusResponse contains the HTTP response and any decoded response body for OptimaRecommendationsRecommendationsUpdateStatus.
 type OptimaRecommendationsRecommendationsUpdateStatusResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON400      *OptimaRecommendationsRecommendationsUpdateStatusBadRequestResponseBody
-	JSON403      *OptimaRecommendationsRecommendationsUpdateStatusForbiddenResponseBody
-	JSON404      *OptimaRecommendationsRecommendationsUpdateStatusNotFoundResponseBody
-	JSON409      *OptimaRecommendationsRecommendationsUpdateStatusConflictResponseBody
-	JSON502      *OptimaRecommendationsRecommendationsUpdateStatusBadGatewayResponseBody
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *OptimaRecommendationsRecommendationsUpdateStatusBadRequestResponseBody
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *OptimaRecommendationsRecommendationsUpdateStatusForbiddenResponseBody
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *OptimaRecommendationsRecommendationsUpdateStatusNotFoundResponseBody
+	// JSON409 contains the decoded response for the matching status and content type.
+	JSON409 *OptimaRecommendationsRecommendationsUpdateStatusConflictResponseBody
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *OptimaRecommendationsRecommendationsUpdateStatusBadGatewayResponseBody
 }
 
 // Status returns HTTPResponse.Status
@@ -1411,6 +1463,16 @@ func (r OptimaRecommendationsRecommendationsUpdateStatusResponse) ContentType() 
 }
 
 // OptimaRecommendationsRecommendationsIndexWithResponse request returning *OptimaRecommendationsRecommendationsIndexResponse
+//
+// # OptimaRecommendationsRecommendationsIndexWithResponse List all recommendations
+//
+// OpenAPI documentation:
+//
+// List all recommendations.
+// User must have the 'optima:recommendation:index' privilege on the org or on the specified billing center(s) to make this call.
+//
+// **Required security scopes for GlobalSession**:
+//   - `common:org:affiliated+common:org:own`
 func (c *ClientWithResponses) OptimaRecommendationsRecommendationsIndexWithResponse(ctx context.Context, orgId int, params *OptimaRecommendationsRecommendationsIndexParams, reqEditors ...RequestEditorFn) (*OptimaRecommendationsRecommendationsIndexResponse, error) {
 	rsp, err := c.OptimaRecommendationsRecommendationsIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -1420,6 +1482,15 @@ func (c *ClientWithResponses) OptimaRecommendationsRecommendationsIndexWithRespo
 }
 
 // OptimaRecommendationsRecommendationsExportWithResponse request returning *OptimaRecommendationsRecommendationsExportResponse
+//
+// # OptimaRecommendationsRecommendationsExportWithResponse Export recommendations as CSV
+//
+// OpenAPI documentation:
+//
+// Exports recommendations as a CSV file: every recommendation the paged list returns for the same `filter` and `orderBy`, with the same billing center rules, one row each, with the given columns.
+//
+// **Required security scopes for GlobalSession**:
+//   - `common:org:affiliated+common:org:own`
 func (c *ClientWithResponses) OptimaRecommendationsRecommendationsExportWithResponse(ctx context.Context, orgId int, params *OptimaRecommendationsRecommendationsExportParams, reqEditors ...RequestEditorFn) (*OptimaRecommendationsRecommendationsExportResponse, error) {
 	rsp, err := c.OptimaRecommendationsRecommendationsExport(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -1429,6 +1500,17 @@ func (c *ClientWithResponses) OptimaRecommendationsRecommendationsExportWithResp
 }
 
 // OptimaRecommendationsRecommendationsGroupTreeWithResponse request returning *OptimaRecommendationsRecommendationsGroupTreeResponse
+//
+// # OptimaRecommendationsRecommendationsGroupTreeWithResponse Group recommendations into a tree
+//
+// OpenAPI documentation:
+//
+// Groups recommendations into a tree, one level per `groupBy` field, with the number of recommendations and the total savings of every group.
+// The recommendations are selected by `filter`, in the same way as for the paged list, and the same billing center rules apply: User must have the 'optima:recommendation:index' privilege on every billing center the filter's billingCenterID clause(s) select with eq/in. If it selects none, the request covers every billing center the user can access: the whole org for a user with org-level access, otherwise the billing centers they have been granted (403 if none). Results are always confined to the billing centers the call was authorized for, whatever else the filter says.
+// When `groupBy` includes billingCenterID, each recommendation is grouped under the authorized billing center it belongs to.
+//
+// **Required security scopes for GlobalSession**:
+//   - `common:org:affiliated+common:org:own`
 func (c *ClientWithResponses) OptimaRecommendationsRecommendationsGroupTreeWithResponse(ctx context.Context, orgId int, params *OptimaRecommendationsRecommendationsGroupTreeParams, reqEditors ...RequestEditorFn) (*OptimaRecommendationsRecommendationsGroupTreeResponse, error) {
 	rsp, err := c.OptimaRecommendationsRecommendationsGroupTree(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -1438,6 +1520,17 @@ func (c *ClientWithResponses) OptimaRecommendationsRecommendationsGroupTreeWithR
 }
 
 // OptimaRecommendationsRecommendationsRecommendationsPagedWithResponse request returning *OptimaRecommendationsRecommendationsRecommendationsPagedResponse
+//
+// OptimaRecommendationsRecommendationsRecommendationsPagedWithResponse List recommendations (filtered, sorted, cursor-paginated)
+//
+// OpenAPI documentation:
+//
+// List recommendations, filtered and sorted via a generic filter/orderBy expression, cursor-paginated.
+// billingCenterID and status scoping are done via `filter` (e.g. `billingCenterID in ['bc1'] and status in ['active']`), not separate discrete parameters, matching explorer_service's own contract for this endpoint.
+// User must have the 'optima:recommendation:index' privilege on every billing center the filter's billingCenterID clause(s) select with eq/in. If it selects none (no billingCenterID clause, or only exclusions such as ne/not), the request covers every billing center the user can access: the whole org for a user with org-level access, otherwise the billing centers they have been granted (403 if none). Results are always confined to the billing centers the call was authorized for, whatever else the filter says.
+//
+// **Required security scopes for GlobalSession**:
+//   - `common:org:affiliated+common:org:own`
 func (c *ClientWithResponses) OptimaRecommendationsRecommendationsRecommendationsPagedWithResponse(ctx context.Context, orgId int, params *OptimaRecommendationsRecommendationsRecommendationsPagedParams, reqEditors ...RequestEditorFn) (*OptimaRecommendationsRecommendationsRecommendationsPagedResponse, error) {
 	rsp, err := c.OptimaRecommendationsRecommendationsRecommendationsPaged(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -1447,6 +1540,16 @@ func (c *ClientWithResponses) OptimaRecommendationsRecommendationsRecommendation
 }
 
 // OptimaRecommendationsRecommendationsSavingsSummaryWithResponse request returning *OptimaRecommendationsRecommendationsSavingsSummaryResponse
+//
+// # OptimaRecommendationsRecommendationsSavingsSummaryWithResponse Summary data for the Optimization overview page widgets
+//
+// OpenAPI documentation:
+//
+// Summary data for the Optimization overview page widgets (Total Potential Savings, Rate Reduction Savings, Usage Reduction Savings).
+// User must have the 'optima:recommendation:index' privilege on the org or on the specified billing center(s) to make this call.
+//
+// **Required security scopes for GlobalSession**:
+//   - `common:org:affiliated+common:org:own`
 func (c *ClientWithResponses) OptimaRecommendationsRecommendationsSavingsSummaryWithResponse(ctx context.Context, orgId int, params *OptimaRecommendationsRecommendationsSavingsSummaryParams, reqEditors ...RequestEditorFn) (*OptimaRecommendationsRecommendationsSavingsSummaryResponse, error) {
 	rsp, err := c.OptimaRecommendationsRecommendationsSavingsSummary(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -1456,6 +1559,15 @@ func (c *ClientWithResponses) OptimaRecommendationsRecommendationsSavingsSummary
 }
 
 // OptimaRecommendationsRecommendationsUpdateStatusWithBodyWithResponse request with arbitrary body returning *OptimaRecommendationsRecommendationsUpdateStatusResponse
+//
+// # OptimaRecommendationsRecommendationsUpdateStatusWithBodyWithResponse updateStatus Recommendations
+//
+// OpenAPI documentation:
+//
+// # Update the status of a recommendation
+//
+// **Required security scopes for GlobalSession**:
+//   - `common:org:affiliated+common:org:own`
 func (c *ClientWithResponses) OptimaRecommendationsRecommendationsUpdateStatusWithBodyWithResponse(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*OptimaRecommendationsRecommendationsUpdateStatusResponse, error) {
 	rsp, err := c.OptimaRecommendationsRecommendationsUpdateStatusWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1464,6 +1576,14 @@ func (c *ClientWithResponses) OptimaRecommendationsRecommendationsUpdateStatusWi
 	return ParseOptimaRecommendationsRecommendationsUpdateStatusResponse(rsp)
 }
 
+// OptimaRecommendationsRecommendationsUpdateStatusWithResponse updateStatus Recommendations
+//
+// OpenAPI documentation:
+//
+// # Update the status of a recommendation
+//
+// **Required security scopes for GlobalSession**:
+//   - `common:org:affiliated+common:org:own`
 func (c *ClientWithResponses) OptimaRecommendationsRecommendationsUpdateStatusWithResponse(ctx context.Context, orgId int, body OptimaRecommendationsRecommendationsUpdateStatusJSONRequestBody, reqEditors ...RequestEditorFn) (*OptimaRecommendationsRecommendationsUpdateStatusResponse, error) {
 	rsp, err := c.OptimaRecommendationsRecommendationsUpdateStatus(ctx, orgId, body, reqEditors...)
 	if err != nil {

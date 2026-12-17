@@ -212,6 +212,11 @@ type RiskGetOpenCveCountsVulnerabilityOpenCveOrgIdPostJSONRequestBody = RiskOpen
 // RiskGetFindingsSummaryVulnerabilityTotalFindingsOrgIdPostJSONRequestBody defines body for RiskGetFindingsSummaryVulnerabilityTotalFindingsOrgIdPost for application/json ContentType.
 type RiskGetFindingsSummaryVulnerabilityTotalFindingsOrgIdPostJSONRequestBody = RiskFindingsSummaryFilters
 
+// RiskGetCisBenchmarkDetailsRiskV1OrgsOrgIdComplianceCisPostWithBody Get CIS Benchmark Details.
+//
+// OpenAPI documentation:
+//
+// Returns CIS benchmark details with compliance percentage and category breakdown.
 func (c *Client) RiskGetCisBenchmarkDetailsRiskV1OrgsOrgIdComplianceCisPostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetCisBenchmarkDetailsRiskV1OrgsOrgIdComplianceCisPostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -224,6 +229,11 @@ func (c *Client) RiskGetCisBenchmarkDetailsRiskV1OrgsOrgIdComplianceCisPostWithB
 	return c.Client.Do(req)
 }
 
+// RiskGetCisBenchmarkDetailsRiskV1OrgsOrgIdComplianceCisPost Get CIS Benchmark Details.
+//
+// OpenAPI documentation:
+//
+// Returns CIS benchmark details with compliance percentage and category breakdown.
 func (c *Client) RiskGetCisBenchmarkDetailsRiskV1OrgsOrgIdComplianceCisPost(ctx context.Context, orgId string, body RiskGetCisBenchmarkDetailsRiskV1OrgsOrgIdComplianceCisPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetCisBenchmarkDetailsRiskV1OrgsOrgIdComplianceCisPostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -236,6 +246,11 @@ func (c *Client) RiskGetCisBenchmarkDetailsRiskV1OrgsOrgIdComplianceCisPost(ctx 
 	return c.Client.Do(req)
 }
 
+// RiskExportComplianceDataRiskV1OrgsOrgIdComplianceExportPostWithBody Export Compliance Chart Data.
+//
+// OpenAPI documentation:
+//
+// Exports compliance chart data in the specified format (xlsx, csv, pdf).
 func (c *Client) RiskExportComplianceDataRiskV1OrgsOrgIdComplianceExportPostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskExportComplianceDataRiskV1OrgsOrgIdComplianceExportPostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -248,6 +263,11 @@ func (c *Client) RiskExportComplianceDataRiskV1OrgsOrgIdComplianceExportPostWith
 	return c.Client.Do(req)
 }
 
+// RiskExportComplianceDataRiskV1OrgsOrgIdComplianceExportPost Export Compliance Chart Data.
+//
+// OpenAPI documentation:
+//
+// Exports compliance chart data in the specified format (xlsx, csv, pdf).
 func (c *Client) RiskExportComplianceDataRiskV1OrgsOrgIdComplianceExportPost(ctx context.Context, orgId string, body RiskExportComplianceDataRiskV1OrgsOrgIdComplianceExportPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskExportComplianceDataRiskV1OrgsOrgIdComplianceExportPostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -260,6 +280,11 @@ func (c *Client) RiskExportComplianceDataRiskV1OrgsOrgIdComplianceExportPost(ctx
 	return c.Client.Do(req)
 }
 
+// RiskToggleComplianceFavoriteRiskV1OrgsOrgIdComplianceFavoritePatchWithBody Toggle Compliance Standard Favorite Status.
+//
+// OpenAPI documentation:
+//
+// Toggles the favorite status of a compliance standard.
 func (c *Client) RiskToggleComplianceFavoriteRiskV1OrgsOrgIdComplianceFavoritePatchWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskToggleComplianceFavoriteRiskV1OrgsOrgIdComplianceFavoritePatchRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -272,6 +297,11 @@ func (c *Client) RiskToggleComplianceFavoriteRiskV1OrgsOrgIdComplianceFavoritePa
 	return c.Client.Do(req)
 }
 
+// RiskToggleComplianceFavoriteRiskV1OrgsOrgIdComplianceFavoritePatch Toggle Compliance Standard Favorite Status.
+//
+// OpenAPI documentation:
+//
+// Toggles the favorite status of a compliance standard.
 func (c *Client) RiskToggleComplianceFavoriteRiskV1OrgsOrgIdComplianceFavoritePatch(ctx context.Context, orgId string, body RiskToggleComplianceFavoriteRiskV1OrgsOrgIdComplianceFavoritePatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskToggleComplianceFavoriteRiskV1OrgsOrgIdComplianceFavoritePatchRequest(c.Server, orgId, body)
 	if err != nil {
@@ -284,6 +314,11 @@ func (c *Client) RiskToggleComplianceFavoriteRiskV1OrgsOrgIdComplianceFavoritePa
 	return c.Client.Do(req)
 }
 
+// RiskGetComplianceStandardsRiskV1OrgsOrgIdComplianceStandardPostWithBody Compliance Standards.
+//
+// OpenAPI documentation:
+//
+// Returns list of all compliance standards with their control pass/fail status.
 func (c *Client) RiskGetComplianceStandardsRiskV1OrgsOrgIdComplianceStandardPostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetComplianceStandardsRiskV1OrgsOrgIdComplianceStandardPostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -296,6 +331,11 @@ func (c *Client) RiskGetComplianceStandardsRiskV1OrgsOrgIdComplianceStandardPost
 	return c.Client.Do(req)
 }
 
+// RiskGetComplianceStandardsRiskV1OrgsOrgIdComplianceStandardPost Compliance Standards.
+//
+// OpenAPI documentation:
+//
+// Returns list of all compliance standards with their control pass/fail status.
 func (c *Client) RiskGetComplianceStandardsRiskV1OrgsOrgIdComplianceStandardPost(ctx context.Context, orgId string, body RiskGetComplianceStandardsRiskV1OrgsOrgIdComplianceStandardPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetComplianceStandardsRiskV1OrgsOrgIdComplianceStandardPostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -308,6 +348,11 @@ func (c *Client) RiskGetComplianceStandardsRiskV1OrgsOrgIdComplianceStandardPost
 	return c.Client.Do(req)
 }
 
+// RiskGetComplianceFavoritesRiskV1OrgsOrgIdComplianceTrendPostWithBody Compliance Favorites.
+//
+// OpenAPI documentation:
+//
+// Returns list of favorite compliance standards with their control pass/fail status.
 func (c *Client) RiskGetComplianceFavoritesRiskV1OrgsOrgIdComplianceTrendPostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetComplianceFavoritesRiskV1OrgsOrgIdComplianceTrendPostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -320,6 +365,11 @@ func (c *Client) RiskGetComplianceFavoritesRiskV1OrgsOrgIdComplianceTrendPostWit
 	return c.Client.Do(req)
 }
 
+// RiskGetComplianceFavoritesRiskV1OrgsOrgIdComplianceTrendPost Compliance Favorites.
+//
+// OpenAPI documentation:
+//
+// Returns list of favorite compliance standards with their control pass/fail status.
 func (c *Client) RiskGetComplianceFavoritesRiskV1OrgsOrgIdComplianceTrendPost(ctx context.Context, orgId string, body RiskGetComplianceFavoritesRiskV1OrgsOrgIdComplianceTrendPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetComplianceFavoritesRiskV1OrgsOrgIdComplianceTrendPostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -332,6 +382,11 @@ func (c *Client) RiskGetComplianceFavoritesRiskV1OrgsOrgIdComplianceTrendPost(ct
 	return c.Client.Do(req)
 }
 
+// RiskGetStandardControlDetailsRiskV1OrgsOrgIdComplianceStandardNameControlPostWithBody Get Standard Control Details.
+//
+// OpenAPI documentation:
+//
+// Returns list of control details for a specific compliance standard with their pass/fail status.
 func (c *Client) RiskGetStandardControlDetailsRiskV1OrgsOrgIdComplianceStandardNameControlPostWithBody(ctx context.Context, orgId string, standardName string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetStandardControlDetailsRiskV1OrgsOrgIdComplianceStandardNameControlPostRequestWithBody(c.Server, orgId, standardName, contentType, body)
 	if err != nil {
@@ -344,6 +399,11 @@ func (c *Client) RiskGetStandardControlDetailsRiskV1OrgsOrgIdComplianceStandardN
 	return c.Client.Do(req)
 }
 
+// RiskGetStandardControlDetailsRiskV1OrgsOrgIdComplianceStandardNameControlPost Get Standard Control Details.
+//
+// OpenAPI documentation:
+//
+// Returns list of control details for a specific compliance standard with their pass/fail status.
 func (c *Client) RiskGetStandardControlDetailsRiskV1OrgsOrgIdComplianceStandardNameControlPost(ctx context.Context, orgId string, standardName string, body RiskGetStandardControlDetailsRiskV1OrgsOrgIdComplianceStandardNameControlPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetStandardControlDetailsRiskV1OrgsOrgIdComplianceStandardNameControlPostRequest(c.Server, orgId, standardName, body)
 	if err != nil {
@@ -356,6 +416,11 @@ func (c *Client) RiskGetStandardControlDetailsRiskV1OrgsOrgIdComplianceStandardN
 	return c.Client.Do(req)
 }
 
+// RiskListCompliancesRiskV1OrgsOrgIdCompliancesGet Security Compliance.
+//
+// OpenAPI documentation:
+//
+// A cyber security compliance determines how compliant an asset is. It checks against specific security standards. This API returns list of all compliances supported in Spot. A compliance consists of one or more controls.
 func (c *Client) RiskListCompliancesRiskV1OrgsOrgIdCompliancesGet(ctx context.Context, orgId string, params *RiskListCompliancesRiskV1OrgsOrgIdCompliancesGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskListCompliancesRiskV1OrgsOrgIdCompliancesGetRequest(c.Server, orgId, params)
 	if err != nil {
@@ -368,6 +433,11 @@ func (c *Client) RiskListCompliancesRiskV1OrgsOrgIdCompliancesGet(ctx context.Co
 	return c.Client.Do(req)
 }
 
+// RiskGetFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetPostWithBody Failed Assets List.
+//
+// OpenAPI documentation:
+//
+// Endpoint that forwards api request for listing of failed assets to the Secops UI API.
 func (c *Client) RiskGetFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetPostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetPostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -380,6 +450,11 @@ func (c *Client) RiskGetFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetPo
 	return c.Client.Do(req)
 }
 
+// RiskGetFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetPost Failed Assets List.
+//
+// OpenAPI documentation:
+//
+// Endpoint that forwards api request for listing of failed assets to the Secops UI API.
 func (c *Client) RiskGetFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetPost(ctx context.Context, orgId string, body RiskGetFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetPostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -392,6 +467,11 @@ func (c *Client) RiskGetFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetPo
 	return c.Client.Do(req)
 }
 
+// RiskExportFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetExportPostWithBody Export Failed Assets List.
+//
+// OpenAPI documentation:
+//
+// Proxy endpoint that exports failed assets to a CSV file and returns a download URL.
 func (c *Client) RiskExportFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetExportPostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskExportFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetExportPostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -404,6 +484,11 @@ func (c *Client) RiskExportFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAsse
 	return c.Client.Do(req)
 }
 
+// RiskExportFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetExportPost Export Failed Assets List.
+//
+// OpenAPI documentation:
+//
+// Proxy endpoint that exports failed assets to a CSV file and returns a download URL.
 func (c *Client) RiskExportFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetExportPost(ctx context.Context, orgId string, body RiskExportFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetExportPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskExportFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetExportPostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -416,6 +501,11 @@ func (c *Client) RiskExportFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAsse
 	return c.Client.Do(req)
 }
 
+// RiskGetMisconfigRulesRiskV1OrgsOrgIdMisconfigurationListPostWithBody Risk Misconfiguration Rules List.
+//
+// OpenAPI documentation:
+//
+// Proxy endpoint that forwards api request for list of misconfiguration rules to the Secops UI API.
 func (c *Client) RiskGetMisconfigRulesRiskV1OrgsOrgIdMisconfigurationListPostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetMisconfigRulesRiskV1OrgsOrgIdMisconfigurationListPostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -428,6 +518,11 @@ func (c *Client) RiskGetMisconfigRulesRiskV1OrgsOrgIdMisconfigurationListPostWit
 	return c.Client.Do(req)
 }
 
+// RiskGetMisconfigRulesRiskV1OrgsOrgIdMisconfigurationListPost Risk Misconfiguration Rules List.
+//
+// OpenAPI documentation:
+//
+// Proxy endpoint that forwards api request for list of misconfiguration rules to the Secops UI API.
 func (c *Client) RiskGetMisconfigRulesRiskV1OrgsOrgIdMisconfigurationListPost(ctx context.Context, orgId string, body RiskGetMisconfigRulesRiskV1OrgsOrgIdMisconfigurationListPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetMisconfigRulesRiskV1OrgsOrgIdMisconfigurationListPostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -440,6 +535,11 @@ func (c *Client) RiskGetMisconfigRulesRiskV1OrgsOrgIdMisconfigurationListPost(ct
 	return c.Client.Do(req)
 }
 
+// RiskGetMisconfigOverviewRiskV1OrgsOrgIdMisconfigurationOverviewPostWithBody Risk Misconfiguration Overview.
+//
+// OpenAPI documentation:
+//
+// Proxy endpoint that forwards api request for list of misconfiguration overview to the Secops UI API.
 func (c *Client) RiskGetMisconfigOverviewRiskV1OrgsOrgIdMisconfigurationOverviewPostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetMisconfigOverviewRiskV1OrgsOrgIdMisconfigurationOverviewPostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -452,6 +552,11 @@ func (c *Client) RiskGetMisconfigOverviewRiskV1OrgsOrgIdMisconfigurationOverview
 	return c.Client.Do(req)
 }
 
+// RiskGetMisconfigOverviewRiskV1OrgsOrgIdMisconfigurationOverviewPost Risk Misconfiguration Overview.
+//
+// OpenAPI documentation:
+//
+// Proxy endpoint that forwards api request for list of misconfiguration overview to the Secops UI API.
 func (c *Client) RiskGetMisconfigOverviewRiskV1OrgsOrgIdMisconfigurationOverviewPost(ctx context.Context, orgId string, body RiskGetMisconfigOverviewRiskV1OrgsOrgIdMisconfigurationOverviewPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetMisconfigOverviewRiskV1OrgsOrgIdMisconfigurationOverviewPostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -464,6 +569,11 @@ func (c *Client) RiskGetMisconfigOverviewRiskV1OrgsOrgIdMisconfigurationOverview
 	return c.Client.Do(req)
 }
 
+// RiskGetRemediationStepsRiskV1OrgsOrgIdMisconfigurationRemediationStepsRiskIdRemediationMethodGet Remediation Steps for Risk.
+//
+// OpenAPI documentation:
+//
+// Endpoint that forwards request for remediation steps to the Secops UI API.
 func (c *Client) RiskGetRemediationStepsRiskV1OrgsOrgIdMisconfigurationRemediationStepsRiskIdRemediationMethodGet(ctx context.Context, orgId string, riskId string, remediationMethod string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetRemediationStepsRiskV1OrgsOrgIdMisconfigurationRemediationStepsRiskIdRemediationMethodGetRequest(c.Server, orgId, riskId, remediationMethod)
 	if err != nil {
@@ -476,6 +586,11 @@ func (c *Client) RiskGetRemediationStepsRiskV1OrgsOrgIdMisconfigurationRemediati
 	return c.Client.Do(req)
 }
 
+// RiskGetRiskDetailsRiskV1OrgsOrgIdMisconfigurationRiskRiskIdDetailsGet Risk Details
+//
+// OpenAPI documentation:
+//
+// Endpoint that forwards request for risk details to the Secops UI API.
 func (c *Client) RiskGetRiskDetailsRiskV1OrgsOrgIdMisconfigurationRiskRiskIdDetailsGet(ctx context.Context, orgId string, riskId string, params *RiskGetRiskDetailsRiskV1OrgsOrgIdMisconfigurationRiskRiskIdDetailsGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetRiskDetailsRiskV1OrgsOrgIdMisconfigurationRiskRiskIdDetailsGetRequest(c.Server, orgId, riskId, params)
 	if err != nil {
@@ -488,6 +603,11 @@ func (c *Client) RiskGetRiskDetailsRiskV1OrgsOrgIdMisconfigurationRiskRiskIdDeta
 	return c.Client.Do(req)
 }
 
+// RiskSuppressRuleOrAssetRiskV1OrgsOrgIdMisconfigurationRuleSuppressPostWithBody Suppress API for Rule and Failed Asset
+//
+// OpenAPI documentation:
+//
+// Endpoint that forwards request to suppress list of rules or failed assets to the Secops UI API.
 func (c *Client) RiskSuppressRuleOrAssetRiskV1OrgsOrgIdMisconfigurationRuleSuppressPostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskSuppressRuleOrAssetRiskV1OrgsOrgIdMisconfigurationRuleSuppressPostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -500,6 +620,11 @@ func (c *Client) RiskSuppressRuleOrAssetRiskV1OrgsOrgIdMisconfigurationRuleSuppr
 	return c.Client.Do(req)
 }
 
+// RiskSuppressRuleOrAssetRiskV1OrgsOrgIdMisconfigurationRuleSuppressPost Suppress API for Rule and Failed Asset
+//
+// OpenAPI documentation:
+//
+// Endpoint that forwards request to suppress list of rules or failed assets to the Secops UI API.
 func (c *Client) RiskSuppressRuleOrAssetRiskV1OrgsOrgIdMisconfigurationRuleSuppressPost(ctx context.Context, orgId string, body RiskSuppressRuleOrAssetRiskV1OrgsOrgIdMisconfigurationRuleSuppressPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskSuppressRuleOrAssetRiskV1OrgsOrgIdMisconfigurationRuleSuppressPostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -512,6 +637,11 @@ func (c *Client) RiskSuppressRuleOrAssetRiskV1OrgsOrgIdMisconfigurationRuleSuppr
 	return c.Client.Do(req)
 }
 
+// RiskCreateNotificationRiskV1OrgsOrgIdNotificationsCreatePostWithBody Create Notification Policy
+//
+// OpenAPI documentation:
+//
+// Create a new notification policy for security alerts via gRPC backend service.
 func (c *Client) RiskCreateNotificationRiskV1OrgsOrgIdNotificationsCreatePostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskCreateNotificationRiskV1OrgsOrgIdNotificationsCreatePostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -524,6 +654,11 @@ func (c *Client) RiskCreateNotificationRiskV1OrgsOrgIdNotificationsCreatePostWit
 	return c.Client.Do(req)
 }
 
+// RiskCreateNotificationRiskV1OrgsOrgIdNotificationsCreatePost Create Notification Policy
+//
+// OpenAPI documentation:
+//
+// Create a new notification policy for security alerts via gRPC backend service.
 func (c *Client) RiskCreateNotificationRiskV1OrgsOrgIdNotificationsCreatePost(ctx context.Context, orgId string, body RiskCreateNotificationRiskV1OrgsOrgIdNotificationsCreatePostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskCreateNotificationRiskV1OrgsOrgIdNotificationsCreatePostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -536,6 +671,11 @@ func (c *Client) RiskCreateNotificationRiskV1OrgsOrgIdNotificationsCreatePost(ct
 	return c.Client.Do(req)
 }
 
+// RiskGetAssetStatisticsRiskV1OrgsOrgIdRegulatoryComplianceAssetStatisticsPostWithBody Regulatory Compliance Asset Statistics
+//
+// OpenAPI documentation:
+//
+// Returns asset statistics for the requested metrics. Currently supports: lifecycleBreakdown, totalAssetCount, averageTimeToEolInMonths. Scope filters narrow the asset population by manufacturer, product, or version.
 func (c *Client) RiskGetAssetStatisticsRiskV1OrgsOrgIdRegulatoryComplianceAssetStatisticsPostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetAssetStatisticsRiskV1OrgsOrgIdRegulatoryComplianceAssetStatisticsPostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -548,6 +688,11 @@ func (c *Client) RiskGetAssetStatisticsRiskV1OrgsOrgIdRegulatoryComplianceAssetS
 	return c.Client.Do(req)
 }
 
+// RiskGetAssetStatisticsRiskV1OrgsOrgIdRegulatoryComplianceAssetStatisticsPost Regulatory Compliance Asset Statistics
+//
+// OpenAPI documentation:
+//
+// Returns asset statistics for the requested metrics. Currently supports: lifecycleBreakdown, totalAssetCount, averageTimeToEolInMonths. Scope filters narrow the asset population by manufacturer, product, or version.
 func (c *Client) RiskGetAssetStatisticsRiskV1OrgsOrgIdRegulatoryComplianceAssetStatisticsPost(ctx context.Context, orgId string, body RiskGetAssetStatisticsRiskV1OrgsOrgIdRegulatoryComplianceAssetStatisticsPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetAssetStatisticsRiskV1OrgsOrgIdRegulatoryComplianceAssetStatisticsPostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -560,6 +705,11 @@ func (c *Client) RiskGetAssetStatisticsRiskV1OrgsOrgIdRegulatoryComplianceAssetS
 	return c.Client.Do(req)
 }
 
+// RiskGetCatalogFilterRiskV1OrgsOrgIdRegulatoryComplianceCatalogFilterPostWithBody Regulatory Compliance Catalog Filter
+//
+// OpenAPI documentation:
+//
+// Returns cascading filter dropdown options for Manufacturer → Product → Version. Only dimensions listed in the request are returned. Scope filters narrow downstream dimensions based on upstream selections.
 func (c *Client) RiskGetCatalogFilterRiskV1OrgsOrgIdRegulatoryComplianceCatalogFilterPostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetCatalogFilterRiskV1OrgsOrgIdRegulatoryComplianceCatalogFilterPostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -572,6 +722,11 @@ func (c *Client) RiskGetCatalogFilterRiskV1OrgsOrgIdRegulatoryComplianceCatalogF
 	return c.Client.Do(req)
 }
 
+// RiskGetCatalogFilterRiskV1OrgsOrgIdRegulatoryComplianceCatalogFilterPost Regulatory Compliance Catalog Filter
+//
+// OpenAPI documentation:
+//
+// Returns cascading filter dropdown options for Manufacturer → Product → Version. Only dimensions listed in the request are returned. Scope filters narrow downstream dimensions based on upstream selections.
 func (c *Client) RiskGetCatalogFilterRiskV1OrgsOrgIdRegulatoryComplianceCatalogFilterPost(ctx context.Context, orgId string, body RiskGetCatalogFilterRiskV1OrgsOrgIdRegulatoryComplianceCatalogFilterPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetCatalogFilterRiskV1OrgsOrgIdRegulatoryComplianceCatalogFilterPostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -584,6 +739,11 @@ func (c *Client) RiskGetCatalogFilterRiskV1OrgsOrgIdRegulatoryComplianceCatalogF
 	return c.Client.Do(req)
 }
 
+// RiskGetConformitySummaryRiskV1OrgsOrgIdRegulatoryComplianceConformitySummaryPostWithBody Regulatory Compliance Conformity Summary
+//
+// OpenAPI documentation:
+//
+// Returns per-framework compliance counts based on the most recent control evaluation run for each requested framework.
 func (c *Client) RiskGetConformitySummaryRiskV1OrgsOrgIdRegulatoryComplianceConformitySummaryPostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetConformitySummaryRiskV1OrgsOrgIdRegulatoryComplianceConformitySummaryPostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -596,6 +756,11 @@ func (c *Client) RiskGetConformitySummaryRiskV1OrgsOrgIdRegulatoryComplianceConf
 	return c.Client.Do(req)
 }
 
+// RiskGetConformitySummaryRiskV1OrgsOrgIdRegulatoryComplianceConformitySummaryPost Regulatory Compliance Conformity Summary
+//
+// OpenAPI documentation:
+//
+// Returns per-framework compliance counts based on the most recent control evaluation run for each requested framework.
 func (c *Client) RiskGetConformitySummaryRiskV1OrgsOrgIdRegulatoryComplianceConformitySummaryPost(ctx context.Context, orgId string, body RiskGetConformitySummaryRiskV1OrgsOrgIdRegulatoryComplianceConformitySummaryPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetConformitySummaryRiskV1OrgsOrgIdRegulatoryComplianceConformitySummaryPostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -608,6 +773,11 @@ func (c *Client) RiskGetConformitySummaryRiskV1OrgsOrgIdRegulatoryComplianceConf
 	return c.Client.Do(req)
 }
 
+// RiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAssetPostWithBody Regulatory Compliance Failed Assets
+//
+// OpenAPI documentation:
+//
+// Returns a paginated list of failed assets for a specific rule.
 func (c *Client) RiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAssetPostWithBody(ctx context.Context, orgId string, params *RiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAssetPostParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAssetPostRequestWithBody(c.Server, orgId, params, contentType, body)
 	if err != nil {
@@ -620,6 +790,11 @@ func (c *Client) RiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAsse
 	return c.Client.Do(req)
 }
 
+// RiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAssetPost Regulatory Compliance Failed Assets
+//
+// OpenAPI documentation:
+//
+// Returns a paginated list of failed assets for a specific rule.
 func (c *Client) RiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAssetPost(ctx context.Context, orgId string, params *RiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAssetPostParams, body RiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAssetPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAssetPostRequest(c.Server, orgId, params, body)
 	if err != nil {
@@ -632,6 +807,11 @@ func (c *Client) RiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAsse
 	return c.Client.Do(req)
 }
 
+// RiskGetLifecycleForecastRiskV1OrgsOrgIdRegulatoryComplianceLifecycleForecastPostWithBody Regulatory Compliance Lifecycle Forecast
+//
+// OpenAPI documentation:
+//
+// Returns projected lifecycle distribution grouped by future time intervals. Each bucket shows how many assets are expected to be in each lifecycle status (supported, endOfSupport, endOfLife, obsolete) at that point in time. Interval type drives the bucket granularity (monthly or yearly). horizon.unit must match interval.type.
 func (c *Client) RiskGetLifecycleForecastRiskV1OrgsOrgIdRegulatoryComplianceLifecycleForecastPostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetLifecycleForecastRiskV1OrgsOrgIdRegulatoryComplianceLifecycleForecastPostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -644,6 +824,11 @@ func (c *Client) RiskGetLifecycleForecastRiskV1OrgsOrgIdRegulatoryComplianceLife
 	return c.Client.Do(req)
 }
 
+// RiskGetLifecycleForecastRiskV1OrgsOrgIdRegulatoryComplianceLifecycleForecastPost Regulatory Compliance Lifecycle Forecast
+//
+// OpenAPI documentation:
+//
+// Returns projected lifecycle distribution grouped by future time intervals. Each bucket shows how many assets are expected to be in each lifecycle status (supported, endOfSupport, endOfLife, obsolete) at that point in time. Interval type drives the bucket granularity (monthly or yearly). horizon.unit must match interval.type.
 func (c *Client) RiskGetLifecycleForecastRiskV1OrgsOrgIdRegulatoryComplianceLifecycleForecastPost(ctx context.Context, orgId string, body RiskGetLifecycleForecastRiskV1OrgsOrgIdRegulatoryComplianceLifecycleForecastPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetLifecycleForecastRiskV1OrgsOrgIdRegulatoryComplianceLifecycleForecastPostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -656,6 +841,11 @@ func (c *Client) RiskGetLifecycleForecastRiskV1OrgsOrgIdRegulatoryComplianceLife
 	return c.Client.Do(req)
 }
 
+// RiskGetLifecycleTrendRiskV1OrgsOrgIdRegulatoryComplianceLifecycleTrendPostWithBody Regulatory Compliance Lifecycle Trend
+//
+// OpenAPI documentation:
+//
+// Returns historical lifecycle counts over time grouped by status at monthly granularity.The time range unit must be 'month' and value must be between 1 and 12.
 func (c *Client) RiskGetLifecycleTrendRiskV1OrgsOrgIdRegulatoryComplianceLifecycleTrendPostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetLifecycleTrendRiskV1OrgsOrgIdRegulatoryComplianceLifecycleTrendPostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -668,6 +858,11 @@ func (c *Client) RiskGetLifecycleTrendRiskV1OrgsOrgIdRegulatoryComplianceLifecyc
 	return c.Client.Do(req)
 }
 
+// RiskGetLifecycleTrendRiskV1OrgsOrgIdRegulatoryComplianceLifecycleTrendPost Regulatory Compliance Lifecycle Trend
+//
+// OpenAPI documentation:
+//
+// Returns historical lifecycle counts over time grouped by status at monthly granularity.The time range unit must be 'month' and value must be between 1 and 12.
 func (c *Client) RiskGetLifecycleTrendRiskV1OrgsOrgIdRegulatoryComplianceLifecycleTrendPost(ctx context.Context, orgId string, body RiskGetLifecycleTrendRiskV1OrgsOrgIdRegulatoryComplianceLifecycleTrendPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetLifecycleTrendRiskV1OrgsOrgIdRegulatoryComplianceLifecycleTrendPostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -680,6 +875,11 @@ func (c *Client) RiskGetLifecycleTrendRiskV1OrgsOrgIdRegulatoryComplianceLifecyc
 	return c.Client.Do(req)
 }
 
+// RiskGetBpcRuleListRiskV1OrgsOrgIdRegulatoryComplianceListPostWithBody Regulatory Compliance BPC Rule List
+//
+// OpenAPI documentation:
+//
+// Returns on-prem BPC rules with their failing asset counts and mapped compliance standards.
 func (c *Client) RiskGetBpcRuleListRiskV1OrgsOrgIdRegulatoryComplianceListPostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetBpcRuleListRiskV1OrgsOrgIdRegulatoryComplianceListPostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -692,6 +892,11 @@ func (c *Client) RiskGetBpcRuleListRiskV1OrgsOrgIdRegulatoryComplianceListPostWi
 	return c.Client.Do(req)
 }
 
+// RiskGetBpcRuleListRiskV1OrgsOrgIdRegulatoryComplianceListPost Regulatory Compliance BPC Rule List
+//
+// OpenAPI documentation:
+//
+// Returns on-prem BPC rules with their failing asset counts and mapped compliance standards.
 func (c *Client) RiskGetBpcRuleListRiskV1OrgsOrgIdRegulatoryComplianceListPost(ctx context.Context, orgId string, body RiskGetBpcRuleListRiskV1OrgsOrgIdRegulatoryComplianceListPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetBpcRuleListRiskV1OrgsOrgIdRegulatoryComplianceListPostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -704,6 +909,11 @@ func (c *Client) RiskGetBpcRuleListRiskV1OrgsOrgIdRegulatoryComplianceListPost(c
 	return c.Client.Do(req)
 }
 
+// RiskGetMisconfigOverviewRiskV1OrgsOrgIdRegulatoryComplianceMisconfigurationOverviewPostWithBody On-Prem BPC Misconfiguration Overview
+//
+// OpenAPI documentation:
+//
+// Returns the BPC misconfiguration overview with findings count by severity (high, medium, low) for the latest run.
 func (c *Client) RiskGetMisconfigOverviewRiskV1OrgsOrgIdRegulatoryComplianceMisconfigurationOverviewPostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetMisconfigOverviewRiskV1OrgsOrgIdRegulatoryComplianceMisconfigurationOverviewPostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -716,6 +926,11 @@ func (c *Client) RiskGetMisconfigOverviewRiskV1OrgsOrgIdRegulatoryComplianceMisc
 	return c.Client.Do(req)
 }
 
+// RiskGetMisconfigOverviewRiskV1OrgsOrgIdRegulatoryComplianceMisconfigurationOverviewPost On-Prem BPC Misconfiguration Overview
+//
+// OpenAPI documentation:
+//
+// Returns the BPC misconfiguration overview with findings count by severity (high, medium, low) for the latest run.
 func (c *Client) RiskGetMisconfigOverviewRiskV1OrgsOrgIdRegulatoryComplianceMisconfigurationOverviewPost(ctx context.Context, orgId string, body RiskGetMisconfigOverviewRiskV1OrgsOrgIdRegulatoryComplianceMisconfigurationOverviewPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetMisconfigOverviewRiskV1OrgsOrgIdRegulatoryComplianceMisconfigurationOverviewPostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -728,6 +943,11 @@ func (c *Client) RiskGetMisconfigOverviewRiskV1OrgsOrgIdRegulatoryComplianceMisc
 	return c.Client.Do(req)
 }
 
+// RiskSuppressRegulatoryComplianceRuleOrAssetRiskV1OrgsOrgIdRegulatoryComplianceRuleSuppressPostWithBody Suppress Rule or Failed Asset (Regulatory Compliance / On-Prem)
+//
+// OpenAPI documentation:
+//
+// Forwards a suppress request to the Secops UI API for on-prem organisations. Because on-prem has no cloud account ID, the account ID is synthesised as '{orgId}_ON_PREM' for rule-based suppression items.
 func (c *Client) RiskSuppressRegulatoryComplianceRuleOrAssetRiskV1OrgsOrgIdRegulatoryComplianceRuleSuppressPostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskSuppressRegulatoryComplianceRuleOrAssetRiskV1OrgsOrgIdRegulatoryComplianceRuleSuppressPostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -740,6 +960,11 @@ func (c *Client) RiskSuppressRegulatoryComplianceRuleOrAssetRiskV1OrgsOrgIdRegul
 	return c.Client.Do(req)
 }
 
+// RiskSuppressRegulatoryComplianceRuleOrAssetRiskV1OrgsOrgIdRegulatoryComplianceRuleSuppressPost Suppress Rule or Failed Asset (Regulatory Compliance / On-Prem)
+//
+// OpenAPI documentation:
+//
+// Forwards a suppress request to the Secops UI API for on-prem organisations. Because on-prem has no cloud account ID, the account ID is synthesised as '{orgId}_ON_PREM' for rule-based suppression items.
 func (c *Client) RiskSuppressRegulatoryComplianceRuleOrAssetRiskV1OrgsOrgIdRegulatoryComplianceRuleSuppressPost(ctx context.Context, orgId string, body RiskSuppressRegulatoryComplianceRuleOrAssetRiskV1OrgsOrgIdRegulatoryComplianceRuleSuppressPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskSuppressRegulatoryComplianceRuleOrAssetRiskV1OrgsOrgIdRegulatoryComplianceRuleSuppressPostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -752,6 +977,11 @@ func (c *Client) RiskSuppressRegulatoryComplianceRuleOrAssetRiskV1OrgsOrgIdRegul
 	return c.Client.Do(req)
 }
 
+// RiskGetYearWiseAssetListRiskV1OrgsOrgIdRegulatoryComplianceYearWiseAssetListPostWithBody Regulatory Compliance Year-Wise Asset List
+//
+// OpenAPI documentation:
+//
+// Returns a paginated list of assets grouped by end-of-support year.
 func (c *Client) RiskGetYearWiseAssetListRiskV1OrgsOrgIdRegulatoryComplianceYearWiseAssetListPostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetYearWiseAssetListRiskV1OrgsOrgIdRegulatoryComplianceYearWiseAssetListPostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -764,6 +994,11 @@ func (c *Client) RiskGetYearWiseAssetListRiskV1OrgsOrgIdRegulatoryComplianceYear
 	return c.Client.Do(req)
 }
 
+// RiskGetYearWiseAssetListRiskV1OrgsOrgIdRegulatoryComplianceYearWiseAssetListPost Regulatory Compliance Year-Wise Asset List
+//
+// OpenAPI documentation:
+//
+// Returns a paginated list of assets grouped by end-of-support year.
 func (c *Client) RiskGetYearWiseAssetListRiskV1OrgsOrgIdRegulatoryComplianceYearWiseAssetListPost(ctx context.Context, orgId string, body RiskGetYearWiseAssetListRiskV1OrgsOrgIdRegulatoryComplianceYearWiseAssetListPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetYearWiseAssetListRiskV1OrgsOrgIdRegulatoryComplianceYearWiseAssetListPostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -776,6 +1011,18 @@ func (c *Client) RiskGetYearWiseAssetListRiskV1OrgsOrgIdRegulatoryComplianceYear
 	return c.Client.Do(req)
 }
 
+// RiskGetCveDetailsRiskV1OrgsOrgIdVulnerabilityCveGet Get CVE details for a specific CVE ID
+//
+// OpenAPI documentation:
+//
+// Returns detailed information about a specific CVE including CVSS scores, severity, attack vectors, and advisory information.
+//
+// The cveId parameter is required and should be passed as a query parameter.
+//
+// **Input Validation:**
+// - CVE ID must follow format: CVE-YYYY-NNNN (e.g., CVE-2023-12345)
+// - Organization ID must be a positive numeric value
+// - No extra query parameters are allowed
 func (c *Client) RiskGetCveDetailsRiskV1OrgsOrgIdVulnerabilityCveGet(ctx context.Context, orgId string, params *RiskGetCveDetailsRiskV1OrgsOrgIdVulnerabilityCveGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetCveDetailsRiskV1OrgsOrgIdVulnerabilityCveGetRequest(c.Server, orgId, params)
 	if err != nil {
@@ -788,6 +1035,11 @@ func (c *Client) RiskGetCveDetailsRiskV1OrgsOrgIdVulnerabilityCveGet(ctx context
 	return c.Client.Do(req)
 }
 
+// RiskEnumerateFilterValuesRiskV1OrgsOrgIdVulnerabilityEnumeratePostWithBody Enumerate unique values for a filter attribute
+//
+// OpenAPI documentation:
+//
+// Returns unique values for one attribute after applying optional filters.
 func (c *Client) RiskEnumerateFilterValuesRiskV1OrgsOrgIdVulnerabilityEnumeratePostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskEnumerateFilterValuesRiskV1OrgsOrgIdVulnerabilityEnumeratePostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -800,6 +1052,11 @@ func (c *Client) RiskEnumerateFilterValuesRiskV1OrgsOrgIdVulnerabilityEnumerateP
 	return c.Client.Do(req)
 }
 
+// RiskEnumerateFilterValuesRiskV1OrgsOrgIdVulnerabilityEnumeratePost Enumerate unique values for a filter attribute
+//
+// OpenAPI documentation:
+//
+// Returns unique values for one attribute after applying optional filters.
 func (c *Client) RiskEnumerateFilterValuesRiskV1OrgsOrgIdVulnerabilityEnumeratePost(ctx context.Context, orgId string, body RiskEnumerateFilterValuesRiskV1OrgsOrgIdVulnerabilityEnumeratePostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskEnumerateFilterValuesRiskV1OrgsOrgIdVulnerabilityEnumeratePostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -812,6 +1069,13 @@ func (c *Client) RiskEnumerateFilterValuesRiskV1OrgsOrgIdVulnerabilityEnumerateP
 	return c.Client.Do(req)
 }
 
+// RiskGetFailedAssetsRiskV1OrgsOrgIdVulnerabilityFailedAssetsPostWithBody Get Failed Assets (Virtual Machines, Container Images, or All)
+//
+// OpenAPI documentation:
+//
+// Returns failed assets data for specified CVE with filtering, sorting, and pagination support. Supports VM, Container Image, and All asset types.
+//
+// Allowed type values: vm, container, all
 func (c *Client) RiskGetFailedAssetsRiskV1OrgsOrgIdVulnerabilityFailedAssetsPostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetFailedAssetsRiskV1OrgsOrgIdVulnerabilityFailedAssetsPostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -824,6 +1088,13 @@ func (c *Client) RiskGetFailedAssetsRiskV1OrgsOrgIdVulnerabilityFailedAssetsPost
 	return c.Client.Do(req)
 }
 
+// RiskGetFailedAssetsRiskV1OrgsOrgIdVulnerabilityFailedAssetsPost Get Failed Assets (Virtual Machines, Container Images, or All)
+//
+// OpenAPI documentation:
+//
+// Returns failed assets data for specified CVE with filtering, sorting, and pagination support. Supports VM, Container Image, and All asset types.
+//
+// Allowed type values: vm, container, all
 func (c *Client) RiskGetFailedAssetsRiskV1OrgsOrgIdVulnerabilityFailedAssetsPost(ctx context.Context, orgId string, body RiskGetFailedAssetsRiskV1OrgsOrgIdVulnerabilityFailedAssetsPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetFailedAssetsRiskV1OrgsOrgIdVulnerabilityFailedAssetsPostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -836,6 +1107,11 @@ func (c *Client) RiskGetFailedAssetsRiskV1OrgsOrgIdVulnerabilityFailedAssetsPost
 	return c.Client.Do(req)
 }
 
+// RiskExportIndividualCvesRiskV1OrgsOrgIdVulnerabilityFailedAssetsExportPostWithBody Export failed assets with CVE details to XLSX
+//
+// OpenAPI documentation:
+//
+// Exports failed assets data combined with CVE details to an XLSX file. The export includes CVE summary information at the top followed by all failed assets data.
 func (c *Client) RiskExportIndividualCvesRiskV1OrgsOrgIdVulnerabilityFailedAssetsExportPostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskExportIndividualCvesRiskV1OrgsOrgIdVulnerabilityFailedAssetsExportPostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -848,6 +1124,11 @@ func (c *Client) RiskExportIndividualCvesRiskV1OrgsOrgIdVulnerabilityFailedAsset
 	return c.Client.Do(req)
 }
 
+// RiskExportIndividualCvesRiskV1OrgsOrgIdVulnerabilityFailedAssetsExportPost Export failed assets with CVE details to XLSX
+//
+// OpenAPI documentation:
+//
+// Exports failed assets data combined with CVE details to an XLSX file. The export includes CVE summary information at the top followed by all failed assets data.
 func (c *Client) RiskExportIndividualCvesRiskV1OrgsOrgIdVulnerabilityFailedAssetsExportPost(ctx context.Context, orgId string, body RiskExportIndividualCvesRiskV1OrgsOrgIdVulnerabilityFailedAssetsExportPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskExportIndividualCvesRiskV1OrgsOrgIdVulnerabilityFailedAssetsExportPostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -860,6 +1141,11 @@ func (c *Client) RiskExportIndividualCvesRiskV1OrgsOrgIdVulnerabilityFailedAsset
 	return c.Client.Do(req)
 }
 
+// RiskGetFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionPostWithBody Get findings distribution data
+//
+// OpenAPI documentation:
+//
+// Returns vulnerability findings distribution grouped by specified field with optional filters and pagination
 func (c *Client) RiskGetFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionPostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionPostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -872,6 +1158,11 @@ func (c *Client) RiskGetFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindings
 	return c.Client.Do(req)
 }
 
+// RiskGetFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionPost Get findings distribution data
+//
+// OpenAPI documentation:
+//
+// Returns vulnerability findings distribution grouped by specified field with optional filters and pagination
 func (c *Client) RiskGetFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionPost(ctx context.Context, orgId string, body RiskGetFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionPostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -884,6 +1175,11 @@ func (c *Client) RiskGetFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindings
 	return c.Client.Do(req)
 }
 
+// RiskExportFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionExportPostWithBody Export findings distribution data to CSV
+//
+// OpenAPI documentation:
+//
+// Exports vulnerability findings distribution data to CSV format and returns a download URL. The export includes all data matching the specified filters without pagination limits.
 func (c *Client) RiskExportFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionExportPostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskExportFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionExportPostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -896,6 +1192,11 @@ func (c *Client) RiskExportFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindi
 	return c.Client.Do(req)
 }
 
+// RiskExportFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionExportPost Export findings distribution data to CSV
+//
+// OpenAPI documentation:
+//
+// Exports vulnerability findings distribution data to CSV format and returns a download URL. The export includes all data matching the specified filters without pagination limits.
 func (c *Client) RiskExportFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionExportPost(ctx context.Context, orgId string, body RiskExportFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionExportPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskExportFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionExportPostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -908,6 +1209,11 @@ func (c *Client) RiskExportFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindi
 	return c.Client.Do(req)
 }
 
+// RiskGetFindingsTrendRiskV1OrgsOrgIdVulnerabilityFindingsTrendPostWithBody Get findings trend time-series data (line chart)
+//
+// OpenAPI documentation:
+//
+// Returns time-series data for new findings, grouped by environment (Azure, AWS, On-Prem). Supports date range filtering and efficient handling of large datasets.
 func (c *Client) RiskGetFindingsTrendRiskV1OrgsOrgIdVulnerabilityFindingsTrendPostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetFindingsTrendRiskV1OrgsOrgIdVulnerabilityFindingsTrendPostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -920,6 +1226,11 @@ func (c *Client) RiskGetFindingsTrendRiskV1OrgsOrgIdVulnerabilityFindingsTrendPo
 	return c.Client.Do(req)
 }
 
+// RiskGetFindingsTrendRiskV1OrgsOrgIdVulnerabilityFindingsTrendPost Get findings trend time-series data (line chart)
+//
+// OpenAPI documentation:
+//
+// Returns time-series data for new findings, grouped by environment (Azure, AWS, On-Prem). Supports date range filtering and efficient handling of large datasets.
 func (c *Client) RiskGetFindingsTrendRiskV1OrgsOrgIdVulnerabilityFindingsTrendPost(ctx context.Context, orgId string, body RiskGetFindingsTrendRiskV1OrgsOrgIdVulnerabilityFindingsTrendPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetFindingsTrendRiskV1OrgsOrgIdVulnerabilityFindingsTrendPostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -932,6 +1243,11 @@ func (c *Client) RiskGetFindingsTrendRiskV1OrgsOrgIdVulnerabilityFindingsTrendPo
 	return c.Client.Do(req)
 }
 
+// RiskGetListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListPostWithBody Get vulnerability list findings distribution
+//
+// OpenAPI documentation:
+//
+// Returns list of vulnerability findings with details, filters, and pagination
 func (c *Client) RiskGetListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListPostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListPostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -944,6 +1260,11 @@ func (c *Client) RiskGetListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityList
 	return c.Client.Do(req)
 }
 
+// RiskGetListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListPost Get vulnerability list findings distribution
+//
+// OpenAPI documentation:
+//
+// Returns list of vulnerability findings with details, filters, and pagination
 func (c *Client) RiskGetListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListPost(ctx context.Context, orgId string, body RiskGetListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListPostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -956,6 +1277,11 @@ func (c *Client) RiskGetListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityList
 	return c.Client.Do(req)
 }
 
+// RiskExportListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListExportPostWithBody Export vulnerability list findings distribution to CSV
+//
+// OpenAPI documentation:
+//
+// Exports list of vulnerability findings to CSV file uploaded to S3, returns download URL. Max 100,000 records.
 func (c *Client) RiskExportListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListExportPostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskExportListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListExportPostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -968,6 +1294,11 @@ func (c *Client) RiskExportListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityL
 	return c.Client.Do(req)
 }
 
+// RiskExportListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListExportPost Export vulnerability list findings distribution to CSV
+//
+// OpenAPI documentation:
+//
+// Exports list of vulnerability findings to CSV file uploaded to S3, returns download URL. Max 100,000 records.
 func (c *Client) RiskExportListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListExportPost(ctx context.Context, orgId string, body RiskExportListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListExportPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskExportListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListExportPostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -980,6 +1311,25 @@ func (c *Client) RiskExportListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityL
 	return c.Client.Do(req)
 }
 
+// RiskGetAgentOnboardingStatusRiskV1OrgsOrgIdVulnerabilityOneagentOnboardingStatusGet Get Agent Onboarding Status
+//
+// OpenAPI documentation:
+//
+// Determine onboarding state based on vulnerability table existence and data population.
+//
+// States:
+// - notOnboarded: Table does not exist (requires ITAM/ITV onboarding).
+// - inProgress: Table exists but is empty (verify OneAgent & Beacon agent installations).
+// - onboarded: Table exists and has data (ready to display vulnerability results).
+//
+// Example (onboarded):
+//
+//	{
+//	  "kind": "risk:vulnerability:agent-onboarding-status",
+//	  "status": "onboarded",
+//	  "org_id": "123456",
+//	  "details": "Vulnerability table exists and is populated for org 123456. Ready to display results."
+//	}
 func (c *Client) RiskGetAgentOnboardingStatusRiskV1OrgsOrgIdVulnerabilityOneagentOnboardingStatusGet(ctx context.Context, orgId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetAgentOnboardingStatusRiskV1OrgsOrgIdVulnerabilityOneagentOnboardingStatusGetRequest(c.Server, orgId)
 	if err != nil {
@@ -992,6 +1342,13 @@ func (c *Client) RiskGetAgentOnboardingStatusRiskV1OrgsOrgIdVulnerabilityOneagen
 	return c.Client.Do(req)
 }
 
+// RiskGetOpenCveCountsRiskV1OrgsOrgIdVulnerabilityOpenCvePostWithBody Get Open CVE counts grouped by attribute (stacked bar chart)
+//
+// OpenAPI documentation:
+//
+// Returns CVE counts grouped by specified attribute with severity breakdown. Supports filtering, sorting (by total, attribute, or severity labels), and pagination.
+//
+// Allowed groupBy values: manufacturerName, productName, softwareName, costCenter, businessUnit, location
 func (c *Client) RiskGetOpenCveCountsRiskV1OrgsOrgIdVulnerabilityOpenCvePostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetOpenCveCountsRiskV1OrgsOrgIdVulnerabilityOpenCvePostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1004,6 +1361,13 @@ func (c *Client) RiskGetOpenCveCountsRiskV1OrgsOrgIdVulnerabilityOpenCvePostWith
 	return c.Client.Do(req)
 }
 
+// RiskGetOpenCveCountsRiskV1OrgsOrgIdVulnerabilityOpenCvePost Get Open CVE counts grouped by attribute (stacked bar chart)
+//
+// OpenAPI documentation:
+//
+// Returns CVE counts grouped by specified attribute with severity breakdown. Supports filtering, sorting (by total, attribute, or severity labels), and pagination.
+//
+// Allowed groupBy values: manufacturerName, productName, softwareName, costCenter, businessUnit, location
 func (c *Client) RiskGetOpenCveCountsRiskV1OrgsOrgIdVulnerabilityOpenCvePost(ctx context.Context, orgId string, body RiskGetOpenCveCountsRiskV1OrgsOrgIdVulnerabilityOpenCvePostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetOpenCveCountsRiskV1OrgsOrgIdVulnerabilityOpenCvePostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1016,6 +1380,11 @@ func (c *Client) RiskGetOpenCveCountsRiskV1OrgsOrgIdVulnerabilityOpenCvePost(ctx
 	return c.Client.Do(req)
 }
 
+// RiskGetFindingsSummaryRiskV1OrgsOrgIdVulnerabilityTotalFindingsPostWithBody Get findings summary for dashboard
+//
+// OpenAPI documentation:
+//
+// Returns vulnerability findings grouped by severity with optional filters
 func (c *Client) RiskGetFindingsSummaryRiskV1OrgsOrgIdVulnerabilityTotalFindingsPostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetFindingsSummaryRiskV1OrgsOrgIdVulnerabilityTotalFindingsPostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1028,6 +1397,11 @@ func (c *Client) RiskGetFindingsSummaryRiskV1OrgsOrgIdVulnerabilityTotalFindings
 	return c.Client.Do(req)
 }
 
+// RiskGetFindingsSummaryRiskV1OrgsOrgIdVulnerabilityTotalFindingsPost Get findings summary for dashboard
+//
+// OpenAPI documentation:
+//
+// Returns vulnerability findings grouped by severity with optional filters
 func (c *Client) RiskGetFindingsSummaryRiskV1OrgsOrgIdVulnerabilityTotalFindingsPost(ctx context.Context, orgId string, body RiskGetFindingsSummaryRiskV1OrgsOrgIdVulnerabilityTotalFindingsPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetFindingsSummaryRiskV1OrgsOrgIdVulnerabilityTotalFindingsPostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1040,6 +1414,18 @@ func (c *Client) RiskGetFindingsSummaryRiskV1OrgsOrgIdVulnerabilityTotalFindings
 	return c.Client.Do(req)
 }
 
+// RiskGetCveDetailsVulnerabilityCveOrgIdGet Get CVE details for a specific CVE ID
+//
+// OpenAPI documentation:
+//
+// Returns detailed information about a specific CVE including CVSS scores, severity, attack vectors, and advisory information.
+//
+// The cveId parameter is required and should be passed as a query parameter.
+//
+// **Input Validation:**
+// - CVE ID must follow format: CVE-YYYY-NNNN (e.g., CVE-2023-12345)
+// - Organization ID must be a positive numeric value
+// - No extra query parameters are allowed
 func (c *Client) RiskGetCveDetailsVulnerabilityCveOrgIdGet(ctx context.Context, orgId string, params *RiskGetCveDetailsVulnerabilityCveOrgIdGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetCveDetailsVulnerabilityCveOrgIdGetRequest(c.Server, orgId, params)
 	if err != nil {
@@ -1052,6 +1438,11 @@ func (c *Client) RiskGetCveDetailsVulnerabilityCveOrgIdGet(ctx context.Context, 
 	return c.Client.Do(req)
 }
 
+// RiskEnumerateFilterValuesVulnerabilityEnumerateOrgIdPostWithBody Enumerate unique values for a filter attribute
+//
+// OpenAPI documentation:
+//
+// Returns unique values for one attribute after applying optional filters.
 func (c *Client) RiskEnumerateFilterValuesVulnerabilityEnumerateOrgIdPostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskEnumerateFilterValuesVulnerabilityEnumerateOrgIdPostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1064,6 +1455,11 @@ func (c *Client) RiskEnumerateFilterValuesVulnerabilityEnumerateOrgIdPostWithBod
 	return c.Client.Do(req)
 }
 
+// RiskEnumerateFilterValuesVulnerabilityEnumerateOrgIdPost Enumerate unique values for a filter attribute
+//
+// OpenAPI documentation:
+//
+// Returns unique values for one attribute after applying optional filters.
 func (c *Client) RiskEnumerateFilterValuesVulnerabilityEnumerateOrgIdPost(ctx context.Context, orgId string, body RiskEnumerateFilterValuesVulnerabilityEnumerateOrgIdPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskEnumerateFilterValuesVulnerabilityEnumerateOrgIdPostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1076,6 +1472,13 @@ func (c *Client) RiskEnumerateFilterValuesVulnerabilityEnumerateOrgIdPost(ctx co
 	return c.Client.Do(req)
 }
 
+// RiskGetFailedAssetsVulnerabilityFailedAssetsOrgIdPostWithBody Get Failed Assets (Virtual Machines, Container Images, or All)
+//
+// OpenAPI documentation:
+//
+// Returns failed assets data for specified CVE with filtering, sorting, and pagination support. Supports VM, Container Image, and All asset types.
+//
+// Allowed type values: vm, container, all
 func (c *Client) RiskGetFailedAssetsVulnerabilityFailedAssetsOrgIdPostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetFailedAssetsVulnerabilityFailedAssetsOrgIdPostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1088,6 +1491,13 @@ func (c *Client) RiskGetFailedAssetsVulnerabilityFailedAssetsOrgIdPostWithBody(c
 	return c.Client.Do(req)
 }
 
+// RiskGetFailedAssetsVulnerabilityFailedAssetsOrgIdPost Get Failed Assets (Virtual Machines, Container Images, or All)
+//
+// OpenAPI documentation:
+//
+// Returns failed assets data for specified CVE with filtering, sorting, and pagination support. Supports VM, Container Image, and All asset types.
+//
+// Allowed type values: vm, container, all
 func (c *Client) RiskGetFailedAssetsVulnerabilityFailedAssetsOrgIdPost(ctx context.Context, orgId string, body RiskGetFailedAssetsVulnerabilityFailedAssetsOrgIdPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetFailedAssetsVulnerabilityFailedAssetsOrgIdPostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1100,6 +1510,11 @@ func (c *Client) RiskGetFailedAssetsVulnerabilityFailedAssetsOrgIdPost(ctx conte
 	return c.Client.Do(req)
 }
 
+// RiskGetFindingsDistributionVulnerabilityFindingsDistributionOrgIdPostWithBody Get findings distribution for dashboard
+//
+// OpenAPI documentation:
+//
+// Returns vulnerability findings distribution grouped by specified field with optional filters
 func (c *Client) RiskGetFindingsDistributionVulnerabilityFindingsDistributionOrgIdPostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetFindingsDistributionVulnerabilityFindingsDistributionOrgIdPostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1112,6 +1527,11 @@ func (c *Client) RiskGetFindingsDistributionVulnerabilityFindingsDistributionOrg
 	return c.Client.Do(req)
 }
 
+// RiskGetFindingsDistributionVulnerabilityFindingsDistributionOrgIdPost Get findings distribution for dashboard
+//
+// OpenAPI documentation:
+//
+// Returns vulnerability findings distribution grouped by specified field with optional filters
 func (c *Client) RiskGetFindingsDistributionVulnerabilityFindingsDistributionOrgIdPost(ctx context.Context, orgId string, body RiskGetFindingsDistributionVulnerabilityFindingsDistributionOrgIdPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetFindingsDistributionVulnerabilityFindingsDistributionOrgIdPostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1124,6 +1544,11 @@ func (c *Client) RiskGetFindingsDistributionVulnerabilityFindingsDistributionOrg
 	return c.Client.Do(req)
 }
 
+// RiskGetFindingsTrendVulnerabilityFindingsTrendOrgIdPostWithBody Get findings trend time-series data (line chart)
+//
+// OpenAPI documentation:
+//
+// Returns time-series data for new findings, grouped by environment (Azure, AWS, On-Prem). Supports date range filtering and efficient handling of large datasets.
 func (c *Client) RiskGetFindingsTrendVulnerabilityFindingsTrendOrgIdPostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetFindingsTrendVulnerabilityFindingsTrendOrgIdPostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1136,6 +1561,11 @@ func (c *Client) RiskGetFindingsTrendVulnerabilityFindingsTrendOrgIdPostWithBody
 	return c.Client.Do(req)
 }
 
+// RiskGetFindingsTrendVulnerabilityFindingsTrendOrgIdPost Get findings trend time-series data (line chart)
+//
+// OpenAPI documentation:
+//
+// Returns time-series data for new findings, grouped by environment (Azure, AWS, On-Prem). Supports date range filtering and efficient handling of large datasets.
 func (c *Client) RiskGetFindingsTrendVulnerabilityFindingsTrendOrgIdPost(ctx context.Context, orgId string, body RiskGetFindingsTrendVulnerabilityFindingsTrendOrgIdPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetFindingsTrendVulnerabilityFindingsTrendOrgIdPostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1148,6 +1578,11 @@ func (c *Client) RiskGetFindingsTrendVulnerabilityFindingsTrendOrgIdPost(ctx con
 	return c.Client.Do(req)
 }
 
+// RiskGetListFindingsDistributionVulnerabilityListOrgIdPostWithBody Get vulnerability list findings distribution
+//
+// OpenAPI documentation:
+//
+// Returns list of vulnerability findings with details, filters, and pagination
 func (c *Client) RiskGetListFindingsDistributionVulnerabilityListOrgIdPostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetListFindingsDistributionVulnerabilityListOrgIdPostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1160,6 +1595,11 @@ func (c *Client) RiskGetListFindingsDistributionVulnerabilityListOrgIdPostWithBo
 	return c.Client.Do(req)
 }
 
+// RiskGetListFindingsDistributionVulnerabilityListOrgIdPost Get vulnerability list findings distribution
+//
+// OpenAPI documentation:
+//
+// Returns list of vulnerability findings with details, filters, and pagination
 func (c *Client) RiskGetListFindingsDistributionVulnerabilityListOrgIdPost(ctx context.Context, orgId string, body RiskGetListFindingsDistributionVulnerabilityListOrgIdPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetListFindingsDistributionVulnerabilityListOrgIdPostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1172,6 +1612,25 @@ func (c *Client) RiskGetListFindingsDistributionVulnerabilityListOrgIdPost(ctx c
 	return c.Client.Do(req)
 }
 
+// RiskGetAgentOnboardingStatusVulnerabilityOneagentOnboardingStatusOrgIdGet Get Agent Onboarding Status
+//
+// OpenAPI documentation:
+//
+// Determine onboarding state based on vulnerability table existence and data population.
+//
+// States:
+// - notOnboarded: Table does not exist (requires ITAM/ITV onboarding).
+// - inProgress: Table exists but is empty (verify OneAgent & Beacon agent installations).
+// - onboarded: Table exists and has data (ready to display vulnerability results).
+//
+// Example (onboarded):
+//
+//	{
+//	  "kind": "risk:vulnerability:agent-onboarding-status",
+//	  "status": "onboarded",
+//	  "org_id": "123456",
+//	  "details": "Vulnerability table exists and is populated for org 123456. Ready to display results."
+//	}
 func (c *Client) RiskGetAgentOnboardingStatusVulnerabilityOneagentOnboardingStatusOrgIdGet(ctx context.Context, orgId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetAgentOnboardingStatusVulnerabilityOneagentOnboardingStatusOrgIdGetRequest(c.Server, orgId)
 	if err != nil {
@@ -1184,6 +1643,11 @@ func (c *Client) RiskGetAgentOnboardingStatusVulnerabilityOneagentOnboardingStat
 	return c.Client.Do(req)
 }
 
+// RiskGetOpenCveCountsVulnerabilityOpenCveOrgIdPostWithBody Get Open CVE counts grouped by attribute (stacked bar chart)
+//
+// OpenAPI documentation:
+//
+// Returns CVE counts grouped by specified attribute with severity breakdown. Allowed groupBy values: manufacturerName, productName, softwareName, costCenter, businessUnit, location
 func (c *Client) RiskGetOpenCveCountsVulnerabilityOpenCveOrgIdPostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetOpenCveCountsVulnerabilityOpenCveOrgIdPostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1196,6 +1660,11 @@ func (c *Client) RiskGetOpenCveCountsVulnerabilityOpenCveOrgIdPostWithBody(ctx c
 	return c.Client.Do(req)
 }
 
+// RiskGetOpenCveCountsVulnerabilityOpenCveOrgIdPost Get Open CVE counts grouped by attribute (stacked bar chart)
+//
+// OpenAPI documentation:
+//
+// Returns CVE counts grouped by specified attribute with severity breakdown. Allowed groupBy values: manufacturerName, productName, softwareName, costCenter, businessUnit, location
 func (c *Client) RiskGetOpenCveCountsVulnerabilityOpenCveOrgIdPost(ctx context.Context, orgId string, body RiskGetOpenCveCountsVulnerabilityOpenCveOrgIdPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetOpenCveCountsVulnerabilityOpenCveOrgIdPostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1208,6 +1677,11 @@ func (c *Client) RiskGetOpenCveCountsVulnerabilityOpenCveOrgIdPost(ctx context.C
 	return c.Client.Do(req)
 }
 
+// RiskGetFindingsSummaryVulnerabilityTotalFindingsOrgIdPostWithBody Get findings summary for dashboard
+//
+// OpenAPI documentation:
+//
+// Returns vulnerability findings grouped by severity with optional filters
 func (c *Client) RiskGetFindingsSummaryVulnerabilityTotalFindingsOrgIdPostWithBody(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetFindingsSummaryVulnerabilityTotalFindingsOrgIdPostRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1220,6 +1694,11 @@ func (c *Client) RiskGetFindingsSummaryVulnerabilityTotalFindingsOrgIdPostWithBo
 	return c.Client.Do(req)
 }
 
+// RiskGetFindingsSummaryVulnerabilityTotalFindingsOrgIdPost Get findings summary for dashboard
+//
+// OpenAPI documentation:
+//
+// Returns vulnerability findings grouped by severity with optional filters
 func (c *Client) RiskGetFindingsSummaryVulnerabilityTotalFindingsOrgIdPost(ctx context.Context, orgId string, body RiskGetFindingsSummaryVulnerabilityTotalFindingsOrgIdPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewRiskGetFindingsSummaryVulnerabilityTotalFindingsOrgIdPostRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1233,6 +1712,12 @@ func (c *Client) RiskGetFindingsSummaryVulnerabilityTotalFindingsOrgIdPost(ctx c
 }
 
 // NewRiskGetCisBenchmarkDetailsRiskV1OrgsOrgIdComplianceCisPostRequest calls the generic RiskGetCisBenchmarkDetailsRiskV1OrgsOrgIdComplianceCisPost builder with application/json body
+//
+// NewRiskGetCisBenchmarkDetailsRiskV1OrgsOrgIdComplianceCisPostRequest Get CIS Benchmark Details.
+//
+// OpenAPI documentation:
+//
+// Returns CIS benchmark details with compliance percentage and category breakdown.
 func NewRiskGetCisBenchmarkDetailsRiskV1OrgsOrgIdComplianceCisPostRequest(server string, orgId string, body RiskGetCisBenchmarkDetailsRiskV1OrgsOrgIdComplianceCisPostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -1244,6 +1729,12 @@ func NewRiskGetCisBenchmarkDetailsRiskV1OrgsOrgIdComplianceCisPostRequest(server
 }
 
 // NewRiskGetCisBenchmarkDetailsRiskV1OrgsOrgIdComplianceCisPostRequestWithBody generates requests for RiskGetCisBenchmarkDetailsRiskV1OrgsOrgIdComplianceCisPost with any type of body
+//
+// NewRiskGetCisBenchmarkDetailsRiskV1OrgsOrgIdComplianceCisPostRequestWithBody Get CIS Benchmark Details.
+//
+// OpenAPI documentation:
+//
+// Returns CIS benchmark details with compliance percentage and category breakdown.
 func NewRiskGetCisBenchmarkDetailsRiskV1OrgsOrgIdComplianceCisPostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1280,6 +1771,12 @@ func NewRiskGetCisBenchmarkDetailsRiskV1OrgsOrgIdComplianceCisPostRequestWithBod
 }
 
 // NewRiskExportComplianceDataRiskV1OrgsOrgIdComplianceExportPostRequest calls the generic RiskExportComplianceDataRiskV1OrgsOrgIdComplianceExportPost builder with application/json body
+//
+// NewRiskExportComplianceDataRiskV1OrgsOrgIdComplianceExportPostRequest Export Compliance Chart Data.
+//
+// OpenAPI documentation:
+//
+// Exports compliance chart data in the specified format (xlsx, csv, pdf).
 func NewRiskExportComplianceDataRiskV1OrgsOrgIdComplianceExportPostRequest(server string, orgId string, body RiskExportComplianceDataRiskV1OrgsOrgIdComplianceExportPostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -1291,6 +1788,12 @@ func NewRiskExportComplianceDataRiskV1OrgsOrgIdComplianceExportPostRequest(serve
 }
 
 // NewRiskExportComplianceDataRiskV1OrgsOrgIdComplianceExportPostRequestWithBody generates requests for RiskExportComplianceDataRiskV1OrgsOrgIdComplianceExportPost with any type of body
+//
+// NewRiskExportComplianceDataRiskV1OrgsOrgIdComplianceExportPostRequestWithBody Export Compliance Chart Data.
+//
+// OpenAPI documentation:
+//
+// Exports compliance chart data in the specified format (xlsx, csv, pdf).
 func NewRiskExportComplianceDataRiskV1OrgsOrgIdComplianceExportPostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1327,6 +1830,12 @@ func NewRiskExportComplianceDataRiskV1OrgsOrgIdComplianceExportPostRequestWithBo
 }
 
 // NewRiskToggleComplianceFavoriteRiskV1OrgsOrgIdComplianceFavoritePatchRequest calls the generic RiskToggleComplianceFavoriteRiskV1OrgsOrgIdComplianceFavoritePatch builder with application/json body
+//
+// NewRiskToggleComplianceFavoriteRiskV1OrgsOrgIdComplianceFavoritePatchRequest Toggle Compliance Standard Favorite Status.
+//
+// OpenAPI documentation:
+//
+// Toggles the favorite status of a compliance standard.
 func NewRiskToggleComplianceFavoriteRiskV1OrgsOrgIdComplianceFavoritePatchRequest(server string, orgId string, body RiskToggleComplianceFavoriteRiskV1OrgsOrgIdComplianceFavoritePatchJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -1338,6 +1847,12 @@ func NewRiskToggleComplianceFavoriteRiskV1OrgsOrgIdComplianceFavoritePatchReques
 }
 
 // NewRiskToggleComplianceFavoriteRiskV1OrgsOrgIdComplianceFavoritePatchRequestWithBody generates requests for RiskToggleComplianceFavoriteRiskV1OrgsOrgIdComplianceFavoritePatch with any type of body
+//
+// NewRiskToggleComplianceFavoriteRiskV1OrgsOrgIdComplianceFavoritePatchRequestWithBody Toggle Compliance Standard Favorite Status.
+//
+// OpenAPI documentation:
+//
+// Toggles the favorite status of a compliance standard.
 func NewRiskToggleComplianceFavoriteRiskV1OrgsOrgIdComplianceFavoritePatchRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1374,6 +1889,12 @@ func NewRiskToggleComplianceFavoriteRiskV1OrgsOrgIdComplianceFavoritePatchReques
 }
 
 // NewRiskGetComplianceStandardsRiskV1OrgsOrgIdComplianceStandardPostRequest calls the generic RiskGetComplianceStandardsRiskV1OrgsOrgIdComplianceStandardPost builder with application/json body
+//
+// NewRiskGetComplianceStandardsRiskV1OrgsOrgIdComplianceStandardPostRequest Compliance Standards.
+//
+// OpenAPI documentation:
+//
+// Returns list of all compliance standards with their control pass/fail status.
 func NewRiskGetComplianceStandardsRiskV1OrgsOrgIdComplianceStandardPostRequest(server string, orgId string, body RiskGetComplianceStandardsRiskV1OrgsOrgIdComplianceStandardPostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -1385,6 +1906,12 @@ func NewRiskGetComplianceStandardsRiskV1OrgsOrgIdComplianceStandardPostRequest(s
 }
 
 // NewRiskGetComplianceStandardsRiskV1OrgsOrgIdComplianceStandardPostRequestWithBody generates requests for RiskGetComplianceStandardsRiskV1OrgsOrgIdComplianceStandardPost with any type of body
+//
+// NewRiskGetComplianceStandardsRiskV1OrgsOrgIdComplianceStandardPostRequestWithBody Compliance Standards.
+//
+// OpenAPI documentation:
+//
+// Returns list of all compliance standards with their control pass/fail status.
 func NewRiskGetComplianceStandardsRiskV1OrgsOrgIdComplianceStandardPostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1421,6 +1948,12 @@ func NewRiskGetComplianceStandardsRiskV1OrgsOrgIdComplianceStandardPostRequestWi
 }
 
 // NewRiskGetComplianceFavoritesRiskV1OrgsOrgIdComplianceTrendPostRequest calls the generic RiskGetComplianceFavoritesRiskV1OrgsOrgIdComplianceTrendPost builder with application/json body
+//
+// NewRiskGetComplianceFavoritesRiskV1OrgsOrgIdComplianceTrendPostRequest Compliance Favorites.
+//
+// OpenAPI documentation:
+//
+// Returns list of favorite compliance standards with their control pass/fail status.
 func NewRiskGetComplianceFavoritesRiskV1OrgsOrgIdComplianceTrendPostRequest(server string, orgId string, body RiskGetComplianceFavoritesRiskV1OrgsOrgIdComplianceTrendPostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -1432,6 +1965,12 @@ func NewRiskGetComplianceFavoritesRiskV1OrgsOrgIdComplianceTrendPostRequest(serv
 }
 
 // NewRiskGetComplianceFavoritesRiskV1OrgsOrgIdComplianceTrendPostRequestWithBody generates requests for RiskGetComplianceFavoritesRiskV1OrgsOrgIdComplianceTrendPost with any type of body
+//
+// NewRiskGetComplianceFavoritesRiskV1OrgsOrgIdComplianceTrendPostRequestWithBody Compliance Favorites.
+//
+// OpenAPI documentation:
+//
+// Returns list of favorite compliance standards with their control pass/fail status.
 func NewRiskGetComplianceFavoritesRiskV1OrgsOrgIdComplianceTrendPostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1468,6 +2007,12 @@ func NewRiskGetComplianceFavoritesRiskV1OrgsOrgIdComplianceTrendPostRequestWithB
 }
 
 // NewRiskGetStandardControlDetailsRiskV1OrgsOrgIdComplianceStandardNameControlPostRequest calls the generic RiskGetStandardControlDetailsRiskV1OrgsOrgIdComplianceStandardNameControlPost builder with application/json body
+//
+// NewRiskGetStandardControlDetailsRiskV1OrgsOrgIdComplianceStandardNameControlPostRequest Get Standard Control Details.
+//
+// OpenAPI documentation:
+//
+// Returns list of control details for a specific compliance standard with their pass/fail status.
 func NewRiskGetStandardControlDetailsRiskV1OrgsOrgIdComplianceStandardNameControlPostRequest(server string, orgId string, standardName string, body RiskGetStandardControlDetailsRiskV1OrgsOrgIdComplianceStandardNameControlPostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -1479,6 +2024,12 @@ func NewRiskGetStandardControlDetailsRiskV1OrgsOrgIdComplianceStandardNameContro
 }
 
 // NewRiskGetStandardControlDetailsRiskV1OrgsOrgIdComplianceStandardNameControlPostRequestWithBody generates requests for RiskGetStandardControlDetailsRiskV1OrgsOrgIdComplianceStandardNameControlPost with any type of body
+//
+// NewRiskGetStandardControlDetailsRiskV1OrgsOrgIdComplianceStandardNameControlPostRequestWithBody Get Standard Control Details.
+//
+// OpenAPI documentation:
+//
+// Returns list of control details for a specific compliance standard with their pass/fail status.
 func NewRiskGetStandardControlDetailsRiskV1OrgsOrgIdComplianceStandardNameControlPostRequestWithBody(server string, orgId string, standardName string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1522,6 +2073,12 @@ func NewRiskGetStandardControlDetailsRiskV1OrgsOrgIdComplianceStandardNameContro
 }
 
 // NewRiskListCompliancesRiskV1OrgsOrgIdCompliancesGetRequest generates requests for RiskListCompliancesRiskV1OrgsOrgIdCompliancesGet
+//
+// NewRiskListCompliancesRiskV1OrgsOrgIdCompliancesGetRequest Security Compliance.
+//
+// OpenAPI documentation:
+//
+// A cyber security compliance determines how compliant an asset is. It checks against specific security standards. This API returns list of all compliances supported in Spot. A compliance consists of one or more controls.
 func NewRiskListCompliancesRiskV1OrgsOrgIdCompliancesGetRequest(server string, orgId string, params *RiskListCompliancesRiskV1OrgsOrgIdCompliancesGetParams) (*http.Request, error) {
 	var err error
 
@@ -1591,6 +2148,12 @@ func NewRiskListCompliancesRiskV1OrgsOrgIdCompliancesGetRequest(server string, o
 }
 
 // NewRiskGetFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetPostRequest calls the generic RiskGetFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetPost builder with application/json body
+//
+// NewRiskGetFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetPostRequest Failed Assets List.
+//
+// OpenAPI documentation:
+//
+// Endpoint that forwards api request for listing of failed assets to the Secops UI API.
 func NewRiskGetFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetPostRequest(server string, orgId string, body RiskGetFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetPostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -1602,6 +2165,12 @@ func NewRiskGetFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetPostRequest
 }
 
 // NewRiskGetFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetPostRequestWithBody generates requests for RiskGetFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetPost with any type of body
+//
+// NewRiskGetFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetPostRequestWithBody Failed Assets List.
+//
+// OpenAPI documentation:
+//
+// Endpoint that forwards api request for listing of failed assets to the Secops UI API.
 func NewRiskGetFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetPostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1638,6 +2207,12 @@ func NewRiskGetFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetPostRequest
 }
 
 // NewRiskExportFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetExportPostRequest calls the generic RiskExportFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetExportPost builder with application/json body
+//
+// NewRiskExportFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetExportPostRequest Export Failed Assets List.
+//
+// OpenAPI documentation:
+//
+// Proxy endpoint that exports failed assets to a CSV file and returns a download URL.
 func NewRiskExportFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetExportPostRequest(server string, orgId string, body RiskExportFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetExportPostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -1649,6 +2224,12 @@ func NewRiskExportFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetExportPo
 }
 
 // NewRiskExportFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetExportPostRequestWithBody generates requests for RiskExportFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetExportPost with any type of body
+//
+// NewRiskExportFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetExportPostRequestWithBody Export Failed Assets List.
+//
+// OpenAPI documentation:
+//
+// Proxy endpoint that exports failed assets to a CSV file and returns a download URL.
 func NewRiskExportFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetExportPostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1685,6 +2266,12 @@ func NewRiskExportFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetExportPo
 }
 
 // NewRiskGetMisconfigRulesRiskV1OrgsOrgIdMisconfigurationListPostRequest calls the generic RiskGetMisconfigRulesRiskV1OrgsOrgIdMisconfigurationListPost builder with application/json body
+//
+// NewRiskGetMisconfigRulesRiskV1OrgsOrgIdMisconfigurationListPostRequest Risk Misconfiguration Rules List.
+//
+// OpenAPI documentation:
+//
+// Proxy endpoint that forwards api request for list of misconfiguration rules to the Secops UI API.
 func NewRiskGetMisconfigRulesRiskV1OrgsOrgIdMisconfigurationListPostRequest(server string, orgId string, body RiskGetMisconfigRulesRiskV1OrgsOrgIdMisconfigurationListPostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -1696,6 +2283,12 @@ func NewRiskGetMisconfigRulesRiskV1OrgsOrgIdMisconfigurationListPostRequest(serv
 }
 
 // NewRiskGetMisconfigRulesRiskV1OrgsOrgIdMisconfigurationListPostRequestWithBody generates requests for RiskGetMisconfigRulesRiskV1OrgsOrgIdMisconfigurationListPost with any type of body
+//
+// NewRiskGetMisconfigRulesRiskV1OrgsOrgIdMisconfigurationListPostRequestWithBody Risk Misconfiguration Rules List.
+//
+// OpenAPI documentation:
+//
+// Proxy endpoint that forwards api request for list of misconfiguration rules to the Secops UI API.
 func NewRiskGetMisconfigRulesRiskV1OrgsOrgIdMisconfigurationListPostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1732,6 +2325,12 @@ func NewRiskGetMisconfigRulesRiskV1OrgsOrgIdMisconfigurationListPostRequestWithB
 }
 
 // NewRiskGetMisconfigOverviewRiskV1OrgsOrgIdMisconfigurationOverviewPostRequest calls the generic RiskGetMisconfigOverviewRiskV1OrgsOrgIdMisconfigurationOverviewPost builder with application/json body
+//
+// NewRiskGetMisconfigOverviewRiskV1OrgsOrgIdMisconfigurationOverviewPostRequest Risk Misconfiguration Overview.
+//
+// OpenAPI documentation:
+//
+// Proxy endpoint that forwards api request for list of misconfiguration overview to the Secops UI API.
 func NewRiskGetMisconfigOverviewRiskV1OrgsOrgIdMisconfigurationOverviewPostRequest(server string, orgId string, body RiskGetMisconfigOverviewRiskV1OrgsOrgIdMisconfigurationOverviewPostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -1743,6 +2342,12 @@ func NewRiskGetMisconfigOverviewRiskV1OrgsOrgIdMisconfigurationOverviewPostReque
 }
 
 // NewRiskGetMisconfigOverviewRiskV1OrgsOrgIdMisconfigurationOverviewPostRequestWithBody generates requests for RiskGetMisconfigOverviewRiskV1OrgsOrgIdMisconfigurationOverviewPost with any type of body
+//
+// NewRiskGetMisconfigOverviewRiskV1OrgsOrgIdMisconfigurationOverviewPostRequestWithBody Risk Misconfiguration Overview.
+//
+// OpenAPI documentation:
+//
+// Proxy endpoint that forwards api request for list of misconfiguration overview to the Secops UI API.
 func NewRiskGetMisconfigOverviewRiskV1OrgsOrgIdMisconfigurationOverviewPostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1779,6 +2384,12 @@ func NewRiskGetMisconfigOverviewRiskV1OrgsOrgIdMisconfigurationOverviewPostReque
 }
 
 // NewRiskGetRemediationStepsRiskV1OrgsOrgIdMisconfigurationRemediationStepsRiskIdRemediationMethodGetRequest generates requests for RiskGetRemediationStepsRiskV1OrgsOrgIdMisconfigurationRemediationStepsRiskIdRemediationMethodGet
+//
+// NewRiskGetRemediationStepsRiskV1OrgsOrgIdMisconfigurationRemediationStepsRiskIdRemediationMethodGetRequest Remediation Steps for Risk.
+//
+// OpenAPI documentation:
+//
+// Endpoint that forwards request for remediation steps to the Secops UI API.
 func NewRiskGetRemediationStepsRiskV1OrgsOrgIdMisconfigurationRemediationStepsRiskIdRemediationMethodGetRequest(server string, orgId string, riskId string, remediationMethod string) (*http.Request, error) {
 	var err error
 
@@ -1827,6 +2438,12 @@ func NewRiskGetRemediationStepsRiskV1OrgsOrgIdMisconfigurationRemediationStepsRi
 }
 
 // NewRiskGetRiskDetailsRiskV1OrgsOrgIdMisconfigurationRiskRiskIdDetailsGetRequest generates requests for RiskGetRiskDetailsRiskV1OrgsOrgIdMisconfigurationRiskRiskIdDetailsGet
+//
+// # NewRiskGetRiskDetailsRiskV1OrgsOrgIdMisconfigurationRiskRiskIdDetailsGetRequest Risk Details
+//
+// OpenAPI documentation:
+//
+// Endpoint that forwards request for risk details to the Secops UI API.
 func NewRiskGetRiskDetailsRiskV1OrgsOrgIdMisconfigurationRiskRiskIdDetailsGetRequest(server string, orgId string, riskId string, params *RiskGetRiskDetailsRiskV1OrgsOrgIdMisconfigurationRiskRiskIdDetailsGetParams) (*http.Request, error) {
 	var err error
 
@@ -1895,6 +2512,12 @@ func NewRiskGetRiskDetailsRiskV1OrgsOrgIdMisconfigurationRiskRiskIdDetailsGetReq
 }
 
 // NewRiskSuppressRuleOrAssetRiskV1OrgsOrgIdMisconfigurationRuleSuppressPostRequest calls the generic RiskSuppressRuleOrAssetRiskV1OrgsOrgIdMisconfigurationRuleSuppressPost builder with application/json body
+//
+// # NewRiskSuppressRuleOrAssetRiskV1OrgsOrgIdMisconfigurationRuleSuppressPostRequest Suppress API for Rule and Failed Asset
+//
+// OpenAPI documentation:
+//
+// Endpoint that forwards request to suppress list of rules or failed assets to the Secops UI API.
 func NewRiskSuppressRuleOrAssetRiskV1OrgsOrgIdMisconfigurationRuleSuppressPostRequest(server string, orgId string, body RiskSuppressRuleOrAssetRiskV1OrgsOrgIdMisconfigurationRuleSuppressPostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -1906,6 +2529,12 @@ func NewRiskSuppressRuleOrAssetRiskV1OrgsOrgIdMisconfigurationRuleSuppressPostRe
 }
 
 // NewRiskSuppressRuleOrAssetRiskV1OrgsOrgIdMisconfigurationRuleSuppressPostRequestWithBody generates requests for RiskSuppressRuleOrAssetRiskV1OrgsOrgIdMisconfigurationRuleSuppressPost with any type of body
+//
+// # NewRiskSuppressRuleOrAssetRiskV1OrgsOrgIdMisconfigurationRuleSuppressPostRequestWithBody Suppress API for Rule and Failed Asset
+//
+// OpenAPI documentation:
+//
+// Endpoint that forwards request to suppress list of rules or failed assets to the Secops UI API.
 func NewRiskSuppressRuleOrAssetRiskV1OrgsOrgIdMisconfigurationRuleSuppressPostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1942,6 +2571,12 @@ func NewRiskSuppressRuleOrAssetRiskV1OrgsOrgIdMisconfigurationRuleSuppressPostRe
 }
 
 // NewRiskCreateNotificationRiskV1OrgsOrgIdNotificationsCreatePostRequest calls the generic RiskCreateNotificationRiskV1OrgsOrgIdNotificationsCreatePost builder with application/json body
+//
+// # NewRiskCreateNotificationRiskV1OrgsOrgIdNotificationsCreatePostRequest Create Notification Policy
+//
+// OpenAPI documentation:
+//
+// Create a new notification policy for security alerts via gRPC backend service.
 func NewRiskCreateNotificationRiskV1OrgsOrgIdNotificationsCreatePostRequest(server string, orgId string, body RiskCreateNotificationRiskV1OrgsOrgIdNotificationsCreatePostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -1953,6 +2588,12 @@ func NewRiskCreateNotificationRiskV1OrgsOrgIdNotificationsCreatePostRequest(serv
 }
 
 // NewRiskCreateNotificationRiskV1OrgsOrgIdNotificationsCreatePostRequestWithBody generates requests for RiskCreateNotificationRiskV1OrgsOrgIdNotificationsCreatePost with any type of body
+//
+// # NewRiskCreateNotificationRiskV1OrgsOrgIdNotificationsCreatePostRequestWithBody Create Notification Policy
+//
+// OpenAPI documentation:
+//
+// Create a new notification policy for security alerts via gRPC backend service.
 func NewRiskCreateNotificationRiskV1OrgsOrgIdNotificationsCreatePostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1989,6 +2630,12 @@ func NewRiskCreateNotificationRiskV1OrgsOrgIdNotificationsCreatePostRequestWithB
 }
 
 // NewRiskGetAssetStatisticsRiskV1OrgsOrgIdRegulatoryComplianceAssetStatisticsPostRequest calls the generic RiskGetAssetStatisticsRiskV1OrgsOrgIdRegulatoryComplianceAssetStatisticsPost builder with application/json body
+//
+// # NewRiskGetAssetStatisticsRiskV1OrgsOrgIdRegulatoryComplianceAssetStatisticsPostRequest Regulatory Compliance Asset Statistics
+//
+// OpenAPI documentation:
+//
+// Returns asset statistics for the requested metrics. Currently supports: lifecycleBreakdown, totalAssetCount, averageTimeToEolInMonths. Scope filters narrow the asset population by manufacturer, product, or version.
 func NewRiskGetAssetStatisticsRiskV1OrgsOrgIdRegulatoryComplianceAssetStatisticsPostRequest(server string, orgId string, body RiskGetAssetStatisticsRiskV1OrgsOrgIdRegulatoryComplianceAssetStatisticsPostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2000,6 +2647,12 @@ func NewRiskGetAssetStatisticsRiskV1OrgsOrgIdRegulatoryComplianceAssetStatistics
 }
 
 // NewRiskGetAssetStatisticsRiskV1OrgsOrgIdRegulatoryComplianceAssetStatisticsPostRequestWithBody generates requests for RiskGetAssetStatisticsRiskV1OrgsOrgIdRegulatoryComplianceAssetStatisticsPost with any type of body
+//
+// # NewRiskGetAssetStatisticsRiskV1OrgsOrgIdRegulatoryComplianceAssetStatisticsPostRequestWithBody Regulatory Compliance Asset Statistics
+//
+// OpenAPI documentation:
+//
+// Returns asset statistics for the requested metrics. Currently supports: lifecycleBreakdown, totalAssetCount, averageTimeToEolInMonths. Scope filters narrow the asset population by manufacturer, product, or version.
 func NewRiskGetAssetStatisticsRiskV1OrgsOrgIdRegulatoryComplianceAssetStatisticsPostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2036,6 +2689,12 @@ func NewRiskGetAssetStatisticsRiskV1OrgsOrgIdRegulatoryComplianceAssetStatistics
 }
 
 // NewRiskGetCatalogFilterRiskV1OrgsOrgIdRegulatoryComplianceCatalogFilterPostRequest calls the generic RiskGetCatalogFilterRiskV1OrgsOrgIdRegulatoryComplianceCatalogFilterPost builder with application/json body
+//
+// # NewRiskGetCatalogFilterRiskV1OrgsOrgIdRegulatoryComplianceCatalogFilterPostRequest Regulatory Compliance Catalog Filter
+//
+// OpenAPI documentation:
+//
+// Returns cascading filter dropdown options for Manufacturer → Product → Version. Only dimensions listed in the request are returned. Scope filters narrow downstream dimensions based on upstream selections.
 func NewRiskGetCatalogFilterRiskV1OrgsOrgIdRegulatoryComplianceCatalogFilterPostRequest(server string, orgId string, body RiskGetCatalogFilterRiskV1OrgsOrgIdRegulatoryComplianceCatalogFilterPostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2047,6 +2706,12 @@ func NewRiskGetCatalogFilterRiskV1OrgsOrgIdRegulatoryComplianceCatalogFilterPost
 }
 
 // NewRiskGetCatalogFilterRiskV1OrgsOrgIdRegulatoryComplianceCatalogFilterPostRequestWithBody generates requests for RiskGetCatalogFilterRiskV1OrgsOrgIdRegulatoryComplianceCatalogFilterPost with any type of body
+//
+// # NewRiskGetCatalogFilterRiskV1OrgsOrgIdRegulatoryComplianceCatalogFilterPostRequestWithBody Regulatory Compliance Catalog Filter
+//
+// OpenAPI documentation:
+//
+// Returns cascading filter dropdown options for Manufacturer → Product → Version. Only dimensions listed in the request are returned. Scope filters narrow downstream dimensions based on upstream selections.
 func NewRiskGetCatalogFilterRiskV1OrgsOrgIdRegulatoryComplianceCatalogFilterPostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2083,6 +2748,12 @@ func NewRiskGetCatalogFilterRiskV1OrgsOrgIdRegulatoryComplianceCatalogFilterPost
 }
 
 // NewRiskGetConformitySummaryRiskV1OrgsOrgIdRegulatoryComplianceConformitySummaryPostRequest calls the generic RiskGetConformitySummaryRiskV1OrgsOrgIdRegulatoryComplianceConformitySummaryPost builder with application/json body
+//
+// # NewRiskGetConformitySummaryRiskV1OrgsOrgIdRegulatoryComplianceConformitySummaryPostRequest Regulatory Compliance Conformity Summary
+//
+// OpenAPI documentation:
+//
+// Returns per-framework compliance counts based on the most recent control evaluation run for each requested framework.
 func NewRiskGetConformitySummaryRiskV1OrgsOrgIdRegulatoryComplianceConformitySummaryPostRequest(server string, orgId string, body RiskGetConformitySummaryRiskV1OrgsOrgIdRegulatoryComplianceConformitySummaryPostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2094,6 +2765,12 @@ func NewRiskGetConformitySummaryRiskV1OrgsOrgIdRegulatoryComplianceConformitySum
 }
 
 // NewRiskGetConformitySummaryRiskV1OrgsOrgIdRegulatoryComplianceConformitySummaryPostRequestWithBody generates requests for RiskGetConformitySummaryRiskV1OrgsOrgIdRegulatoryComplianceConformitySummaryPost with any type of body
+//
+// # NewRiskGetConformitySummaryRiskV1OrgsOrgIdRegulatoryComplianceConformitySummaryPostRequestWithBody Regulatory Compliance Conformity Summary
+//
+// OpenAPI documentation:
+//
+// Returns per-framework compliance counts based on the most recent control evaluation run for each requested framework.
 func NewRiskGetConformitySummaryRiskV1OrgsOrgIdRegulatoryComplianceConformitySummaryPostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2130,6 +2807,12 @@ func NewRiskGetConformitySummaryRiskV1OrgsOrgIdRegulatoryComplianceConformitySum
 }
 
 // NewRiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAssetPostRequest calls the generic RiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAssetPost builder with application/json body
+//
+// # NewRiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAssetPostRequest Regulatory Compliance Failed Assets
+//
+// OpenAPI documentation:
+//
+// Returns a paginated list of failed assets for a specific rule.
 func NewRiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAssetPostRequest(server string, orgId string, params *RiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAssetPostParams, body RiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAssetPostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2141,6 +2824,12 @@ func NewRiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAssetPostRequ
 }
 
 // NewRiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAssetPostRequestWithBody generates requests for RiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAssetPost with any type of body
+//
+// # NewRiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAssetPostRequestWithBody Regulatory Compliance Failed Assets
+//
+// OpenAPI documentation:
+//
+// Returns a paginated list of failed assets for a specific rule.
 func NewRiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAssetPostRequestWithBody(server string, orgId string, params *RiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAssetPostParams, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2204,6 +2893,12 @@ func NewRiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAssetPostRequ
 }
 
 // NewRiskGetLifecycleForecastRiskV1OrgsOrgIdRegulatoryComplianceLifecycleForecastPostRequest calls the generic RiskGetLifecycleForecastRiskV1OrgsOrgIdRegulatoryComplianceLifecycleForecastPost builder with application/json body
+//
+// # NewRiskGetLifecycleForecastRiskV1OrgsOrgIdRegulatoryComplianceLifecycleForecastPostRequest Regulatory Compliance Lifecycle Forecast
+//
+// OpenAPI documentation:
+//
+// Returns projected lifecycle distribution grouped by future time intervals. Each bucket shows how many assets are expected to be in each lifecycle status (supported, endOfSupport, endOfLife, obsolete) at that point in time. Interval type drives the bucket granularity (monthly or yearly). horizon.unit must match interval.type.
 func NewRiskGetLifecycleForecastRiskV1OrgsOrgIdRegulatoryComplianceLifecycleForecastPostRequest(server string, orgId string, body RiskGetLifecycleForecastRiskV1OrgsOrgIdRegulatoryComplianceLifecycleForecastPostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2215,6 +2910,12 @@ func NewRiskGetLifecycleForecastRiskV1OrgsOrgIdRegulatoryComplianceLifecycleFore
 }
 
 // NewRiskGetLifecycleForecastRiskV1OrgsOrgIdRegulatoryComplianceLifecycleForecastPostRequestWithBody generates requests for RiskGetLifecycleForecastRiskV1OrgsOrgIdRegulatoryComplianceLifecycleForecastPost with any type of body
+//
+// # NewRiskGetLifecycleForecastRiskV1OrgsOrgIdRegulatoryComplianceLifecycleForecastPostRequestWithBody Regulatory Compliance Lifecycle Forecast
+//
+// OpenAPI documentation:
+//
+// Returns projected lifecycle distribution grouped by future time intervals. Each bucket shows how many assets are expected to be in each lifecycle status (supported, endOfSupport, endOfLife, obsolete) at that point in time. Interval type drives the bucket granularity (monthly or yearly). horizon.unit must match interval.type.
 func NewRiskGetLifecycleForecastRiskV1OrgsOrgIdRegulatoryComplianceLifecycleForecastPostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2251,6 +2952,12 @@ func NewRiskGetLifecycleForecastRiskV1OrgsOrgIdRegulatoryComplianceLifecycleFore
 }
 
 // NewRiskGetLifecycleTrendRiskV1OrgsOrgIdRegulatoryComplianceLifecycleTrendPostRequest calls the generic RiskGetLifecycleTrendRiskV1OrgsOrgIdRegulatoryComplianceLifecycleTrendPost builder with application/json body
+//
+// # NewRiskGetLifecycleTrendRiskV1OrgsOrgIdRegulatoryComplianceLifecycleTrendPostRequest Regulatory Compliance Lifecycle Trend
+//
+// OpenAPI documentation:
+//
+// Returns historical lifecycle counts over time grouped by status at monthly granularity.The time range unit must be 'month' and value must be between 1 and 12.
 func NewRiskGetLifecycleTrendRiskV1OrgsOrgIdRegulatoryComplianceLifecycleTrendPostRequest(server string, orgId string, body RiskGetLifecycleTrendRiskV1OrgsOrgIdRegulatoryComplianceLifecycleTrendPostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2262,6 +2969,12 @@ func NewRiskGetLifecycleTrendRiskV1OrgsOrgIdRegulatoryComplianceLifecycleTrendPo
 }
 
 // NewRiskGetLifecycleTrendRiskV1OrgsOrgIdRegulatoryComplianceLifecycleTrendPostRequestWithBody generates requests for RiskGetLifecycleTrendRiskV1OrgsOrgIdRegulatoryComplianceLifecycleTrendPost with any type of body
+//
+// # NewRiskGetLifecycleTrendRiskV1OrgsOrgIdRegulatoryComplianceLifecycleTrendPostRequestWithBody Regulatory Compliance Lifecycle Trend
+//
+// OpenAPI documentation:
+//
+// Returns historical lifecycle counts over time grouped by status at monthly granularity.The time range unit must be 'month' and value must be between 1 and 12.
 func NewRiskGetLifecycleTrendRiskV1OrgsOrgIdRegulatoryComplianceLifecycleTrendPostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2298,6 +3011,12 @@ func NewRiskGetLifecycleTrendRiskV1OrgsOrgIdRegulatoryComplianceLifecycleTrendPo
 }
 
 // NewRiskGetBpcRuleListRiskV1OrgsOrgIdRegulatoryComplianceListPostRequest calls the generic RiskGetBpcRuleListRiskV1OrgsOrgIdRegulatoryComplianceListPost builder with application/json body
+//
+// # NewRiskGetBpcRuleListRiskV1OrgsOrgIdRegulatoryComplianceListPostRequest Regulatory Compliance BPC Rule List
+//
+// OpenAPI documentation:
+//
+// Returns on-prem BPC rules with their failing asset counts and mapped compliance standards.
 func NewRiskGetBpcRuleListRiskV1OrgsOrgIdRegulatoryComplianceListPostRequest(server string, orgId string, body RiskGetBpcRuleListRiskV1OrgsOrgIdRegulatoryComplianceListPostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2309,6 +3028,12 @@ func NewRiskGetBpcRuleListRiskV1OrgsOrgIdRegulatoryComplianceListPostRequest(ser
 }
 
 // NewRiskGetBpcRuleListRiskV1OrgsOrgIdRegulatoryComplianceListPostRequestWithBody generates requests for RiskGetBpcRuleListRiskV1OrgsOrgIdRegulatoryComplianceListPost with any type of body
+//
+// # NewRiskGetBpcRuleListRiskV1OrgsOrgIdRegulatoryComplianceListPostRequestWithBody Regulatory Compliance BPC Rule List
+//
+// OpenAPI documentation:
+//
+// Returns on-prem BPC rules with their failing asset counts and mapped compliance standards.
 func NewRiskGetBpcRuleListRiskV1OrgsOrgIdRegulatoryComplianceListPostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2345,6 +3070,12 @@ func NewRiskGetBpcRuleListRiskV1OrgsOrgIdRegulatoryComplianceListPostRequestWith
 }
 
 // NewRiskGetMisconfigOverviewRiskV1OrgsOrgIdRegulatoryComplianceMisconfigurationOverviewPostRequest calls the generic RiskGetMisconfigOverviewRiskV1OrgsOrgIdRegulatoryComplianceMisconfigurationOverviewPost builder with application/json body
+//
+// # NewRiskGetMisconfigOverviewRiskV1OrgsOrgIdRegulatoryComplianceMisconfigurationOverviewPostRequest On-Prem BPC Misconfiguration Overview
+//
+// OpenAPI documentation:
+//
+// Returns the BPC misconfiguration overview with findings count by severity (high, medium, low) for the latest run.
 func NewRiskGetMisconfigOverviewRiskV1OrgsOrgIdRegulatoryComplianceMisconfigurationOverviewPostRequest(server string, orgId string, body RiskGetMisconfigOverviewRiskV1OrgsOrgIdRegulatoryComplianceMisconfigurationOverviewPostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2356,6 +3087,12 @@ func NewRiskGetMisconfigOverviewRiskV1OrgsOrgIdRegulatoryComplianceMisconfigurat
 }
 
 // NewRiskGetMisconfigOverviewRiskV1OrgsOrgIdRegulatoryComplianceMisconfigurationOverviewPostRequestWithBody generates requests for RiskGetMisconfigOverviewRiskV1OrgsOrgIdRegulatoryComplianceMisconfigurationOverviewPost with any type of body
+//
+// # NewRiskGetMisconfigOverviewRiskV1OrgsOrgIdRegulatoryComplianceMisconfigurationOverviewPostRequestWithBody On-Prem BPC Misconfiguration Overview
+//
+// OpenAPI documentation:
+//
+// Returns the BPC misconfiguration overview with findings count by severity (high, medium, low) for the latest run.
 func NewRiskGetMisconfigOverviewRiskV1OrgsOrgIdRegulatoryComplianceMisconfigurationOverviewPostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2392,6 +3129,12 @@ func NewRiskGetMisconfigOverviewRiskV1OrgsOrgIdRegulatoryComplianceMisconfigurat
 }
 
 // NewRiskSuppressRegulatoryComplianceRuleOrAssetRiskV1OrgsOrgIdRegulatoryComplianceRuleSuppressPostRequest calls the generic RiskSuppressRegulatoryComplianceRuleOrAssetRiskV1OrgsOrgIdRegulatoryComplianceRuleSuppressPost builder with application/json body
+//
+// NewRiskSuppressRegulatoryComplianceRuleOrAssetRiskV1OrgsOrgIdRegulatoryComplianceRuleSuppressPostRequest Suppress Rule or Failed Asset (Regulatory Compliance / On-Prem)
+//
+// OpenAPI documentation:
+//
+// Forwards a suppress request to the Secops UI API for on-prem organisations. Because on-prem has no cloud account ID, the account ID is synthesised as '{orgId}_ON_PREM' for rule-based suppression items.
 func NewRiskSuppressRegulatoryComplianceRuleOrAssetRiskV1OrgsOrgIdRegulatoryComplianceRuleSuppressPostRequest(server string, orgId string, body RiskSuppressRegulatoryComplianceRuleOrAssetRiskV1OrgsOrgIdRegulatoryComplianceRuleSuppressPostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2403,6 +3146,12 @@ func NewRiskSuppressRegulatoryComplianceRuleOrAssetRiskV1OrgsOrgIdRegulatoryComp
 }
 
 // NewRiskSuppressRegulatoryComplianceRuleOrAssetRiskV1OrgsOrgIdRegulatoryComplianceRuleSuppressPostRequestWithBody generates requests for RiskSuppressRegulatoryComplianceRuleOrAssetRiskV1OrgsOrgIdRegulatoryComplianceRuleSuppressPost with any type of body
+//
+// NewRiskSuppressRegulatoryComplianceRuleOrAssetRiskV1OrgsOrgIdRegulatoryComplianceRuleSuppressPostRequestWithBody Suppress Rule or Failed Asset (Regulatory Compliance / On-Prem)
+//
+// OpenAPI documentation:
+//
+// Forwards a suppress request to the Secops UI API for on-prem organisations. Because on-prem has no cloud account ID, the account ID is synthesised as '{orgId}_ON_PREM' for rule-based suppression items.
 func NewRiskSuppressRegulatoryComplianceRuleOrAssetRiskV1OrgsOrgIdRegulatoryComplianceRuleSuppressPostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2439,6 +3188,12 @@ func NewRiskSuppressRegulatoryComplianceRuleOrAssetRiskV1OrgsOrgIdRegulatoryComp
 }
 
 // NewRiskGetYearWiseAssetListRiskV1OrgsOrgIdRegulatoryComplianceYearWiseAssetListPostRequest calls the generic RiskGetYearWiseAssetListRiskV1OrgsOrgIdRegulatoryComplianceYearWiseAssetListPost builder with application/json body
+//
+// # NewRiskGetYearWiseAssetListRiskV1OrgsOrgIdRegulatoryComplianceYearWiseAssetListPostRequest Regulatory Compliance Year-Wise Asset List
+//
+// OpenAPI documentation:
+//
+// Returns a paginated list of assets grouped by end-of-support year.
 func NewRiskGetYearWiseAssetListRiskV1OrgsOrgIdRegulatoryComplianceYearWiseAssetListPostRequest(server string, orgId string, body RiskGetYearWiseAssetListRiskV1OrgsOrgIdRegulatoryComplianceYearWiseAssetListPostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2450,6 +3205,12 @@ func NewRiskGetYearWiseAssetListRiskV1OrgsOrgIdRegulatoryComplianceYearWiseAsset
 }
 
 // NewRiskGetYearWiseAssetListRiskV1OrgsOrgIdRegulatoryComplianceYearWiseAssetListPostRequestWithBody generates requests for RiskGetYearWiseAssetListRiskV1OrgsOrgIdRegulatoryComplianceYearWiseAssetListPost with any type of body
+//
+// # NewRiskGetYearWiseAssetListRiskV1OrgsOrgIdRegulatoryComplianceYearWiseAssetListPostRequestWithBody Regulatory Compliance Year-Wise Asset List
+//
+// OpenAPI documentation:
+//
+// Returns a paginated list of assets grouped by end-of-support year.
 func NewRiskGetYearWiseAssetListRiskV1OrgsOrgIdRegulatoryComplianceYearWiseAssetListPostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2486,6 +3247,19 @@ func NewRiskGetYearWiseAssetListRiskV1OrgsOrgIdRegulatoryComplianceYearWiseAsset
 }
 
 // NewRiskGetCveDetailsRiskV1OrgsOrgIdVulnerabilityCveGetRequest generates requests for RiskGetCveDetailsRiskV1OrgsOrgIdVulnerabilityCveGet
+//
+// # NewRiskGetCveDetailsRiskV1OrgsOrgIdVulnerabilityCveGetRequest Get CVE details for a specific CVE ID
+//
+// OpenAPI documentation:
+//
+// Returns detailed information about a specific CVE including CVSS scores, severity, attack vectors, and advisory information.
+//
+// The cveId parameter is required and should be passed as a query parameter.
+//
+// **Input Validation:**
+// - CVE ID must follow format: CVE-YYYY-NNNN (e.g., CVE-2023-12345)
+// - Organization ID must be a positive numeric value
+// - No extra query parameters are allowed
 func NewRiskGetCveDetailsRiskV1OrgsOrgIdVulnerabilityCveGetRequest(server string, orgId string, params *RiskGetCveDetailsRiskV1OrgsOrgIdVulnerabilityCveGetParams) (*http.Request, error) {
 	var err error
 
@@ -2543,6 +3317,12 @@ func NewRiskGetCveDetailsRiskV1OrgsOrgIdVulnerabilityCveGetRequest(server string
 }
 
 // NewRiskEnumerateFilterValuesRiskV1OrgsOrgIdVulnerabilityEnumeratePostRequest calls the generic RiskEnumerateFilterValuesRiskV1OrgsOrgIdVulnerabilityEnumeratePost builder with application/json body
+//
+// # NewRiskEnumerateFilterValuesRiskV1OrgsOrgIdVulnerabilityEnumeratePostRequest Enumerate unique values for a filter attribute
+//
+// OpenAPI documentation:
+//
+// Returns unique values for one attribute after applying optional filters.
 func NewRiskEnumerateFilterValuesRiskV1OrgsOrgIdVulnerabilityEnumeratePostRequest(server string, orgId string, body RiskEnumerateFilterValuesRiskV1OrgsOrgIdVulnerabilityEnumeratePostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2554,6 +3334,12 @@ func NewRiskEnumerateFilterValuesRiskV1OrgsOrgIdVulnerabilityEnumeratePostReques
 }
 
 // NewRiskEnumerateFilterValuesRiskV1OrgsOrgIdVulnerabilityEnumeratePostRequestWithBody generates requests for RiskEnumerateFilterValuesRiskV1OrgsOrgIdVulnerabilityEnumeratePost with any type of body
+//
+// # NewRiskEnumerateFilterValuesRiskV1OrgsOrgIdVulnerabilityEnumeratePostRequestWithBody Enumerate unique values for a filter attribute
+//
+// OpenAPI documentation:
+//
+// Returns unique values for one attribute after applying optional filters.
 func NewRiskEnumerateFilterValuesRiskV1OrgsOrgIdVulnerabilityEnumeratePostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2590,6 +3376,14 @@ func NewRiskEnumerateFilterValuesRiskV1OrgsOrgIdVulnerabilityEnumeratePostReques
 }
 
 // NewRiskGetFailedAssetsRiskV1OrgsOrgIdVulnerabilityFailedAssetsPostRequest calls the generic RiskGetFailedAssetsRiskV1OrgsOrgIdVulnerabilityFailedAssetsPost builder with application/json body
+//
+// NewRiskGetFailedAssetsRiskV1OrgsOrgIdVulnerabilityFailedAssetsPostRequest Get Failed Assets (Virtual Machines, Container Images, or All)
+//
+// OpenAPI documentation:
+//
+// Returns failed assets data for specified CVE with filtering, sorting, and pagination support. Supports VM, Container Image, and All asset types.
+//
+// Allowed type values: vm, container, all
 func NewRiskGetFailedAssetsRiskV1OrgsOrgIdVulnerabilityFailedAssetsPostRequest(server string, orgId string, body RiskGetFailedAssetsRiskV1OrgsOrgIdVulnerabilityFailedAssetsPostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2601,6 +3395,14 @@ func NewRiskGetFailedAssetsRiskV1OrgsOrgIdVulnerabilityFailedAssetsPostRequest(s
 }
 
 // NewRiskGetFailedAssetsRiskV1OrgsOrgIdVulnerabilityFailedAssetsPostRequestWithBody generates requests for RiskGetFailedAssetsRiskV1OrgsOrgIdVulnerabilityFailedAssetsPost with any type of body
+//
+// NewRiskGetFailedAssetsRiskV1OrgsOrgIdVulnerabilityFailedAssetsPostRequestWithBody Get Failed Assets (Virtual Machines, Container Images, or All)
+//
+// OpenAPI documentation:
+//
+// Returns failed assets data for specified CVE with filtering, sorting, and pagination support. Supports VM, Container Image, and All asset types.
+//
+// Allowed type values: vm, container, all
 func NewRiskGetFailedAssetsRiskV1OrgsOrgIdVulnerabilityFailedAssetsPostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2637,6 +3439,12 @@ func NewRiskGetFailedAssetsRiskV1OrgsOrgIdVulnerabilityFailedAssetsPostRequestWi
 }
 
 // NewRiskExportIndividualCvesRiskV1OrgsOrgIdVulnerabilityFailedAssetsExportPostRequest calls the generic RiskExportIndividualCvesRiskV1OrgsOrgIdVulnerabilityFailedAssetsExportPost builder with application/json body
+//
+// # NewRiskExportIndividualCvesRiskV1OrgsOrgIdVulnerabilityFailedAssetsExportPostRequest Export failed assets with CVE details to XLSX
+//
+// OpenAPI documentation:
+//
+// Exports failed assets data combined with CVE details to an XLSX file. The export includes CVE summary information at the top followed by all failed assets data.
 func NewRiskExportIndividualCvesRiskV1OrgsOrgIdVulnerabilityFailedAssetsExportPostRequest(server string, orgId string, body RiskExportIndividualCvesRiskV1OrgsOrgIdVulnerabilityFailedAssetsExportPostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2648,6 +3456,12 @@ func NewRiskExportIndividualCvesRiskV1OrgsOrgIdVulnerabilityFailedAssetsExportPo
 }
 
 // NewRiskExportIndividualCvesRiskV1OrgsOrgIdVulnerabilityFailedAssetsExportPostRequestWithBody generates requests for RiskExportIndividualCvesRiskV1OrgsOrgIdVulnerabilityFailedAssetsExportPost with any type of body
+//
+// # NewRiskExportIndividualCvesRiskV1OrgsOrgIdVulnerabilityFailedAssetsExportPostRequestWithBody Export failed assets with CVE details to XLSX
+//
+// OpenAPI documentation:
+//
+// Exports failed assets data combined with CVE details to an XLSX file. The export includes CVE summary information at the top followed by all failed assets data.
 func NewRiskExportIndividualCvesRiskV1OrgsOrgIdVulnerabilityFailedAssetsExportPostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2684,6 +3498,12 @@ func NewRiskExportIndividualCvesRiskV1OrgsOrgIdVulnerabilityFailedAssetsExportPo
 }
 
 // NewRiskGetFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionPostRequest calls the generic RiskGetFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionPost builder with application/json body
+//
+// # NewRiskGetFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionPostRequest Get findings distribution data
+//
+// OpenAPI documentation:
+//
+// Returns vulnerability findings distribution grouped by specified field with optional filters and pagination
 func NewRiskGetFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionPostRequest(server string, orgId string, body RiskGetFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionPostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2695,6 +3515,12 @@ func NewRiskGetFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistribut
 }
 
 // NewRiskGetFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionPostRequestWithBody generates requests for RiskGetFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionPost with any type of body
+//
+// # NewRiskGetFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionPostRequestWithBody Get findings distribution data
+//
+// OpenAPI documentation:
+//
+// Returns vulnerability findings distribution grouped by specified field with optional filters and pagination
 func NewRiskGetFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionPostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2731,6 +3557,12 @@ func NewRiskGetFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistribut
 }
 
 // NewRiskExportFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionExportPostRequest calls the generic RiskExportFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionExportPost builder with application/json body
+//
+// # NewRiskExportFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionExportPostRequest Export findings distribution data to CSV
+//
+// OpenAPI documentation:
+//
+// Exports vulnerability findings distribution data to CSV format and returns a download URL. The export includes all data matching the specified filters without pagination limits.
 func NewRiskExportFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionExportPostRequest(server string, orgId string, body RiskExportFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionExportPostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2742,6 +3574,12 @@ func NewRiskExportFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistri
 }
 
 // NewRiskExportFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionExportPostRequestWithBody generates requests for RiskExportFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionExportPost with any type of body
+//
+// # NewRiskExportFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionExportPostRequestWithBody Export findings distribution data to CSV
+//
+// OpenAPI documentation:
+//
+// Exports vulnerability findings distribution data to CSV format and returns a download URL. The export includes all data matching the specified filters without pagination limits.
 func NewRiskExportFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionExportPostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2778,6 +3616,12 @@ func NewRiskExportFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistri
 }
 
 // NewRiskGetFindingsTrendRiskV1OrgsOrgIdVulnerabilityFindingsTrendPostRequest calls the generic RiskGetFindingsTrendRiskV1OrgsOrgIdVulnerabilityFindingsTrendPost builder with application/json body
+//
+// NewRiskGetFindingsTrendRiskV1OrgsOrgIdVulnerabilityFindingsTrendPostRequest Get findings trend time-series data (line chart)
+//
+// OpenAPI documentation:
+//
+// Returns time-series data for new findings, grouped by environment (Azure, AWS, On-Prem). Supports date range filtering and efficient handling of large datasets.
 func NewRiskGetFindingsTrendRiskV1OrgsOrgIdVulnerabilityFindingsTrendPostRequest(server string, orgId string, body RiskGetFindingsTrendRiskV1OrgsOrgIdVulnerabilityFindingsTrendPostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2789,6 +3633,12 @@ func NewRiskGetFindingsTrendRiskV1OrgsOrgIdVulnerabilityFindingsTrendPostRequest
 }
 
 // NewRiskGetFindingsTrendRiskV1OrgsOrgIdVulnerabilityFindingsTrendPostRequestWithBody generates requests for RiskGetFindingsTrendRiskV1OrgsOrgIdVulnerabilityFindingsTrendPost with any type of body
+//
+// NewRiskGetFindingsTrendRiskV1OrgsOrgIdVulnerabilityFindingsTrendPostRequestWithBody Get findings trend time-series data (line chart)
+//
+// OpenAPI documentation:
+//
+// Returns time-series data for new findings, grouped by environment (Azure, AWS, On-Prem). Supports date range filtering and efficient handling of large datasets.
 func NewRiskGetFindingsTrendRiskV1OrgsOrgIdVulnerabilityFindingsTrendPostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2825,6 +3675,12 @@ func NewRiskGetFindingsTrendRiskV1OrgsOrgIdVulnerabilityFindingsTrendPostRequest
 }
 
 // NewRiskGetListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListPostRequest calls the generic RiskGetListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListPost builder with application/json body
+//
+// # NewRiskGetListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListPostRequest Get vulnerability list findings distribution
+//
+// OpenAPI documentation:
+//
+// Returns list of vulnerability findings with details, filters, and pagination
 func NewRiskGetListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListPostRequest(server string, orgId string, body RiskGetListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListPostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2836,6 +3692,12 @@ func NewRiskGetListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListPostReque
 }
 
 // NewRiskGetListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListPostRequestWithBody generates requests for RiskGetListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListPost with any type of body
+//
+// # NewRiskGetListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListPostRequestWithBody Get vulnerability list findings distribution
+//
+// OpenAPI documentation:
+//
+// Returns list of vulnerability findings with details, filters, and pagination
 func NewRiskGetListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListPostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2872,6 +3734,12 @@ func NewRiskGetListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListPostReque
 }
 
 // NewRiskExportListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListExportPostRequest calls the generic RiskExportListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListExportPost builder with application/json body
+//
+// # NewRiskExportListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListExportPostRequest Export vulnerability list findings distribution to CSV
+//
+// OpenAPI documentation:
+//
+// Exports list of vulnerability findings to CSV file uploaded to S3, returns download URL. Max 100,000 records.
 func NewRiskExportListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListExportPostRequest(server string, orgId string, body RiskExportListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListExportPostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2883,6 +3751,12 @@ func NewRiskExportListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListExport
 }
 
 // NewRiskExportListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListExportPostRequestWithBody generates requests for RiskExportListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListExportPost with any type of body
+//
+// # NewRiskExportListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListExportPostRequestWithBody Export vulnerability list findings distribution to CSV
+//
+// OpenAPI documentation:
+//
+// Exports list of vulnerability findings to CSV file uploaded to S3, returns download URL. Max 100,000 records.
 func NewRiskExportListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListExportPostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2919,6 +3793,26 @@ func NewRiskExportListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListExport
 }
 
 // NewRiskGetAgentOnboardingStatusRiskV1OrgsOrgIdVulnerabilityOneagentOnboardingStatusGetRequest generates requests for RiskGetAgentOnboardingStatusRiskV1OrgsOrgIdVulnerabilityOneagentOnboardingStatusGet
+//
+// # NewRiskGetAgentOnboardingStatusRiskV1OrgsOrgIdVulnerabilityOneagentOnboardingStatusGetRequest Get Agent Onboarding Status
+//
+// OpenAPI documentation:
+//
+// Determine onboarding state based on vulnerability table existence and data population.
+//
+// States:
+// - notOnboarded: Table does not exist (requires ITAM/ITV onboarding).
+// - inProgress: Table exists but is empty (verify OneAgent & Beacon agent installations).
+// - onboarded: Table exists and has data (ready to display vulnerability results).
+//
+// Example (onboarded):
+//
+//	{
+//	  "kind": "risk:vulnerability:agent-onboarding-status",
+//	  "status": "onboarded",
+//	  "org_id": "123456",
+//	  "details": "Vulnerability table exists and is populated for org 123456. Ready to display results."
+//	}
 func NewRiskGetAgentOnboardingStatusRiskV1OrgsOrgIdVulnerabilityOneagentOnboardingStatusGetRequest(server string, orgId string) (*http.Request, error) {
 	var err error
 
@@ -2953,6 +3847,14 @@ func NewRiskGetAgentOnboardingStatusRiskV1OrgsOrgIdVulnerabilityOneagentOnboardi
 }
 
 // NewRiskGetOpenCveCountsRiskV1OrgsOrgIdVulnerabilityOpenCvePostRequest calls the generic RiskGetOpenCveCountsRiskV1OrgsOrgIdVulnerabilityOpenCvePost builder with application/json body
+//
+// NewRiskGetOpenCveCountsRiskV1OrgsOrgIdVulnerabilityOpenCvePostRequest Get Open CVE counts grouped by attribute (stacked bar chart)
+//
+// OpenAPI documentation:
+//
+// Returns CVE counts grouped by specified attribute with severity breakdown. Supports filtering, sorting (by total, attribute, or severity labels), and pagination.
+//
+// Allowed groupBy values: manufacturerName, productName, softwareName, costCenter, businessUnit, location
 func NewRiskGetOpenCveCountsRiskV1OrgsOrgIdVulnerabilityOpenCvePostRequest(server string, orgId string, body RiskGetOpenCveCountsRiskV1OrgsOrgIdVulnerabilityOpenCvePostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2964,6 +3866,14 @@ func NewRiskGetOpenCveCountsRiskV1OrgsOrgIdVulnerabilityOpenCvePostRequest(serve
 }
 
 // NewRiskGetOpenCveCountsRiskV1OrgsOrgIdVulnerabilityOpenCvePostRequestWithBody generates requests for RiskGetOpenCveCountsRiskV1OrgsOrgIdVulnerabilityOpenCvePost with any type of body
+//
+// NewRiskGetOpenCveCountsRiskV1OrgsOrgIdVulnerabilityOpenCvePostRequestWithBody Get Open CVE counts grouped by attribute (stacked bar chart)
+//
+// OpenAPI documentation:
+//
+// Returns CVE counts grouped by specified attribute with severity breakdown. Supports filtering, sorting (by total, attribute, or severity labels), and pagination.
+//
+// Allowed groupBy values: manufacturerName, productName, softwareName, costCenter, businessUnit, location
 func NewRiskGetOpenCveCountsRiskV1OrgsOrgIdVulnerabilityOpenCvePostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3000,6 +3910,12 @@ func NewRiskGetOpenCveCountsRiskV1OrgsOrgIdVulnerabilityOpenCvePostRequestWithBo
 }
 
 // NewRiskGetFindingsSummaryRiskV1OrgsOrgIdVulnerabilityTotalFindingsPostRequest calls the generic RiskGetFindingsSummaryRiskV1OrgsOrgIdVulnerabilityTotalFindingsPost builder with application/json body
+//
+// # NewRiskGetFindingsSummaryRiskV1OrgsOrgIdVulnerabilityTotalFindingsPostRequest Get findings summary for dashboard
+//
+// OpenAPI documentation:
+//
+// Returns vulnerability findings grouped by severity with optional filters
 func NewRiskGetFindingsSummaryRiskV1OrgsOrgIdVulnerabilityTotalFindingsPostRequest(server string, orgId string, body RiskGetFindingsSummaryRiskV1OrgsOrgIdVulnerabilityTotalFindingsPostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3011,6 +3927,12 @@ func NewRiskGetFindingsSummaryRiskV1OrgsOrgIdVulnerabilityTotalFindingsPostReque
 }
 
 // NewRiskGetFindingsSummaryRiskV1OrgsOrgIdVulnerabilityTotalFindingsPostRequestWithBody generates requests for RiskGetFindingsSummaryRiskV1OrgsOrgIdVulnerabilityTotalFindingsPost with any type of body
+//
+// # NewRiskGetFindingsSummaryRiskV1OrgsOrgIdVulnerabilityTotalFindingsPostRequestWithBody Get findings summary for dashboard
+//
+// OpenAPI documentation:
+//
+// Returns vulnerability findings grouped by severity with optional filters
 func NewRiskGetFindingsSummaryRiskV1OrgsOrgIdVulnerabilityTotalFindingsPostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3047,6 +3969,19 @@ func NewRiskGetFindingsSummaryRiskV1OrgsOrgIdVulnerabilityTotalFindingsPostReque
 }
 
 // NewRiskGetCveDetailsVulnerabilityCveOrgIdGetRequest generates requests for RiskGetCveDetailsVulnerabilityCveOrgIdGet
+//
+// # NewRiskGetCveDetailsVulnerabilityCveOrgIdGetRequest Get CVE details for a specific CVE ID
+//
+// OpenAPI documentation:
+//
+// Returns detailed information about a specific CVE including CVSS scores, severity, attack vectors, and advisory information.
+//
+// The cveId parameter is required and should be passed as a query parameter.
+//
+// **Input Validation:**
+// - CVE ID must follow format: CVE-YYYY-NNNN (e.g., CVE-2023-12345)
+// - Organization ID must be a positive numeric value
+// - No extra query parameters are allowed
 func NewRiskGetCveDetailsVulnerabilityCveOrgIdGetRequest(server string, orgId string, params *RiskGetCveDetailsVulnerabilityCveOrgIdGetParams) (*http.Request, error) {
 	var err error
 
@@ -3104,6 +4039,12 @@ func NewRiskGetCveDetailsVulnerabilityCveOrgIdGetRequest(server string, orgId st
 }
 
 // NewRiskEnumerateFilterValuesVulnerabilityEnumerateOrgIdPostRequest calls the generic RiskEnumerateFilterValuesVulnerabilityEnumerateOrgIdPost builder with application/json body
+//
+// # NewRiskEnumerateFilterValuesVulnerabilityEnumerateOrgIdPostRequest Enumerate unique values for a filter attribute
+//
+// OpenAPI documentation:
+//
+// Returns unique values for one attribute after applying optional filters.
 func NewRiskEnumerateFilterValuesVulnerabilityEnumerateOrgIdPostRequest(server string, orgId string, body RiskEnumerateFilterValuesVulnerabilityEnumerateOrgIdPostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3115,6 +4056,12 @@ func NewRiskEnumerateFilterValuesVulnerabilityEnumerateOrgIdPostRequest(server s
 }
 
 // NewRiskEnumerateFilterValuesVulnerabilityEnumerateOrgIdPostRequestWithBody generates requests for RiskEnumerateFilterValuesVulnerabilityEnumerateOrgIdPost with any type of body
+//
+// # NewRiskEnumerateFilterValuesVulnerabilityEnumerateOrgIdPostRequestWithBody Enumerate unique values for a filter attribute
+//
+// OpenAPI documentation:
+//
+// Returns unique values for one attribute after applying optional filters.
 func NewRiskEnumerateFilterValuesVulnerabilityEnumerateOrgIdPostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3151,6 +4098,14 @@ func NewRiskEnumerateFilterValuesVulnerabilityEnumerateOrgIdPostRequestWithBody(
 }
 
 // NewRiskGetFailedAssetsVulnerabilityFailedAssetsOrgIdPostRequest calls the generic RiskGetFailedAssetsVulnerabilityFailedAssetsOrgIdPost builder with application/json body
+//
+// NewRiskGetFailedAssetsVulnerabilityFailedAssetsOrgIdPostRequest Get Failed Assets (Virtual Machines, Container Images, or All)
+//
+// OpenAPI documentation:
+//
+// Returns failed assets data for specified CVE with filtering, sorting, and pagination support. Supports VM, Container Image, and All asset types.
+//
+// Allowed type values: vm, container, all
 func NewRiskGetFailedAssetsVulnerabilityFailedAssetsOrgIdPostRequest(server string, orgId string, body RiskGetFailedAssetsVulnerabilityFailedAssetsOrgIdPostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3162,6 +4117,14 @@ func NewRiskGetFailedAssetsVulnerabilityFailedAssetsOrgIdPostRequest(server stri
 }
 
 // NewRiskGetFailedAssetsVulnerabilityFailedAssetsOrgIdPostRequestWithBody generates requests for RiskGetFailedAssetsVulnerabilityFailedAssetsOrgIdPost with any type of body
+//
+// NewRiskGetFailedAssetsVulnerabilityFailedAssetsOrgIdPostRequestWithBody Get Failed Assets (Virtual Machines, Container Images, or All)
+//
+// OpenAPI documentation:
+//
+// Returns failed assets data for specified CVE with filtering, sorting, and pagination support. Supports VM, Container Image, and All asset types.
+//
+// Allowed type values: vm, container, all
 func NewRiskGetFailedAssetsVulnerabilityFailedAssetsOrgIdPostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3198,6 +4161,12 @@ func NewRiskGetFailedAssetsVulnerabilityFailedAssetsOrgIdPostRequestWithBody(ser
 }
 
 // NewRiskGetFindingsDistributionVulnerabilityFindingsDistributionOrgIdPostRequest calls the generic RiskGetFindingsDistributionVulnerabilityFindingsDistributionOrgIdPost builder with application/json body
+//
+// # NewRiskGetFindingsDistributionVulnerabilityFindingsDistributionOrgIdPostRequest Get findings distribution for dashboard
+//
+// OpenAPI documentation:
+//
+// Returns vulnerability findings distribution grouped by specified field with optional filters
 func NewRiskGetFindingsDistributionVulnerabilityFindingsDistributionOrgIdPostRequest(server string, orgId string, body RiskGetFindingsDistributionVulnerabilityFindingsDistributionOrgIdPostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3209,6 +4178,12 @@ func NewRiskGetFindingsDistributionVulnerabilityFindingsDistributionOrgIdPostReq
 }
 
 // NewRiskGetFindingsDistributionVulnerabilityFindingsDistributionOrgIdPostRequestWithBody generates requests for RiskGetFindingsDistributionVulnerabilityFindingsDistributionOrgIdPost with any type of body
+//
+// # NewRiskGetFindingsDistributionVulnerabilityFindingsDistributionOrgIdPostRequestWithBody Get findings distribution for dashboard
+//
+// OpenAPI documentation:
+//
+// Returns vulnerability findings distribution grouped by specified field with optional filters
 func NewRiskGetFindingsDistributionVulnerabilityFindingsDistributionOrgIdPostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3245,6 +4220,12 @@ func NewRiskGetFindingsDistributionVulnerabilityFindingsDistributionOrgIdPostReq
 }
 
 // NewRiskGetFindingsTrendVulnerabilityFindingsTrendOrgIdPostRequest calls the generic RiskGetFindingsTrendVulnerabilityFindingsTrendOrgIdPost builder with application/json body
+//
+// NewRiskGetFindingsTrendVulnerabilityFindingsTrendOrgIdPostRequest Get findings trend time-series data (line chart)
+//
+// OpenAPI documentation:
+//
+// Returns time-series data for new findings, grouped by environment (Azure, AWS, On-Prem). Supports date range filtering and efficient handling of large datasets.
 func NewRiskGetFindingsTrendVulnerabilityFindingsTrendOrgIdPostRequest(server string, orgId string, body RiskGetFindingsTrendVulnerabilityFindingsTrendOrgIdPostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3256,6 +4237,12 @@ func NewRiskGetFindingsTrendVulnerabilityFindingsTrendOrgIdPostRequest(server st
 }
 
 // NewRiskGetFindingsTrendVulnerabilityFindingsTrendOrgIdPostRequestWithBody generates requests for RiskGetFindingsTrendVulnerabilityFindingsTrendOrgIdPost with any type of body
+//
+// NewRiskGetFindingsTrendVulnerabilityFindingsTrendOrgIdPostRequestWithBody Get findings trend time-series data (line chart)
+//
+// OpenAPI documentation:
+//
+// Returns time-series data for new findings, grouped by environment (Azure, AWS, On-Prem). Supports date range filtering and efficient handling of large datasets.
 func NewRiskGetFindingsTrendVulnerabilityFindingsTrendOrgIdPostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3292,6 +4279,12 @@ func NewRiskGetFindingsTrendVulnerabilityFindingsTrendOrgIdPostRequestWithBody(s
 }
 
 // NewRiskGetListFindingsDistributionVulnerabilityListOrgIdPostRequest calls the generic RiskGetListFindingsDistributionVulnerabilityListOrgIdPost builder with application/json body
+//
+// # NewRiskGetListFindingsDistributionVulnerabilityListOrgIdPostRequest Get vulnerability list findings distribution
+//
+// OpenAPI documentation:
+//
+// Returns list of vulnerability findings with details, filters, and pagination
 func NewRiskGetListFindingsDistributionVulnerabilityListOrgIdPostRequest(server string, orgId string, body RiskGetListFindingsDistributionVulnerabilityListOrgIdPostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3303,6 +4296,12 @@ func NewRiskGetListFindingsDistributionVulnerabilityListOrgIdPostRequest(server 
 }
 
 // NewRiskGetListFindingsDistributionVulnerabilityListOrgIdPostRequestWithBody generates requests for RiskGetListFindingsDistributionVulnerabilityListOrgIdPost with any type of body
+//
+// # NewRiskGetListFindingsDistributionVulnerabilityListOrgIdPostRequestWithBody Get vulnerability list findings distribution
+//
+// OpenAPI documentation:
+//
+// Returns list of vulnerability findings with details, filters, and pagination
 func NewRiskGetListFindingsDistributionVulnerabilityListOrgIdPostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3339,6 +4338,26 @@ func NewRiskGetListFindingsDistributionVulnerabilityListOrgIdPostRequestWithBody
 }
 
 // NewRiskGetAgentOnboardingStatusVulnerabilityOneagentOnboardingStatusOrgIdGetRequest generates requests for RiskGetAgentOnboardingStatusVulnerabilityOneagentOnboardingStatusOrgIdGet
+//
+// # NewRiskGetAgentOnboardingStatusVulnerabilityOneagentOnboardingStatusOrgIdGetRequest Get Agent Onboarding Status
+//
+// OpenAPI documentation:
+//
+// Determine onboarding state based on vulnerability table existence and data population.
+//
+// States:
+// - notOnboarded: Table does not exist (requires ITAM/ITV onboarding).
+// - inProgress: Table exists but is empty (verify OneAgent & Beacon agent installations).
+// - onboarded: Table exists and has data (ready to display vulnerability results).
+//
+// Example (onboarded):
+//
+//	{
+//	  "kind": "risk:vulnerability:agent-onboarding-status",
+//	  "status": "onboarded",
+//	  "org_id": "123456",
+//	  "details": "Vulnerability table exists and is populated for org 123456. Ready to display results."
+//	}
 func NewRiskGetAgentOnboardingStatusVulnerabilityOneagentOnboardingStatusOrgIdGetRequest(server string, orgId string) (*http.Request, error) {
 	var err error
 
@@ -3373,6 +4392,12 @@ func NewRiskGetAgentOnboardingStatusVulnerabilityOneagentOnboardingStatusOrgIdGe
 }
 
 // NewRiskGetOpenCveCountsVulnerabilityOpenCveOrgIdPostRequest calls the generic RiskGetOpenCveCountsVulnerabilityOpenCveOrgIdPost builder with application/json body
+//
+// NewRiskGetOpenCveCountsVulnerabilityOpenCveOrgIdPostRequest Get Open CVE counts grouped by attribute (stacked bar chart)
+//
+// OpenAPI documentation:
+//
+// Returns CVE counts grouped by specified attribute with severity breakdown. Allowed groupBy values: manufacturerName, productName, softwareName, costCenter, businessUnit, location
 func NewRiskGetOpenCveCountsVulnerabilityOpenCveOrgIdPostRequest(server string, orgId string, body RiskGetOpenCveCountsVulnerabilityOpenCveOrgIdPostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3384,6 +4409,12 @@ func NewRiskGetOpenCveCountsVulnerabilityOpenCveOrgIdPostRequest(server string, 
 }
 
 // NewRiskGetOpenCveCountsVulnerabilityOpenCveOrgIdPostRequestWithBody generates requests for RiskGetOpenCveCountsVulnerabilityOpenCveOrgIdPost with any type of body
+//
+// NewRiskGetOpenCveCountsVulnerabilityOpenCveOrgIdPostRequestWithBody Get Open CVE counts grouped by attribute (stacked bar chart)
+//
+// OpenAPI documentation:
+//
+// Returns CVE counts grouped by specified attribute with severity breakdown. Allowed groupBy values: manufacturerName, productName, softwareName, costCenter, businessUnit, location
 func NewRiskGetOpenCveCountsVulnerabilityOpenCveOrgIdPostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3420,6 +4451,12 @@ func NewRiskGetOpenCveCountsVulnerabilityOpenCveOrgIdPostRequestWithBody(server 
 }
 
 // NewRiskGetFindingsSummaryVulnerabilityTotalFindingsOrgIdPostRequest calls the generic RiskGetFindingsSummaryVulnerabilityTotalFindingsOrgIdPost builder with application/json body
+//
+// # NewRiskGetFindingsSummaryVulnerabilityTotalFindingsOrgIdPostRequest Get findings summary for dashboard
+//
+// OpenAPI documentation:
+//
+// Returns vulnerability findings grouped by severity with optional filters
 func NewRiskGetFindingsSummaryVulnerabilityTotalFindingsOrgIdPostRequest(server string, orgId string, body RiskGetFindingsSummaryVulnerabilityTotalFindingsOrgIdPostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3431,6 +4468,12 @@ func NewRiskGetFindingsSummaryVulnerabilityTotalFindingsOrgIdPostRequest(server 
 }
 
 // NewRiskGetFindingsSummaryVulnerabilityTotalFindingsOrgIdPostRequestWithBody generates requests for RiskGetFindingsSummaryVulnerabilityTotalFindingsOrgIdPost with any type of body
+//
+// # NewRiskGetFindingsSummaryVulnerabilityTotalFindingsOrgIdPostRequestWithBody Get findings summary for dashboard
+//
+// OpenAPI documentation:
+//
+// Returns vulnerability findings grouped by severity with optional filters
 func NewRiskGetFindingsSummaryVulnerabilityTotalFindingsOrgIdPostRequestWithBody(server string, orgId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 

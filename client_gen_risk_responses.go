@@ -218,17 +218,28 @@ type RiskToggleComplianceFavoriteResponse struct {
 	Values *[]RiskToggleComplianceFavoriteItem `json:"values,omitempty"`
 }
 
+// RiskGetCisBenchmarkDetailsRiskV1OrgsOrgIdComplianceCisPostResponse contains the HTTP response and any decoded response body for RiskGetCisBenchmarkDetailsRiskV1OrgsOrgIdComplianceCisPost.
 type RiskGetCisBenchmarkDetailsRiskV1OrgsOrgIdComplianceCisPostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *RiskCISBenchmarkResponse
-	JSON400      *RiskErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *RiskCISBenchmarkResponse
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -255,17 +266,28 @@ func (r RiskGetCisBenchmarkDetailsRiskV1OrgsOrgIdComplianceCisPostResponse) Cont
 	return ""
 }
 
+// RiskExportComplianceDataRiskV1OrgsOrgIdComplianceExportPostResponse contains the HTTP response and any decoded response body for RiskExportComplianceDataRiskV1OrgsOrgIdComplianceExportPost.
 type RiskExportComplianceDataRiskV1OrgsOrgIdComplianceExportPostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *RiskComplianceExportResponse
-	JSON400      *RiskErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *RiskComplianceExportResponse
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -292,17 +314,28 @@ func (r RiskExportComplianceDataRiskV1OrgsOrgIdComplianceExportPostResponse) Con
 	return ""
 }
 
+// RiskToggleComplianceFavoriteRiskV1OrgsOrgIdComplianceFavoritePatchResponse contains the HTTP response and any decoded response body for RiskToggleComplianceFavoriteRiskV1OrgsOrgIdComplianceFavoritePatch.
 type RiskToggleComplianceFavoriteRiskV1OrgsOrgIdComplianceFavoritePatchResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *RiskToggleComplianceFavoriteResponse
-	JSON400      *RiskErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *RiskToggleComplianceFavoriteResponse
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -329,17 +362,28 @@ func (r RiskToggleComplianceFavoriteRiskV1OrgsOrgIdComplianceFavoritePatchRespon
 	return ""
 }
 
+// RiskGetComplianceStandardsRiskV1OrgsOrgIdComplianceStandardPostResponse contains the HTTP response and any decoded response body for RiskGetComplianceStandardsRiskV1OrgsOrgIdComplianceStandardPost.
 type RiskGetComplianceStandardsRiskV1OrgsOrgIdComplianceStandardPostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *RiskComplianceStandardResponse
-	JSON400      *RiskErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *RiskComplianceStandardResponse
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -366,17 +410,28 @@ func (r RiskGetComplianceStandardsRiskV1OrgsOrgIdComplianceStandardPostResponse)
 	return ""
 }
 
+// RiskGetComplianceFavoritesRiskV1OrgsOrgIdComplianceTrendPostResponse contains the HTTP response and any decoded response body for RiskGetComplianceFavoritesRiskV1OrgsOrgIdComplianceTrendPost.
 type RiskGetComplianceFavoritesRiskV1OrgsOrgIdComplianceTrendPostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *RiskComplianceFavoriteResponse
-	JSON400      *RiskErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *RiskComplianceFavoriteResponse
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -403,17 +458,28 @@ func (r RiskGetComplianceFavoritesRiskV1OrgsOrgIdComplianceTrendPostResponse) Co
 	return ""
 }
 
+// RiskGetStandardControlDetailsRiskV1OrgsOrgIdComplianceStandardNameControlPostResponse contains the HTTP response and any decoded response body for RiskGetStandardControlDetailsRiskV1OrgsOrgIdComplianceStandardNameControlPost.
 type RiskGetStandardControlDetailsRiskV1OrgsOrgIdComplianceStandardNameControlPostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *RiskStandardControlDetailsResponse
-	JSON400      *RiskErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *RiskStandardControlDetailsResponse
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -440,17 +506,28 @@ func (r RiskGetStandardControlDetailsRiskV1OrgsOrgIdComplianceStandardNameContro
 	return ""
 }
 
+// RiskListCompliancesRiskV1OrgsOrgIdCompliancesGetResponse contains the HTTP response and any decoded response body for RiskListCompliancesRiskV1OrgsOrgIdCompliancesGet.
 type RiskListCompliancesRiskV1OrgsOrgIdCompliancesGetResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *RiskOkPaginatedResponseAny
-	JSON400      *RiskErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *RiskOkPaginatedResponseAny
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -477,17 +554,28 @@ func (r RiskListCompliancesRiskV1OrgsOrgIdCompliancesGetResponse) ContentType() 
 	return ""
 }
 
+// RiskGetFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetPostResponse contains the HTTP response and any decoded response body for RiskGetFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetPost.
 type RiskGetFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetPostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *RiskFailedAssetListResponse
-	JSON400      *RiskErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *RiskFailedAssetListResponse
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -514,17 +602,28 @@ func (r RiskGetFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetPostRespons
 	return ""
 }
 
+// RiskExportFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetExportPostResponse contains the HTTP response and any decoded response body for RiskExportFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetExportPost.
 type RiskExportFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetExportPostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *RiskFailedAssetExportResponse
-	JSON400      *RiskErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *RiskFailedAssetExportResponse
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -551,17 +650,28 @@ func (r RiskExportFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetExportPo
 	return ""
 }
 
+// RiskGetMisconfigRulesRiskV1OrgsOrgIdMisconfigurationListPostResponse contains the HTTP response and any decoded response body for RiskGetMisconfigRulesRiskV1OrgsOrgIdMisconfigurationListPost.
 type RiskGetMisconfigRulesRiskV1OrgsOrgIdMisconfigurationListPostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *RiskMisconfigRulesResponse
-	JSON400      *RiskErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *RiskMisconfigRulesResponse
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -588,17 +698,28 @@ func (r RiskGetMisconfigRulesRiskV1OrgsOrgIdMisconfigurationListPostResponse) Co
 	return ""
 }
 
+// RiskGetMisconfigOverviewRiskV1OrgsOrgIdMisconfigurationOverviewPostResponse contains the HTTP response and any decoded response body for RiskGetMisconfigOverviewRiskV1OrgsOrgIdMisconfigurationOverviewPost.
 type RiskGetMisconfigOverviewRiskV1OrgsOrgIdMisconfigurationOverviewPostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *RiskMisconfigOverviewResponse
-	JSON400      *RiskErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *RiskMisconfigOverviewResponse
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -625,17 +746,28 @@ func (r RiskGetMisconfigOverviewRiskV1OrgsOrgIdMisconfigurationOverviewPostRespo
 	return ""
 }
 
+// RiskGetRemediationStepsRiskV1OrgsOrgIdMisconfigurationRemediationStepsRiskIdRemediationMethodGetResponse contains the HTTP response and any decoded response body for RiskGetRemediationStepsRiskV1OrgsOrgIdMisconfigurationRemediationStepsRiskIdRemediationMethodGet.
 type RiskGetRemediationStepsRiskV1OrgsOrgIdMisconfigurationRemediationStepsRiskIdRemediationMethodGetResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *RiskRemediationStepsResponse
-	JSON400      *RiskErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *RiskRemediationStepsResponse
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -662,17 +794,28 @@ func (r RiskGetRemediationStepsRiskV1OrgsOrgIdMisconfigurationRemediationStepsRi
 	return ""
 }
 
+// RiskGetRiskDetailsRiskV1OrgsOrgIdMisconfigurationRiskRiskIdDetailsGetResponse contains the HTTP response and any decoded response body for RiskGetRiskDetailsRiskV1OrgsOrgIdMisconfigurationRiskRiskIdDetailsGet.
 type RiskGetRiskDetailsRiskV1OrgsOrgIdMisconfigurationRiskRiskIdDetailsGetResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *RiskRiskDetailsResponse
-	JSON400      *RiskErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *RiskRiskDetailsResponse
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -699,17 +842,28 @@ func (r RiskGetRiskDetailsRiskV1OrgsOrgIdMisconfigurationRiskRiskIdDetailsGetRes
 	return ""
 }
 
+// RiskSuppressRuleOrAssetRiskV1OrgsOrgIdMisconfigurationRuleSuppressPostResponse contains the HTTP response and any decoded response body for RiskSuppressRuleOrAssetRiskV1OrgsOrgIdMisconfigurationRuleSuppressPost.
 type RiskSuppressRuleOrAssetRiskV1OrgsOrgIdMisconfigurationRuleSuppressPostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *RiskSuppressResponse
-	JSON400      *RiskErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *RiskSuppressResponse
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -736,17 +890,28 @@ func (r RiskSuppressRuleOrAssetRiskV1OrgsOrgIdMisconfigurationRuleSuppressPostRe
 	return ""
 }
 
+// RiskCreateNotificationRiskV1OrgsOrgIdNotificationsCreatePostResponse contains the HTTP response and any decoded response body for RiskCreateNotificationRiskV1OrgsOrgIdNotificationsCreatePost.
 type RiskCreateNotificationRiskV1OrgsOrgIdNotificationsCreatePostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *RiskNotificationCreateResponse
-	JSON400      *RiskErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *RiskNotificationCreateResponse
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -773,17 +938,28 @@ func (r RiskCreateNotificationRiskV1OrgsOrgIdNotificationsCreatePostResponse) Co
 	return ""
 }
 
+// RiskGetAssetStatisticsRiskV1OrgsOrgIdRegulatoryComplianceAssetStatisticsPostResponse contains the HTTP response and any decoded response body for RiskGetAssetStatisticsRiskV1OrgsOrgIdRegulatoryComplianceAssetStatisticsPost.
 type RiskGetAssetStatisticsRiskV1OrgsOrgIdRegulatoryComplianceAssetStatisticsPostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *interface{}
-	JSON400      *RiskErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *interface{}
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -810,17 +986,28 @@ func (r RiskGetAssetStatisticsRiskV1OrgsOrgIdRegulatoryComplianceAssetStatistics
 	return ""
 }
 
+// RiskGetCatalogFilterRiskV1OrgsOrgIdRegulatoryComplianceCatalogFilterPostResponse contains the HTTP response and any decoded response body for RiskGetCatalogFilterRiskV1OrgsOrgIdRegulatoryComplianceCatalogFilterPost.
 type RiskGetCatalogFilterRiskV1OrgsOrgIdRegulatoryComplianceCatalogFilterPostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *interface{}
-	JSON400      *RiskErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *interface{}
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -847,17 +1034,28 @@ func (r RiskGetCatalogFilterRiskV1OrgsOrgIdRegulatoryComplianceCatalogFilterPost
 	return ""
 }
 
+// RiskGetConformitySummaryRiskV1OrgsOrgIdRegulatoryComplianceConformitySummaryPostResponse contains the HTTP response and any decoded response body for RiskGetConformitySummaryRiskV1OrgsOrgIdRegulatoryComplianceConformitySummaryPost.
 type RiskGetConformitySummaryRiskV1OrgsOrgIdRegulatoryComplianceConformitySummaryPostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *interface{}
-	JSON400      *RiskErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *interface{}
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -884,17 +1082,28 @@ func (r RiskGetConformitySummaryRiskV1OrgsOrgIdRegulatoryComplianceConformitySum
 	return ""
 }
 
+// RiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAssetPostResponse contains the HTTP response and any decoded response body for RiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAssetPost.
 type RiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAssetPostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *interface{}
-	JSON400      *RiskErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *interface{}
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -921,17 +1130,28 @@ func (r RiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAssetPostResp
 	return ""
 }
 
+// RiskGetLifecycleForecastRiskV1OrgsOrgIdRegulatoryComplianceLifecycleForecastPostResponse contains the HTTP response and any decoded response body for RiskGetLifecycleForecastRiskV1OrgsOrgIdRegulatoryComplianceLifecycleForecastPost.
 type RiskGetLifecycleForecastRiskV1OrgsOrgIdRegulatoryComplianceLifecycleForecastPostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *interface{}
-	JSON400      *RiskErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *interface{}
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -958,17 +1178,28 @@ func (r RiskGetLifecycleForecastRiskV1OrgsOrgIdRegulatoryComplianceLifecycleFore
 	return ""
 }
 
+// RiskGetLifecycleTrendRiskV1OrgsOrgIdRegulatoryComplianceLifecycleTrendPostResponse contains the HTTP response and any decoded response body for RiskGetLifecycleTrendRiskV1OrgsOrgIdRegulatoryComplianceLifecycleTrendPost.
 type RiskGetLifecycleTrendRiskV1OrgsOrgIdRegulatoryComplianceLifecycleTrendPostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *interface{}
-	JSON400      *RiskErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *interface{}
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -995,17 +1226,28 @@ func (r RiskGetLifecycleTrendRiskV1OrgsOrgIdRegulatoryComplianceLifecycleTrendPo
 	return ""
 }
 
+// RiskGetBpcRuleListRiskV1OrgsOrgIdRegulatoryComplianceListPostResponse contains the HTTP response and any decoded response body for RiskGetBpcRuleListRiskV1OrgsOrgIdRegulatoryComplianceListPost.
 type RiskGetBpcRuleListRiskV1OrgsOrgIdRegulatoryComplianceListPostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *interface{}
-	JSON400      *RiskErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *interface{}
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -1032,17 +1274,28 @@ func (r RiskGetBpcRuleListRiskV1OrgsOrgIdRegulatoryComplianceListPostResponse) C
 	return ""
 }
 
+// RiskGetMisconfigOverviewRiskV1OrgsOrgIdRegulatoryComplianceMisconfigurationOverviewPostResponse contains the HTTP response and any decoded response body for RiskGetMisconfigOverviewRiskV1OrgsOrgIdRegulatoryComplianceMisconfigurationOverviewPost.
 type RiskGetMisconfigOverviewRiskV1OrgsOrgIdRegulatoryComplianceMisconfigurationOverviewPostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *interface{}
-	JSON400      *RiskErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *interface{}
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -1069,17 +1322,28 @@ func (r RiskGetMisconfigOverviewRiskV1OrgsOrgIdRegulatoryComplianceMisconfigurat
 	return ""
 }
 
+// RiskSuppressRegulatoryComplianceRuleOrAssetRiskV1OrgsOrgIdRegulatoryComplianceRuleSuppressPostResponse contains the HTTP response and any decoded response body for RiskSuppressRegulatoryComplianceRuleOrAssetRiskV1OrgsOrgIdRegulatoryComplianceRuleSuppressPost.
 type RiskSuppressRegulatoryComplianceRuleOrAssetRiskV1OrgsOrgIdRegulatoryComplianceRuleSuppressPostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *RiskRCOSuppressResponse
-	JSON400      *RiskErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *RiskRCOSuppressResponse
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -1106,17 +1370,28 @@ func (r RiskSuppressRegulatoryComplianceRuleOrAssetRiskV1OrgsOrgIdRegulatoryComp
 	return ""
 }
 
+// RiskGetYearWiseAssetListRiskV1OrgsOrgIdRegulatoryComplianceYearWiseAssetListPostResponse contains the HTTP response and any decoded response body for RiskGetYearWiseAssetListRiskV1OrgsOrgIdRegulatoryComplianceYearWiseAssetListPost.
 type RiskGetYearWiseAssetListRiskV1OrgsOrgIdRegulatoryComplianceYearWiseAssetListPostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *interface{}
-	JSON400      *RiskErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *interface{}
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -1143,17 +1418,28 @@ func (r RiskGetYearWiseAssetListRiskV1OrgsOrgIdRegulatoryComplianceYearWiseAsset
 	return ""
 }
 
+// RiskGetCveDetailsRiskV1OrgsOrgIdVulnerabilityCveGetResponse contains the HTTP response and any decoded response body for RiskGetCveDetailsRiskV1OrgsOrgIdVulnerabilityCveGet.
 type RiskGetCveDetailsRiskV1OrgsOrgIdVulnerabilityCveGetResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *RiskCVEDetailsResponse
-	JSON400      *RiskErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *RiskCVEDetailsResponse
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -1180,17 +1466,28 @@ func (r RiskGetCveDetailsRiskV1OrgsOrgIdVulnerabilityCveGetResponse) ContentType
 	return ""
 }
 
+// RiskEnumerateFilterValuesRiskV1OrgsOrgIdVulnerabilityEnumeratePostResponse contains the HTTP response and any decoded response body for RiskEnumerateFilterValuesRiskV1OrgsOrgIdVulnerabilityEnumeratePost.
 type RiskEnumerateFilterValuesRiskV1OrgsOrgIdVulnerabilityEnumeratePostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *RiskEnumerateFiltersResponse
-	JSON400      *RiskErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *RiskEnumerateFiltersResponse
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -1217,17 +1514,28 @@ func (r RiskEnumerateFilterValuesRiskV1OrgsOrgIdVulnerabilityEnumeratePostRespon
 	return ""
 }
 
+// RiskGetFailedAssetsRiskV1OrgsOrgIdVulnerabilityFailedAssetsPostResponse contains the HTTP response and any decoded response body for RiskGetFailedAssetsRiskV1OrgsOrgIdVulnerabilityFailedAssetsPost.
 type RiskGetFailedAssetsRiskV1OrgsOrgIdVulnerabilityFailedAssetsPostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *map[string]interface{}
-	JSON400      *RiskErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *map[string]interface{}
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -1254,17 +1562,28 @@ func (r RiskGetFailedAssetsRiskV1OrgsOrgIdVulnerabilityFailedAssetsPostResponse)
 	return ""
 }
 
+// RiskExportIndividualCvesRiskV1OrgsOrgIdVulnerabilityFailedAssetsExportPostResponse contains the HTTP response and any decoded response body for RiskExportIndividualCvesRiskV1OrgsOrgIdVulnerabilityFailedAssetsExportPost.
 type RiskExportIndividualCvesRiskV1OrgsOrgIdVulnerabilityFailedAssetsExportPostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *map[string]interface{}
-	JSON400      *RiskErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *map[string]interface{}
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -1291,17 +1610,28 @@ func (r RiskExportIndividualCvesRiskV1OrgsOrgIdVulnerabilityFailedAssetsExportPo
 	return ""
 }
 
+// RiskGetFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionPostResponse contains the HTTP response and any decoded response body for RiskGetFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionPost.
 type RiskGetFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionPostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *map[string]interface{}
-	JSON400      *RiskErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *map[string]interface{}
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -1328,17 +1658,28 @@ func (r RiskGetFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistribut
 	return ""
 }
 
+// RiskExportFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionExportPostResponse contains the HTTP response and any decoded response body for RiskExportFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionExportPost.
 type RiskExportFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionExportPostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *map[string]interface{}
-	JSON400      *RiskErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *map[string]interface{}
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -1365,17 +1706,28 @@ func (r RiskExportFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistri
 	return ""
 }
 
+// RiskGetFindingsTrendRiskV1OrgsOrgIdVulnerabilityFindingsTrendPostResponse contains the HTTP response and any decoded response body for RiskGetFindingsTrendRiskV1OrgsOrgIdVulnerabilityFindingsTrendPost.
 type RiskGetFindingsTrendRiskV1OrgsOrgIdVulnerabilityFindingsTrendPostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *map[string]interface{}
-	JSON400      *RiskErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *map[string]interface{}
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -1402,17 +1754,28 @@ func (r RiskGetFindingsTrendRiskV1OrgsOrgIdVulnerabilityFindingsTrendPostRespons
 	return ""
 }
 
+// RiskGetListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListPostResponse contains the HTTP response and any decoded response body for RiskGetListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListPost.
 type RiskGetListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListPostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *map[string]interface{}
-	JSON400      *RiskErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *map[string]interface{}
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -1439,17 +1802,28 @@ func (r RiskGetListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListPostRespo
 	return ""
 }
 
+// RiskExportListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListExportPostResponse contains the HTTP response and any decoded response body for RiskExportListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListExportPost.
 type RiskExportListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListExportPostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *map[string]interface{}
-	JSON400      *RiskErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *map[string]interface{}
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -1476,17 +1850,28 @@ func (r RiskExportListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListExport
 	return ""
 }
 
+// RiskGetAgentOnboardingStatusRiskV1OrgsOrgIdVulnerabilityOneagentOnboardingStatusGetResponse contains the HTTP response and any decoded response body for RiskGetAgentOnboardingStatusRiskV1OrgsOrgIdVulnerabilityOneagentOnboardingStatusGet.
 type RiskGetAgentOnboardingStatusRiskV1OrgsOrgIdVulnerabilityOneagentOnboardingStatusGetResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *RiskOnboardingStatusResponse
-	JSON400      *RiskErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *RiskOnboardingStatusResponse
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -1513,17 +1898,28 @@ func (r RiskGetAgentOnboardingStatusRiskV1OrgsOrgIdVulnerabilityOneagentOnboardi
 	return ""
 }
 
+// RiskGetOpenCveCountsRiskV1OrgsOrgIdVulnerabilityOpenCvePostResponse contains the HTTP response and any decoded response body for RiskGetOpenCveCountsRiskV1OrgsOrgIdVulnerabilityOpenCvePost.
 type RiskGetOpenCveCountsRiskV1OrgsOrgIdVulnerabilityOpenCvePostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *map[string]interface{}
-	JSON400      *RiskErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *map[string]interface{}
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -1550,17 +1946,28 @@ func (r RiskGetOpenCveCountsRiskV1OrgsOrgIdVulnerabilityOpenCvePostResponse) Con
 	return ""
 }
 
+// RiskGetFindingsSummaryRiskV1OrgsOrgIdVulnerabilityTotalFindingsPostResponse contains the HTTP response and any decoded response body for RiskGetFindingsSummaryRiskV1OrgsOrgIdVulnerabilityTotalFindingsPost.
 type RiskGetFindingsSummaryRiskV1OrgsOrgIdVulnerabilityTotalFindingsPostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *RiskFindingsSummaryResponse
-	JSON400      *RiskErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *RiskFindingsSummaryResponse
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -1587,17 +1994,28 @@ func (r RiskGetFindingsSummaryRiskV1OrgsOrgIdVulnerabilityTotalFindingsPostRespo
 	return ""
 }
 
+// RiskGetCveDetailsVulnerabilityCveOrgIdGetResponse contains the HTTP response and any decoded response body for RiskGetCveDetailsVulnerabilityCveOrgIdGet.
 type RiskGetCveDetailsVulnerabilityCveOrgIdGetResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *RiskCVEDetailsResponse
-	JSON400      *RiskOnboardingErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskOnboardingErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *RiskCVEDetailsResponse
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskOnboardingErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskOnboardingErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -1624,17 +2042,28 @@ func (r RiskGetCveDetailsVulnerabilityCveOrgIdGetResponse) ContentType() string 
 	return ""
 }
 
+// RiskEnumerateFilterValuesVulnerabilityEnumerateOrgIdPostResponse contains the HTTP response and any decoded response body for RiskEnumerateFilterValuesVulnerabilityEnumerateOrgIdPost.
 type RiskEnumerateFilterValuesVulnerabilityEnumerateOrgIdPostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *RiskEnumerateFiltersResponse
-	JSON400      *RiskOnboardingErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskOnboardingErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *RiskEnumerateFiltersResponse
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskOnboardingErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskOnboardingErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -1661,17 +2090,28 @@ func (r RiskEnumerateFilterValuesVulnerabilityEnumerateOrgIdPostResponse) Conten
 	return ""
 }
 
+// RiskGetFailedAssetsVulnerabilityFailedAssetsOrgIdPostResponse contains the HTTP response and any decoded response body for RiskGetFailedAssetsVulnerabilityFailedAssetsOrgIdPost.
 type RiskGetFailedAssetsVulnerabilityFailedAssetsOrgIdPostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *map[string]interface{}
-	JSON400      *RiskOnboardingErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskOnboardingErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *map[string]interface{}
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskOnboardingErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskOnboardingErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -1698,17 +2138,28 @@ func (r RiskGetFailedAssetsVulnerabilityFailedAssetsOrgIdPostResponse) ContentTy
 	return ""
 }
 
+// RiskGetFindingsDistributionVulnerabilityFindingsDistributionOrgIdPostResponse contains the HTTP response and any decoded response body for RiskGetFindingsDistributionVulnerabilityFindingsDistributionOrgIdPost.
 type RiskGetFindingsDistributionVulnerabilityFindingsDistributionOrgIdPostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *map[string]interface{}
-	JSON400      *RiskOnboardingErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskOnboardingErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *map[string]interface{}
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskOnboardingErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskOnboardingErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -1735,17 +2186,28 @@ func (r RiskGetFindingsDistributionVulnerabilityFindingsDistributionOrgIdPostRes
 	return ""
 }
 
+// RiskGetFindingsTrendVulnerabilityFindingsTrendOrgIdPostResponse contains the HTTP response and any decoded response body for RiskGetFindingsTrendVulnerabilityFindingsTrendOrgIdPost.
 type RiskGetFindingsTrendVulnerabilityFindingsTrendOrgIdPostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *map[string]interface{}
-	JSON400      *RiskOnboardingErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskOnboardingErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *map[string]interface{}
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskOnboardingErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskOnboardingErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -1772,17 +2234,28 @@ func (r RiskGetFindingsTrendVulnerabilityFindingsTrendOrgIdPostResponse) Content
 	return ""
 }
 
+// RiskGetListFindingsDistributionVulnerabilityListOrgIdPostResponse contains the HTTP response and any decoded response body for RiskGetListFindingsDistributionVulnerabilityListOrgIdPost.
 type RiskGetListFindingsDistributionVulnerabilityListOrgIdPostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *map[string]interface{}
-	JSON400      *RiskOnboardingErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskOnboardingErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *map[string]interface{}
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskOnboardingErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskOnboardingErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -1809,17 +2282,28 @@ func (r RiskGetListFindingsDistributionVulnerabilityListOrgIdPostResponse) Conte
 	return ""
 }
 
+// RiskGetAgentOnboardingStatusVulnerabilityOneagentOnboardingStatusOrgIdGetResponse contains the HTTP response and any decoded response body for RiskGetAgentOnboardingStatusVulnerabilityOneagentOnboardingStatusOrgIdGet.
 type RiskGetAgentOnboardingStatusVulnerabilityOneagentOnboardingStatusOrgIdGetResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *RiskOnboardingStatusResponse
-	JSON400      *RiskOnboardingErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskOnboardingErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *RiskOnboardingStatusResponse
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskOnboardingErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskOnboardingErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -1846,17 +2330,28 @@ func (r RiskGetAgentOnboardingStatusVulnerabilityOneagentOnboardingStatusOrgIdGe
 	return ""
 }
 
+// RiskGetOpenCveCountsVulnerabilityOpenCveOrgIdPostResponse contains the HTTP response and any decoded response body for RiskGetOpenCveCountsVulnerabilityOpenCveOrgIdPost.
 type RiskGetOpenCveCountsVulnerabilityOpenCveOrgIdPostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *map[string]interface{}
-	JSON400      *RiskOnboardingErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskOnboardingErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *map[string]interface{}
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskOnboardingErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskOnboardingErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -1883,17 +2378,28 @@ func (r RiskGetOpenCveCountsVulnerabilityOpenCveOrgIdPostResponse) ContentType()
 	return ""
 }
 
+// RiskGetFindingsSummaryVulnerabilityTotalFindingsOrgIdPostResponse contains the HTTP response and any decoded response body for RiskGetFindingsSummaryVulnerabilityTotalFindingsOrgIdPost.
 type RiskGetFindingsSummaryVulnerabilityTotalFindingsOrgIdPostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *RiskFindingsSummaryResponse
-	JSON400      *RiskOnboardingErrorResponse
-	JSON401      *RiskErrorResponse
-	JSON403      *RiskErrorResponse
-	JSON422      *RiskHTTPValidationError
-	JSON429      *RiskErrorResponse
-	JSON500      *RiskOnboardingErrorResponse
-	JSON502      *RiskErrorResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *RiskFindingsSummaryResponse
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *RiskOnboardingErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *RiskErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *RiskErrorResponse
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *RiskHTTPValidationError
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *RiskErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *RiskOnboardingErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *RiskErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -1921,6 +2427,12 @@ func (r RiskGetFindingsSummaryVulnerabilityTotalFindingsOrgIdPostResponse) Conte
 }
 
 // RiskGetCisBenchmarkDetailsRiskV1OrgsOrgIdComplianceCisPostWithBodyWithResponse request with arbitrary body returning *RiskGetCisBenchmarkDetailsRiskV1OrgsOrgIdComplianceCisPostResponse
+//
+// RiskGetCisBenchmarkDetailsRiskV1OrgsOrgIdComplianceCisPostWithBodyWithResponse Get CIS Benchmark Details.
+//
+// OpenAPI documentation:
+//
+// Returns CIS benchmark details with compliance percentage and category breakdown.
 func (c *ClientWithResponses) RiskGetCisBenchmarkDetailsRiskV1OrgsOrgIdComplianceCisPostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RiskGetCisBenchmarkDetailsRiskV1OrgsOrgIdComplianceCisPostResponse, error) {
 	rsp, err := c.RiskGetCisBenchmarkDetailsRiskV1OrgsOrgIdComplianceCisPostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1929,6 +2441,11 @@ func (c *ClientWithResponses) RiskGetCisBenchmarkDetailsRiskV1OrgsOrgIdComplianc
 	return ParseRiskGetCisBenchmarkDetailsRiskV1OrgsOrgIdComplianceCisPostResponse(rsp)
 }
 
+// RiskGetCisBenchmarkDetailsRiskV1OrgsOrgIdComplianceCisPostWithResponse Get CIS Benchmark Details.
+//
+// OpenAPI documentation:
+//
+// Returns CIS benchmark details with compliance percentage and category breakdown.
 func (c *ClientWithResponses) RiskGetCisBenchmarkDetailsRiskV1OrgsOrgIdComplianceCisPostWithResponse(ctx context.Context, orgId string, body RiskGetCisBenchmarkDetailsRiskV1OrgsOrgIdComplianceCisPostJSONRequestBody, reqEditors ...RequestEditorFn) (*RiskGetCisBenchmarkDetailsRiskV1OrgsOrgIdComplianceCisPostResponse, error) {
 	rsp, err := c.RiskGetCisBenchmarkDetailsRiskV1OrgsOrgIdComplianceCisPost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -1938,6 +2455,12 @@ func (c *ClientWithResponses) RiskGetCisBenchmarkDetailsRiskV1OrgsOrgIdComplianc
 }
 
 // RiskExportComplianceDataRiskV1OrgsOrgIdComplianceExportPostWithBodyWithResponse request with arbitrary body returning *RiskExportComplianceDataRiskV1OrgsOrgIdComplianceExportPostResponse
+//
+// RiskExportComplianceDataRiskV1OrgsOrgIdComplianceExportPostWithBodyWithResponse Export Compliance Chart Data.
+//
+// OpenAPI documentation:
+//
+// Exports compliance chart data in the specified format (xlsx, csv, pdf).
 func (c *ClientWithResponses) RiskExportComplianceDataRiskV1OrgsOrgIdComplianceExportPostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RiskExportComplianceDataRiskV1OrgsOrgIdComplianceExportPostResponse, error) {
 	rsp, err := c.RiskExportComplianceDataRiskV1OrgsOrgIdComplianceExportPostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1946,6 +2469,11 @@ func (c *ClientWithResponses) RiskExportComplianceDataRiskV1OrgsOrgIdComplianceE
 	return ParseRiskExportComplianceDataRiskV1OrgsOrgIdComplianceExportPostResponse(rsp)
 }
 
+// RiskExportComplianceDataRiskV1OrgsOrgIdComplianceExportPostWithResponse Export Compliance Chart Data.
+//
+// OpenAPI documentation:
+//
+// Exports compliance chart data in the specified format (xlsx, csv, pdf).
 func (c *ClientWithResponses) RiskExportComplianceDataRiskV1OrgsOrgIdComplianceExportPostWithResponse(ctx context.Context, orgId string, body RiskExportComplianceDataRiskV1OrgsOrgIdComplianceExportPostJSONRequestBody, reqEditors ...RequestEditorFn) (*RiskExportComplianceDataRiskV1OrgsOrgIdComplianceExportPostResponse, error) {
 	rsp, err := c.RiskExportComplianceDataRiskV1OrgsOrgIdComplianceExportPost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -1955,6 +2483,12 @@ func (c *ClientWithResponses) RiskExportComplianceDataRiskV1OrgsOrgIdComplianceE
 }
 
 // RiskToggleComplianceFavoriteRiskV1OrgsOrgIdComplianceFavoritePatchWithBodyWithResponse request with arbitrary body returning *RiskToggleComplianceFavoriteRiskV1OrgsOrgIdComplianceFavoritePatchResponse
+//
+// RiskToggleComplianceFavoriteRiskV1OrgsOrgIdComplianceFavoritePatchWithBodyWithResponse Toggle Compliance Standard Favorite Status.
+//
+// OpenAPI documentation:
+//
+// Toggles the favorite status of a compliance standard.
 func (c *ClientWithResponses) RiskToggleComplianceFavoriteRiskV1OrgsOrgIdComplianceFavoritePatchWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RiskToggleComplianceFavoriteRiskV1OrgsOrgIdComplianceFavoritePatchResponse, error) {
 	rsp, err := c.RiskToggleComplianceFavoriteRiskV1OrgsOrgIdComplianceFavoritePatchWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1963,6 +2497,11 @@ func (c *ClientWithResponses) RiskToggleComplianceFavoriteRiskV1OrgsOrgIdComplia
 	return ParseRiskToggleComplianceFavoriteRiskV1OrgsOrgIdComplianceFavoritePatchResponse(rsp)
 }
 
+// RiskToggleComplianceFavoriteRiskV1OrgsOrgIdComplianceFavoritePatchWithResponse Toggle Compliance Standard Favorite Status.
+//
+// OpenAPI documentation:
+//
+// Toggles the favorite status of a compliance standard.
 func (c *ClientWithResponses) RiskToggleComplianceFavoriteRiskV1OrgsOrgIdComplianceFavoritePatchWithResponse(ctx context.Context, orgId string, body RiskToggleComplianceFavoriteRiskV1OrgsOrgIdComplianceFavoritePatchJSONRequestBody, reqEditors ...RequestEditorFn) (*RiskToggleComplianceFavoriteRiskV1OrgsOrgIdComplianceFavoritePatchResponse, error) {
 	rsp, err := c.RiskToggleComplianceFavoriteRiskV1OrgsOrgIdComplianceFavoritePatch(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -1972,6 +2511,12 @@ func (c *ClientWithResponses) RiskToggleComplianceFavoriteRiskV1OrgsOrgIdComplia
 }
 
 // RiskGetComplianceStandardsRiskV1OrgsOrgIdComplianceStandardPostWithBodyWithResponse request with arbitrary body returning *RiskGetComplianceStandardsRiskV1OrgsOrgIdComplianceStandardPostResponse
+//
+// RiskGetComplianceStandardsRiskV1OrgsOrgIdComplianceStandardPostWithBodyWithResponse Compliance Standards.
+//
+// OpenAPI documentation:
+//
+// Returns list of all compliance standards with their control pass/fail status.
 func (c *ClientWithResponses) RiskGetComplianceStandardsRiskV1OrgsOrgIdComplianceStandardPostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RiskGetComplianceStandardsRiskV1OrgsOrgIdComplianceStandardPostResponse, error) {
 	rsp, err := c.RiskGetComplianceStandardsRiskV1OrgsOrgIdComplianceStandardPostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1980,6 +2525,11 @@ func (c *ClientWithResponses) RiskGetComplianceStandardsRiskV1OrgsOrgIdComplianc
 	return ParseRiskGetComplianceStandardsRiskV1OrgsOrgIdComplianceStandardPostResponse(rsp)
 }
 
+// RiskGetComplianceStandardsRiskV1OrgsOrgIdComplianceStandardPostWithResponse Compliance Standards.
+//
+// OpenAPI documentation:
+//
+// Returns list of all compliance standards with their control pass/fail status.
 func (c *ClientWithResponses) RiskGetComplianceStandardsRiskV1OrgsOrgIdComplianceStandardPostWithResponse(ctx context.Context, orgId string, body RiskGetComplianceStandardsRiskV1OrgsOrgIdComplianceStandardPostJSONRequestBody, reqEditors ...RequestEditorFn) (*RiskGetComplianceStandardsRiskV1OrgsOrgIdComplianceStandardPostResponse, error) {
 	rsp, err := c.RiskGetComplianceStandardsRiskV1OrgsOrgIdComplianceStandardPost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -1989,6 +2539,12 @@ func (c *ClientWithResponses) RiskGetComplianceStandardsRiskV1OrgsOrgIdComplianc
 }
 
 // RiskGetComplianceFavoritesRiskV1OrgsOrgIdComplianceTrendPostWithBodyWithResponse request with arbitrary body returning *RiskGetComplianceFavoritesRiskV1OrgsOrgIdComplianceTrendPostResponse
+//
+// RiskGetComplianceFavoritesRiskV1OrgsOrgIdComplianceTrendPostWithBodyWithResponse Compliance Favorites.
+//
+// OpenAPI documentation:
+//
+// Returns list of favorite compliance standards with their control pass/fail status.
 func (c *ClientWithResponses) RiskGetComplianceFavoritesRiskV1OrgsOrgIdComplianceTrendPostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RiskGetComplianceFavoritesRiskV1OrgsOrgIdComplianceTrendPostResponse, error) {
 	rsp, err := c.RiskGetComplianceFavoritesRiskV1OrgsOrgIdComplianceTrendPostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1997,6 +2553,11 @@ func (c *ClientWithResponses) RiskGetComplianceFavoritesRiskV1OrgsOrgIdComplianc
 	return ParseRiskGetComplianceFavoritesRiskV1OrgsOrgIdComplianceTrendPostResponse(rsp)
 }
 
+// RiskGetComplianceFavoritesRiskV1OrgsOrgIdComplianceTrendPostWithResponse Compliance Favorites.
+//
+// OpenAPI documentation:
+//
+// Returns list of favorite compliance standards with their control pass/fail status.
 func (c *ClientWithResponses) RiskGetComplianceFavoritesRiskV1OrgsOrgIdComplianceTrendPostWithResponse(ctx context.Context, orgId string, body RiskGetComplianceFavoritesRiskV1OrgsOrgIdComplianceTrendPostJSONRequestBody, reqEditors ...RequestEditorFn) (*RiskGetComplianceFavoritesRiskV1OrgsOrgIdComplianceTrendPostResponse, error) {
 	rsp, err := c.RiskGetComplianceFavoritesRiskV1OrgsOrgIdComplianceTrendPost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -2006,6 +2567,12 @@ func (c *ClientWithResponses) RiskGetComplianceFavoritesRiskV1OrgsOrgIdComplianc
 }
 
 // RiskGetStandardControlDetailsRiskV1OrgsOrgIdComplianceStandardNameControlPostWithBodyWithResponse request with arbitrary body returning *RiskGetStandardControlDetailsRiskV1OrgsOrgIdComplianceStandardNameControlPostResponse
+//
+// RiskGetStandardControlDetailsRiskV1OrgsOrgIdComplianceStandardNameControlPostWithBodyWithResponse Get Standard Control Details.
+//
+// OpenAPI documentation:
+//
+// Returns list of control details for a specific compliance standard with their pass/fail status.
 func (c *ClientWithResponses) RiskGetStandardControlDetailsRiskV1OrgsOrgIdComplianceStandardNameControlPostWithBodyWithResponse(ctx context.Context, orgId string, standardName string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RiskGetStandardControlDetailsRiskV1OrgsOrgIdComplianceStandardNameControlPostResponse, error) {
 	rsp, err := c.RiskGetStandardControlDetailsRiskV1OrgsOrgIdComplianceStandardNameControlPostWithBody(ctx, orgId, standardName, contentType, body, reqEditors...)
 	if err != nil {
@@ -2014,6 +2581,11 @@ func (c *ClientWithResponses) RiskGetStandardControlDetailsRiskV1OrgsOrgIdCompli
 	return ParseRiskGetStandardControlDetailsRiskV1OrgsOrgIdComplianceStandardNameControlPostResponse(rsp)
 }
 
+// RiskGetStandardControlDetailsRiskV1OrgsOrgIdComplianceStandardNameControlPostWithResponse Get Standard Control Details.
+//
+// OpenAPI documentation:
+//
+// Returns list of control details for a specific compliance standard with their pass/fail status.
 func (c *ClientWithResponses) RiskGetStandardControlDetailsRiskV1OrgsOrgIdComplianceStandardNameControlPostWithResponse(ctx context.Context, orgId string, standardName string, body RiskGetStandardControlDetailsRiskV1OrgsOrgIdComplianceStandardNameControlPostJSONRequestBody, reqEditors ...RequestEditorFn) (*RiskGetStandardControlDetailsRiskV1OrgsOrgIdComplianceStandardNameControlPostResponse, error) {
 	rsp, err := c.RiskGetStandardControlDetailsRiskV1OrgsOrgIdComplianceStandardNameControlPost(ctx, orgId, standardName, body, reqEditors...)
 	if err != nil {
@@ -2023,6 +2595,12 @@ func (c *ClientWithResponses) RiskGetStandardControlDetailsRiskV1OrgsOrgIdCompli
 }
 
 // RiskListCompliancesRiskV1OrgsOrgIdCompliancesGetWithResponse request returning *RiskListCompliancesRiskV1OrgsOrgIdCompliancesGetResponse
+//
+// RiskListCompliancesRiskV1OrgsOrgIdCompliancesGetWithResponse Security Compliance.
+//
+// OpenAPI documentation:
+//
+// A cyber security compliance determines how compliant an asset is. It checks against specific security standards. This API returns list of all compliances supported in Spot. A compliance consists of one or more controls.
 func (c *ClientWithResponses) RiskListCompliancesRiskV1OrgsOrgIdCompliancesGetWithResponse(ctx context.Context, orgId string, params *RiskListCompliancesRiskV1OrgsOrgIdCompliancesGetParams, reqEditors ...RequestEditorFn) (*RiskListCompliancesRiskV1OrgsOrgIdCompliancesGetResponse, error) {
 	rsp, err := c.RiskListCompliancesRiskV1OrgsOrgIdCompliancesGet(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -2032,6 +2610,12 @@ func (c *ClientWithResponses) RiskListCompliancesRiskV1OrgsOrgIdCompliancesGetWi
 }
 
 // RiskGetFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetPostWithBodyWithResponse request with arbitrary body returning *RiskGetFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetPostResponse
+//
+// RiskGetFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetPostWithBodyWithResponse Failed Assets List.
+//
+// OpenAPI documentation:
+//
+// Endpoint that forwards api request for listing of failed assets to the Secops UI API.
 func (c *ClientWithResponses) RiskGetFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetPostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RiskGetFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetPostResponse, error) {
 	rsp, err := c.RiskGetFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetPostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2040,6 +2624,11 @@ func (c *ClientWithResponses) RiskGetFailedAssetsRiskV1OrgsOrgIdMisconfiguration
 	return ParseRiskGetFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetPostResponse(rsp)
 }
 
+// RiskGetFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetPostWithResponse Failed Assets List.
+//
+// OpenAPI documentation:
+//
+// Endpoint that forwards api request for listing of failed assets to the Secops UI API.
 func (c *ClientWithResponses) RiskGetFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetPostWithResponse(ctx context.Context, orgId string, body RiskGetFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetPostJSONRequestBody, reqEditors ...RequestEditorFn) (*RiskGetFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetPostResponse, error) {
 	rsp, err := c.RiskGetFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetPost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -2049,6 +2638,12 @@ func (c *ClientWithResponses) RiskGetFailedAssetsRiskV1OrgsOrgIdMisconfiguration
 }
 
 // RiskExportFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetExportPostWithBodyWithResponse request with arbitrary body returning *RiskExportFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetExportPostResponse
+//
+// RiskExportFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetExportPostWithBodyWithResponse Export Failed Assets List.
+//
+// OpenAPI documentation:
+//
+// Proxy endpoint that exports failed assets to a CSV file and returns a download URL.
 func (c *ClientWithResponses) RiskExportFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetExportPostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RiskExportFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetExportPostResponse, error) {
 	rsp, err := c.RiskExportFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetExportPostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2057,6 +2652,11 @@ func (c *ClientWithResponses) RiskExportFailedAssetsRiskV1OrgsOrgIdMisconfigurat
 	return ParseRiskExportFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetExportPostResponse(rsp)
 }
 
+// RiskExportFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetExportPostWithResponse Export Failed Assets List.
+//
+// OpenAPI documentation:
+//
+// Proxy endpoint that exports failed assets to a CSV file and returns a download URL.
 func (c *ClientWithResponses) RiskExportFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetExportPostWithResponse(ctx context.Context, orgId string, body RiskExportFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetExportPostJSONRequestBody, reqEditors ...RequestEditorFn) (*RiskExportFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetExportPostResponse, error) {
 	rsp, err := c.RiskExportFailedAssetsRiskV1OrgsOrgIdMisconfigurationFailedAssetExportPost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -2066,6 +2666,12 @@ func (c *ClientWithResponses) RiskExportFailedAssetsRiskV1OrgsOrgIdMisconfigurat
 }
 
 // RiskGetMisconfigRulesRiskV1OrgsOrgIdMisconfigurationListPostWithBodyWithResponse request with arbitrary body returning *RiskGetMisconfigRulesRiskV1OrgsOrgIdMisconfigurationListPostResponse
+//
+// RiskGetMisconfigRulesRiskV1OrgsOrgIdMisconfigurationListPostWithBodyWithResponse Risk Misconfiguration Rules List.
+//
+// OpenAPI documentation:
+//
+// Proxy endpoint that forwards api request for list of misconfiguration rules to the Secops UI API.
 func (c *ClientWithResponses) RiskGetMisconfigRulesRiskV1OrgsOrgIdMisconfigurationListPostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RiskGetMisconfigRulesRiskV1OrgsOrgIdMisconfigurationListPostResponse, error) {
 	rsp, err := c.RiskGetMisconfigRulesRiskV1OrgsOrgIdMisconfigurationListPostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2074,6 +2680,11 @@ func (c *ClientWithResponses) RiskGetMisconfigRulesRiskV1OrgsOrgIdMisconfigurati
 	return ParseRiskGetMisconfigRulesRiskV1OrgsOrgIdMisconfigurationListPostResponse(rsp)
 }
 
+// RiskGetMisconfigRulesRiskV1OrgsOrgIdMisconfigurationListPostWithResponse Risk Misconfiguration Rules List.
+//
+// OpenAPI documentation:
+//
+// Proxy endpoint that forwards api request for list of misconfiguration rules to the Secops UI API.
 func (c *ClientWithResponses) RiskGetMisconfigRulesRiskV1OrgsOrgIdMisconfigurationListPostWithResponse(ctx context.Context, orgId string, body RiskGetMisconfigRulesRiskV1OrgsOrgIdMisconfigurationListPostJSONRequestBody, reqEditors ...RequestEditorFn) (*RiskGetMisconfigRulesRiskV1OrgsOrgIdMisconfigurationListPostResponse, error) {
 	rsp, err := c.RiskGetMisconfigRulesRiskV1OrgsOrgIdMisconfigurationListPost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -2083,6 +2694,12 @@ func (c *ClientWithResponses) RiskGetMisconfigRulesRiskV1OrgsOrgIdMisconfigurati
 }
 
 // RiskGetMisconfigOverviewRiskV1OrgsOrgIdMisconfigurationOverviewPostWithBodyWithResponse request with arbitrary body returning *RiskGetMisconfigOverviewRiskV1OrgsOrgIdMisconfigurationOverviewPostResponse
+//
+// RiskGetMisconfigOverviewRiskV1OrgsOrgIdMisconfigurationOverviewPostWithBodyWithResponse Risk Misconfiguration Overview.
+//
+// OpenAPI documentation:
+//
+// Proxy endpoint that forwards api request for list of misconfiguration overview to the Secops UI API.
 func (c *ClientWithResponses) RiskGetMisconfigOverviewRiskV1OrgsOrgIdMisconfigurationOverviewPostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RiskGetMisconfigOverviewRiskV1OrgsOrgIdMisconfigurationOverviewPostResponse, error) {
 	rsp, err := c.RiskGetMisconfigOverviewRiskV1OrgsOrgIdMisconfigurationOverviewPostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2091,6 +2708,11 @@ func (c *ClientWithResponses) RiskGetMisconfigOverviewRiskV1OrgsOrgIdMisconfigur
 	return ParseRiskGetMisconfigOverviewRiskV1OrgsOrgIdMisconfigurationOverviewPostResponse(rsp)
 }
 
+// RiskGetMisconfigOverviewRiskV1OrgsOrgIdMisconfigurationOverviewPostWithResponse Risk Misconfiguration Overview.
+//
+// OpenAPI documentation:
+//
+// Proxy endpoint that forwards api request for list of misconfiguration overview to the Secops UI API.
 func (c *ClientWithResponses) RiskGetMisconfigOverviewRiskV1OrgsOrgIdMisconfigurationOverviewPostWithResponse(ctx context.Context, orgId string, body RiskGetMisconfigOverviewRiskV1OrgsOrgIdMisconfigurationOverviewPostJSONRequestBody, reqEditors ...RequestEditorFn) (*RiskGetMisconfigOverviewRiskV1OrgsOrgIdMisconfigurationOverviewPostResponse, error) {
 	rsp, err := c.RiskGetMisconfigOverviewRiskV1OrgsOrgIdMisconfigurationOverviewPost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -2100,6 +2722,12 @@ func (c *ClientWithResponses) RiskGetMisconfigOverviewRiskV1OrgsOrgIdMisconfigur
 }
 
 // RiskGetRemediationStepsRiskV1OrgsOrgIdMisconfigurationRemediationStepsRiskIdRemediationMethodGetWithResponse request returning *RiskGetRemediationStepsRiskV1OrgsOrgIdMisconfigurationRemediationStepsRiskIdRemediationMethodGetResponse
+//
+// RiskGetRemediationStepsRiskV1OrgsOrgIdMisconfigurationRemediationStepsRiskIdRemediationMethodGetWithResponse Remediation Steps for Risk.
+//
+// OpenAPI documentation:
+//
+// Endpoint that forwards request for remediation steps to the Secops UI API.
 func (c *ClientWithResponses) RiskGetRemediationStepsRiskV1OrgsOrgIdMisconfigurationRemediationStepsRiskIdRemediationMethodGetWithResponse(ctx context.Context, orgId string, riskId string, remediationMethod string, reqEditors ...RequestEditorFn) (*RiskGetRemediationStepsRiskV1OrgsOrgIdMisconfigurationRemediationStepsRiskIdRemediationMethodGetResponse, error) {
 	rsp, err := c.RiskGetRemediationStepsRiskV1OrgsOrgIdMisconfigurationRemediationStepsRiskIdRemediationMethodGet(ctx, orgId, riskId, remediationMethod, reqEditors...)
 	if err != nil {
@@ -2109,6 +2737,12 @@ func (c *ClientWithResponses) RiskGetRemediationStepsRiskV1OrgsOrgIdMisconfigura
 }
 
 // RiskGetRiskDetailsRiskV1OrgsOrgIdMisconfigurationRiskRiskIdDetailsGetWithResponse request returning *RiskGetRiskDetailsRiskV1OrgsOrgIdMisconfigurationRiskRiskIdDetailsGetResponse
+//
+// # RiskGetRiskDetailsRiskV1OrgsOrgIdMisconfigurationRiskRiskIdDetailsGetWithResponse Risk Details
+//
+// OpenAPI documentation:
+//
+// Endpoint that forwards request for risk details to the Secops UI API.
 func (c *ClientWithResponses) RiskGetRiskDetailsRiskV1OrgsOrgIdMisconfigurationRiskRiskIdDetailsGetWithResponse(ctx context.Context, orgId string, riskId string, params *RiskGetRiskDetailsRiskV1OrgsOrgIdMisconfigurationRiskRiskIdDetailsGetParams, reqEditors ...RequestEditorFn) (*RiskGetRiskDetailsRiskV1OrgsOrgIdMisconfigurationRiskRiskIdDetailsGetResponse, error) {
 	rsp, err := c.RiskGetRiskDetailsRiskV1OrgsOrgIdMisconfigurationRiskRiskIdDetailsGet(ctx, orgId, riskId, params, reqEditors...)
 	if err != nil {
@@ -2118,6 +2752,12 @@ func (c *ClientWithResponses) RiskGetRiskDetailsRiskV1OrgsOrgIdMisconfigurationR
 }
 
 // RiskSuppressRuleOrAssetRiskV1OrgsOrgIdMisconfigurationRuleSuppressPostWithBodyWithResponse request with arbitrary body returning *RiskSuppressRuleOrAssetRiskV1OrgsOrgIdMisconfigurationRuleSuppressPostResponse
+//
+// # RiskSuppressRuleOrAssetRiskV1OrgsOrgIdMisconfigurationRuleSuppressPostWithBodyWithResponse Suppress API for Rule and Failed Asset
+//
+// OpenAPI documentation:
+//
+// Endpoint that forwards request to suppress list of rules or failed assets to the Secops UI API.
 func (c *ClientWithResponses) RiskSuppressRuleOrAssetRiskV1OrgsOrgIdMisconfigurationRuleSuppressPostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RiskSuppressRuleOrAssetRiskV1OrgsOrgIdMisconfigurationRuleSuppressPostResponse, error) {
 	rsp, err := c.RiskSuppressRuleOrAssetRiskV1OrgsOrgIdMisconfigurationRuleSuppressPostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2126,6 +2766,11 @@ func (c *ClientWithResponses) RiskSuppressRuleOrAssetRiskV1OrgsOrgIdMisconfigura
 	return ParseRiskSuppressRuleOrAssetRiskV1OrgsOrgIdMisconfigurationRuleSuppressPostResponse(rsp)
 }
 
+// RiskSuppressRuleOrAssetRiskV1OrgsOrgIdMisconfigurationRuleSuppressPostWithResponse Suppress API for Rule and Failed Asset
+//
+// OpenAPI documentation:
+//
+// Endpoint that forwards request to suppress list of rules or failed assets to the Secops UI API.
 func (c *ClientWithResponses) RiskSuppressRuleOrAssetRiskV1OrgsOrgIdMisconfigurationRuleSuppressPostWithResponse(ctx context.Context, orgId string, body RiskSuppressRuleOrAssetRiskV1OrgsOrgIdMisconfigurationRuleSuppressPostJSONRequestBody, reqEditors ...RequestEditorFn) (*RiskSuppressRuleOrAssetRiskV1OrgsOrgIdMisconfigurationRuleSuppressPostResponse, error) {
 	rsp, err := c.RiskSuppressRuleOrAssetRiskV1OrgsOrgIdMisconfigurationRuleSuppressPost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -2135,6 +2780,12 @@ func (c *ClientWithResponses) RiskSuppressRuleOrAssetRiskV1OrgsOrgIdMisconfigura
 }
 
 // RiskCreateNotificationRiskV1OrgsOrgIdNotificationsCreatePostWithBodyWithResponse request with arbitrary body returning *RiskCreateNotificationRiskV1OrgsOrgIdNotificationsCreatePostResponse
+//
+// # RiskCreateNotificationRiskV1OrgsOrgIdNotificationsCreatePostWithBodyWithResponse Create Notification Policy
+//
+// OpenAPI documentation:
+//
+// Create a new notification policy for security alerts via gRPC backend service.
 func (c *ClientWithResponses) RiskCreateNotificationRiskV1OrgsOrgIdNotificationsCreatePostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RiskCreateNotificationRiskV1OrgsOrgIdNotificationsCreatePostResponse, error) {
 	rsp, err := c.RiskCreateNotificationRiskV1OrgsOrgIdNotificationsCreatePostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2143,6 +2794,11 @@ func (c *ClientWithResponses) RiskCreateNotificationRiskV1OrgsOrgIdNotifications
 	return ParseRiskCreateNotificationRiskV1OrgsOrgIdNotificationsCreatePostResponse(rsp)
 }
 
+// RiskCreateNotificationRiskV1OrgsOrgIdNotificationsCreatePostWithResponse Create Notification Policy
+//
+// OpenAPI documentation:
+//
+// Create a new notification policy for security alerts via gRPC backend service.
 func (c *ClientWithResponses) RiskCreateNotificationRiskV1OrgsOrgIdNotificationsCreatePostWithResponse(ctx context.Context, orgId string, body RiskCreateNotificationRiskV1OrgsOrgIdNotificationsCreatePostJSONRequestBody, reqEditors ...RequestEditorFn) (*RiskCreateNotificationRiskV1OrgsOrgIdNotificationsCreatePostResponse, error) {
 	rsp, err := c.RiskCreateNotificationRiskV1OrgsOrgIdNotificationsCreatePost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -2152,6 +2808,12 @@ func (c *ClientWithResponses) RiskCreateNotificationRiskV1OrgsOrgIdNotifications
 }
 
 // RiskGetAssetStatisticsRiskV1OrgsOrgIdRegulatoryComplianceAssetStatisticsPostWithBodyWithResponse request with arbitrary body returning *RiskGetAssetStatisticsRiskV1OrgsOrgIdRegulatoryComplianceAssetStatisticsPostResponse
+//
+// # RiskGetAssetStatisticsRiskV1OrgsOrgIdRegulatoryComplianceAssetStatisticsPostWithBodyWithResponse Regulatory Compliance Asset Statistics
+//
+// OpenAPI documentation:
+//
+// Returns asset statistics for the requested metrics. Currently supports: lifecycleBreakdown, totalAssetCount, averageTimeToEolInMonths. Scope filters narrow the asset population by manufacturer, product, or version.
 func (c *ClientWithResponses) RiskGetAssetStatisticsRiskV1OrgsOrgIdRegulatoryComplianceAssetStatisticsPostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RiskGetAssetStatisticsRiskV1OrgsOrgIdRegulatoryComplianceAssetStatisticsPostResponse, error) {
 	rsp, err := c.RiskGetAssetStatisticsRiskV1OrgsOrgIdRegulatoryComplianceAssetStatisticsPostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2160,6 +2822,11 @@ func (c *ClientWithResponses) RiskGetAssetStatisticsRiskV1OrgsOrgIdRegulatoryCom
 	return ParseRiskGetAssetStatisticsRiskV1OrgsOrgIdRegulatoryComplianceAssetStatisticsPostResponse(rsp)
 }
 
+// RiskGetAssetStatisticsRiskV1OrgsOrgIdRegulatoryComplianceAssetStatisticsPostWithResponse Regulatory Compliance Asset Statistics
+//
+// OpenAPI documentation:
+//
+// Returns asset statistics for the requested metrics. Currently supports: lifecycleBreakdown, totalAssetCount, averageTimeToEolInMonths. Scope filters narrow the asset population by manufacturer, product, or version.
 func (c *ClientWithResponses) RiskGetAssetStatisticsRiskV1OrgsOrgIdRegulatoryComplianceAssetStatisticsPostWithResponse(ctx context.Context, orgId string, body RiskGetAssetStatisticsRiskV1OrgsOrgIdRegulatoryComplianceAssetStatisticsPostJSONRequestBody, reqEditors ...RequestEditorFn) (*RiskGetAssetStatisticsRiskV1OrgsOrgIdRegulatoryComplianceAssetStatisticsPostResponse, error) {
 	rsp, err := c.RiskGetAssetStatisticsRiskV1OrgsOrgIdRegulatoryComplianceAssetStatisticsPost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -2169,6 +2836,12 @@ func (c *ClientWithResponses) RiskGetAssetStatisticsRiskV1OrgsOrgIdRegulatoryCom
 }
 
 // RiskGetCatalogFilterRiskV1OrgsOrgIdRegulatoryComplianceCatalogFilterPostWithBodyWithResponse request with arbitrary body returning *RiskGetCatalogFilterRiskV1OrgsOrgIdRegulatoryComplianceCatalogFilterPostResponse
+//
+// # RiskGetCatalogFilterRiskV1OrgsOrgIdRegulatoryComplianceCatalogFilterPostWithBodyWithResponse Regulatory Compliance Catalog Filter
+//
+// OpenAPI documentation:
+//
+// Returns cascading filter dropdown options for Manufacturer → Product → Version. Only dimensions listed in the request are returned. Scope filters narrow downstream dimensions based on upstream selections.
 func (c *ClientWithResponses) RiskGetCatalogFilterRiskV1OrgsOrgIdRegulatoryComplianceCatalogFilterPostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RiskGetCatalogFilterRiskV1OrgsOrgIdRegulatoryComplianceCatalogFilterPostResponse, error) {
 	rsp, err := c.RiskGetCatalogFilterRiskV1OrgsOrgIdRegulatoryComplianceCatalogFilterPostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2177,6 +2850,11 @@ func (c *ClientWithResponses) RiskGetCatalogFilterRiskV1OrgsOrgIdRegulatoryCompl
 	return ParseRiskGetCatalogFilterRiskV1OrgsOrgIdRegulatoryComplianceCatalogFilterPostResponse(rsp)
 }
 
+// RiskGetCatalogFilterRiskV1OrgsOrgIdRegulatoryComplianceCatalogFilterPostWithResponse Regulatory Compliance Catalog Filter
+//
+// OpenAPI documentation:
+//
+// Returns cascading filter dropdown options for Manufacturer → Product → Version. Only dimensions listed in the request are returned. Scope filters narrow downstream dimensions based on upstream selections.
 func (c *ClientWithResponses) RiskGetCatalogFilterRiskV1OrgsOrgIdRegulatoryComplianceCatalogFilterPostWithResponse(ctx context.Context, orgId string, body RiskGetCatalogFilterRiskV1OrgsOrgIdRegulatoryComplianceCatalogFilterPostJSONRequestBody, reqEditors ...RequestEditorFn) (*RiskGetCatalogFilterRiskV1OrgsOrgIdRegulatoryComplianceCatalogFilterPostResponse, error) {
 	rsp, err := c.RiskGetCatalogFilterRiskV1OrgsOrgIdRegulatoryComplianceCatalogFilterPost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -2186,6 +2864,12 @@ func (c *ClientWithResponses) RiskGetCatalogFilterRiskV1OrgsOrgIdRegulatoryCompl
 }
 
 // RiskGetConformitySummaryRiskV1OrgsOrgIdRegulatoryComplianceConformitySummaryPostWithBodyWithResponse request with arbitrary body returning *RiskGetConformitySummaryRiskV1OrgsOrgIdRegulatoryComplianceConformitySummaryPostResponse
+//
+// # RiskGetConformitySummaryRiskV1OrgsOrgIdRegulatoryComplianceConformitySummaryPostWithBodyWithResponse Regulatory Compliance Conformity Summary
+//
+// OpenAPI documentation:
+//
+// Returns per-framework compliance counts based on the most recent control evaluation run for each requested framework.
 func (c *ClientWithResponses) RiskGetConformitySummaryRiskV1OrgsOrgIdRegulatoryComplianceConformitySummaryPostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RiskGetConformitySummaryRiskV1OrgsOrgIdRegulatoryComplianceConformitySummaryPostResponse, error) {
 	rsp, err := c.RiskGetConformitySummaryRiskV1OrgsOrgIdRegulatoryComplianceConformitySummaryPostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2194,6 +2878,11 @@ func (c *ClientWithResponses) RiskGetConformitySummaryRiskV1OrgsOrgIdRegulatoryC
 	return ParseRiskGetConformitySummaryRiskV1OrgsOrgIdRegulatoryComplianceConformitySummaryPostResponse(rsp)
 }
 
+// RiskGetConformitySummaryRiskV1OrgsOrgIdRegulatoryComplianceConformitySummaryPostWithResponse Regulatory Compliance Conformity Summary
+//
+// OpenAPI documentation:
+//
+// Returns per-framework compliance counts based on the most recent control evaluation run for each requested framework.
 func (c *ClientWithResponses) RiskGetConformitySummaryRiskV1OrgsOrgIdRegulatoryComplianceConformitySummaryPostWithResponse(ctx context.Context, orgId string, body RiskGetConformitySummaryRiskV1OrgsOrgIdRegulatoryComplianceConformitySummaryPostJSONRequestBody, reqEditors ...RequestEditorFn) (*RiskGetConformitySummaryRiskV1OrgsOrgIdRegulatoryComplianceConformitySummaryPostResponse, error) {
 	rsp, err := c.RiskGetConformitySummaryRiskV1OrgsOrgIdRegulatoryComplianceConformitySummaryPost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -2203,6 +2892,12 @@ func (c *ClientWithResponses) RiskGetConformitySummaryRiskV1OrgsOrgIdRegulatoryC
 }
 
 // RiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAssetPostWithBodyWithResponse request with arbitrary body returning *RiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAssetPostResponse
+//
+// # RiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAssetPostWithBodyWithResponse Regulatory Compliance Failed Assets
+//
+// OpenAPI documentation:
+//
+// Returns a paginated list of failed assets for a specific rule.
 func (c *ClientWithResponses) RiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAssetPostWithBodyWithResponse(ctx context.Context, orgId string, params *RiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAssetPostParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAssetPostResponse, error) {
 	rsp, err := c.RiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAssetPostWithBody(ctx, orgId, params, contentType, body, reqEditors...)
 	if err != nil {
@@ -2211,6 +2906,11 @@ func (c *ClientWithResponses) RiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplia
 	return ParseRiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAssetPostResponse(rsp)
 }
 
+// RiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAssetPostWithResponse Regulatory Compliance Failed Assets
+//
+// OpenAPI documentation:
+//
+// Returns a paginated list of failed assets for a specific rule.
 func (c *ClientWithResponses) RiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAssetPostWithResponse(ctx context.Context, orgId string, params *RiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAssetPostParams, body RiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAssetPostJSONRequestBody, reqEditors ...RequestEditorFn) (*RiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAssetPostResponse, error) {
 	rsp, err := c.RiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplianceFailedAssetPost(ctx, orgId, params, body, reqEditors...)
 	if err != nil {
@@ -2220,6 +2920,12 @@ func (c *ClientWithResponses) RiskGetFailedAssetRiskV1OrgsOrgIdRegulatoryComplia
 }
 
 // RiskGetLifecycleForecastRiskV1OrgsOrgIdRegulatoryComplianceLifecycleForecastPostWithBodyWithResponse request with arbitrary body returning *RiskGetLifecycleForecastRiskV1OrgsOrgIdRegulatoryComplianceLifecycleForecastPostResponse
+//
+// # RiskGetLifecycleForecastRiskV1OrgsOrgIdRegulatoryComplianceLifecycleForecastPostWithBodyWithResponse Regulatory Compliance Lifecycle Forecast
+//
+// OpenAPI documentation:
+//
+// Returns projected lifecycle distribution grouped by future time intervals. Each bucket shows how many assets are expected to be in each lifecycle status (supported, endOfSupport, endOfLife, obsolete) at that point in time. Interval type drives the bucket granularity (monthly or yearly). horizon.unit must match interval.type.
 func (c *ClientWithResponses) RiskGetLifecycleForecastRiskV1OrgsOrgIdRegulatoryComplianceLifecycleForecastPostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RiskGetLifecycleForecastRiskV1OrgsOrgIdRegulatoryComplianceLifecycleForecastPostResponse, error) {
 	rsp, err := c.RiskGetLifecycleForecastRiskV1OrgsOrgIdRegulatoryComplianceLifecycleForecastPostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2228,6 +2934,11 @@ func (c *ClientWithResponses) RiskGetLifecycleForecastRiskV1OrgsOrgIdRegulatoryC
 	return ParseRiskGetLifecycleForecastRiskV1OrgsOrgIdRegulatoryComplianceLifecycleForecastPostResponse(rsp)
 }
 
+// RiskGetLifecycleForecastRiskV1OrgsOrgIdRegulatoryComplianceLifecycleForecastPostWithResponse Regulatory Compliance Lifecycle Forecast
+//
+// OpenAPI documentation:
+//
+// Returns projected lifecycle distribution grouped by future time intervals. Each bucket shows how many assets are expected to be in each lifecycle status (supported, endOfSupport, endOfLife, obsolete) at that point in time. Interval type drives the bucket granularity (monthly or yearly). horizon.unit must match interval.type.
 func (c *ClientWithResponses) RiskGetLifecycleForecastRiskV1OrgsOrgIdRegulatoryComplianceLifecycleForecastPostWithResponse(ctx context.Context, orgId string, body RiskGetLifecycleForecastRiskV1OrgsOrgIdRegulatoryComplianceLifecycleForecastPostJSONRequestBody, reqEditors ...RequestEditorFn) (*RiskGetLifecycleForecastRiskV1OrgsOrgIdRegulatoryComplianceLifecycleForecastPostResponse, error) {
 	rsp, err := c.RiskGetLifecycleForecastRiskV1OrgsOrgIdRegulatoryComplianceLifecycleForecastPost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -2237,6 +2948,12 @@ func (c *ClientWithResponses) RiskGetLifecycleForecastRiskV1OrgsOrgIdRegulatoryC
 }
 
 // RiskGetLifecycleTrendRiskV1OrgsOrgIdRegulatoryComplianceLifecycleTrendPostWithBodyWithResponse request with arbitrary body returning *RiskGetLifecycleTrendRiskV1OrgsOrgIdRegulatoryComplianceLifecycleTrendPostResponse
+//
+// # RiskGetLifecycleTrendRiskV1OrgsOrgIdRegulatoryComplianceLifecycleTrendPostWithBodyWithResponse Regulatory Compliance Lifecycle Trend
+//
+// OpenAPI documentation:
+//
+// Returns historical lifecycle counts over time grouped by status at monthly granularity.The time range unit must be 'month' and value must be between 1 and 12.
 func (c *ClientWithResponses) RiskGetLifecycleTrendRiskV1OrgsOrgIdRegulatoryComplianceLifecycleTrendPostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RiskGetLifecycleTrendRiskV1OrgsOrgIdRegulatoryComplianceLifecycleTrendPostResponse, error) {
 	rsp, err := c.RiskGetLifecycleTrendRiskV1OrgsOrgIdRegulatoryComplianceLifecycleTrendPostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2245,6 +2962,11 @@ func (c *ClientWithResponses) RiskGetLifecycleTrendRiskV1OrgsOrgIdRegulatoryComp
 	return ParseRiskGetLifecycleTrendRiskV1OrgsOrgIdRegulatoryComplianceLifecycleTrendPostResponse(rsp)
 }
 
+// RiskGetLifecycleTrendRiskV1OrgsOrgIdRegulatoryComplianceLifecycleTrendPostWithResponse Regulatory Compliance Lifecycle Trend
+//
+// OpenAPI documentation:
+//
+// Returns historical lifecycle counts over time grouped by status at monthly granularity.The time range unit must be 'month' and value must be between 1 and 12.
 func (c *ClientWithResponses) RiskGetLifecycleTrendRiskV1OrgsOrgIdRegulatoryComplianceLifecycleTrendPostWithResponse(ctx context.Context, orgId string, body RiskGetLifecycleTrendRiskV1OrgsOrgIdRegulatoryComplianceLifecycleTrendPostJSONRequestBody, reqEditors ...RequestEditorFn) (*RiskGetLifecycleTrendRiskV1OrgsOrgIdRegulatoryComplianceLifecycleTrendPostResponse, error) {
 	rsp, err := c.RiskGetLifecycleTrendRiskV1OrgsOrgIdRegulatoryComplianceLifecycleTrendPost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -2254,6 +2976,12 @@ func (c *ClientWithResponses) RiskGetLifecycleTrendRiskV1OrgsOrgIdRegulatoryComp
 }
 
 // RiskGetBpcRuleListRiskV1OrgsOrgIdRegulatoryComplianceListPostWithBodyWithResponse request with arbitrary body returning *RiskGetBpcRuleListRiskV1OrgsOrgIdRegulatoryComplianceListPostResponse
+//
+// # RiskGetBpcRuleListRiskV1OrgsOrgIdRegulatoryComplianceListPostWithBodyWithResponse Regulatory Compliance BPC Rule List
+//
+// OpenAPI documentation:
+//
+// Returns on-prem BPC rules with their failing asset counts and mapped compliance standards.
 func (c *ClientWithResponses) RiskGetBpcRuleListRiskV1OrgsOrgIdRegulatoryComplianceListPostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RiskGetBpcRuleListRiskV1OrgsOrgIdRegulatoryComplianceListPostResponse, error) {
 	rsp, err := c.RiskGetBpcRuleListRiskV1OrgsOrgIdRegulatoryComplianceListPostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2262,6 +2990,11 @@ func (c *ClientWithResponses) RiskGetBpcRuleListRiskV1OrgsOrgIdRegulatoryComplia
 	return ParseRiskGetBpcRuleListRiskV1OrgsOrgIdRegulatoryComplianceListPostResponse(rsp)
 }
 
+// RiskGetBpcRuleListRiskV1OrgsOrgIdRegulatoryComplianceListPostWithResponse Regulatory Compliance BPC Rule List
+//
+// OpenAPI documentation:
+//
+// Returns on-prem BPC rules with their failing asset counts and mapped compliance standards.
 func (c *ClientWithResponses) RiskGetBpcRuleListRiskV1OrgsOrgIdRegulatoryComplianceListPostWithResponse(ctx context.Context, orgId string, body RiskGetBpcRuleListRiskV1OrgsOrgIdRegulatoryComplianceListPostJSONRequestBody, reqEditors ...RequestEditorFn) (*RiskGetBpcRuleListRiskV1OrgsOrgIdRegulatoryComplianceListPostResponse, error) {
 	rsp, err := c.RiskGetBpcRuleListRiskV1OrgsOrgIdRegulatoryComplianceListPost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -2271,6 +3004,12 @@ func (c *ClientWithResponses) RiskGetBpcRuleListRiskV1OrgsOrgIdRegulatoryComplia
 }
 
 // RiskGetMisconfigOverviewRiskV1OrgsOrgIdRegulatoryComplianceMisconfigurationOverviewPostWithBodyWithResponse request with arbitrary body returning *RiskGetMisconfigOverviewRiskV1OrgsOrgIdRegulatoryComplianceMisconfigurationOverviewPostResponse
+//
+// # RiskGetMisconfigOverviewRiskV1OrgsOrgIdRegulatoryComplianceMisconfigurationOverviewPostWithBodyWithResponse On-Prem BPC Misconfiguration Overview
+//
+// OpenAPI documentation:
+//
+// Returns the BPC misconfiguration overview with findings count by severity (high, medium, low) for the latest run.
 func (c *ClientWithResponses) RiskGetMisconfigOverviewRiskV1OrgsOrgIdRegulatoryComplianceMisconfigurationOverviewPostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RiskGetMisconfigOverviewRiskV1OrgsOrgIdRegulatoryComplianceMisconfigurationOverviewPostResponse, error) {
 	rsp, err := c.RiskGetMisconfigOverviewRiskV1OrgsOrgIdRegulatoryComplianceMisconfigurationOverviewPostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2279,6 +3018,11 @@ func (c *ClientWithResponses) RiskGetMisconfigOverviewRiskV1OrgsOrgIdRegulatoryC
 	return ParseRiskGetMisconfigOverviewRiskV1OrgsOrgIdRegulatoryComplianceMisconfigurationOverviewPostResponse(rsp)
 }
 
+// RiskGetMisconfigOverviewRiskV1OrgsOrgIdRegulatoryComplianceMisconfigurationOverviewPostWithResponse On-Prem BPC Misconfiguration Overview
+//
+// OpenAPI documentation:
+//
+// Returns the BPC misconfiguration overview with findings count by severity (high, medium, low) for the latest run.
 func (c *ClientWithResponses) RiskGetMisconfigOverviewRiskV1OrgsOrgIdRegulatoryComplianceMisconfigurationOverviewPostWithResponse(ctx context.Context, orgId string, body RiskGetMisconfigOverviewRiskV1OrgsOrgIdRegulatoryComplianceMisconfigurationOverviewPostJSONRequestBody, reqEditors ...RequestEditorFn) (*RiskGetMisconfigOverviewRiskV1OrgsOrgIdRegulatoryComplianceMisconfigurationOverviewPostResponse, error) {
 	rsp, err := c.RiskGetMisconfigOverviewRiskV1OrgsOrgIdRegulatoryComplianceMisconfigurationOverviewPost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -2288,6 +3032,12 @@ func (c *ClientWithResponses) RiskGetMisconfigOverviewRiskV1OrgsOrgIdRegulatoryC
 }
 
 // RiskSuppressRegulatoryComplianceRuleOrAssetRiskV1OrgsOrgIdRegulatoryComplianceRuleSuppressPostWithBodyWithResponse request with arbitrary body returning *RiskSuppressRegulatoryComplianceRuleOrAssetRiskV1OrgsOrgIdRegulatoryComplianceRuleSuppressPostResponse
+//
+// RiskSuppressRegulatoryComplianceRuleOrAssetRiskV1OrgsOrgIdRegulatoryComplianceRuleSuppressPostWithBodyWithResponse Suppress Rule or Failed Asset (Regulatory Compliance / On-Prem)
+//
+// OpenAPI documentation:
+//
+// Forwards a suppress request to the Secops UI API for on-prem organisations. Because on-prem has no cloud account ID, the account ID is synthesised as '{orgId}_ON_PREM' for rule-based suppression items.
 func (c *ClientWithResponses) RiskSuppressRegulatoryComplianceRuleOrAssetRiskV1OrgsOrgIdRegulatoryComplianceRuleSuppressPostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RiskSuppressRegulatoryComplianceRuleOrAssetRiskV1OrgsOrgIdRegulatoryComplianceRuleSuppressPostResponse, error) {
 	rsp, err := c.RiskSuppressRegulatoryComplianceRuleOrAssetRiskV1OrgsOrgIdRegulatoryComplianceRuleSuppressPostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2296,6 +3046,11 @@ func (c *ClientWithResponses) RiskSuppressRegulatoryComplianceRuleOrAssetRiskV1O
 	return ParseRiskSuppressRegulatoryComplianceRuleOrAssetRiskV1OrgsOrgIdRegulatoryComplianceRuleSuppressPostResponse(rsp)
 }
 
+// RiskSuppressRegulatoryComplianceRuleOrAssetRiskV1OrgsOrgIdRegulatoryComplianceRuleSuppressPostWithResponse Suppress Rule or Failed Asset (Regulatory Compliance / On-Prem)
+//
+// OpenAPI documentation:
+//
+// Forwards a suppress request to the Secops UI API for on-prem organisations. Because on-prem has no cloud account ID, the account ID is synthesised as '{orgId}_ON_PREM' for rule-based suppression items.
 func (c *ClientWithResponses) RiskSuppressRegulatoryComplianceRuleOrAssetRiskV1OrgsOrgIdRegulatoryComplianceRuleSuppressPostWithResponse(ctx context.Context, orgId string, body RiskSuppressRegulatoryComplianceRuleOrAssetRiskV1OrgsOrgIdRegulatoryComplianceRuleSuppressPostJSONRequestBody, reqEditors ...RequestEditorFn) (*RiskSuppressRegulatoryComplianceRuleOrAssetRiskV1OrgsOrgIdRegulatoryComplianceRuleSuppressPostResponse, error) {
 	rsp, err := c.RiskSuppressRegulatoryComplianceRuleOrAssetRiskV1OrgsOrgIdRegulatoryComplianceRuleSuppressPost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -2305,6 +3060,12 @@ func (c *ClientWithResponses) RiskSuppressRegulatoryComplianceRuleOrAssetRiskV1O
 }
 
 // RiskGetYearWiseAssetListRiskV1OrgsOrgIdRegulatoryComplianceYearWiseAssetListPostWithBodyWithResponse request with arbitrary body returning *RiskGetYearWiseAssetListRiskV1OrgsOrgIdRegulatoryComplianceYearWiseAssetListPostResponse
+//
+// # RiskGetYearWiseAssetListRiskV1OrgsOrgIdRegulatoryComplianceYearWiseAssetListPostWithBodyWithResponse Regulatory Compliance Year-Wise Asset List
+//
+// OpenAPI documentation:
+//
+// Returns a paginated list of assets grouped by end-of-support year.
 func (c *ClientWithResponses) RiskGetYearWiseAssetListRiskV1OrgsOrgIdRegulatoryComplianceYearWiseAssetListPostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RiskGetYearWiseAssetListRiskV1OrgsOrgIdRegulatoryComplianceYearWiseAssetListPostResponse, error) {
 	rsp, err := c.RiskGetYearWiseAssetListRiskV1OrgsOrgIdRegulatoryComplianceYearWiseAssetListPostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2313,6 +3074,11 @@ func (c *ClientWithResponses) RiskGetYearWiseAssetListRiskV1OrgsOrgIdRegulatoryC
 	return ParseRiskGetYearWiseAssetListRiskV1OrgsOrgIdRegulatoryComplianceYearWiseAssetListPostResponse(rsp)
 }
 
+// RiskGetYearWiseAssetListRiskV1OrgsOrgIdRegulatoryComplianceYearWiseAssetListPostWithResponse Regulatory Compliance Year-Wise Asset List
+//
+// OpenAPI documentation:
+//
+// Returns a paginated list of assets grouped by end-of-support year.
 func (c *ClientWithResponses) RiskGetYearWiseAssetListRiskV1OrgsOrgIdRegulatoryComplianceYearWiseAssetListPostWithResponse(ctx context.Context, orgId string, body RiskGetYearWiseAssetListRiskV1OrgsOrgIdRegulatoryComplianceYearWiseAssetListPostJSONRequestBody, reqEditors ...RequestEditorFn) (*RiskGetYearWiseAssetListRiskV1OrgsOrgIdRegulatoryComplianceYearWiseAssetListPostResponse, error) {
 	rsp, err := c.RiskGetYearWiseAssetListRiskV1OrgsOrgIdRegulatoryComplianceYearWiseAssetListPost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -2322,6 +3088,19 @@ func (c *ClientWithResponses) RiskGetYearWiseAssetListRiskV1OrgsOrgIdRegulatoryC
 }
 
 // RiskGetCveDetailsRiskV1OrgsOrgIdVulnerabilityCveGetWithResponse request returning *RiskGetCveDetailsRiskV1OrgsOrgIdVulnerabilityCveGetResponse
+//
+// # RiskGetCveDetailsRiskV1OrgsOrgIdVulnerabilityCveGetWithResponse Get CVE details for a specific CVE ID
+//
+// OpenAPI documentation:
+//
+// Returns detailed information about a specific CVE including CVSS scores, severity, attack vectors, and advisory information.
+//
+// The cveId parameter is required and should be passed as a query parameter.
+//
+// **Input Validation:**
+// - CVE ID must follow format: CVE-YYYY-NNNN (e.g., CVE-2023-12345)
+// - Organization ID must be a positive numeric value
+// - No extra query parameters are allowed
 func (c *ClientWithResponses) RiskGetCveDetailsRiskV1OrgsOrgIdVulnerabilityCveGetWithResponse(ctx context.Context, orgId string, params *RiskGetCveDetailsRiskV1OrgsOrgIdVulnerabilityCveGetParams, reqEditors ...RequestEditorFn) (*RiskGetCveDetailsRiskV1OrgsOrgIdVulnerabilityCveGetResponse, error) {
 	rsp, err := c.RiskGetCveDetailsRiskV1OrgsOrgIdVulnerabilityCveGet(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -2331,6 +3110,12 @@ func (c *ClientWithResponses) RiskGetCveDetailsRiskV1OrgsOrgIdVulnerabilityCveGe
 }
 
 // RiskEnumerateFilterValuesRiskV1OrgsOrgIdVulnerabilityEnumeratePostWithBodyWithResponse request with arbitrary body returning *RiskEnumerateFilterValuesRiskV1OrgsOrgIdVulnerabilityEnumeratePostResponse
+//
+// # RiskEnumerateFilterValuesRiskV1OrgsOrgIdVulnerabilityEnumeratePostWithBodyWithResponse Enumerate unique values for a filter attribute
+//
+// OpenAPI documentation:
+//
+// Returns unique values for one attribute after applying optional filters.
 func (c *ClientWithResponses) RiskEnumerateFilterValuesRiskV1OrgsOrgIdVulnerabilityEnumeratePostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RiskEnumerateFilterValuesRiskV1OrgsOrgIdVulnerabilityEnumeratePostResponse, error) {
 	rsp, err := c.RiskEnumerateFilterValuesRiskV1OrgsOrgIdVulnerabilityEnumeratePostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2339,6 +3124,11 @@ func (c *ClientWithResponses) RiskEnumerateFilterValuesRiskV1OrgsOrgIdVulnerabil
 	return ParseRiskEnumerateFilterValuesRiskV1OrgsOrgIdVulnerabilityEnumeratePostResponse(rsp)
 }
 
+// RiskEnumerateFilterValuesRiskV1OrgsOrgIdVulnerabilityEnumeratePostWithResponse Enumerate unique values for a filter attribute
+//
+// OpenAPI documentation:
+//
+// Returns unique values for one attribute after applying optional filters.
 func (c *ClientWithResponses) RiskEnumerateFilterValuesRiskV1OrgsOrgIdVulnerabilityEnumeratePostWithResponse(ctx context.Context, orgId string, body RiskEnumerateFilterValuesRiskV1OrgsOrgIdVulnerabilityEnumeratePostJSONRequestBody, reqEditors ...RequestEditorFn) (*RiskEnumerateFilterValuesRiskV1OrgsOrgIdVulnerabilityEnumeratePostResponse, error) {
 	rsp, err := c.RiskEnumerateFilterValuesRiskV1OrgsOrgIdVulnerabilityEnumeratePost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -2348,6 +3138,14 @@ func (c *ClientWithResponses) RiskEnumerateFilterValuesRiskV1OrgsOrgIdVulnerabil
 }
 
 // RiskGetFailedAssetsRiskV1OrgsOrgIdVulnerabilityFailedAssetsPostWithBodyWithResponse request with arbitrary body returning *RiskGetFailedAssetsRiskV1OrgsOrgIdVulnerabilityFailedAssetsPostResponse
+//
+// RiskGetFailedAssetsRiskV1OrgsOrgIdVulnerabilityFailedAssetsPostWithBodyWithResponse Get Failed Assets (Virtual Machines, Container Images, or All)
+//
+// OpenAPI documentation:
+//
+// Returns failed assets data for specified CVE with filtering, sorting, and pagination support. Supports VM, Container Image, and All asset types.
+//
+// Allowed type values: vm, container, all
 func (c *ClientWithResponses) RiskGetFailedAssetsRiskV1OrgsOrgIdVulnerabilityFailedAssetsPostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RiskGetFailedAssetsRiskV1OrgsOrgIdVulnerabilityFailedAssetsPostResponse, error) {
 	rsp, err := c.RiskGetFailedAssetsRiskV1OrgsOrgIdVulnerabilityFailedAssetsPostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2356,6 +3154,13 @@ func (c *ClientWithResponses) RiskGetFailedAssetsRiskV1OrgsOrgIdVulnerabilityFai
 	return ParseRiskGetFailedAssetsRiskV1OrgsOrgIdVulnerabilityFailedAssetsPostResponse(rsp)
 }
 
+// RiskGetFailedAssetsRiskV1OrgsOrgIdVulnerabilityFailedAssetsPostWithResponse Get Failed Assets (Virtual Machines, Container Images, or All)
+//
+// OpenAPI documentation:
+//
+// Returns failed assets data for specified CVE with filtering, sorting, and pagination support. Supports VM, Container Image, and All asset types.
+//
+// Allowed type values: vm, container, all
 func (c *ClientWithResponses) RiskGetFailedAssetsRiskV1OrgsOrgIdVulnerabilityFailedAssetsPostWithResponse(ctx context.Context, orgId string, body RiskGetFailedAssetsRiskV1OrgsOrgIdVulnerabilityFailedAssetsPostJSONRequestBody, reqEditors ...RequestEditorFn) (*RiskGetFailedAssetsRiskV1OrgsOrgIdVulnerabilityFailedAssetsPostResponse, error) {
 	rsp, err := c.RiskGetFailedAssetsRiskV1OrgsOrgIdVulnerabilityFailedAssetsPost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -2365,6 +3170,12 @@ func (c *ClientWithResponses) RiskGetFailedAssetsRiskV1OrgsOrgIdVulnerabilityFai
 }
 
 // RiskExportIndividualCvesRiskV1OrgsOrgIdVulnerabilityFailedAssetsExportPostWithBodyWithResponse request with arbitrary body returning *RiskExportIndividualCvesRiskV1OrgsOrgIdVulnerabilityFailedAssetsExportPostResponse
+//
+// # RiskExportIndividualCvesRiskV1OrgsOrgIdVulnerabilityFailedAssetsExportPostWithBodyWithResponse Export failed assets with CVE details to XLSX
+//
+// OpenAPI documentation:
+//
+// Exports failed assets data combined with CVE details to an XLSX file. The export includes CVE summary information at the top followed by all failed assets data.
 func (c *ClientWithResponses) RiskExportIndividualCvesRiskV1OrgsOrgIdVulnerabilityFailedAssetsExportPostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RiskExportIndividualCvesRiskV1OrgsOrgIdVulnerabilityFailedAssetsExportPostResponse, error) {
 	rsp, err := c.RiskExportIndividualCvesRiskV1OrgsOrgIdVulnerabilityFailedAssetsExportPostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2373,6 +3184,11 @@ func (c *ClientWithResponses) RiskExportIndividualCvesRiskV1OrgsOrgIdVulnerabili
 	return ParseRiskExportIndividualCvesRiskV1OrgsOrgIdVulnerabilityFailedAssetsExportPostResponse(rsp)
 }
 
+// RiskExportIndividualCvesRiskV1OrgsOrgIdVulnerabilityFailedAssetsExportPostWithResponse Export failed assets with CVE details to XLSX
+//
+// OpenAPI documentation:
+//
+// Exports failed assets data combined with CVE details to an XLSX file. The export includes CVE summary information at the top followed by all failed assets data.
 func (c *ClientWithResponses) RiskExportIndividualCvesRiskV1OrgsOrgIdVulnerabilityFailedAssetsExportPostWithResponse(ctx context.Context, orgId string, body RiskExportIndividualCvesRiskV1OrgsOrgIdVulnerabilityFailedAssetsExportPostJSONRequestBody, reqEditors ...RequestEditorFn) (*RiskExportIndividualCvesRiskV1OrgsOrgIdVulnerabilityFailedAssetsExportPostResponse, error) {
 	rsp, err := c.RiskExportIndividualCvesRiskV1OrgsOrgIdVulnerabilityFailedAssetsExportPost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -2382,6 +3198,12 @@ func (c *ClientWithResponses) RiskExportIndividualCvesRiskV1OrgsOrgIdVulnerabili
 }
 
 // RiskGetFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionPostWithBodyWithResponse request with arbitrary body returning *RiskGetFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionPostResponse
+//
+// # RiskGetFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionPostWithBodyWithResponse Get findings distribution data
+//
+// OpenAPI documentation:
+//
+// Returns vulnerability findings distribution grouped by specified field with optional filters and pagination
 func (c *ClientWithResponses) RiskGetFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionPostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RiskGetFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionPostResponse, error) {
 	rsp, err := c.RiskGetFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionPostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2390,6 +3212,11 @@ func (c *ClientWithResponses) RiskGetFindingsDistributionRiskV1OrgsOrgIdVulnerab
 	return ParseRiskGetFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionPostResponse(rsp)
 }
 
+// RiskGetFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionPostWithResponse Get findings distribution data
+//
+// OpenAPI documentation:
+//
+// Returns vulnerability findings distribution grouped by specified field with optional filters and pagination
 func (c *ClientWithResponses) RiskGetFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionPostWithResponse(ctx context.Context, orgId string, body RiskGetFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionPostJSONRequestBody, reqEditors ...RequestEditorFn) (*RiskGetFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionPostResponse, error) {
 	rsp, err := c.RiskGetFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionPost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -2399,6 +3226,12 @@ func (c *ClientWithResponses) RiskGetFindingsDistributionRiskV1OrgsOrgIdVulnerab
 }
 
 // RiskExportFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionExportPostWithBodyWithResponse request with arbitrary body returning *RiskExportFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionExportPostResponse
+//
+// # RiskExportFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionExportPostWithBodyWithResponse Export findings distribution data to CSV
+//
+// OpenAPI documentation:
+//
+// Exports vulnerability findings distribution data to CSV format and returns a download URL. The export includes all data matching the specified filters without pagination limits.
 func (c *ClientWithResponses) RiskExportFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionExportPostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RiskExportFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionExportPostResponse, error) {
 	rsp, err := c.RiskExportFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionExportPostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2407,6 +3240,11 @@ func (c *ClientWithResponses) RiskExportFindingsDistributionRiskV1OrgsOrgIdVulne
 	return ParseRiskExportFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionExportPostResponse(rsp)
 }
 
+// RiskExportFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionExportPostWithResponse Export findings distribution data to CSV
+//
+// OpenAPI documentation:
+//
+// Exports vulnerability findings distribution data to CSV format and returns a download URL. The export includes all data matching the specified filters without pagination limits.
 func (c *ClientWithResponses) RiskExportFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionExportPostWithResponse(ctx context.Context, orgId string, body RiskExportFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionExportPostJSONRequestBody, reqEditors ...RequestEditorFn) (*RiskExportFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionExportPostResponse, error) {
 	rsp, err := c.RiskExportFindingsDistributionRiskV1OrgsOrgIdVulnerabilityFindingsDistributionExportPost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -2416,6 +3254,12 @@ func (c *ClientWithResponses) RiskExportFindingsDistributionRiskV1OrgsOrgIdVulne
 }
 
 // RiskGetFindingsTrendRiskV1OrgsOrgIdVulnerabilityFindingsTrendPostWithBodyWithResponse request with arbitrary body returning *RiskGetFindingsTrendRiskV1OrgsOrgIdVulnerabilityFindingsTrendPostResponse
+//
+// RiskGetFindingsTrendRiskV1OrgsOrgIdVulnerabilityFindingsTrendPostWithBodyWithResponse Get findings trend time-series data (line chart)
+//
+// OpenAPI documentation:
+//
+// Returns time-series data for new findings, grouped by environment (Azure, AWS, On-Prem). Supports date range filtering and efficient handling of large datasets.
 func (c *ClientWithResponses) RiskGetFindingsTrendRiskV1OrgsOrgIdVulnerabilityFindingsTrendPostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RiskGetFindingsTrendRiskV1OrgsOrgIdVulnerabilityFindingsTrendPostResponse, error) {
 	rsp, err := c.RiskGetFindingsTrendRiskV1OrgsOrgIdVulnerabilityFindingsTrendPostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2424,6 +3268,11 @@ func (c *ClientWithResponses) RiskGetFindingsTrendRiskV1OrgsOrgIdVulnerabilityFi
 	return ParseRiskGetFindingsTrendRiskV1OrgsOrgIdVulnerabilityFindingsTrendPostResponse(rsp)
 }
 
+// RiskGetFindingsTrendRiskV1OrgsOrgIdVulnerabilityFindingsTrendPostWithResponse Get findings trend time-series data (line chart)
+//
+// OpenAPI documentation:
+//
+// Returns time-series data for new findings, grouped by environment (Azure, AWS, On-Prem). Supports date range filtering and efficient handling of large datasets.
 func (c *ClientWithResponses) RiskGetFindingsTrendRiskV1OrgsOrgIdVulnerabilityFindingsTrendPostWithResponse(ctx context.Context, orgId string, body RiskGetFindingsTrendRiskV1OrgsOrgIdVulnerabilityFindingsTrendPostJSONRequestBody, reqEditors ...RequestEditorFn) (*RiskGetFindingsTrendRiskV1OrgsOrgIdVulnerabilityFindingsTrendPostResponse, error) {
 	rsp, err := c.RiskGetFindingsTrendRiskV1OrgsOrgIdVulnerabilityFindingsTrendPost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -2433,6 +3282,12 @@ func (c *ClientWithResponses) RiskGetFindingsTrendRiskV1OrgsOrgIdVulnerabilityFi
 }
 
 // RiskGetListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListPostWithBodyWithResponse request with arbitrary body returning *RiskGetListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListPostResponse
+//
+// # RiskGetListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListPostWithBodyWithResponse Get vulnerability list findings distribution
+//
+// OpenAPI documentation:
+//
+// Returns list of vulnerability findings with details, filters, and pagination
 func (c *ClientWithResponses) RiskGetListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListPostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RiskGetListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListPostResponse, error) {
 	rsp, err := c.RiskGetListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListPostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2441,6 +3296,11 @@ func (c *ClientWithResponses) RiskGetListFindingsDistributionRiskV1OrgsOrgIdVuln
 	return ParseRiskGetListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListPostResponse(rsp)
 }
 
+// RiskGetListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListPostWithResponse Get vulnerability list findings distribution
+//
+// OpenAPI documentation:
+//
+// Returns list of vulnerability findings with details, filters, and pagination
 func (c *ClientWithResponses) RiskGetListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListPostWithResponse(ctx context.Context, orgId string, body RiskGetListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListPostJSONRequestBody, reqEditors ...RequestEditorFn) (*RiskGetListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListPostResponse, error) {
 	rsp, err := c.RiskGetListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListPost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -2450,6 +3310,12 @@ func (c *ClientWithResponses) RiskGetListFindingsDistributionRiskV1OrgsOrgIdVuln
 }
 
 // RiskExportListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListExportPostWithBodyWithResponse request with arbitrary body returning *RiskExportListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListExportPostResponse
+//
+// # RiskExportListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListExportPostWithBodyWithResponse Export vulnerability list findings distribution to CSV
+//
+// OpenAPI documentation:
+//
+// Exports list of vulnerability findings to CSV file uploaded to S3, returns download URL. Max 100,000 records.
 func (c *ClientWithResponses) RiskExportListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListExportPostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RiskExportListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListExportPostResponse, error) {
 	rsp, err := c.RiskExportListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListExportPostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2458,6 +3324,11 @@ func (c *ClientWithResponses) RiskExportListFindingsDistributionRiskV1OrgsOrgIdV
 	return ParseRiskExportListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListExportPostResponse(rsp)
 }
 
+// RiskExportListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListExportPostWithResponse Export vulnerability list findings distribution to CSV
+//
+// OpenAPI documentation:
+//
+// Exports list of vulnerability findings to CSV file uploaded to S3, returns download URL. Max 100,000 records.
 func (c *ClientWithResponses) RiskExportListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListExportPostWithResponse(ctx context.Context, orgId string, body RiskExportListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListExportPostJSONRequestBody, reqEditors ...RequestEditorFn) (*RiskExportListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListExportPostResponse, error) {
 	rsp, err := c.RiskExportListFindingsDistributionRiskV1OrgsOrgIdVulnerabilityListExportPost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -2467,6 +3338,26 @@ func (c *ClientWithResponses) RiskExportListFindingsDistributionRiskV1OrgsOrgIdV
 }
 
 // RiskGetAgentOnboardingStatusRiskV1OrgsOrgIdVulnerabilityOneagentOnboardingStatusGetWithResponse request returning *RiskGetAgentOnboardingStatusRiskV1OrgsOrgIdVulnerabilityOneagentOnboardingStatusGetResponse
+//
+// # RiskGetAgentOnboardingStatusRiskV1OrgsOrgIdVulnerabilityOneagentOnboardingStatusGetWithResponse Get Agent Onboarding Status
+//
+// OpenAPI documentation:
+//
+// Determine onboarding state based on vulnerability table existence and data population.
+//
+// States:
+// - notOnboarded: Table does not exist (requires ITAM/ITV onboarding).
+// - inProgress: Table exists but is empty (verify OneAgent & Beacon agent installations).
+// - onboarded: Table exists and has data (ready to display vulnerability results).
+//
+// Example (onboarded):
+//
+//	{
+//	  "kind": "risk:vulnerability:agent-onboarding-status",
+//	  "status": "onboarded",
+//	  "org_id": "123456",
+//	  "details": "Vulnerability table exists and is populated for org 123456. Ready to display results."
+//	}
 func (c *ClientWithResponses) RiskGetAgentOnboardingStatusRiskV1OrgsOrgIdVulnerabilityOneagentOnboardingStatusGetWithResponse(ctx context.Context, orgId string, reqEditors ...RequestEditorFn) (*RiskGetAgentOnboardingStatusRiskV1OrgsOrgIdVulnerabilityOneagentOnboardingStatusGetResponse, error) {
 	rsp, err := c.RiskGetAgentOnboardingStatusRiskV1OrgsOrgIdVulnerabilityOneagentOnboardingStatusGet(ctx, orgId, reqEditors...)
 	if err != nil {
@@ -2476,6 +3367,14 @@ func (c *ClientWithResponses) RiskGetAgentOnboardingStatusRiskV1OrgsOrgIdVulnera
 }
 
 // RiskGetOpenCveCountsRiskV1OrgsOrgIdVulnerabilityOpenCvePostWithBodyWithResponse request with arbitrary body returning *RiskGetOpenCveCountsRiskV1OrgsOrgIdVulnerabilityOpenCvePostResponse
+//
+// RiskGetOpenCveCountsRiskV1OrgsOrgIdVulnerabilityOpenCvePostWithBodyWithResponse Get Open CVE counts grouped by attribute (stacked bar chart)
+//
+// OpenAPI documentation:
+//
+// Returns CVE counts grouped by specified attribute with severity breakdown. Supports filtering, sorting (by total, attribute, or severity labels), and pagination.
+//
+// Allowed groupBy values: manufacturerName, productName, softwareName, costCenter, businessUnit, location
 func (c *ClientWithResponses) RiskGetOpenCveCountsRiskV1OrgsOrgIdVulnerabilityOpenCvePostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RiskGetOpenCveCountsRiskV1OrgsOrgIdVulnerabilityOpenCvePostResponse, error) {
 	rsp, err := c.RiskGetOpenCveCountsRiskV1OrgsOrgIdVulnerabilityOpenCvePostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2484,6 +3383,13 @@ func (c *ClientWithResponses) RiskGetOpenCveCountsRiskV1OrgsOrgIdVulnerabilityOp
 	return ParseRiskGetOpenCveCountsRiskV1OrgsOrgIdVulnerabilityOpenCvePostResponse(rsp)
 }
 
+// RiskGetOpenCveCountsRiskV1OrgsOrgIdVulnerabilityOpenCvePostWithResponse Get Open CVE counts grouped by attribute (stacked bar chart)
+//
+// OpenAPI documentation:
+//
+// Returns CVE counts grouped by specified attribute with severity breakdown. Supports filtering, sorting (by total, attribute, or severity labels), and pagination.
+//
+// Allowed groupBy values: manufacturerName, productName, softwareName, costCenter, businessUnit, location
 func (c *ClientWithResponses) RiskGetOpenCveCountsRiskV1OrgsOrgIdVulnerabilityOpenCvePostWithResponse(ctx context.Context, orgId string, body RiskGetOpenCveCountsRiskV1OrgsOrgIdVulnerabilityOpenCvePostJSONRequestBody, reqEditors ...RequestEditorFn) (*RiskGetOpenCveCountsRiskV1OrgsOrgIdVulnerabilityOpenCvePostResponse, error) {
 	rsp, err := c.RiskGetOpenCveCountsRiskV1OrgsOrgIdVulnerabilityOpenCvePost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -2493,6 +3399,12 @@ func (c *ClientWithResponses) RiskGetOpenCveCountsRiskV1OrgsOrgIdVulnerabilityOp
 }
 
 // RiskGetFindingsSummaryRiskV1OrgsOrgIdVulnerabilityTotalFindingsPostWithBodyWithResponse request with arbitrary body returning *RiskGetFindingsSummaryRiskV1OrgsOrgIdVulnerabilityTotalFindingsPostResponse
+//
+// # RiskGetFindingsSummaryRiskV1OrgsOrgIdVulnerabilityTotalFindingsPostWithBodyWithResponse Get findings summary for dashboard
+//
+// OpenAPI documentation:
+//
+// Returns vulnerability findings grouped by severity with optional filters
 func (c *ClientWithResponses) RiskGetFindingsSummaryRiskV1OrgsOrgIdVulnerabilityTotalFindingsPostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RiskGetFindingsSummaryRiskV1OrgsOrgIdVulnerabilityTotalFindingsPostResponse, error) {
 	rsp, err := c.RiskGetFindingsSummaryRiskV1OrgsOrgIdVulnerabilityTotalFindingsPostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2501,6 +3413,11 @@ func (c *ClientWithResponses) RiskGetFindingsSummaryRiskV1OrgsOrgIdVulnerability
 	return ParseRiskGetFindingsSummaryRiskV1OrgsOrgIdVulnerabilityTotalFindingsPostResponse(rsp)
 }
 
+// RiskGetFindingsSummaryRiskV1OrgsOrgIdVulnerabilityTotalFindingsPostWithResponse Get findings summary for dashboard
+//
+// OpenAPI documentation:
+//
+// Returns vulnerability findings grouped by severity with optional filters
 func (c *ClientWithResponses) RiskGetFindingsSummaryRiskV1OrgsOrgIdVulnerabilityTotalFindingsPostWithResponse(ctx context.Context, orgId string, body RiskGetFindingsSummaryRiskV1OrgsOrgIdVulnerabilityTotalFindingsPostJSONRequestBody, reqEditors ...RequestEditorFn) (*RiskGetFindingsSummaryRiskV1OrgsOrgIdVulnerabilityTotalFindingsPostResponse, error) {
 	rsp, err := c.RiskGetFindingsSummaryRiskV1OrgsOrgIdVulnerabilityTotalFindingsPost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -2510,6 +3427,19 @@ func (c *ClientWithResponses) RiskGetFindingsSummaryRiskV1OrgsOrgIdVulnerability
 }
 
 // RiskGetCveDetailsVulnerabilityCveOrgIdGetWithResponse request returning *RiskGetCveDetailsVulnerabilityCveOrgIdGetResponse
+//
+// # RiskGetCveDetailsVulnerabilityCveOrgIdGetWithResponse Get CVE details for a specific CVE ID
+//
+// OpenAPI documentation:
+//
+// Returns detailed information about a specific CVE including CVSS scores, severity, attack vectors, and advisory information.
+//
+// The cveId parameter is required and should be passed as a query parameter.
+//
+// **Input Validation:**
+// - CVE ID must follow format: CVE-YYYY-NNNN (e.g., CVE-2023-12345)
+// - Organization ID must be a positive numeric value
+// - No extra query parameters are allowed
 func (c *ClientWithResponses) RiskGetCveDetailsVulnerabilityCveOrgIdGetWithResponse(ctx context.Context, orgId string, params *RiskGetCveDetailsVulnerabilityCveOrgIdGetParams, reqEditors ...RequestEditorFn) (*RiskGetCveDetailsVulnerabilityCveOrgIdGetResponse, error) {
 	rsp, err := c.RiskGetCveDetailsVulnerabilityCveOrgIdGet(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -2519,6 +3449,12 @@ func (c *ClientWithResponses) RiskGetCveDetailsVulnerabilityCveOrgIdGetWithRespo
 }
 
 // RiskEnumerateFilterValuesVulnerabilityEnumerateOrgIdPostWithBodyWithResponse request with arbitrary body returning *RiskEnumerateFilterValuesVulnerabilityEnumerateOrgIdPostResponse
+//
+// # RiskEnumerateFilterValuesVulnerabilityEnumerateOrgIdPostWithBodyWithResponse Enumerate unique values for a filter attribute
+//
+// OpenAPI documentation:
+//
+// Returns unique values for one attribute after applying optional filters.
 func (c *ClientWithResponses) RiskEnumerateFilterValuesVulnerabilityEnumerateOrgIdPostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RiskEnumerateFilterValuesVulnerabilityEnumerateOrgIdPostResponse, error) {
 	rsp, err := c.RiskEnumerateFilterValuesVulnerabilityEnumerateOrgIdPostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2527,6 +3463,11 @@ func (c *ClientWithResponses) RiskEnumerateFilterValuesVulnerabilityEnumerateOrg
 	return ParseRiskEnumerateFilterValuesVulnerabilityEnumerateOrgIdPostResponse(rsp)
 }
 
+// RiskEnumerateFilterValuesVulnerabilityEnumerateOrgIdPostWithResponse Enumerate unique values for a filter attribute
+//
+// OpenAPI documentation:
+//
+// Returns unique values for one attribute after applying optional filters.
 func (c *ClientWithResponses) RiskEnumerateFilterValuesVulnerabilityEnumerateOrgIdPostWithResponse(ctx context.Context, orgId string, body RiskEnumerateFilterValuesVulnerabilityEnumerateOrgIdPostJSONRequestBody, reqEditors ...RequestEditorFn) (*RiskEnumerateFilterValuesVulnerabilityEnumerateOrgIdPostResponse, error) {
 	rsp, err := c.RiskEnumerateFilterValuesVulnerabilityEnumerateOrgIdPost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -2536,6 +3477,14 @@ func (c *ClientWithResponses) RiskEnumerateFilterValuesVulnerabilityEnumerateOrg
 }
 
 // RiskGetFailedAssetsVulnerabilityFailedAssetsOrgIdPostWithBodyWithResponse request with arbitrary body returning *RiskGetFailedAssetsVulnerabilityFailedAssetsOrgIdPostResponse
+//
+// RiskGetFailedAssetsVulnerabilityFailedAssetsOrgIdPostWithBodyWithResponse Get Failed Assets (Virtual Machines, Container Images, or All)
+//
+// OpenAPI documentation:
+//
+// Returns failed assets data for specified CVE with filtering, sorting, and pagination support. Supports VM, Container Image, and All asset types.
+//
+// Allowed type values: vm, container, all
 func (c *ClientWithResponses) RiskGetFailedAssetsVulnerabilityFailedAssetsOrgIdPostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RiskGetFailedAssetsVulnerabilityFailedAssetsOrgIdPostResponse, error) {
 	rsp, err := c.RiskGetFailedAssetsVulnerabilityFailedAssetsOrgIdPostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2544,6 +3493,13 @@ func (c *ClientWithResponses) RiskGetFailedAssetsVulnerabilityFailedAssetsOrgIdP
 	return ParseRiskGetFailedAssetsVulnerabilityFailedAssetsOrgIdPostResponse(rsp)
 }
 
+// RiskGetFailedAssetsVulnerabilityFailedAssetsOrgIdPostWithResponse Get Failed Assets (Virtual Machines, Container Images, or All)
+//
+// OpenAPI documentation:
+//
+// Returns failed assets data for specified CVE with filtering, sorting, and pagination support. Supports VM, Container Image, and All asset types.
+//
+// Allowed type values: vm, container, all
 func (c *ClientWithResponses) RiskGetFailedAssetsVulnerabilityFailedAssetsOrgIdPostWithResponse(ctx context.Context, orgId string, body RiskGetFailedAssetsVulnerabilityFailedAssetsOrgIdPostJSONRequestBody, reqEditors ...RequestEditorFn) (*RiskGetFailedAssetsVulnerabilityFailedAssetsOrgIdPostResponse, error) {
 	rsp, err := c.RiskGetFailedAssetsVulnerabilityFailedAssetsOrgIdPost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -2553,6 +3509,12 @@ func (c *ClientWithResponses) RiskGetFailedAssetsVulnerabilityFailedAssetsOrgIdP
 }
 
 // RiskGetFindingsDistributionVulnerabilityFindingsDistributionOrgIdPostWithBodyWithResponse request with arbitrary body returning *RiskGetFindingsDistributionVulnerabilityFindingsDistributionOrgIdPostResponse
+//
+// # RiskGetFindingsDistributionVulnerabilityFindingsDistributionOrgIdPostWithBodyWithResponse Get findings distribution for dashboard
+//
+// OpenAPI documentation:
+//
+// Returns vulnerability findings distribution grouped by specified field with optional filters
 func (c *ClientWithResponses) RiskGetFindingsDistributionVulnerabilityFindingsDistributionOrgIdPostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RiskGetFindingsDistributionVulnerabilityFindingsDistributionOrgIdPostResponse, error) {
 	rsp, err := c.RiskGetFindingsDistributionVulnerabilityFindingsDistributionOrgIdPostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2561,6 +3523,11 @@ func (c *ClientWithResponses) RiskGetFindingsDistributionVulnerabilityFindingsDi
 	return ParseRiskGetFindingsDistributionVulnerabilityFindingsDistributionOrgIdPostResponse(rsp)
 }
 
+// RiskGetFindingsDistributionVulnerabilityFindingsDistributionOrgIdPostWithResponse Get findings distribution for dashboard
+//
+// OpenAPI documentation:
+//
+// Returns vulnerability findings distribution grouped by specified field with optional filters
 func (c *ClientWithResponses) RiskGetFindingsDistributionVulnerabilityFindingsDistributionOrgIdPostWithResponse(ctx context.Context, orgId string, body RiskGetFindingsDistributionVulnerabilityFindingsDistributionOrgIdPostJSONRequestBody, reqEditors ...RequestEditorFn) (*RiskGetFindingsDistributionVulnerabilityFindingsDistributionOrgIdPostResponse, error) {
 	rsp, err := c.RiskGetFindingsDistributionVulnerabilityFindingsDistributionOrgIdPost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -2570,6 +3537,12 @@ func (c *ClientWithResponses) RiskGetFindingsDistributionVulnerabilityFindingsDi
 }
 
 // RiskGetFindingsTrendVulnerabilityFindingsTrendOrgIdPostWithBodyWithResponse request with arbitrary body returning *RiskGetFindingsTrendVulnerabilityFindingsTrendOrgIdPostResponse
+//
+// RiskGetFindingsTrendVulnerabilityFindingsTrendOrgIdPostWithBodyWithResponse Get findings trend time-series data (line chart)
+//
+// OpenAPI documentation:
+//
+// Returns time-series data for new findings, grouped by environment (Azure, AWS, On-Prem). Supports date range filtering and efficient handling of large datasets.
 func (c *ClientWithResponses) RiskGetFindingsTrendVulnerabilityFindingsTrendOrgIdPostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RiskGetFindingsTrendVulnerabilityFindingsTrendOrgIdPostResponse, error) {
 	rsp, err := c.RiskGetFindingsTrendVulnerabilityFindingsTrendOrgIdPostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2578,6 +3551,11 @@ func (c *ClientWithResponses) RiskGetFindingsTrendVulnerabilityFindingsTrendOrgI
 	return ParseRiskGetFindingsTrendVulnerabilityFindingsTrendOrgIdPostResponse(rsp)
 }
 
+// RiskGetFindingsTrendVulnerabilityFindingsTrendOrgIdPostWithResponse Get findings trend time-series data (line chart)
+//
+// OpenAPI documentation:
+//
+// Returns time-series data for new findings, grouped by environment (Azure, AWS, On-Prem). Supports date range filtering and efficient handling of large datasets.
 func (c *ClientWithResponses) RiskGetFindingsTrendVulnerabilityFindingsTrendOrgIdPostWithResponse(ctx context.Context, orgId string, body RiskGetFindingsTrendVulnerabilityFindingsTrendOrgIdPostJSONRequestBody, reqEditors ...RequestEditorFn) (*RiskGetFindingsTrendVulnerabilityFindingsTrendOrgIdPostResponse, error) {
 	rsp, err := c.RiskGetFindingsTrendVulnerabilityFindingsTrendOrgIdPost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -2587,6 +3565,12 @@ func (c *ClientWithResponses) RiskGetFindingsTrendVulnerabilityFindingsTrendOrgI
 }
 
 // RiskGetListFindingsDistributionVulnerabilityListOrgIdPostWithBodyWithResponse request with arbitrary body returning *RiskGetListFindingsDistributionVulnerabilityListOrgIdPostResponse
+//
+// # RiskGetListFindingsDistributionVulnerabilityListOrgIdPostWithBodyWithResponse Get vulnerability list findings distribution
+//
+// OpenAPI documentation:
+//
+// Returns list of vulnerability findings with details, filters, and pagination
 func (c *ClientWithResponses) RiskGetListFindingsDistributionVulnerabilityListOrgIdPostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RiskGetListFindingsDistributionVulnerabilityListOrgIdPostResponse, error) {
 	rsp, err := c.RiskGetListFindingsDistributionVulnerabilityListOrgIdPostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2595,6 +3579,11 @@ func (c *ClientWithResponses) RiskGetListFindingsDistributionVulnerabilityListOr
 	return ParseRiskGetListFindingsDistributionVulnerabilityListOrgIdPostResponse(rsp)
 }
 
+// RiskGetListFindingsDistributionVulnerabilityListOrgIdPostWithResponse Get vulnerability list findings distribution
+//
+// OpenAPI documentation:
+//
+// Returns list of vulnerability findings with details, filters, and pagination
 func (c *ClientWithResponses) RiskGetListFindingsDistributionVulnerabilityListOrgIdPostWithResponse(ctx context.Context, orgId string, body RiskGetListFindingsDistributionVulnerabilityListOrgIdPostJSONRequestBody, reqEditors ...RequestEditorFn) (*RiskGetListFindingsDistributionVulnerabilityListOrgIdPostResponse, error) {
 	rsp, err := c.RiskGetListFindingsDistributionVulnerabilityListOrgIdPost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -2604,6 +3593,26 @@ func (c *ClientWithResponses) RiskGetListFindingsDistributionVulnerabilityListOr
 }
 
 // RiskGetAgentOnboardingStatusVulnerabilityOneagentOnboardingStatusOrgIdGetWithResponse request returning *RiskGetAgentOnboardingStatusVulnerabilityOneagentOnboardingStatusOrgIdGetResponse
+//
+// # RiskGetAgentOnboardingStatusVulnerabilityOneagentOnboardingStatusOrgIdGetWithResponse Get Agent Onboarding Status
+//
+// OpenAPI documentation:
+//
+// Determine onboarding state based on vulnerability table existence and data population.
+//
+// States:
+// - notOnboarded: Table does not exist (requires ITAM/ITV onboarding).
+// - inProgress: Table exists but is empty (verify OneAgent & Beacon agent installations).
+// - onboarded: Table exists and has data (ready to display vulnerability results).
+//
+// Example (onboarded):
+//
+//	{
+//	  "kind": "risk:vulnerability:agent-onboarding-status",
+//	  "status": "onboarded",
+//	  "org_id": "123456",
+//	  "details": "Vulnerability table exists and is populated for org 123456. Ready to display results."
+//	}
 func (c *ClientWithResponses) RiskGetAgentOnboardingStatusVulnerabilityOneagentOnboardingStatusOrgIdGetWithResponse(ctx context.Context, orgId string, reqEditors ...RequestEditorFn) (*RiskGetAgentOnboardingStatusVulnerabilityOneagentOnboardingStatusOrgIdGetResponse, error) {
 	rsp, err := c.RiskGetAgentOnboardingStatusVulnerabilityOneagentOnboardingStatusOrgIdGet(ctx, orgId, reqEditors...)
 	if err != nil {
@@ -2613,6 +3622,12 @@ func (c *ClientWithResponses) RiskGetAgentOnboardingStatusVulnerabilityOneagentO
 }
 
 // RiskGetOpenCveCountsVulnerabilityOpenCveOrgIdPostWithBodyWithResponse request with arbitrary body returning *RiskGetOpenCveCountsVulnerabilityOpenCveOrgIdPostResponse
+//
+// RiskGetOpenCveCountsVulnerabilityOpenCveOrgIdPostWithBodyWithResponse Get Open CVE counts grouped by attribute (stacked bar chart)
+//
+// OpenAPI documentation:
+//
+// Returns CVE counts grouped by specified attribute with severity breakdown. Allowed groupBy values: manufacturerName, productName, softwareName, costCenter, businessUnit, location
 func (c *ClientWithResponses) RiskGetOpenCveCountsVulnerabilityOpenCveOrgIdPostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RiskGetOpenCveCountsVulnerabilityOpenCveOrgIdPostResponse, error) {
 	rsp, err := c.RiskGetOpenCveCountsVulnerabilityOpenCveOrgIdPostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2621,6 +3636,11 @@ func (c *ClientWithResponses) RiskGetOpenCveCountsVulnerabilityOpenCveOrgIdPostW
 	return ParseRiskGetOpenCveCountsVulnerabilityOpenCveOrgIdPostResponse(rsp)
 }
 
+// RiskGetOpenCveCountsVulnerabilityOpenCveOrgIdPostWithResponse Get Open CVE counts grouped by attribute (stacked bar chart)
+//
+// OpenAPI documentation:
+//
+// Returns CVE counts grouped by specified attribute with severity breakdown. Allowed groupBy values: manufacturerName, productName, softwareName, costCenter, businessUnit, location
 func (c *ClientWithResponses) RiskGetOpenCveCountsVulnerabilityOpenCveOrgIdPostWithResponse(ctx context.Context, orgId string, body RiskGetOpenCveCountsVulnerabilityOpenCveOrgIdPostJSONRequestBody, reqEditors ...RequestEditorFn) (*RiskGetOpenCveCountsVulnerabilityOpenCveOrgIdPostResponse, error) {
 	rsp, err := c.RiskGetOpenCveCountsVulnerabilityOpenCveOrgIdPost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -2630,6 +3650,12 @@ func (c *ClientWithResponses) RiskGetOpenCveCountsVulnerabilityOpenCveOrgIdPostW
 }
 
 // RiskGetFindingsSummaryVulnerabilityTotalFindingsOrgIdPostWithBodyWithResponse request with arbitrary body returning *RiskGetFindingsSummaryVulnerabilityTotalFindingsOrgIdPostResponse
+//
+// # RiskGetFindingsSummaryVulnerabilityTotalFindingsOrgIdPostWithBodyWithResponse Get findings summary for dashboard
+//
+// OpenAPI documentation:
+//
+// Returns vulnerability findings grouped by severity with optional filters
 func (c *ClientWithResponses) RiskGetFindingsSummaryVulnerabilityTotalFindingsOrgIdPostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RiskGetFindingsSummaryVulnerabilityTotalFindingsOrgIdPostResponse, error) {
 	rsp, err := c.RiskGetFindingsSummaryVulnerabilityTotalFindingsOrgIdPostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2638,6 +3664,11 @@ func (c *ClientWithResponses) RiskGetFindingsSummaryVulnerabilityTotalFindingsOr
 	return ParseRiskGetFindingsSummaryVulnerabilityTotalFindingsOrgIdPostResponse(rsp)
 }
 
+// RiskGetFindingsSummaryVulnerabilityTotalFindingsOrgIdPostWithResponse Get findings summary for dashboard
+//
+// OpenAPI documentation:
+//
+// Returns vulnerability findings grouped by severity with optional filters
 func (c *ClientWithResponses) RiskGetFindingsSummaryVulnerabilityTotalFindingsOrgIdPostWithResponse(ctx context.Context, orgId string, body RiskGetFindingsSummaryVulnerabilityTotalFindingsOrgIdPostJSONRequestBody, reqEditors ...RequestEditorFn) (*RiskGetFindingsSummaryVulnerabilityTotalFindingsOrgIdPostResponse, error) {
 	rsp, err := c.RiskGetFindingsSummaryVulnerabilityTotalFindingsOrgIdPost(ctx, orgId, body, reqEditors...)
 	if err != nil {

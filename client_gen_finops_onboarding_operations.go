@@ -631,6 +631,11 @@ type FinopsOnboardingBillConnectSnowflakeUpdateJSONRequestBody = FinopsOnboardin
 // FinopsOnboardingProcessingHistoryReprocessJSONRequestBody defines body for FinopsOnboardingProcessingHistoryReprocess for application/json ContentType.
 type FinopsOnboardingProcessingHistoryReprocessJSONRequestBody = FinopsOnboardingReprocessRequestBody
 
+// FinopsOnboardingBillConnectIndex Index all bill connects
+//
+// OpenAPI documentation:
+//
+// Returns the list of all bill connects across all cloud vendors.
 func (c *Client) FinopsOnboardingBillConnectIndex(ctx context.Context, orgId int, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectIndexRequest(c.Server, orgId)
 	if err != nil {
@@ -643,6 +648,16 @@ func (c *Client) FinopsOnboardingBillConnectIndex(ctx context.Context, orgId int
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectAWSCreateIAMRoleWithBody Creates an AWS bill connect using the IAM Role-based authorization method
+//
+// OpenAPI documentation:
+//
+// Creates an AWS bill connect using the IAM Role-based authorization method, users should set up
+//
+//	cross-account roles which allows to grant Flexera access to their account in a defined and constrained way.
+//
+// See here to set up
+// [cross-account roles](https://docs.flexera.com/flexera/EN/Administration/BillConnectConfigsAWS.htm#cloudsettings_2940581292_1190117)
 func (c *Client) FinopsOnboardingBillConnectAWSCreateIAMRoleWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectAWSCreateIAMRoleRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -655,6 +670,16 @@ func (c *Client) FinopsOnboardingBillConnectAWSCreateIAMRoleWithBody(ctx context
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectAWSCreateIAMRole Creates an AWS bill connect using the IAM Role-based authorization method
+//
+// OpenAPI documentation:
+//
+// Creates an AWS bill connect using the IAM Role-based authorization method, users should set up
+//
+//	cross-account roles which allows to grant Flexera access to their account in a defined and constrained way.
+//
+// See here to set up
+// [cross-account roles](https://docs.flexera.com/flexera/EN/Administration/BillConnectConfigsAWS.htm#cloudsettings_2940581292_1190117)
 func (c *Client) FinopsOnboardingBillConnectAWSCreateIAMRole(ctx context.Context, orgId int, body FinopsOnboardingBillConnectAWSCreateIAMRoleJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectAWSCreateIAMRoleRequest(c.Server, orgId, body)
 	if err != nil {
@@ -667,6 +692,11 @@ func (c *Client) FinopsOnboardingBillConnectAWSCreateIAMRole(ctx context.Context
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectAWSUpdateIAMRoleWithBody Update an AWS bill connect that was created using AWS IAM Role-based create method
+//
+// OpenAPI documentation:
+//
+// Updates an AWS bill connect that was created using the AWS IAM Role-based create method.
 func (c *Client) FinopsOnboardingBillConnectAWSUpdateIAMRoleWithBody(ctx context.Context, orgId int, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectAWSUpdateIAMRoleRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -679,6 +709,11 @@ func (c *Client) FinopsOnboardingBillConnectAWSUpdateIAMRoleWithBody(ctx context
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectAWSUpdateIAMRole Update an AWS bill connect that was created using AWS IAM Role-based create method
+//
+// OpenAPI documentation:
+//
+// Updates an AWS bill connect that was created using the AWS IAM Role-based create method.
 func (c *Client) FinopsOnboardingBillConnectAWSUpdateIAMRole(ctx context.Context, orgId int, id string, body FinopsOnboardingBillConnectAWSUpdateIAMRoleJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectAWSUpdateIAMRoleRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -691,6 +726,14 @@ func (c *Client) FinopsOnboardingBillConnectAWSUpdateIAMRole(ctx context.Context
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectAWSCreateIAMUserWithBody Create an AWS bill connect using legacy IAM User-based authorization method
+//
+// OpenAPI documentation:
+//
+// Creates an AWS bill connect using the legacy IAM User-based authorization method.
+//
+// See here to configure
+// [IAM user](https://docs.flexera.com/flexera/EN/Administration/BillConnectConfigsAWS.htm#cloudsettings_2940581292_1190159)
 func (c *Client) FinopsOnboardingBillConnectAWSCreateIAMUserWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectAWSCreateIAMUserRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -703,6 +746,14 @@ func (c *Client) FinopsOnboardingBillConnectAWSCreateIAMUserWithBody(ctx context
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectAWSCreateIAMUser Create an AWS bill connect using legacy IAM User-based authorization method
+//
+// OpenAPI documentation:
+//
+// Creates an AWS bill connect using the legacy IAM User-based authorization method.
+//
+// See here to configure
+// [IAM user](https://docs.flexera.com/flexera/EN/Administration/BillConnectConfigsAWS.htm#cloudsettings_2940581292_1190159)
 func (c *Client) FinopsOnboardingBillConnectAWSCreateIAMUser(ctx context.Context, orgId int, body FinopsOnboardingBillConnectAWSCreateIAMUserJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectAWSCreateIAMUserRequest(c.Server, orgId, body)
 	if err != nil {
@@ -715,6 +766,11 @@ func (c *Client) FinopsOnboardingBillConnectAWSCreateIAMUser(ctx context.Context
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectAWSUpdateIAMUserWithBody Update an AWS bill connect that was created using legacy AWS IAM User-based create method
+//
+// OpenAPI documentation:
+//
+// Modifies an existing AWS bill connect that was created using legacy AWS IAM User-based create method.
 func (c *Client) FinopsOnboardingBillConnectAWSUpdateIAMUserWithBody(ctx context.Context, orgId int, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectAWSUpdateIAMUserRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -727,6 +783,11 @@ func (c *Client) FinopsOnboardingBillConnectAWSUpdateIAMUserWithBody(ctx context
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectAWSUpdateIAMUser Update an AWS bill connect that was created using legacy AWS IAM User-based create method
+//
+// OpenAPI documentation:
+//
+// Modifies an existing AWS bill connect that was created using legacy AWS IAM User-based create method.
 func (c *Client) FinopsOnboardingBillConnectAWSUpdateIAMUser(ctx context.Context, orgId int, id string, body FinopsOnboardingBillConnectAWSUpdateIAMUserJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectAWSUpdateIAMUserRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -739,6 +800,11 @@ func (c *Client) FinopsOnboardingBillConnectAWSUpdateIAMUser(ctx context.Context
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectAWSDelete Delete an AWS bill connect
+//
+// OpenAPI documentation:
+//
+// Removes an AWS bill connect associated with a given bill connect ID.
 func (c *Client) FinopsOnboardingBillConnectAWSDelete(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectAWSDeleteRequest(c.Server, orgId, id)
 	if err != nil {
@@ -751,6 +817,11 @@ func (c *Client) FinopsOnboardingBillConnectAWSDelete(ctx context.Context, orgId
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectAWSShow Show an AWS bill connect
+//
+// OpenAPI documentation:
+//
+// Shows the details of an AWS bill connect associated with a given bill connect ID.
 func (c *Client) FinopsOnboardingBillConnectAWSShow(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectAWSShowRequest(c.Server, orgId, id)
 	if err != nil {
@@ -763,6 +834,11 @@ func (c *Client) FinopsOnboardingBillConnectAWSShow(ctx context.Context, orgId i
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectAWSValidate Validate credentials stored for AWS Bill Connect
+//
+// OpenAPI documentation:
+//
+// Validates the credentials stored for an AWS Bill Connect.
 func (c *Client) FinopsOnboardingBillConnectAWSValidate(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectAWSValidateRequest(c.Server, orgId, id)
 	if err != nil {
@@ -775,6 +851,11 @@ func (c *Client) FinopsOnboardingBillConnectAWSValidate(ctx context.Context, org
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectAzureCSPCreateWithBody Create an Azure CSP bill connect
+//
+// OpenAPI documentation:
+//
+// Creates an Azure CSP bill connect using the provided credentials.
 func (c *Client) FinopsOnboardingBillConnectAzureCSPCreateWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectAzureCSPCreateRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -787,6 +868,11 @@ func (c *Client) FinopsOnboardingBillConnectAzureCSPCreateWithBody(ctx context.C
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectAzureCSPCreate Create an Azure CSP bill connect
+//
+// OpenAPI documentation:
+//
+// Creates an Azure CSP bill connect using the provided credentials.
 func (c *Client) FinopsOnboardingBillConnectAzureCSPCreate(ctx context.Context, orgId int, body FinopsOnboardingBillConnectAzureCSPCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectAzureCSPCreateRequest(c.Server, orgId, body)
 	if err != nil {
@@ -799,6 +885,15 @@ func (c *Client) FinopsOnboardingBillConnectAzureCSPCreate(ctx context.Context, 
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectAzureCSPDelete Delete an Azure CSP bill connect
+//
+// OpenAPI documentation:
+//
+// Deletes an Azure CSP bill connect associated with a given bill connect ID.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func (c *Client) FinopsOnboardingBillConnectAzureCSPDelete(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectAzureCSPDeleteRequest(c.Server, orgId, id)
 	if err != nil {
@@ -811,6 +906,11 @@ func (c *Client) FinopsOnboardingBillConnectAzureCSPDelete(ctx context.Context, 
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectAzureCSPShow Show an Azure CSP bill connect
+//
+// OpenAPI documentation:
+//
+// Shows the details of an Azure CSP bill connect associated with a given bill connect ID.
 func (c *Client) FinopsOnboardingBillConnectAzureCSPShow(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectAzureCSPShowRequest(c.Server, orgId, id)
 	if err != nil {
@@ -823,6 +923,15 @@ func (c *Client) FinopsOnboardingBillConnectAzureCSPShow(ctx context.Context, or
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectAzureCSPUpdateWithBody Update an Azure CSP bill connect
+//
+// OpenAPI documentation:
+//
+// Updates an Azure CSP bill connect using the provided credentials.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func (c *Client) FinopsOnboardingBillConnectAzureCSPUpdateWithBody(ctx context.Context, orgId int, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectAzureCSPUpdateRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -835,6 +944,15 @@ func (c *Client) FinopsOnboardingBillConnectAzureCSPUpdateWithBody(ctx context.C
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectAzureCSPUpdate Update an Azure CSP bill connect
+//
+// OpenAPI documentation:
+//
+// Updates an Azure CSP bill connect using the provided credentials.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func (c *Client) FinopsOnboardingBillConnectAzureCSPUpdate(ctx context.Context, orgId int, id string, body FinopsOnboardingBillConnectAzureCSPUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectAzureCSPUpdateRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -847,6 +965,11 @@ func (c *Client) FinopsOnboardingBillConnectAzureCSPUpdate(ctx context.Context, 
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectAzureCSPValidate Validate the credentials stored for an Azure CSP bill connect
+//
+// OpenAPI documentation:
+//
+// Validates the credentials stored for an Azure CSP bill connect associated with the provided bill connect ID.
 func (c *Client) FinopsOnboardingBillConnectAzureCSPValidate(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectAzureCSPValidateRequest(c.Server, orgId, id)
 	if err != nil {
@@ -859,6 +982,11 @@ func (c *Client) FinopsOnboardingBillConnectAzureCSPValidate(ctx context.Context
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectAzureEAManagementCreateWithBody Create an Azure EA (Enterprise Agreement) Management bill connect
+//
+// OpenAPI documentation:
+//
+// Creates an Azure EA (Enterprise Agreement) Management bill connect using the provided SPN (Service Principal Name) Credentials.
 func (c *Client) FinopsOnboardingBillConnectAzureEAManagementCreateWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectAzureEAManagementCreateRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -871,6 +999,11 @@ func (c *Client) FinopsOnboardingBillConnectAzureEAManagementCreateWithBody(ctx 
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectAzureEAManagementCreate Create an Azure EA (Enterprise Agreement) Management bill connect
+//
+// OpenAPI documentation:
+//
+// Creates an Azure EA (Enterprise Agreement) Management bill connect using the provided SPN (Service Principal Name) Credentials.
 func (c *Client) FinopsOnboardingBillConnectAzureEAManagementCreate(ctx context.Context, orgId int, body FinopsOnboardingBillConnectAzureEAManagementCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectAzureEAManagementCreateRequest(c.Server, orgId, body)
 	if err != nil {
@@ -883,6 +1016,15 @@ func (c *Client) FinopsOnboardingBillConnectAzureEAManagementCreate(ctx context.
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectAzureEAManagementDelete Delete an Azure EA (Enterprise Agreement) Management bill connect
+//
+// OpenAPI documentation:
+//
+// Removes an Azure EA (Enterprise Agreement) Management bill connect associated with a given bill connect ID.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func (c *Client) FinopsOnboardingBillConnectAzureEAManagementDelete(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectAzureEAManagementDeleteRequest(c.Server, orgId, id)
 	if err != nil {
@@ -895,6 +1037,11 @@ func (c *Client) FinopsOnboardingBillConnectAzureEAManagementDelete(ctx context.
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectAzureEAManagementShow Show an Azure EA (Enterprise Agreement) Management bill connect
+//
+// OpenAPI documentation:
+//
+// Shows the details of an Azure EA (Enterprise Agreement) Management bill connect associated with a given bill connect ID.
 func (c *Client) FinopsOnboardingBillConnectAzureEAManagementShow(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectAzureEAManagementShowRequest(c.Server, orgId, id)
 	if err != nil {
@@ -907,6 +1054,15 @@ func (c *Client) FinopsOnboardingBillConnectAzureEAManagementShow(ctx context.Co
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectAzureEAManagementUpdateWithBody Update an Azure EA (Enterprise Agreement) Management bill connect
+//
+// OpenAPI documentation:
+//
+// Modifies an existing Azure EA (Enterprise Agreement) Management bill connect associated with a given bill connect ID.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func (c *Client) FinopsOnboardingBillConnectAzureEAManagementUpdateWithBody(ctx context.Context, orgId int, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectAzureEAManagementUpdateRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -919,6 +1075,15 @@ func (c *Client) FinopsOnboardingBillConnectAzureEAManagementUpdateWithBody(ctx 
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectAzureEAManagementUpdate Update an Azure EA (Enterprise Agreement) Management bill connect
+//
+// OpenAPI documentation:
+//
+// Modifies an existing Azure EA (Enterprise Agreement) Management bill connect associated with a given bill connect ID.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func (c *Client) FinopsOnboardingBillConnectAzureEAManagementUpdate(ctx context.Context, orgId int, id string, body FinopsOnboardingBillConnectAzureEAManagementUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectAzureEAManagementUpdateRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -931,6 +1096,11 @@ func (c *Client) FinopsOnboardingBillConnectAzureEAManagementUpdate(ctx context.
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectAzureEAManagementValidate Validate the credentials stored for an Azure EA (Enterprise Agreement) Management bill connect
+//
+// OpenAPI documentation:
+//
+// Validates the credentials stored for an Azure EA (Enterprise Agreement) Management bill connect associated with the provided bill connect ID.
 func (c *Client) FinopsOnboardingBillConnectAzureEAManagementValidate(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectAzureEAManagementValidateRequest(c.Server, orgId, id)
 	if err != nil {
@@ -943,6 +1113,11 @@ func (c *Client) FinopsOnboardingBillConnectAzureEAManagementValidate(ctx contex
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectAzureMCACreateMcaBillConnectWithBody Create an Azure MCA bill connect
+//
+// OpenAPI documentation:
+//
+// Creates an Azure MCA bill connect using the provided credentials.
 func (c *Client) FinopsOnboardingBillConnectAzureMCACreateMcaBillConnectWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectAzureMCACreateMcaBillConnectRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -955,6 +1130,11 @@ func (c *Client) FinopsOnboardingBillConnectAzureMCACreateMcaBillConnectWithBody
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectAzureMCACreateMcaBillConnect Create an Azure MCA bill connect
+//
+// OpenAPI documentation:
+//
+// Creates an Azure MCA bill connect using the provided credentials.
 func (c *Client) FinopsOnboardingBillConnectAzureMCACreateMcaBillConnect(ctx context.Context, orgId int, body FinopsOnboardingBillConnectAzureMCACreateMcaBillConnectJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectAzureMCACreateMcaBillConnectRequest(c.Server, orgId, body)
 	if err != nil {
@@ -967,6 +1147,15 @@ func (c *Client) FinopsOnboardingBillConnectAzureMCACreateMcaBillConnect(ctx con
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectAzureMCADelete Delete an Azure MCA bill connect
+//
+// OpenAPI documentation:
+//
+// Removes an Azure MCA bill connect associated with a given bill connect ID.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func (c *Client) FinopsOnboardingBillConnectAzureMCADelete(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectAzureMCADeleteRequest(c.Server, orgId, id)
 	if err != nil {
@@ -979,6 +1168,11 @@ func (c *Client) FinopsOnboardingBillConnectAzureMCADelete(ctx context.Context, 
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectAzureMCAShow Show an Azure MCA bill connect
+//
+// OpenAPI documentation:
+//
+// Shows the details of an Azure MCA bill connect associated with a given bill connect ID.
 func (c *Client) FinopsOnboardingBillConnectAzureMCAShow(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectAzureMCAShowRequest(c.Server, orgId, id)
 	if err != nil {
@@ -991,6 +1185,15 @@ func (c *Client) FinopsOnboardingBillConnectAzureMCAShow(ctx context.Context, or
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectAzureMCAUpdateMcaBillConnectWithBody Update an Azure MCA bill connect
+//
+// OpenAPI documentation:
+//
+// Modifies an existing Azure MCA bill connect associated with a given bill connect ID.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func (c *Client) FinopsOnboardingBillConnectAzureMCAUpdateMcaBillConnectWithBody(ctx context.Context, orgId int, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectAzureMCAUpdateMcaBillConnectRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -1003,6 +1206,15 @@ func (c *Client) FinopsOnboardingBillConnectAzureMCAUpdateMcaBillConnectWithBody
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectAzureMCAUpdateMcaBillConnect Update an Azure MCA bill connect
+//
+// OpenAPI documentation:
+//
+// Modifies an existing Azure MCA bill connect associated with a given bill connect ID.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func (c *Client) FinopsOnboardingBillConnectAzureMCAUpdateMcaBillConnect(ctx context.Context, orgId int, id string, body FinopsOnboardingBillConnectAzureMCAUpdateMcaBillConnectJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectAzureMCAUpdateMcaBillConnectRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -1015,6 +1227,11 @@ func (c *Client) FinopsOnboardingBillConnectAzureMCAUpdateMcaBillConnect(ctx con
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectAzureMCAValidate Validate the credentials stored for an Azure MCA bill connect
+//
+// OpenAPI documentation:
+//
+// Validates the credentials stored for an Azure MCA bill connect associated with the provided bill connect ID.
 func (c *Client) FinopsOnboardingBillConnectAzureMCAValidate(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectAzureMCAValidateRequest(c.Server, orgId, id)
 	if err != nil {
@@ -1027,6 +1244,11 @@ func (c *Client) FinopsOnboardingBillConnectAzureMCAValidate(ctx context.Context
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectCommonBillIngestionCreateWithBody Create a CBI bill connect
+//
+// OpenAPI documentation:
+//
+// Creates a CBI(Common Bill Ingest) Bill Connect.
 func (c *Client) FinopsOnboardingBillConnectCommonBillIngestionCreateWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectCommonBillIngestionCreateRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1039,6 +1261,11 @@ func (c *Client) FinopsOnboardingBillConnectCommonBillIngestionCreateWithBody(ct
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectCommonBillIngestionCreate Create a CBI bill connect
+//
+// OpenAPI documentation:
+//
+// Creates a CBI(Common Bill Ingest) Bill Connect.
 func (c *Client) FinopsOnboardingBillConnectCommonBillIngestionCreate(ctx context.Context, orgId int, body FinopsOnboardingBillConnectCommonBillIngestionCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectCommonBillIngestionCreateRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1051,6 +1278,13 @@ func (c *Client) FinopsOnboardingBillConnectCommonBillIngestionCreate(ctx contex
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectCommonBillIngestionDelete Delete a CBI bill connect
+//
+// OpenAPI documentation:
+//
+// Removes a CBI bill connect associated with a given bill connect ID; you will no longer be able to
+//
+//	use it to upload bills (but bills uploaded so far remain in the system).
 func (c *Client) FinopsOnboardingBillConnectCommonBillIngestionDelete(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectCommonBillIngestionDeleteRequest(c.Server, orgId, id)
 	if err != nil {
@@ -1063,6 +1297,11 @@ func (c *Client) FinopsOnboardingBillConnectCommonBillIngestionDelete(ctx contex
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectCommonBillIngestionShow Show an CBI bill connect
+//
+// OpenAPI documentation:
+//
+// Shows the details of a CBI bill connect associated with a given bill connect ID.
 func (c *Client) FinopsOnboardingBillConnectCommonBillIngestionShow(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectCommonBillIngestionShowRequest(c.Server, orgId, id)
 	if err != nil {
@@ -1075,6 +1314,11 @@ func (c *Client) FinopsOnboardingBillConnectCommonBillIngestionShow(ctx context.
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectCommonBillIngestionUpdateWithBody Update a CBI bill connect
+//
+// OpenAPI documentation:
+//
+// Modifies an existing CBI bill connect associated with a given bill connect ID, e.g. to change the name.
 func (c *Client) FinopsOnboardingBillConnectCommonBillIngestionUpdateWithBody(ctx context.Context, orgId int, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectCommonBillIngestionUpdateRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -1087,6 +1331,11 @@ func (c *Client) FinopsOnboardingBillConnectCommonBillIngestionUpdateWithBody(ct
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectCommonBillIngestionUpdate Update a CBI bill connect
+//
+// OpenAPI documentation:
+//
+// Modifies an existing CBI bill connect associated with a given bill connect ID, e.g. to change the name.
 func (c *Client) FinopsOnboardingBillConnectCommonBillIngestionUpdate(ctx context.Context, orgId int, id string, body FinopsOnboardingBillConnectCommonBillIngestionUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectCommonBillIngestionUpdateRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -1099,6 +1348,11 @@ func (c *Client) FinopsOnboardingBillConnectCommonBillIngestionUpdate(ctx contex
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectCommonBillIngestionValidate Validate the credentials stored for an cbi bill connect
+//
+// OpenAPI documentation:
+//
+// Validates the credentials stored for a CBI bill connect.
 func (c *Client) FinopsOnboardingBillConnectCommonBillIngestionValidate(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectCommonBillIngestionValidateRequest(c.Server, orgId, id)
 	if err != nil {
@@ -1111,6 +1365,11 @@ func (c *Client) FinopsOnboardingBillConnectCommonBillIngestionValidate(ctx cont
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectDatabricksCreateWithBody Create a Databricks bill connect
+//
+// OpenAPI documentation:
+//
+// Creates a new Databricks bill connect using Account API credentials.
 func (c *Client) FinopsOnboardingBillConnectDatabricksCreateWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectDatabricksCreateRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1123,6 +1382,11 @@ func (c *Client) FinopsOnboardingBillConnectDatabricksCreateWithBody(ctx context
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectDatabricksCreate Create a Databricks bill connect
+//
+// OpenAPI documentation:
+//
+// Creates a new Databricks bill connect using Account API credentials.
 func (c *Client) FinopsOnboardingBillConnectDatabricksCreate(ctx context.Context, orgId int, body FinopsOnboardingBillConnectDatabricksCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectDatabricksCreateRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1135,6 +1399,15 @@ func (c *Client) FinopsOnboardingBillConnectDatabricksCreate(ctx context.Context
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectDatabricksDelete Delete a Databricks bill connect
+//
+// OpenAPI documentation:
+//
+// Deletes a Databricks bill connect.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func (c *Client) FinopsOnboardingBillConnectDatabricksDelete(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectDatabricksDeleteRequest(c.Server, orgId, id)
 	if err != nil {
@@ -1147,6 +1420,11 @@ func (c *Client) FinopsOnboardingBillConnectDatabricksDelete(ctx context.Context
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectDatabricksShow Show a Databricks bill connect
+//
+// OpenAPI documentation:
+//
+// Shows the details of a Databricks bill connect associated with a given bill connect ID.
 func (c *Client) FinopsOnboardingBillConnectDatabricksShow(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectDatabricksShowRequest(c.Server, orgId, id)
 	if err != nil {
@@ -1159,6 +1437,15 @@ func (c *Client) FinopsOnboardingBillConnectDatabricksShow(ctx context.Context, 
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectDatabricksUpdateWithBody Update a Databricks bill connect
+//
+// OpenAPI documentation:
+//
+// Updates an existing Databricks bill connect.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func (c *Client) FinopsOnboardingBillConnectDatabricksUpdateWithBody(ctx context.Context, orgId int, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectDatabricksUpdateRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -1171,6 +1458,15 @@ func (c *Client) FinopsOnboardingBillConnectDatabricksUpdateWithBody(ctx context
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectDatabricksUpdate Update a Databricks bill connect
+//
+// OpenAPI documentation:
+//
+// Updates an existing Databricks bill connect.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func (c *Client) FinopsOnboardingBillConnectDatabricksUpdate(ctx context.Context, orgId int, id string, body FinopsOnboardingBillConnectDatabricksUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectDatabricksUpdateRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -1183,6 +1479,11 @@ func (c *Client) FinopsOnboardingBillConnectDatabricksUpdate(ctx context.Context
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectDatabricksValidate Validate a Databricks bill connect
+//
+// OpenAPI documentation:
+//
+// Validates the credentials of a Databricks bill connect.
 func (c *Client) FinopsOnboardingBillConnectDatabricksValidate(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectDatabricksValidateRequest(c.Server, orgId, id)
 	if err != nil {
@@ -1195,6 +1496,11 @@ func (c *Client) FinopsOnboardingBillConnectDatabricksValidate(ctx context.Conte
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectGCPCreateWithBody Create a GCP bill connect
+//
+// OpenAPI documentation:
+//
+// Creates a GCP bill connect.
 func (c *Client) FinopsOnboardingBillConnectGCPCreateWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectGCPCreateRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1207,6 +1513,11 @@ func (c *Client) FinopsOnboardingBillConnectGCPCreateWithBody(ctx context.Contex
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectGCPCreate Create a GCP bill connect
+//
+// OpenAPI documentation:
+//
+// Creates a GCP bill connect.
 func (c *Client) FinopsOnboardingBillConnectGCPCreate(ctx context.Context, orgId int, body FinopsOnboardingBillConnectGCPCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectGCPCreateRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1219,6 +1530,15 @@ func (c *Client) FinopsOnboardingBillConnectGCPCreate(ctx context.Context, orgId
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectGCPDelete Delete a GCP bill connect
+//
+// OpenAPI documentation:
+//
+// Removes a GCP bill connect associated with a given bill connect ID.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func (c *Client) FinopsOnboardingBillConnectGCPDelete(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectGCPDeleteRequest(c.Server, orgId, id)
 	if err != nil {
@@ -1231,6 +1551,11 @@ func (c *Client) FinopsOnboardingBillConnectGCPDelete(ctx context.Context, orgId
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectGCPShow Show a GCP bill connect
+//
+// OpenAPI documentation:
+//
+// Shows the details of a GCP bill connect associated with a given bill connect ID.
 func (c *Client) FinopsOnboardingBillConnectGCPShow(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectGCPShowRequest(c.Server, orgId, id)
 	if err != nil {
@@ -1243,6 +1568,15 @@ func (c *Client) FinopsOnboardingBillConnectGCPShow(ctx context.Context, orgId i
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectGCPUpdateWithBody Update a GCP bill connect
+//
+// OpenAPI documentation:
+//
+// Modifies an existing GCP bill connect associated with a given bill connect ID.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func (c *Client) FinopsOnboardingBillConnectGCPUpdateWithBody(ctx context.Context, orgId int, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectGCPUpdateRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -1255,6 +1589,15 @@ func (c *Client) FinopsOnboardingBillConnectGCPUpdateWithBody(ctx context.Contex
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectGCPUpdate Update a GCP bill connect
+//
+// OpenAPI documentation:
+//
+// Modifies an existing GCP bill connect associated with a given bill connect ID.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func (c *Client) FinopsOnboardingBillConnectGCPUpdate(ctx context.Context, orgId int, id string, body FinopsOnboardingBillConnectGCPUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectGCPUpdateRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -1267,6 +1610,11 @@ func (c *Client) FinopsOnboardingBillConnectGCPUpdate(ctx context.Context, orgId
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectGCPValidate Validate the credentials stored for a GCP bill connect
+//
+// OpenAPI documentation:
+//
+// Validates the credentials stored for a GCP bill connect.
 func (c *Client) FinopsOnboardingBillConnectGCPValidate(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectGCPValidateRequest(c.Server, orgId, id)
 	if err != nil {
@@ -1279,6 +1627,11 @@ func (c *Client) FinopsOnboardingBillConnectGCPValidate(ctx context.Context, org
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectSnowflakeCreateWithBody Create a Snowflake bill connect
+//
+// OpenAPI documentation:
+//
+// Creates a new Snowflake bill connect using Snowflake Account API credentials and a Programmatic Access Token (PAT).
 func (c *Client) FinopsOnboardingBillConnectSnowflakeCreateWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectSnowflakeCreateRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1291,6 +1644,11 @@ func (c *Client) FinopsOnboardingBillConnectSnowflakeCreateWithBody(ctx context.
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectSnowflakeCreate Create a Snowflake bill connect
+//
+// OpenAPI documentation:
+//
+// Creates a new Snowflake bill connect using Snowflake Account API credentials and a Programmatic Access Token (PAT).
 func (c *Client) FinopsOnboardingBillConnectSnowflakeCreate(ctx context.Context, orgId int, body FinopsOnboardingBillConnectSnowflakeCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectSnowflakeCreateRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1303,6 +1661,15 @@ func (c *Client) FinopsOnboardingBillConnectSnowflakeCreate(ctx context.Context,
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectSnowflakeDelete Delete a Snowflake bill connect
+//
+// OpenAPI documentation:
+//
+// Deletes a Snowflake bill connect.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func (c *Client) FinopsOnboardingBillConnectSnowflakeDelete(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectSnowflakeDeleteRequest(c.Server, orgId, id)
 	if err != nil {
@@ -1315,6 +1682,11 @@ func (c *Client) FinopsOnboardingBillConnectSnowflakeDelete(ctx context.Context,
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectSnowflakeShow Show a Snowflake bill connect
+//
+// OpenAPI documentation:
+//
+// Shows the details of a Snowflake bill connect associated with a given bill connect ID.
 func (c *Client) FinopsOnboardingBillConnectSnowflakeShow(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectSnowflakeShowRequest(c.Server, orgId, id)
 	if err != nil {
@@ -1327,6 +1699,15 @@ func (c *Client) FinopsOnboardingBillConnectSnowflakeShow(ctx context.Context, o
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectSnowflakeUpdateWithBody Update a Snowflake bill connect
+//
+// OpenAPI documentation:
+//
+// Updates an existing Snowflake bill connect.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func (c *Client) FinopsOnboardingBillConnectSnowflakeUpdateWithBody(ctx context.Context, orgId int, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectSnowflakeUpdateRequestWithBody(c.Server, orgId, id, contentType, body)
 	if err != nil {
@@ -1339,6 +1720,15 @@ func (c *Client) FinopsOnboardingBillConnectSnowflakeUpdateWithBody(ctx context.
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectSnowflakeUpdate Update a Snowflake bill connect
+//
+// OpenAPI documentation:
+//
+// Updates an existing Snowflake bill connect.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func (c *Client) FinopsOnboardingBillConnectSnowflakeUpdate(ctx context.Context, orgId int, id string, body FinopsOnboardingBillConnectSnowflakeUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectSnowflakeUpdateRequest(c.Server, orgId, id, body)
 	if err != nil {
@@ -1351,6 +1741,11 @@ func (c *Client) FinopsOnboardingBillConnectSnowflakeUpdate(ctx context.Context,
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectSnowflakeValidate Validate a Snowflake bill connect
+//
+// OpenAPI documentation:
+//
+// Validates the credentials of a Snowflake bill connect by verifying connectivity to the Snowflake platform.
 func (c *Client) FinopsOnboardingBillConnectSnowflakeValidate(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectSnowflakeValidateRequest(c.Server, orgId, id)
 	if err != nil {
@@ -1363,6 +1758,11 @@ func (c *Client) FinopsOnboardingBillConnectSnowflakeValidate(ctx context.Contex
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingBillConnectValidate Validate the credentials of all bill connects across all cloud vendors
+//
+// OpenAPI documentation:
+//
+// Validates the credentials stored for all cloud vendors.
 func (c *Client) FinopsOnboardingBillConnectValidate(ctx context.Context, orgId int, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingBillConnectValidateRequest(c.Server, orgId)
 	if err != nil {
@@ -1375,6 +1775,17 @@ func (c *Client) FinopsOnboardingBillConnectValidate(ctx context.Context, orgId 
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingProcessingHistoryShow Get enterprise bill processing details
+//
+// OpenAPI documentation:
+//
+// Returns the ordered processing stages, customer-safe errors, and warnings for the selected enterprise bill month execution.
+//
+// Only stages applicable to that execution are returned. Loading Bill Month Data is included when the execution loads or normalizes bill data and is omitted for reprocessing that starts at currency conversion. Currency conversion is omitted when confirmed unnecessary.
+//
+// An inProgress stage identifies the next expected work and does not necessarily mean a worker is running. Warnings do not prevent a stage from completing. Finishing Up completes only when the processing request or importer execution has completed.
+//
+// This operation is read-only and is available only to enterprise organizations without the Billing capability.
 func (c *Client) FinopsOnboardingProcessingHistoryShow(ctx context.Context, orgId int, billConnectId string, billMonth string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingProcessingHistoryShowRequest(c.Server, orgId, billConnectId, billMonth)
 	if err != nil {
@@ -1387,6 +1798,11 @@ func (c *Client) FinopsOnboardingProcessingHistoryShow(ctx context.Context, orgI
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingProcessingHistoryIndex List enterprise bill months
+//
+// OpenAPI documentation:
+//
+// Lists enterprise bill months with their BLS processing outcomes: processing, warning, error, or completed. Clear skipToken when changing filters or sorting so a new search is performed.
 func (c *Client) FinopsOnboardingProcessingHistoryIndex(ctx context.Context, orgId int, params *FinopsOnboardingProcessingHistoryIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingProcessingHistoryIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -1399,6 +1815,11 @@ func (c *Client) FinopsOnboardingProcessingHistoryIndex(ctx context.Context, org
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingProcessingHistoryReprocessWithBody Reprocess one or more enterprise bill months
+//
+// OpenAPI documentation:
+//
+// Reprocess enterprise bill months
 func (c *Client) FinopsOnboardingProcessingHistoryReprocessWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingProcessingHistoryReprocessRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1411,6 +1832,11 @@ func (c *Client) FinopsOnboardingProcessingHistoryReprocessWithBody(ctx context.
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingProcessingHistoryReprocess Reprocess one or more enterprise bill months
+//
+// OpenAPI documentation:
+//
+// Reprocess enterprise bill months
 func (c *Client) FinopsOnboardingProcessingHistoryReprocess(ctx context.Context, orgId int, body FinopsOnboardingProcessingHistoryReprocessJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingProcessingHistoryReprocessRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1423,6 +1849,11 @@ func (c *Client) FinopsOnboardingProcessingHistoryReprocess(ctx context.Context,
 	return c.Client.Do(req)
 }
 
+// FinopsOnboardingProcessingHistoryDownload Download enterprise bill months in CSV
+//
+// OpenAPI documentation:
+//
+// Download enterprise bill months in CSV format. Currently only CSV format is supported.
 func (c *Client) FinopsOnboardingProcessingHistoryDownload(ctx context.Context, orgId int, params *FinopsOnboardingProcessingHistoryDownloadParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsOnboardingProcessingHistoryDownloadRequest(c.Server, orgId, params)
 	if err != nil {
@@ -1436,6 +1867,12 @@ func (c *Client) FinopsOnboardingProcessingHistoryDownload(ctx context.Context, 
 }
 
 // NewFinopsOnboardingBillConnectIndexRequest generates requests for FinopsOnboardingBillConnectIndex
+//
+// # NewFinopsOnboardingBillConnectIndexRequest Index all bill connects
+//
+// OpenAPI documentation:
+//
+// Returns the list of all bill connects across all cloud vendors.
 func NewFinopsOnboardingBillConnectIndexRequest(server string, orgId int) (*http.Request, error) {
 	var err error
 
@@ -1470,6 +1907,17 @@ func NewFinopsOnboardingBillConnectIndexRequest(server string, orgId int) (*http
 }
 
 // NewFinopsOnboardingBillConnectAWSCreateIAMRoleRequest calls the generic FinopsOnboardingBillConnectAWSCreateIAMRole builder with application/json body
+//
+// # NewFinopsOnboardingBillConnectAWSCreateIAMRoleRequest Creates an AWS bill connect using the IAM Role-based authorization method
+//
+// OpenAPI documentation:
+//
+// Creates an AWS bill connect using the IAM Role-based authorization method, users should set up
+//
+//	cross-account roles which allows to grant Flexera access to their account in a defined and constrained way.
+//
+// See here to set up
+// [cross-account roles](https://docs.flexera.com/flexera/EN/Administration/BillConnectConfigsAWS.htm#cloudsettings_2940581292_1190117)
 func NewFinopsOnboardingBillConnectAWSCreateIAMRoleRequest(server string, orgId int, body FinopsOnboardingBillConnectAWSCreateIAMRoleJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -1481,6 +1929,17 @@ func NewFinopsOnboardingBillConnectAWSCreateIAMRoleRequest(server string, orgId 
 }
 
 // NewFinopsOnboardingBillConnectAWSCreateIAMRoleRequestWithBody generates requests for FinopsOnboardingBillConnectAWSCreateIAMRole with any type of body
+//
+// # NewFinopsOnboardingBillConnectAWSCreateIAMRoleRequestWithBody Creates an AWS bill connect using the IAM Role-based authorization method
+//
+// OpenAPI documentation:
+//
+// Creates an AWS bill connect using the IAM Role-based authorization method, users should set up
+//
+//	cross-account roles which allows to grant Flexera access to their account in a defined and constrained way.
+//
+// See here to set up
+// [cross-account roles](https://docs.flexera.com/flexera/EN/Administration/BillConnectConfigsAWS.htm#cloudsettings_2940581292_1190117)
 func NewFinopsOnboardingBillConnectAWSCreateIAMRoleRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1517,6 +1976,12 @@ func NewFinopsOnboardingBillConnectAWSCreateIAMRoleRequestWithBody(server string
 }
 
 // NewFinopsOnboardingBillConnectAWSUpdateIAMRoleRequest calls the generic FinopsOnboardingBillConnectAWSUpdateIAMRole builder with application/json body
+//
+// # NewFinopsOnboardingBillConnectAWSUpdateIAMRoleRequest Update an AWS bill connect that was created using AWS IAM Role-based create method
+//
+// OpenAPI documentation:
+//
+// Updates an AWS bill connect that was created using the AWS IAM Role-based create method.
 func NewFinopsOnboardingBillConnectAWSUpdateIAMRoleRequest(server string, orgId int, id string, body FinopsOnboardingBillConnectAWSUpdateIAMRoleJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -1528,6 +1993,12 @@ func NewFinopsOnboardingBillConnectAWSUpdateIAMRoleRequest(server string, orgId 
 }
 
 // NewFinopsOnboardingBillConnectAWSUpdateIAMRoleRequestWithBody generates requests for FinopsOnboardingBillConnectAWSUpdateIAMRole with any type of body
+//
+// # NewFinopsOnboardingBillConnectAWSUpdateIAMRoleRequestWithBody Update an AWS bill connect that was created using AWS IAM Role-based create method
+//
+// OpenAPI documentation:
+//
+// Updates an AWS bill connect that was created using the AWS IAM Role-based create method.
 func NewFinopsOnboardingBillConnectAWSUpdateIAMRoleRequestWithBody(server string, orgId int, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1571,6 +2042,15 @@ func NewFinopsOnboardingBillConnectAWSUpdateIAMRoleRequestWithBody(server string
 }
 
 // NewFinopsOnboardingBillConnectAWSCreateIAMUserRequest calls the generic FinopsOnboardingBillConnectAWSCreateIAMUser builder with application/json body
+//
+// # NewFinopsOnboardingBillConnectAWSCreateIAMUserRequest Create an AWS bill connect using legacy IAM User-based authorization method
+//
+// OpenAPI documentation:
+//
+// Creates an AWS bill connect using the legacy IAM User-based authorization method.
+//
+// See here to configure
+// [IAM user](https://docs.flexera.com/flexera/EN/Administration/BillConnectConfigsAWS.htm#cloudsettings_2940581292_1190159)
 func NewFinopsOnboardingBillConnectAWSCreateIAMUserRequest(server string, orgId int, body FinopsOnboardingBillConnectAWSCreateIAMUserJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -1582,6 +2062,15 @@ func NewFinopsOnboardingBillConnectAWSCreateIAMUserRequest(server string, orgId 
 }
 
 // NewFinopsOnboardingBillConnectAWSCreateIAMUserRequestWithBody generates requests for FinopsOnboardingBillConnectAWSCreateIAMUser with any type of body
+//
+// # NewFinopsOnboardingBillConnectAWSCreateIAMUserRequestWithBody Create an AWS bill connect using legacy IAM User-based authorization method
+//
+// OpenAPI documentation:
+//
+// Creates an AWS bill connect using the legacy IAM User-based authorization method.
+//
+// See here to configure
+// [IAM user](https://docs.flexera.com/flexera/EN/Administration/BillConnectConfigsAWS.htm#cloudsettings_2940581292_1190159)
 func NewFinopsOnboardingBillConnectAWSCreateIAMUserRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1618,6 +2107,12 @@ func NewFinopsOnboardingBillConnectAWSCreateIAMUserRequestWithBody(server string
 }
 
 // NewFinopsOnboardingBillConnectAWSUpdateIAMUserRequest calls the generic FinopsOnboardingBillConnectAWSUpdateIAMUser builder with application/json body
+//
+// # NewFinopsOnboardingBillConnectAWSUpdateIAMUserRequest Update an AWS bill connect that was created using legacy AWS IAM User-based create method
+//
+// OpenAPI documentation:
+//
+// Modifies an existing AWS bill connect that was created using legacy AWS IAM User-based create method.
 func NewFinopsOnboardingBillConnectAWSUpdateIAMUserRequest(server string, orgId int, id string, body FinopsOnboardingBillConnectAWSUpdateIAMUserJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -1629,6 +2124,12 @@ func NewFinopsOnboardingBillConnectAWSUpdateIAMUserRequest(server string, orgId 
 }
 
 // NewFinopsOnboardingBillConnectAWSUpdateIAMUserRequestWithBody generates requests for FinopsOnboardingBillConnectAWSUpdateIAMUser with any type of body
+//
+// # NewFinopsOnboardingBillConnectAWSUpdateIAMUserRequestWithBody Update an AWS bill connect that was created using legacy AWS IAM User-based create method
+//
+// OpenAPI documentation:
+//
+// Modifies an existing AWS bill connect that was created using legacy AWS IAM User-based create method.
 func NewFinopsOnboardingBillConnectAWSUpdateIAMUserRequestWithBody(server string, orgId int, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1672,6 +2173,12 @@ func NewFinopsOnboardingBillConnectAWSUpdateIAMUserRequestWithBody(server string
 }
 
 // NewFinopsOnboardingBillConnectAWSDeleteRequest generates requests for FinopsOnboardingBillConnectAWSDelete
+//
+// # NewFinopsOnboardingBillConnectAWSDeleteRequest Delete an AWS bill connect
+//
+// OpenAPI documentation:
+//
+// Removes an AWS bill connect associated with a given bill connect ID.
 func NewFinopsOnboardingBillConnectAWSDeleteRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -1713,6 +2220,12 @@ func NewFinopsOnboardingBillConnectAWSDeleteRequest(server string, orgId int, id
 }
 
 // NewFinopsOnboardingBillConnectAWSShowRequest generates requests for FinopsOnboardingBillConnectAWSShow
+//
+// # NewFinopsOnboardingBillConnectAWSShowRequest Show an AWS bill connect
+//
+// OpenAPI documentation:
+//
+// Shows the details of an AWS bill connect associated with a given bill connect ID.
 func NewFinopsOnboardingBillConnectAWSShowRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -1754,6 +2267,12 @@ func NewFinopsOnboardingBillConnectAWSShowRequest(server string, orgId int, id s
 }
 
 // NewFinopsOnboardingBillConnectAWSValidateRequest generates requests for FinopsOnboardingBillConnectAWSValidate
+//
+// # NewFinopsOnboardingBillConnectAWSValidateRequest Validate credentials stored for AWS Bill Connect
+//
+// OpenAPI documentation:
+//
+// Validates the credentials stored for an AWS Bill Connect.
 func NewFinopsOnboardingBillConnectAWSValidateRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -1795,6 +2314,12 @@ func NewFinopsOnboardingBillConnectAWSValidateRequest(server string, orgId int, 
 }
 
 // NewFinopsOnboardingBillConnectAzureCSPCreateRequest calls the generic FinopsOnboardingBillConnectAzureCSPCreate builder with application/json body
+//
+// # NewFinopsOnboardingBillConnectAzureCSPCreateRequest Create an Azure CSP bill connect
+//
+// OpenAPI documentation:
+//
+// Creates an Azure CSP bill connect using the provided credentials.
 func NewFinopsOnboardingBillConnectAzureCSPCreateRequest(server string, orgId int, body FinopsOnboardingBillConnectAzureCSPCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -1806,6 +2331,12 @@ func NewFinopsOnboardingBillConnectAzureCSPCreateRequest(server string, orgId in
 }
 
 // NewFinopsOnboardingBillConnectAzureCSPCreateRequestWithBody generates requests for FinopsOnboardingBillConnectAzureCSPCreate with any type of body
+//
+// # NewFinopsOnboardingBillConnectAzureCSPCreateRequestWithBody Create an Azure CSP bill connect
+//
+// OpenAPI documentation:
+//
+// Creates an Azure CSP bill connect using the provided credentials.
 func NewFinopsOnboardingBillConnectAzureCSPCreateRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1842,6 +2373,16 @@ func NewFinopsOnboardingBillConnectAzureCSPCreateRequestWithBody(server string, 
 }
 
 // NewFinopsOnboardingBillConnectAzureCSPDeleteRequest generates requests for FinopsOnboardingBillConnectAzureCSPDelete
+//
+// # NewFinopsOnboardingBillConnectAzureCSPDeleteRequest Delete an Azure CSP bill connect
+//
+// OpenAPI documentation:
+//
+// Deletes an Azure CSP bill connect associated with a given bill connect ID.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func NewFinopsOnboardingBillConnectAzureCSPDeleteRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -1883,6 +2424,12 @@ func NewFinopsOnboardingBillConnectAzureCSPDeleteRequest(server string, orgId in
 }
 
 // NewFinopsOnboardingBillConnectAzureCSPShowRequest generates requests for FinopsOnboardingBillConnectAzureCSPShow
+//
+// # NewFinopsOnboardingBillConnectAzureCSPShowRequest Show an Azure CSP bill connect
+//
+// OpenAPI documentation:
+//
+// Shows the details of an Azure CSP bill connect associated with a given bill connect ID.
 func NewFinopsOnboardingBillConnectAzureCSPShowRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -1924,6 +2471,16 @@ func NewFinopsOnboardingBillConnectAzureCSPShowRequest(server string, orgId int,
 }
 
 // NewFinopsOnboardingBillConnectAzureCSPUpdateRequest calls the generic FinopsOnboardingBillConnectAzureCSPUpdate builder with application/json body
+//
+// # NewFinopsOnboardingBillConnectAzureCSPUpdateRequest Update an Azure CSP bill connect
+//
+// OpenAPI documentation:
+//
+// Updates an Azure CSP bill connect using the provided credentials.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func NewFinopsOnboardingBillConnectAzureCSPUpdateRequest(server string, orgId int, id string, body FinopsOnboardingBillConnectAzureCSPUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -1935,6 +2492,16 @@ func NewFinopsOnboardingBillConnectAzureCSPUpdateRequest(server string, orgId in
 }
 
 // NewFinopsOnboardingBillConnectAzureCSPUpdateRequestWithBody generates requests for FinopsOnboardingBillConnectAzureCSPUpdate with any type of body
+//
+// # NewFinopsOnboardingBillConnectAzureCSPUpdateRequestWithBody Update an Azure CSP bill connect
+//
+// OpenAPI documentation:
+//
+// Updates an Azure CSP bill connect using the provided credentials.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func NewFinopsOnboardingBillConnectAzureCSPUpdateRequestWithBody(server string, orgId int, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1978,6 +2545,12 @@ func NewFinopsOnboardingBillConnectAzureCSPUpdateRequestWithBody(server string, 
 }
 
 // NewFinopsOnboardingBillConnectAzureCSPValidateRequest generates requests for FinopsOnboardingBillConnectAzureCSPValidate
+//
+// # NewFinopsOnboardingBillConnectAzureCSPValidateRequest Validate the credentials stored for an Azure CSP bill connect
+//
+// OpenAPI documentation:
+//
+// Validates the credentials stored for an Azure CSP bill connect associated with the provided bill connect ID.
 func NewFinopsOnboardingBillConnectAzureCSPValidateRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -2019,6 +2592,12 @@ func NewFinopsOnboardingBillConnectAzureCSPValidateRequest(server string, orgId 
 }
 
 // NewFinopsOnboardingBillConnectAzureEAManagementCreateRequest calls the generic FinopsOnboardingBillConnectAzureEAManagementCreate builder with application/json body
+//
+// # NewFinopsOnboardingBillConnectAzureEAManagementCreateRequest Create an Azure EA (Enterprise Agreement) Management bill connect
+//
+// OpenAPI documentation:
+//
+// Creates an Azure EA (Enterprise Agreement) Management bill connect using the provided SPN (Service Principal Name) Credentials.
 func NewFinopsOnboardingBillConnectAzureEAManagementCreateRequest(server string, orgId int, body FinopsOnboardingBillConnectAzureEAManagementCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2030,6 +2609,12 @@ func NewFinopsOnboardingBillConnectAzureEAManagementCreateRequest(server string,
 }
 
 // NewFinopsOnboardingBillConnectAzureEAManagementCreateRequestWithBody generates requests for FinopsOnboardingBillConnectAzureEAManagementCreate with any type of body
+//
+// # NewFinopsOnboardingBillConnectAzureEAManagementCreateRequestWithBody Create an Azure EA (Enterprise Agreement) Management bill connect
+//
+// OpenAPI documentation:
+//
+// Creates an Azure EA (Enterprise Agreement) Management bill connect using the provided SPN (Service Principal Name) Credentials.
 func NewFinopsOnboardingBillConnectAzureEAManagementCreateRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2066,6 +2651,16 @@ func NewFinopsOnboardingBillConnectAzureEAManagementCreateRequestWithBody(server
 }
 
 // NewFinopsOnboardingBillConnectAzureEAManagementDeleteRequest generates requests for FinopsOnboardingBillConnectAzureEAManagementDelete
+//
+// # NewFinopsOnboardingBillConnectAzureEAManagementDeleteRequest Delete an Azure EA (Enterprise Agreement) Management bill connect
+//
+// OpenAPI documentation:
+//
+// Removes an Azure EA (Enterprise Agreement) Management bill connect associated with a given bill connect ID.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func NewFinopsOnboardingBillConnectAzureEAManagementDeleteRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -2107,6 +2702,12 @@ func NewFinopsOnboardingBillConnectAzureEAManagementDeleteRequest(server string,
 }
 
 // NewFinopsOnboardingBillConnectAzureEAManagementShowRequest generates requests for FinopsOnboardingBillConnectAzureEAManagementShow
+//
+// # NewFinopsOnboardingBillConnectAzureEAManagementShowRequest Show an Azure EA (Enterprise Agreement) Management bill connect
+//
+// OpenAPI documentation:
+//
+// Shows the details of an Azure EA (Enterprise Agreement) Management bill connect associated with a given bill connect ID.
 func NewFinopsOnboardingBillConnectAzureEAManagementShowRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -2148,6 +2749,16 @@ func NewFinopsOnboardingBillConnectAzureEAManagementShowRequest(server string, o
 }
 
 // NewFinopsOnboardingBillConnectAzureEAManagementUpdateRequest calls the generic FinopsOnboardingBillConnectAzureEAManagementUpdate builder with application/json body
+//
+// # NewFinopsOnboardingBillConnectAzureEAManagementUpdateRequest Update an Azure EA (Enterprise Agreement) Management bill connect
+//
+// OpenAPI documentation:
+//
+// Modifies an existing Azure EA (Enterprise Agreement) Management bill connect associated with a given bill connect ID.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func NewFinopsOnboardingBillConnectAzureEAManagementUpdateRequest(server string, orgId int, id string, body FinopsOnboardingBillConnectAzureEAManagementUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2159,6 +2770,16 @@ func NewFinopsOnboardingBillConnectAzureEAManagementUpdateRequest(server string,
 }
 
 // NewFinopsOnboardingBillConnectAzureEAManagementUpdateRequestWithBody generates requests for FinopsOnboardingBillConnectAzureEAManagementUpdate with any type of body
+//
+// # NewFinopsOnboardingBillConnectAzureEAManagementUpdateRequestWithBody Update an Azure EA (Enterprise Agreement) Management bill connect
+//
+// OpenAPI documentation:
+//
+// Modifies an existing Azure EA (Enterprise Agreement) Management bill connect associated with a given bill connect ID.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func NewFinopsOnboardingBillConnectAzureEAManagementUpdateRequestWithBody(server string, orgId int, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2202,6 +2823,12 @@ func NewFinopsOnboardingBillConnectAzureEAManagementUpdateRequestWithBody(server
 }
 
 // NewFinopsOnboardingBillConnectAzureEAManagementValidateRequest generates requests for FinopsOnboardingBillConnectAzureEAManagementValidate
+//
+// # NewFinopsOnboardingBillConnectAzureEAManagementValidateRequest Validate the credentials stored for an Azure EA (Enterprise Agreement) Management bill connect
+//
+// OpenAPI documentation:
+//
+// Validates the credentials stored for an Azure EA (Enterprise Agreement) Management bill connect associated with the provided bill connect ID.
 func NewFinopsOnboardingBillConnectAzureEAManagementValidateRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -2243,6 +2870,12 @@ func NewFinopsOnboardingBillConnectAzureEAManagementValidateRequest(server strin
 }
 
 // NewFinopsOnboardingBillConnectAzureMCACreateMcaBillConnectRequest calls the generic FinopsOnboardingBillConnectAzureMCACreateMcaBillConnect builder with application/json body
+//
+// # NewFinopsOnboardingBillConnectAzureMCACreateMcaBillConnectRequest Create an Azure MCA bill connect
+//
+// OpenAPI documentation:
+//
+// Creates an Azure MCA bill connect using the provided credentials.
 func NewFinopsOnboardingBillConnectAzureMCACreateMcaBillConnectRequest(server string, orgId int, body FinopsOnboardingBillConnectAzureMCACreateMcaBillConnectJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2254,6 +2887,12 @@ func NewFinopsOnboardingBillConnectAzureMCACreateMcaBillConnectRequest(server st
 }
 
 // NewFinopsOnboardingBillConnectAzureMCACreateMcaBillConnectRequestWithBody generates requests for FinopsOnboardingBillConnectAzureMCACreateMcaBillConnect with any type of body
+//
+// # NewFinopsOnboardingBillConnectAzureMCACreateMcaBillConnectRequestWithBody Create an Azure MCA bill connect
+//
+// OpenAPI documentation:
+//
+// Creates an Azure MCA bill connect using the provided credentials.
 func NewFinopsOnboardingBillConnectAzureMCACreateMcaBillConnectRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2290,6 +2929,16 @@ func NewFinopsOnboardingBillConnectAzureMCACreateMcaBillConnectRequestWithBody(s
 }
 
 // NewFinopsOnboardingBillConnectAzureMCADeleteRequest generates requests for FinopsOnboardingBillConnectAzureMCADelete
+//
+// # NewFinopsOnboardingBillConnectAzureMCADeleteRequest Delete an Azure MCA bill connect
+//
+// OpenAPI documentation:
+//
+// Removes an Azure MCA bill connect associated with a given bill connect ID.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func NewFinopsOnboardingBillConnectAzureMCADeleteRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -2331,6 +2980,12 @@ func NewFinopsOnboardingBillConnectAzureMCADeleteRequest(server string, orgId in
 }
 
 // NewFinopsOnboardingBillConnectAzureMCAShowRequest generates requests for FinopsOnboardingBillConnectAzureMCAShow
+//
+// # NewFinopsOnboardingBillConnectAzureMCAShowRequest Show an Azure MCA bill connect
+//
+// OpenAPI documentation:
+//
+// Shows the details of an Azure MCA bill connect associated with a given bill connect ID.
 func NewFinopsOnboardingBillConnectAzureMCAShowRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -2372,6 +3027,16 @@ func NewFinopsOnboardingBillConnectAzureMCAShowRequest(server string, orgId int,
 }
 
 // NewFinopsOnboardingBillConnectAzureMCAUpdateMcaBillConnectRequest calls the generic FinopsOnboardingBillConnectAzureMCAUpdateMcaBillConnect builder with application/json body
+//
+// # NewFinopsOnboardingBillConnectAzureMCAUpdateMcaBillConnectRequest Update an Azure MCA bill connect
+//
+// OpenAPI documentation:
+//
+// Modifies an existing Azure MCA bill connect associated with a given bill connect ID.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func NewFinopsOnboardingBillConnectAzureMCAUpdateMcaBillConnectRequest(server string, orgId int, id string, body FinopsOnboardingBillConnectAzureMCAUpdateMcaBillConnectJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2383,6 +3048,16 @@ func NewFinopsOnboardingBillConnectAzureMCAUpdateMcaBillConnectRequest(server st
 }
 
 // NewFinopsOnboardingBillConnectAzureMCAUpdateMcaBillConnectRequestWithBody generates requests for FinopsOnboardingBillConnectAzureMCAUpdateMcaBillConnect with any type of body
+//
+// # NewFinopsOnboardingBillConnectAzureMCAUpdateMcaBillConnectRequestWithBody Update an Azure MCA bill connect
+//
+// OpenAPI documentation:
+//
+// Modifies an existing Azure MCA bill connect associated with a given bill connect ID.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func NewFinopsOnboardingBillConnectAzureMCAUpdateMcaBillConnectRequestWithBody(server string, orgId int, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2426,6 +3101,12 @@ func NewFinopsOnboardingBillConnectAzureMCAUpdateMcaBillConnectRequestWithBody(s
 }
 
 // NewFinopsOnboardingBillConnectAzureMCAValidateRequest generates requests for FinopsOnboardingBillConnectAzureMCAValidate
+//
+// # NewFinopsOnboardingBillConnectAzureMCAValidateRequest Validate the credentials stored for an Azure MCA bill connect
+//
+// OpenAPI documentation:
+//
+// Validates the credentials stored for an Azure MCA bill connect associated with the provided bill connect ID.
 func NewFinopsOnboardingBillConnectAzureMCAValidateRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -2467,6 +3148,12 @@ func NewFinopsOnboardingBillConnectAzureMCAValidateRequest(server string, orgId 
 }
 
 // NewFinopsOnboardingBillConnectCommonBillIngestionCreateRequest calls the generic FinopsOnboardingBillConnectCommonBillIngestionCreate builder with application/json body
+//
+// # NewFinopsOnboardingBillConnectCommonBillIngestionCreateRequest Create a CBI bill connect
+//
+// OpenAPI documentation:
+//
+// Creates a CBI(Common Bill Ingest) Bill Connect.
 func NewFinopsOnboardingBillConnectCommonBillIngestionCreateRequest(server string, orgId int, body FinopsOnboardingBillConnectCommonBillIngestionCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2478,6 +3165,12 @@ func NewFinopsOnboardingBillConnectCommonBillIngestionCreateRequest(server strin
 }
 
 // NewFinopsOnboardingBillConnectCommonBillIngestionCreateRequestWithBody generates requests for FinopsOnboardingBillConnectCommonBillIngestionCreate with any type of body
+//
+// # NewFinopsOnboardingBillConnectCommonBillIngestionCreateRequestWithBody Create a CBI bill connect
+//
+// OpenAPI documentation:
+//
+// Creates a CBI(Common Bill Ingest) Bill Connect.
 func NewFinopsOnboardingBillConnectCommonBillIngestionCreateRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2514,6 +3207,14 @@ func NewFinopsOnboardingBillConnectCommonBillIngestionCreateRequestWithBody(serv
 }
 
 // NewFinopsOnboardingBillConnectCommonBillIngestionDeleteRequest generates requests for FinopsOnboardingBillConnectCommonBillIngestionDelete
+//
+// # NewFinopsOnboardingBillConnectCommonBillIngestionDeleteRequest Delete a CBI bill connect
+//
+// OpenAPI documentation:
+//
+// Removes a CBI bill connect associated with a given bill connect ID; you will no longer be able to
+//
+//	use it to upload bills (but bills uploaded so far remain in the system).
 func NewFinopsOnboardingBillConnectCommonBillIngestionDeleteRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -2555,6 +3256,12 @@ func NewFinopsOnboardingBillConnectCommonBillIngestionDeleteRequest(server strin
 }
 
 // NewFinopsOnboardingBillConnectCommonBillIngestionShowRequest generates requests for FinopsOnboardingBillConnectCommonBillIngestionShow
+//
+// # NewFinopsOnboardingBillConnectCommonBillIngestionShowRequest Show an CBI bill connect
+//
+// OpenAPI documentation:
+//
+// Shows the details of a CBI bill connect associated with a given bill connect ID.
 func NewFinopsOnboardingBillConnectCommonBillIngestionShowRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -2596,6 +3303,12 @@ func NewFinopsOnboardingBillConnectCommonBillIngestionShowRequest(server string,
 }
 
 // NewFinopsOnboardingBillConnectCommonBillIngestionUpdateRequest calls the generic FinopsOnboardingBillConnectCommonBillIngestionUpdate builder with application/json body
+//
+// # NewFinopsOnboardingBillConnectCommonBillIngestionUpdateRequest Update a CBI bill connect
+//
+// OpenAPI documentation:
+//
+// Modifies an existing CBI bill connect associated with a given bill connect ID, e.g. to change the name.
 func NewFinopsOnboardingBillConnectCommonBillIngestionUpdateRequest(server string, orgId int, id string, body FinopsOnboardingBillConnectCommonBillIngestionUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2607,6 +3320,12 @@ func NewFinopsOnboardingBillConnectCommonBillIngestionUpdateRequest(server strin
 }
 
 // NewFinopsOnboardingBillConnectCommonBillIngestionUpdateRequestWithBody generates requests for FinopsOnboardingBillConnectCommonBillIngestionUpdate with any type of body
+//
+// # NewFinopsOnboardingBillConnectCommonBillIngestionUpdateRequestWithBody Update a CBI bill connect
+//
+// OpenAPI documentation:
+//
+// Modifies an existing CBI bill connect associated with a given bill connect ID, e.g. to change the name.
 func NewFinopsOnboardingBillConnectCommonBillIngestionUpdateRequestWithBody(server string, orgId int, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2650,6 +3369,12 @@ func NewFinopsOnboardingBillConnectCommonBillIngestionUpdateRequestWithBody(serv
 }
 
 // NewFinopsOnboardingBillConnectCommonBillIngestionValidateRequest generates requests for FinopsOnboardingBillConnectCommonBillIngestionValidate
+//
+// # NewFinopsOnboardingBillConnectCommonBillIngestionValidateRequest Validate the credentials stored for an cbi bill connect
+//
+// OpenAPI documentation:
+//
+// Validates the credentials stored for a CBI bill connect.
 func NewFinopsOnboardingBillConnectCommonBillIngestionValidateRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -2691,6 +3416,12 @@ func NewFinopsOnboardingBillConnectCommonBillIngestionValidateRequest(server str
 }
 
 // NewFinopsOnboardingBillConnectDatabricksCreateRequest calls the generic FinopsOnboardingBillConnectDatabricksCreate builder with application/json body
+//
+// # NewFinopsOnboardingBillConnectDatabricksCreateRequest Create a Databricks bill connect
+//
+// OpenAPI documentation:
+//
+// Creates a new Databricks bill connect using Account API credentials.
 func NewFinopsOnboardingBillConnectDatabricksCreateRequest(server string, orgId int, body FinopsOnboardingBillConnectDatabricksCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2702,6 +3433,12 @@ func NewFinopsOnboardingBillConnectDatabricksCreateRequest(server string, orgId 
 }
 
 // NewFinopsOnboardingBillConnectDatabricksCreateRequestWithBody generates requests for FinopsOnboardingBillConnectDatabricksCreate with any type of body
+//
+// # NewFinopsOnboardingBillConnectDatabricksCreateRequestWithBody Create a Databricks bill connect
+//
+// OpenAPI documentation:
+//
+// Creates a new Databricks bill connect using Account API credentials.
 func NewFinopsOnboardingBillConnectDatabricksCreateRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2738,6 +3475,16 @@ func NewFinopsOnboardingBillConnectDatabricksCreateRequestWithBody(server string
 }
 
 // NewFinopsOnboardingBillConnectDatabricksDeleteRequest generates requests for FinopsOnboardingBillConnectDatabricksDelete
+//
+// # NewFinopsOnboardingBillConnectDatabricksDeleteRequest Delete a Databricks bill connect
+//
+// OpenAPI documentation:
+//
+// Deletes a Databricks bill connect.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func NewFinopsOnboardingBillConnectDatabricksDeleteRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -2779,6 +3526,12 @@ func NewFinopsOnboardingBillConnectDatabricksDeleteRequest(server string, orgId 
 }
 
 // NewFinopsOnboardingBillConnectDatabricksShowRequest generates requests for FinopsOnboardingBillConnectDatabricksShow
+//
+// # NewFinopsOnboardingBillConnectDatabricksShowRequest Show a Databricks bill connect
+//
+// OpenAPI documentation:
+//
+// Shows the details of a Databricks bill connect associated with a given bill connect ID.
 func NewFinopsOnboardingBillConnectDatabricksShowRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -2820,6 +3573,16 @@ func NewFinopsOnboardingBillConnectDatabricksShowRequest(server string, orgId in
 }
 
 // NewFinopsOnboardingBillConnectDatabricksUpdateRequest calls the generic FinopsOnboardingBillConnectDatabricksUpdate builder with application/json body
+//
+// # NewFinopsOnboardingBillConnectDatabricksUpdateRequest Update a Databricks bill connect
+//
+// OpenAPI documentation:
+//
+// Updates an existing Databricks bill connect.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func NewFinopsOnboardingBillConnectDatabricksUpdateRequest(server string, orgId int, id string, body FinopsOnboardingBillConnectDatabricksUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2831,6 +3594,16 @@ func NewFinopsOnboardingBillConnectDatabricksUpdateRequest(server string, orgId 
 }
 
 // NewFinopsOnboardingBillConnectDatabricksUpdateRequestWithBody generates requests for FinopsOnboardingBillConnectDatabricksUpdate with any type of body
+//
+// # NewFinopsOnboardingBillConnectDatabricksUpdateRequestWithBody Update a Databricks bill connect
+//
+// OpenAPI documentation:
+//
+// Updates an existing Databricks bill connect.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func NewFinopsOnboardingBillConnectDatabricksUpdateRequestWithBody(server string, orgId int, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2874,6 +3647,12 @@ func NewFinopsOnboardingBillConnectDatabricksUpdateRequestWithBody(server string
 }
 
 // NewFinopsOnboardingBillConnectDatabricksValidateRequest generates requests for FinopsOnboardingBillConnectDatabricksValidate
+//
+// # NewFinopsOnboardingBillConnectDatabricksValidateRequest Validate a Databricks bill connect
+//
+// OpenAPI documentation:
+//
+// Validates the credentials of a Databricks bill connect.
 func NewFinopsOnboardingBillConnectDatabricksValidateRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -2915,6 +3694,12 @@ func NewFinopsOnboardingBillConnectDatabricksValidateRequest(server string, orgI
 }
 
 // NewFinopsOnboardingBillConnectGCPCreateRequest calls the generic FinopsOnboardingBillConnectGCPCreate builder with application/json body
+//
+// # NewFinopsOnboardingBillConnectGCPCreateRequest Create a GCP bill connect
+//
+// OpenAPI documentation:
+//
+// Creates a GCP bill connect.
 func NewFinopsOnboardingBillConnectGCPCreateRequest(server string, orgId int, body FinopsOnboardingBillConnectGCPCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2926,6 +3711,12 @@ func NewFinopsOnboardingBillConnectGCPCreateRequest(server string, orgId int, bo
 }
 
 // NewFinopsOnboardingBillConnectGCPCreateRequestWithBody generates requests for FinopsOnboardingBillConnectGCPCreate with any type of body
+//
+// # NewFinopsOnboardingBillConnectGCPCreateRequestWithBody Create a GCP bill connect
+//
+// OpenAPI documentation:
+//
+// Creates a GCP bill connect.
 func NewFinopsOnboardingBillConnectGCPCreateRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2962,6 +3753,16 @@ func NewFinopsOnboardingBillConnectGCPCreateRequestWithBody(server string, orgId
 }
 
 // NewFinopsOnboardingBillConnectGCPDeleteRequest generates requests for FinopsOnboardingBillConnectGCPDelete
+//
+// # NewFinopsOnboardingBillConnectGCPDeleteRequest Delete a GCP bill connect
+//
+// OpenAPI documentation:
+//
+// Removes a GCP bill connect associated with a given bill connect ID.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func NewFinopsOnboardingBillConnectGCPDeleteRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -3003,6 +3804,12 @@ func NewFinopsOnboardingBillConnectGCPDeleteRequest(server string, orgId int, id
 }
 
 // NewFinopsOnboardingBillConnectGCPShowRequest generates requests for FinopsOnboardingBillConnectGCPShow
+//
+// # NewFinopsOnboardingBillConnectGCPShowRequest Show a GCP bill connect
+//
+// OpenAPI documentation:
+//
+// Shows the details of a GCP bill connect associated with a given bill connect ID.
 func NewFinopsOnboardingBillConnectGCPShowRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -3044,6 +3851,16 @@ func NewFinopsOnboardingBillConnectGCPShowRequest(server string, orgId int, id s
 }
 
 // NewFinopsOnboardingBillConnectGCPUpdateRequest calls the generic FinopsOnboardingBillConnectGCPUpdate builder with application/json body
+//
+// # NewFinopsOnboardingBillConnectGCPUpdateRequest Update a GCP bill connect
+//
+// OpenAPI documentation:
+//
+// Modifies an existing GCP bill connect associated with a given bill connect ID.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func NewFinopsOnboardingBillConnectGCPUpdateRequest(server string, orgId int, id string, body FinopsOnboardingBillConnectGCPUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3055,6 +3872,16 @@ func NewFinopsOnboardingBillConnectGCPUpdateRequest(server string, orgId int, id
 }
 
 // NewFinopsOnboardingBillConnectGCPUpdateRequestWithBody generates requests for FinopsOnboardingBillConnectGCPUpdate with any type of body
+//
+// # NewFinopsOnboardingBillConnectGCPUpdateRequestWithBody Update a GCP bill connect
+//
+// OpenAPI documentation:
+//
+// Modifies an existing GCP bill connect associated with a given bill connect ID.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func NewFinopsOnboardingBillConnectGCPUpdateRequestWithBody(server string, orgId int, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3098,6 +3925,12 @@ func NewFinopsOnboardingBillConnectGCPUpdateRequestWithBody(server string, orgId
 }
 
 // NewFinopsOnboardingBillConnectGCPValidateRequest generates requests for FinopsOnboardingBillConnectGCPValidate
+//
+// # NewFinopsOnboardingBillConnectGCPValidateRequest Validate the credentials stored for a GCP bill connect
+//
+// OpenAPI documentation:
+//
+// Validates the credentials stored for a GCP bill connect.
 func NewFinopsOnboardingBillConnectGCPValidateRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -3139,6 +3972,12 @@ func NewFinopsOnboardingBillConnectGCPValidateRequest(server string, orgId int, 
 }
 
 // NewFinopsOnboardingBillConnectSnowflakeCreateRequest calls the generic FinopsOnboardingBillConnectSnowflakeCreate builder with application/json body
+//
+// # NewFinopsOnboardingBillConnectSnowflakeCreateRequest Create a Snowflake bill connect
+//
+// OpenAPI documentation:
+//
+// Creates a new Snowflake bill connect using Snowflake Account API credentials and a Programmatic Access Token (PAT).
 func NewFinopsOnboardingBillConnectSnowflakeCreateRequest(server string, orgId int, body FinopsOnboardingBillConnectSnowflakeCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3150,6 +3989,12 @@ func NewFinopsOnboardingBillConnectSnowflakeCreateRequest(server string, orgId i
 }
 
 // NewFinopsOnboardingBillConnectSnowflakeCreateRequestWithBody generates requests for FinopsOnboardingBillConnectSnowflakeCreate with any type of body
+//
+// # NewFinopsOnboardingBillConnectSnowflakeCreateRequestWithBody Create a Snowflake bill connect
+//
+// OpenAPI documentation:
+//
+// Creates a new Snowflake bill connect using Snowflake Account API credentials and a Programmatic Access Token (PAT).
 func NewFinopsOnboardingBillConnectSnowflakeCreateRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3186,6 +4031,16 @@ func NewFinopsOnboardingBillConnectSnowflakeCreateRequestWithBody(server string,
 }
 
 // NewFinopsOnboardingBillConnectSnowflakeDeleteRequest generates requests for FinopsOnboardingBillConnectSnowflakeDelete
+//
+// # NewFinopsOnboardingBillConnectSnowflakeDeleteRequest Delete a Snowflake bill connect
+//
+// OpenAPI documentation:
+//
+// Deletes a Snowflake bill connect.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func NewFinopsOnboardingBillConnectSnowflakeDeleteRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -3227,6 +4082,12 @@ func NewFinopsOnboardingBillConnectSnowflakeDeleteRequest(server string, orgId i
 }
 
 // NewFinopsOnboardingBillConnectSnowflakeShowRequest generates requests for FinopsOnboardingBillConnectSnowflakeShow
+//
+// # NewFinopsOnboardingBillConnectSnowflakeShowRequest Show a Snowflake bill connect
+//
+// OpenAPI documentation:
+//
+// Shows the details of a Snowflake bill connect associated with a given bill connect ID.
 func NewFinopsOnboardingBillConnectSnowflakeShowRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -3268,6 +4129,16 @@ func NewFinopsOnboardingBillConnectSnowflakeShowRequest(server string, orgId int
 }
 
 // NewFinopsOnboardingBillConnectSnowflakeUpdateRequest calls the generic FinopsOnboardingBillConnectSnowflakeUpdate builder with application/json body
+//
+// # NewFinopsOnboardingBillConnectSnowflakeUpdateRequest Update a Snowflake bill connect
+//
+// OpenAPI documentation:
+//
+// Updates an existing Snowflake bill connect.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func NewFinopsOnboardingBillConnectSnowflakeUpdateRequest(server string, orgId int, id string, body FinopsOnboardingBillConnectSnowflakeUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3279,6 +4150,16 @@ func NewFinopsOnboardingBillConnectSnowflakeUpdateRequest(server string, orgId i
 }
 
 // NewFinopsOnboardingBillConnectSnowflakeUpdateRequestWithBody generates requests for FinopsOnboardingBillConnectSnowflakeUpdate with any type of body
+//
+// # NewFinopsOnboardingBillConnectSnowflakeUpdateRequestWithBody Update a Snowflake bill connect
+//
+// OpenAPI documentation:
+//
+// Updates an existing Snowflake bill connect.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func NewFinopsOnboardingBillConnectSnowflakeUpdateRequestWithBody(server string, orgId int, id string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3322,6 +4203,12 @@ func NewFinopsOnboardingBillConnectSnowflakeUpdateRequestWithBody(server string,
 }
 
 // NewFinopsOnboardingBillConnectSnowflakeValidateRequest generates requests for FinopsOnboardingBillConnectSnowflakeValidate
+//
+// # NewFinopsOnboardingBillConnectSnowflakeValidateRequest Validate a Snowflake bill connect
+//
+// OpenAPI documentation:
+//
+// Validates the credentials of a Snowflake bill connect by verifying connectivity to the Snowflake platform.
 func NewFinopsOnboardingBillConnectSnowflakeValidateRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -3363,6 +4250,12 @@ func NewFinopsOnboardingBillConnectSnowflakeValidateRequest(server string, orgId
 }
 
 // NewFinopsOnboardingBillConnectValidateRequest generates requests for FinopsOnboardingBillConnectValidate
+//
+// # NewFinopsOnboardingBillConnectValidateRequest Validate the credentials of all bill connects across all cloud vendors
+//
+// OpenAPI documentation:
+//
+// Validates the credentials stored for all cloud vendors.
 func NewFinopsOnboardingBillConnectValidateRequest(server string, orgId int) (*http.Request, error) {
 	var err error
 
@@ -3397,6 +4290,18 @@ func NewFinopsOnboardingBillConnectValidateRequest(server string, orgId int) (*h
 }
 
 // NewFinopsOnboardingProcessingHistoryShowRequest generates requests for FinopsOnboardingProcessingHistoryShow
+//
+// # NewFinopsOnboardingProcessingHistoryShowRequest Get enterprise bill processing details
+//
+// OpenAPI documentation:
+//
+// Returns the ordered processing stages, customer-safe errors, and warnings for the selected enterprise bill month execution.
+//
+// Only stages applicable to that execution are returned. Loading Bill Month Data is included when the execution loads or normalizes bill data and is omitted for reprocessing that starts at currency conversion. Currency conversion is omitted when confirmed unnecessary.
+//
+// An inProgress stage identifies the next expected work and does not necessarily mean a worker is running. Warnings do not prevent a stage from completing. Finishing Up completes only when the processing request or importer execution has completed.
+//
+// This operation is read-only and is available only to enterprise organizations without the Billing capability.
 func NewFinopsOnboardingProcessingHistoryShowRequest(server string, orgId int, billConnectId string, billMonth string) (*http.Request, error) {
 	var err error
 
@@ -3445,6 +4350,12 @@ func NewFinopsOnboardingProcessingHistoryShowRequest(server string, orgId int, b
 }
 
 // NewFinopsOnboardingProcessingHistoryIndexRequest generates requests for FinopsOnboardingProcessingHistoryIndex
+//
+// # NewFinopsOnboardingProcessingHistoryIndexRequest List enterprise bill months
+//
+// OpenAPI documentation:
+//
+// Lists enterprise bill months with their BLS processing outcomes: processing, warning, error, or completed. Clear skipToken when changing filters or sorting so a new search is performed.
 func NewFinopsOnboardingProcessingHistoryIndexRequest(server string, orgId int, params *FinopsOnboardingProcessingHistoryIndexParams) (*http.Request, error) {
 	var err error
 
@@ -3542,6 +4453,12 @@ func NewFinopsOnboardingProcessingHistoryIndexRequest(server string, orgId int, 
 }
 
 // NewFinopsOnboardingProcessingHistoryReprocessRequest calls the generic FinopsOnboardingProcessingHistoryReprocess builder with application/json body
+//
+// # NewFinopsOnboardingProcessingHistoryReprocessRequest Reprocess one or more enterprise bill months
+//
+// OpenAPI documentation:
+//
+// Reprocess enterprise bill months
 func NewFinopsOnboardingProcessingHistoryReprocessRequest(server string, orgId int, body FinopsOnboardingProcessingHistoryReprocessJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3553,6 +4470,12 @@ func NewFinopsOnboardingProcessingHistoryReprocessRequest(server string, orgId i
 }
 
 // NewFinopsOnboardingProcessingHistoryReprocessRequestWithBody generates requests for FinopsOnboardingProcessingHistoryReprocess with any type of body
+//
+// # NewFinopsOnboardingProcessingHistoryReprocessRequestWithBody Reprocess one or more enterprise bill months
+//
+// OpenAPI documentation:
+//
+// Reprocess enterprise bill months
 func NewFinopsOnboardingProcessingHistoryReprocessRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3589,6 +4512,12 @@ func NewFinopsOnboardingProcessingHistoryReprocessRequestWithBody(server string,
 }
 
 // NewFinopsOnboardingProcessingHistoryDownloadRequest generates requests for FinopsOnboardingProcessingHistoryDownload
+//
+// # NewFinopsOnboardingProcessingHistoryDownloadRequest Download enterprise bill months in CSV
+//
+// OpenAPI documentation:
+//
+// Download enterprise bill months in CSV format. Currently only CSV format is supported.
 func NewFinopsOnboardingProcessingHistoryDownloadRequest(server string, orgId int, params *FinopsOnboardingProcessingHistoryDownloadParams) (*http.Request, error) {
 	var err error
 

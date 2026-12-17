@@ -1515,6 +1515,13 @@ type FinopsBillingSharedCostRulesUploadTelemetryMultipartRequestBody = FinopsBil
 // FinopsBillingSharedCostRulesUpdateJSONRequestBody defines body for FinopsBillingSharedCostRulesUpdate for application/json ContentType.
 type FinopsBillingSharedCostRulesUpdateJSONRequestBody = FinopsBillingUpdateRequestBody3
 
+// FinopsBillingBillingShowCustomerStatus Show billing customer status
+//
+// OpenAPI documentation:
+//
+// Returns the billing adjustment status of child organizations within the MSP org.
+//
+// `withPlans` contains the IDs of child organizations that are currently assigned to at least one active billing adjustment plan.
 func (c *Client) FinopsBillingBillingShowCustomerStatus(ctx context.Context, orgId int, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingShowCustomerStatusRequest(c.Server, orgId)
 	if err != nil {
@@ -1527,6 +1534,13 @@ func (c *Client) FinopsBillingBillingShowCustomerStatus(ctx context.Context, org
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingIndexPlans Index adjustment plans
+//
+// OpenAPI documentation:
+//
+// Lists some or all adjustment plans in the organization.
+//
+// See ShowPlan to retrieve adjustment rule details.
 func (c *Client) FinopsBillingBillingIndexPlans(ctx context.Context, orgId int, params *FinopsBillingBillingIndexPlansParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingIndexPlansRequest(c.Server, orgId, params)
 	if err != nil {
@@ -1539,6 +1553,11 @@ func (c *Client) FinopsBillingBillingIndexPlans(ctx context.Context, orgId int, 
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingCreatePlanWithBody Create an adjustment plan
+//
+// OpenAPI documentation:
+//
+// Create a new adjustment plan. An adjustment plan lets you associate multiple customers to multiple adjustment plan rules.
 func (c *Client) FinopsBillingBillingCreatePlanWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingCreatePlanRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1551,6 +1570,11 @@ func (c *Client) FinopsBillingBillingCreatePlanWithBody(ctx context.Context, org
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingCreatePlan Create an adjustment plan
+//
+// OpenAPI documentation:
+//
+// Create a new adjustment plan. An adjustment plan lets you associate multiple customers to multiple adjustment plan rules.
 func (c *Client) FinopsBillingBillingCreatePlan(ctx context.Context, orgId int, body FinopsBillingBillingCreatePlanJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingCreatePlanRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1563,6 +1587,11 @@ func (c *Client) FinopsBillingBillingCreatePlan(ctx context.Context, orgId int, 
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingDeletePlan Remove an adjustment plan
+//
+// OpenAPI documentation:
+//
+// Remove an adjustment plan.
 func (c *Client) FinopsBillingBillingDeletePlan(ctx context.Context, orgId int, id openapi_types.UUID, params *FinopsBillingBillingDeletePlanParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingDeletePlanRequest(c.Server, orgId, id, params)
 	if err != nil {
@@ -1575,6 +1604,11 @@ func (c *Client) FinopsBillingBillingDeletePlan(ctx context.Context, orgId int, 
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingShowPlan Show an adjustment plan
+//
+// OpenAPI documentation:
+//
+// Show a single adjustment plan, including its rules.
 func (c *Client) FinopsBillingBillingShowPlan(ctx context.Context, orgId int, id openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingShowPlanRequest(c.Server, orgId, id)
 	if err != nil {
@@ -1587,6 +1621,13 @@ func (c *Client) FinopsBillingBillingShowPlan(ctx context.Context, orgId int, id
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingReplacePlanWithBody Overwrite an adjustment plan
+//
+// OpenAPI documentation:
+//
+// Overwrite an adjustment plan, including the order of its rules.
+//
+// Note that omitting an optional attribute will generally reset its value.
 func (c *Client) FinopsBillingBillingReplacePlanWithBody(ctx context.Context, orgId int, id openapi_types.UUID, params *FinopsBillingBillingReplacePlanParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingReplacePlanRequestWithBody(c.Server, orgId, id, params, contentType, body)
 	if err != nil {
@@ -1599,6 +1640,13 @@ func (c *Client) FinopsBillingBillingReplacePlanWithBody(ctx context.Context, or
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingReplacePlan Overwrite an adjustment plan
+//
+// OpenAPI documentation:
+//
+// Overwrite an adjustment plan, including the order of its rules.
+//
+// Note that omitting an optional attribute will generally reset its value.
 func (c *Client) FinopsBillingBillingReplacePlan(ctx context.Context, orgId int, id openapi_types.UUID, params *FinopsBillingBillingReplacePlanParams, body FinopsBillingBillingReplacePlanJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingReplacePlanRequest(c.Server, orgId, id, params, body)
 	if err != nil {
@@ -1611,6 +1659,11 @@ func (c *Client) FinopsBillingBillingReplacePlan(ctx context.Context, orgId int,
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingIndexRules Index adjustment plan rules
+//
+// OpenAPI documentation:
+//
+// Lists some or all adjustment plan rules in an adjustment plan.
 func (c *Client) FinopsBillingBillingIndexRules(ctx context.Context, orgId int, planId openapi_types.UUID, params *FinopsBillingBillingIndexRulesParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingIndexRulesRequest(c.Server, orgId, planId, params)
 	if err != nil {
@@ -1623,6 +1676,11 @@ func (c *Client) FinopsBillingBillingIndexRules(ctx context.Context, orgId int, 
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingCreateRuleWithBody Create an adjustment plan rule
+//
+// OpenAPI documentation:
+//
+// Create an adjustment plan rule and return its unique identifier.
 func (c *Client) FinopsBillingBillingCreateRuleWithBody(ctx context.Context, orgId int, planId openapi_types.UUID, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingCreateRuleRequestWithBody(c.Server, orgId, planId, contentType, body)
 	if err != nil {
@@ -1635,6 +1693,11 @@ func (c *Client) FinopsBillingBillingCreateRuleWithBody(ctx context.Context, org
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingCreateRule Create an adjustment plan rule
+//
+// OpenAPI documentation:
+//
+// Create an adjustment plan rule and return its unique identifier.
 func (c *Client) FinopsBillingBillingCreateRule(ctx context.Context, orgId int, planId openapi_types.UUID, body FinopsBillingBillingCreateRuleJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingCreateRuleRequest(c.Server, orgId, planId, body)
 	if err != nil {
@@ -1647,6 +1710,11 @@ func (c *Client) FinopsBillingBillingCreateRule(ctx context.Context, orgId int, 
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingDeleteRule Remove an adjustment plan rule
+//
+// OpenAPI documentation:
+//
+// Remove an adjustment plan rule.
 func (c *Client) FinopsBillingBillingDeleteRule(ctx context.Context, orgId int, planId openapi_types.UUID, id openapi_types.UUID, params *FinopsBillingBillingDeleteRuleParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingDeleteRuleRequest(c.Server, orgId, planId, id, params)
 	if err != nil {
@@ -1659,6 +1727,13 @@ func (c *Client) FinopsBillingBillingDeleteRule(ctx context.Context, orgId int, 
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingReplaceRuleWithBody Overwrite an adjustment plan rule
+//
+// OpenAPI documentation:
+//
+// Overwrite an adjustment plan rule.
+//
+// Note that omitting an optional attribute will generally reset its value.
 func (c *Client) FinopsBillingBillingReplaceRuleWithBody(ctx context.Context, orgId int, planId openapi_types.UUID, id openapi_types.UUID, params *FinopsBillingBillingReplaceRuleParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingReplaceRuleRequestWithBody(c.Server, orgId, planId, id, params, contentType, body)
 	if err != nil {
@@ -1671,6 +1746,13 @@ func (c *Client) FinopsBillingBillingReplaceRuleWithBody(ctx context.Context, or
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingReplaceRule Overwrite an adjustment plan rule
+//
+// OpenAPI documentation:
+//
+// Overwrite an adjustment plan rule.
+//
+// Note that omitting an optional attribute will generally reset its value.
 func (c *Client) FinopsBillingBillingReplaceRule(ctx context.Context, orgId int, planId openapi_types.UUID, id openapi_types.UUID, params *FinopsBillingBillingReplaceRuleParams, body FinopsBillingBillingReplaceRuleJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingReplaceRuleRequest(c.Server, orgId, planId, id, params, body)
 	if err != nil {
@@ -1683,6 +1765,11 @@ func (c *Client) FinopsBillingBillingReplaceRule(ctx context.Context, orgId int,
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingIndexPostAdjustments Index adjustment rules that run after all plans
+//
+// OpenAPI documentation:
+//
+// Lists some or all adjustment rules in the organization that run after all plans
 func (c *Client) FinopsBillingBillingIndexPostAdjustments(ctx context.Context, orgId int, params *FinopsBillingBillingIndexPostAdjustmentsParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingIndexPostAdjustmentsRequest(c.Server, orgId, params)
 	if err != nil {
@@ -1695,6 +1782,11 @@ func (c *Client) FinopsBillingBillingIndexPostAdjustments(ctx context.Context, o
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingCreatePostAdjustmentWithBody Create an adjustment rule that runs after all plans
+//
+// OpenAPI documentation:
+//
+// Create an adjustment rule and return its unique identifier.
 func (c *Client) FinopsBillingBillingCreatePostAdjustmentWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingCreatePostAdjustmentRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1707,6 +1799,11 @@ func (c *Client) FinopsBillingBillingCreatePostAdjustmentWithBody(ctx context.Co
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingCreatePostAdjustment Create an adjustment rule that runs after all plans
+//
+// OpenAPI documentation:
+//
+// Create an adjustment rule and return its unique identifier.
 func (c *Client) FinopsBillingBillingCreatePostAdjustment(ctx context.Context, orgId int, body FinopsBillingBillingCreatePostAdjustmentJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingCreatePostAdjustmentRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1719,6 +1816,11 @@ func (c *Client) FinopsBillingBillingCreatePostAdjustment(ctx context.Context, o
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingDeletePostAdjustment Remove an adjustment rule that runs after all plans
+//
+// OpenAPI documentation:
+//
+// Remove an adjustment rule.
 func (c *Client) FinopsBillingBillingDeletePostAdjustment(ctx context.Context, orgId int, id openapi_types.UUID, params *FinopsBillingBillingDeletePostAdjustmentParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingDeletePostAdjustmentRequest(c.Server, orgId, id, params)
 	if err != nil {
@@ -1731,6 +1833,13 @@ func (c *Client) FinopsBillingBillingDeletePostAdjustment(ctx context.Context, o
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingReplacePostAdjustmentWithBody Overwrite an adjustment rule that runs after all plans
+//
+// OpenAPI documentation:
+//
+// Overwrite an adjustment rule.
+//
+// Note that omitting an optional attribute will generally reset its value.
 func (c *Client) FinopsBillingBillingReplacePostAdjustmentWithBody(ctx context.Context, orgId int, id openapi_types.UUID, params *FinopsBillingBillingReplacePostAdjustmentParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingReplacePostAdjustmentRequestWithBody(c.Server, orgId, id, params, contentType, body)
 	if err != nil {
@@ -1743,6 +1852,13 @@ func (c *Client) FinopsBillingBillingReplacePostAdjustmentWithBody(ctx context.C
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingReplacePostAdjustment Overwrite an adjustment rule that runs after all plans
+//
+// OpenAPI documentation:
+//
+// Overwrite an adjustment rule.
+//
+// Note that omitting an optional attribute will generally reset its value.
 func (c *Client) FinopsBillingBillingReplacePostAdjustment(ctx context.Context, orgId int, id openapi_types.UUID, params *FinopsBillingBillingReplacePostAdjustmentParams, body FinopsBillingBillingReplacePostAdjustmentJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingReplacePostAdjustmentRequest(c.Server, orgId, id, params, body)
 	if err != nil {
@@ -1755,6 +1871,11 @@ func (c *Client) FinopsBillingBillingReplacePostAdjustment(ctx context.Context, 
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingIndexPreAdjustments Index adjustment rules that run before all plans
+//
+// OpenAPI documentation:
+//
+// Lists some or all adjustment rules in the organization that run before all plans
 func (c *Client) FinopsBillingBillingIndexPreAdjustments(ctx context.Context, orgId int, params *FinopsBillingBillingIndexPreAdjustmentsParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingIndexPreAdjustmentsRequest(c.Server, orgId, params)
 	if err != nil {
@@ -1767,6 +1888,11 @@ func (c *Client) FinopsBillingBillingIndexPreAdjustments(ctx context.Context, or
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingCreatePreAdjustmentWithBody Create an adjustment rule that runs before all plans
+//
+// OpenAPI documentation:
+//
+// Create an adjustment rule and return its unique identifier.
 func (c *Client) FinopsBillingBillingCreatePreAdjustmentWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingCreatePreAdjustmentRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1779,6 +1905,11 @@ func (c *Client) FinopsBillingBillingCreatePreAdjustmentWithBody(ctx context.Con
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingCreatePreAdjustment Create an adjustment rule that runs before all plans
+//
+// OpenAPI documentation:
+//
+// Create an adjustment rule and return its unique identifier.
 func (c *Client) FinopsBillingBillingCreatePreAdjustment(ctx context.Context, orgId int, body FinopsBillingBillingCreatePreAdjustmentJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingCreatePreAdjustmentRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1791,6 +1922,11 @@ func (c *Client) FinopsBillingBillingCreatePreAdjustment(ctx context.Context, or
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingDeletePreAdjustment Remove an adjustment rule that runs before all plans
+//
+// OpenAPI documentation:
+//
+// Remove an adjustment rule.
 func (c *Client) FinopsBillingBillingDeletePreAdjustment(ctx context.Context, orgId int, id openapi_types.UUID, params *FinopsBillingBillingDeletePreAdjustmentParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingDeletePreAdjustmentRequest(c.Server, orgId, id, params)
 	if err != nil {
@@ -1803,6 +1939,13 @@ func (c *Client) FinopsBillingBillingDeletePreAdjustment(ctx context.Context, or
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingReplacePreAdjustmentWithBody Overwrite an adjustment rule that runs before all plans
+//
+// OpenAPI documentation:
+//
+// Overwrite an adjustment rule.
+//
+// Note that omitting an optional attribute will generally reset its value.
 func (c *Client) FinopsBillingBillingReplacePreAdjustmentWithBody(ctx context.Context, orgId int, id openapi_types.UUID, params *FinopsBillingBillingReplacePreAdjustmentParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingReplacePreAdjustmentRequestWithBody(c.Server, orgId, id, params, contentType, body)
 	if err != nil {
@@ -1815,6 +1958,13 @@ func (c *Client) FinopsBillingBillingReplacePreAdjustmentWithBody(ctx context.Co
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingReplacePreAdjustment Overwrite an adjustment rule that runs before all plans
+//
+// OpenAPI documentation:
+//
+// Overwrite an adjustment rule.
+//
+// Note that omitting an optional attribute will generally reset its value.
 func (c *Client) FinopsBillingBillingReplacePreAdjustment(ctx context.Context, orgId int, id openapi_types.UUID, params *FinopsBillingBillingReplacePreAdjustmentParams, body FinopsBillingBillingReplacePreAdjustmentJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingReplacePreAdjustmentRequest(c.Server, orgId, id, params, body)
 	if err != nil {
@@ -1827,6 +1977,11 @@ func (c *Client) FinopsBillingBillingReplacePreAdjustment(ctx context.Context, o
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingIndexEnterpriseRules Index enterprise adjustment rules
+//
+// OpenAPI documentation:
+//
+// Lists some or all enterprise adjustment rules in the organization.
 func (c *Client) FinopsBillingBillingIndexEnterpriseRules(ctx context.Context, orgId int, params *FinopsBillingBillingIndexEnterpriseRulesParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingIndexEnterpriseRulesRequest(c.Server, orgId, params)
 	if err != nil {
@@ -1839,6 +1994,11 @@ func (c *Client) FinopsBillingBillingIndexEnterpriseRules(ctx context.Context, o
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingCreateEnterpriseRuleWithBody Create an enterprise adjustment rule
+//
+// OpenAPI documentation:
+//
+// Create an enterprise adjustment rule and return its unique identifier.
 func (c *Client) FinopsBillingBillingCreateEnterpriseRuleWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingCreateEnterpriseRuleRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1851,6 +2011,11 @@ func (c *Client) FinopsBillingBillingCreateEnterpriseRuleWithBody(ctx context.Co
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingCreateEnterpriseRule Create an enterprise adjustment rule
+//
+// OpenAPI documentation:
+//
+// Create an enterprise adjustment rule and return its unique identifier.
 func (c *Client) FinopsBillingBillingCreateEnterpriseRule(ctx context.Context, orgId int, body FinopsBillingBillingCreateEnterpriseRuleJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingCreateEnterpriseRuleRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1863,6 +2028,13 @@ func (c *Client) FinopsBillingBillingCreateEnterpriseRule(ctx context.Context, o
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingReplaceEnterpriseRulesetWithBody Overwrite enterprise adjustment rules
+//
+// OpenAPI documentation:
+//
+// Overwrite all enterprise adjustment rules, including the rule order.
+//
+// Use this endpoint to reorder rules and/or apply bulk updates in one request. This may not add or remove rules.
 func (c *Client) FinopsBillingBillingReplaceEnterpriseRulesetWithBody(ctx context.Context, orgId int, params *FinopsBillingBillingReplaceEnterpriseRulesetParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingReplaceEnterpriseRulesetRequestWithBody(c.Server, orgId, params, contentType, body)
 	if err != nil {
@@ -1875,6 +2047,13 @@ func (c *Client) FinopsBillingBillingReplaceEnterpriseRulesetWithBody(ctx contex
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingReplaceEnterpriseRuleset Overwrite enterprise adjustment rules
+//
+// OpenAPI documentation:
+//
+// Overwrite all enterprise adjustment rules, including the rule order.
+//
+// Use this endpoint to reorder rules and/or apply bulk updates in one request. This may not add or remove rules.
 func (c *Client) FinopsBillingBillingReplaceEnterpriseRuleset(ctx context.Context, orgId int, params *FinopsBillingBillingReplaceEnterpriseRulesetParams, body FinopsBillingBillingReplaceEnterpriseRulesetJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingReplaceEnterpriseRulesetRequest(c.Server, orgId, params, body)
 	if err != nil {
@@ -1887,6 +2066,11 @@ func (c *Client) FinopsBillingBillingReplaceEnterpriseRuleset(ctx context.Contex
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingDeleteEnterpriseRule Remove an enterprise adjustment rule
+//
+// OpenAPI documentation:
+//
+// Remove an enterprise adjustment rule.
 func (c *Client) FinopsBillingBillingDeleteEnterpriseRule(ctx context.Context, orgId int, id openapi_types.UUID, params *FinopsBillingBillingDeleteEnterpriseRuleParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingDeleteEnterpriseRuleRequest(c.Server, orgId, id, params)
 	if err != nil {
@@ -1899,6 +2083,13 @@ func (c *Client) FinopsBillingBillingDeleteEnterpriseRule(ctx context.Context, o
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingReplaceEnterpriseRuleWithBody Overwrite an enterprise adjustment rule
+//
+// OpenAPI documentation:
+//
+// Overwrite an enterprise adjustment rule.
+//
+// Note that omitting an optional attribute will generally reset its value.
 func (c *Client) FinopsBillingBillingReplaceEnterpriseRuleWithBody(ctx context.Context, orgId int, id openapi_types.UUID, params *FinopsBillingBillingReplaceEnterpriseRuleParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingReplaceEnterpriseRuleRequestWithBody(c.Server, orgId, id, params, contentType, body)
 	if err != nil {
@@ -1911,6 +2102,13 @@ func (c *Client) FinopsBillingBillingReplaceEnterpriseRuleWithBody(ctx context.C
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingReplaceEnterpriseRule Overwrite an enterprise adjustment rule
+//
+// OpenAPI documentation:
+//
+// Overwrite an enterprise adjustment rule.
+//
+// Note that omitting an optional attribute will generally reset its value.
 func (c *Client) FinopsBillingBillingReplaceEnterpriseRule(ctx context.Context, orgId int, id openapi_types.UUID, params *FinopsBillingBillingReplaceEnterpriseRuleParams, body FinopsBillingBillingReplaceEnterpriseRuleJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingReplaceEnterpriseRuleRequest(c.Server, orgId, id, params, body)
 	if err != nil {
@@ -1923,6 +2121,11 @@ func (c *Client) FinopsBillingBillingReplaceEnterpriseRule(ctx context.Context, 
 	return c.Client.Do(req)
 }
 
+// FinopsBillingSettingsShowSettings Get billing settings for the organization
+//
+// OpenAPI documentation:
+//
+// Returns the billing settings for the organization.
 func (c *Client) FinopsBillingSettingsShowSettings(ctx context.Context, orgId int, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingSettingsShowSettingsRequest(c.Server, orgId)
 	if err != nil {
@@ -1935,6 +2138,11 @@ func (c *Client) FinopsBillingSettingsShowSettings(ctx context.Context, orgId in
 	return c.Client.Do(req)
 }
 
+// FinopsBillingSettingsReplaceSettingsWithBody Update billing settings for the organization
+//
+// OpenAPI documentation:
+//
+// Updates the billing settings for the organization.
 func (c *Client) FinopsBillingSettingsReplaceSettingsWithBody(ctx context.Context, orgId int, params *FinopsBillingSettingsReplaceSettingsParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingSettingsReplaceSettingsRequestWithBody(c.Server, orgId, params, contentType, body)
 	if err != nil {
@@ -1947,6 +2155,11 @@ func (c *Client) FinopsBillingSettingsReplaceSettingsWithBody(ctx context.Contex
 	return c.Client.Do(req)
 }
 
+// FinopsBillingSettingsReplaceSettings Update billing settings for the organization
+//
+// OpenAPI documentation:
+//
+// Updates the billing settings for the organization.
 func (c *Client) FinopsBillingSettingsReplaceSettings(ctx context.Context, orgId int, params *FinopsBillingSettingsReplaceSettingsParams, body FinopsBillingSettingsReplaceSettingsJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingSettingsReplaceSettingsRequest(c.Server, orgId, params, body)
 	if err != nil {
@@ -1959,6 +2172,11 @@ func (c *Client) FinopsBillingSettingsReplaceSettings(ctx context.Context, orgId
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingAuditIndexAuditResultsWithBody Aggregate rule audit data for a month
+//
+// OpenAPI documentation:
+//
+// Group and sum audit-view rows by the requested columns for a single month (as defined by periodType), returning billed and effective cost impact per group.
 func (c *Client) FinopsBillingBillingAuditIndexAuditResultsWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingAuditIndexAuditResultsRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -1971,6 +2189,11 @@ func (c *Client) FinopsBillingBillingAuditIndexAuditResultsWithBody(ctx context.
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingAuditIndexAuditResults Aggregate rule audit data for a month
+//
+// OpenAPI documentation:
+//
+// Group and sum audit-view rows by the requested columns for a single month (as defined by periodType), returning billed and effective cost impact per group.
 func (c *Client) FinopsBillingBillingAuditIndexAuditResults(ctx context.Context, orgId int, body FinopsBillingBillingAuditIndexAuditResultsJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingAuditIndexAuditResultsRequest(c.Server, orgId, body)
 	if err != nil {
@@ -1983,6 +2206,11 @@ func (c *Client) FinopsBillingBillingAuditIndexAuditResults(ctx context.Context,
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingAuditShowCustomerImpactByRule Show customers affected by rules
+//
+// OpenAPI documentation:
+//
+// Returns a mapping of rules to the child organizations they have actually impacted.
 func (c *Client) FinopsBillingBillingAuditShowCustomerImpactByRule(ctx context.Context, orgId int, params *FinopsBillingBillingAuditShowCustomerImpactByRuleParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingAuditShowCustomerImpactByRuleRequest(c.Server, orgId, params)
 	if err != nil {
@@ -1995,6 +2223,14 @@ func (c *Client) FinopsBillingBillingAuditShowCustomerImpactByRule(ctx context.C
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingCreditsIndexCreditAssignments Index credit assignments
+//
+// OpenAPI documentation:
+//
+// Lists credit assignment summaries for an organization.
+//
+// A credit assignment reassigns, hides, or shows a set of credits as matched by its
+// CreditDescriptor entries.
 func (c *Client) FinopsBillingBillingCreditsIndexCreditAssignments(ctx context.Context, orgId int, params *FinopsBillingBillingCreditsIndexCreditAssignmentsParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingCreditsIndexCreditAssignmentsRequest(c.Server, orgId, params)
 	if err != nil {
@@ -2007,6 +2243,21 @@ func (c *Client) FinopsBillingBillingCreditsIndexCreditAssignments(ctx context.C
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingCreditsCreateCreditAssignmentWithBody Create a credit assignment
+//
+// OpenAPI documentation:
+//
+// Create a credit assignment.
+//
+// A credit assignment reassigns, hides, or shows a set of credits matched by the
+// CreditDescriptor entries in the assignment. Each descriptor matches billing rows by
+// description, subAccountId, and by the billMonth of the assignment.
+//
+// The chosen action is applied to all matching credits.
+// A credit assignment may have up to 50 CreditDescriptor entries.
+//
+// CreditDescriptor entries must be unique across all credit assignments for the same bill month.
+// A 409 Conflict is returned when a requested (description + subAccountId + billMonth) already exists.
 func (c *Client) FinopsBillingBillingCreditsCreateCreditAssignmentWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingCreditsCreateCreditAssignmentRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -2019,6 +2270,21 @@ func (c *Client) FinopsBillingBillingCreditsCreateCreditAssignmentWithBody(ctx c
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingCreditsCreateCreditAssignment Create a credit assignment
+//
+// OpenAPI documentation:
+//
+// Create a credit assignment.
+//
+// A credit assignment reassigns, hides, or shows a set of credits matched by the
+// CreditDescriptor entries in the assignment. Each descriptor matches billing rows by
+// description, subAccountId, and by the billMonth of the assignment.
+//
+// The chosen action is applied to all matching credits.
+// A credit assignment may have up to 50 CreditDescriptor entries.
+//
+// CreditDescriptor entries must be unique across all credit assignments for the same bill month.
+// A 409 Conflict is returned when a requested (description + subAccountId + billMonth) already exists.
 func (c *Client) FinopsBillingBillingCreditsCreateCreditAssignment(ctx context.Context, orgId int, body FinopsBillingBillingCreditsCreateCreditAssignmentJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingCreditsCreateCreditAssignmentRequest(c.Server, orgId, body)
 	if err != nil {
@@ -2031,6 +2297,11 @@ func (c *Client) FinopsBillingBillingCreditsCreateCreditAssignment(ctx context.C
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingCreditsDeleteCreditAssignment Remove a credit assignment
+//
+// OpenAPI documentation:
+//
+// Deletes a single credit assignment by ID.
 func (c *Client) FinopsBillingBillingCreditsDeleteCreditAssignment(ctx context.Context, orgId int, id openapi_types.UUID, params *FinopsBillingBillingCreditsDeleteCreditAssignmentParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingCreditsDeleteCreditAssignmentRequest(c.Server, orgId, id, params)
 	if err != nil {
@@ -2043,6 +2314,11 @@ func (c *Client) FinopsBillingBillingCreditsDeleteCreditAssignment(ctx context.C
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingCreditsShowCreditAssignment Show a credit assignment
+//
+// OpenAPI documentation:
+//
+// Returns a single credit assignment by ID.
 func (c *Client) FinopsBillingBillingCreditsShowCreditAssignment(ctx context.Context, orgId int, id openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingCreditsShowCreditAssignmentRequest(c.Server, orgId, id)
 	if err != nil {
@@ -2055,6 +2331,23 @@ func (c *Client) FinopsBillingBillingCreditsShowCreditAssignment(ctx context.Con
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingCreditsReplaceCreditAssignmentWithBody Overwrite a credit assignment
+//
+// OpenAPI documentation:
+//
+// Rewrite a credit assignment.
+//
+// A credit assignment reassigns, hides, or shows a set of credits matched by the
+// CreditDescriptor entries in the assignment. Each descriptor matches billing rows by
+// description, subAccountId, and by the billMonth of the assignment.
+//
+// The chosen action is applied to all matching credits.
+// A credit assignment may have up to 50 CreditDescriptor entries.
+//
+// CreditDescriptor entries must be unique across all credit assignments for the same bill month.
+// A 409 Conflict is returned when a requested (description + subAccountId + billMonth) already exists.
+//
+// Provide the ETag from a prior show response to guard against concurrent modifications.
 func (c *Client) FinopsBillingBillingCreditsReplaceCreditAssignmentWithBody(ctx context.Context, orgId int, id openapi_types.UUID, params *FinopsBillingBillingCreditsReplaceCreditAssignmentParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingCreditsReplaceCreditAssignmentRequestWithBody(c.Server, orgId, id, params, contentType, body)
 	if err != nil {
@@ -2067,6 +2360,23 @@ func (c *Client) FinopsBillingBillingCreditsReplaceCreditAssignmentWithBody(ctx 
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingCreditsReplaceCreditAssignment Overwrite a credit assignment
+//
+// OpenAPI documentation:
+//
+// Rewrite a credit assignment.
+//
+// A credit assignment reassigns, hides, or shows a set of credits matched by the
+// CreditDescriptor entries in the assignment. Each descriptor matches billing rows by
+// description, subAccountId, and by the billMonth of the assignment.
+//
+// The chosen action is applied to all matching credits.
+// A credit assignment may have up to 50 CreditDescriptor entries.
+//
+// CreditDescriptor entries must be unique across all credit assignments for the same bill month.
+// A 409 Conflict is returned when a requested (description + subAccountId + billMonth) already exists.
+//
+// Provide the ETag from a prior show response to guard against concurrent modifications.
 func (c *Client) FinopsBillingBillingCreditsReplaceCreditAssignment(ctx context.Context, orgId int, id openapi_types.UUID, params *FinopsBillingBillingCreditsReplaceCreditAssignmentParams, body FinopsBillingBillingCreditsReplaceCreditAssignmentJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingCreditsReplaceCreditAssignmentRequest(c.Server, orgId, id, params, body)
 	if err != nil {
@@ -2079,6 +2389,20 @@ func (c *Client) FinopsBillingBillingCreditsReplaceCreditAssignment(ctx context.
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingCreditsIndexVendorCredits Index vendor credits for a bill month
+//
+// OpenAPI documentation:
+//
+// List vendor credits eligible for assignment.
+//
+// Each row represents the total credit amount across a unique combination of the following fields:
+//
+// - charge description
+// - type
+// - customer
+// - billing account
+// - sub-account
+// - provider
 func (c *Client) FinopsBillingBillingCreditsIndexVendorCredits(ctx context.Context, orgId int, params *FinopsBillingBillingCreditsIndexVendorCreditsParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingCreditsIndexVendorCreditsRequest(c.Server, orgId, params)
 	if err != nil {
@@ -2091,6 +2415,11 @@ func (c *Client) FinopsBillingBillingCreditsIndexVendorCredits(ctx context.Conte
 	return c.Client.Do(req)
 }
 
+// FinopsBillingInvoiceSchedulesIndex Index invoice schedules
+//
+// OpenAPI documentation:
+//
+// Lists invoice schedules in the organization.
 func (c *Client) FinopsBillingInvoiceSchedulesIndex(ctx context.Context, orgId int, params *FinopsBillingInvoiceSchedulesIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingInvoiceSchedulesIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -2103,6 +2432,21 @@ func (c *Client) FinopsBillingInvoiceSchedulesIndex(ctx context.Context, orgId i
 	return c.Client.Do(req)
 }
 
+// FinopsBillingInvoiceSchedulesCreateWithBody Create an invoice schedule
+//
+// OpenAPI documentation:
+//
+// Creates one invoice schedule covering every customer in the request. Validation applies to the whole request: if any customer is invalid the entire request fails and nothing is created.
+//
+// The schedule's invoice template is selected one of three ways:
+//
+// - link an existing template: isCreateTemplate=false with invoiceTemplateId set
+// - create one: isCreateTemplate=true with template set, and the created template's id is returned as the schedule's invoiceTemplateId
+// - no template: isCreateTemplate=false with neither field, and the created schedule has no invoiceTemplateId
+//
+// Any other combination is rejected with 422.
+//
+// Invoice numbering is optional, and the prefix is its required part. Supply invoiceNumberPrefix alone to give every invoice the schedule generates the prefix as its invoice number, with no sequence (invoiceNumberingMode prefixOnly). Supply invoiceNumberPrefix with invoiceNumberBase to give every invoice the prefix followed by the next sequence number (invoiceNumberingMode sequential). invoiceNumberBase without invoiceNumberPrefix is rejected with 400 invoice_number_prefix_required. Once set, the prefix and base cannot be changed or cleared (see update). A number is allocated only after bill-lock passes: a failed generation keeps its number and a retry reuses it. If the sequence is exhausted the whole call fails with 409 invoice_number_sequence_exhausted (not retryable) and work already completed for earlier customers is retained. The schedule's counter is retained when the schedule is soft-deleted.
 func (c *Client) FinopsBillingInvoiceSchedulesCreateWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingInvoiceSchedulesCreateRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -2115,6 +2459,21 @@ func (c *Client) FinopsBillingInvoiceSchedulesCreateWithBody(ctx context.Context
 	return c.Client.Do(req)
 }
 
+// FinopsBillingInvoiceSchedulesCreate Create an invoice schedule
+//
+// OpenAPI documentation:
+//
+// Creates one invoice schedule covering every customer in the request. Validation applies to the whole request: if any customer is invalid the entire request fails and nothing is created.
+//
+// The schedule's invoice template is selected one of three ways:
+//
+// - link an existing template: isCreateTemplate=false with invoiceTemplateId set
+// - create one: isCreateTemplate=true with template set, and the created template's id is returned as the schedule's invoiceTemplateId
+// - no template: isCreateTemplate=false with neither field, and the created schedule has no invoiceTemplateId
+//
+// Any other combination is rejected with 422.
+//
+// Invoice numbering is optional, and the prefix is its required part. Supply invoiceNumberPrefix alone to give every invoice the schedule generates the prefix as its invoice number, with no sequence (invoiceNumberingMode prefixOnly). Supply invoiceNumberPrefix with invoiceNumberBase to give every invoice the prefix followed by the next sequence number (invoiceNumberingMode sequential). invoiceNumberBase without invoiceNumberPrefix is rejected with 400 invoice_number_prefix_required. Once set, the prefix and base cannot be changed or cleared (see update). A number is allocated only after bill-lock passes: a failed generation keeps its number and a retry reuses it. If the sequence is exhausted the whole call fails with 409 invoice_number_sequence_exhausted (not retryable) and work already completed for earlier customers is retained. The schedule's counter is retained when the schedule is soft-deleted.
 func (c *Client) FinopsBillingInvoiceSchedulesCreate(ctx context.Context, orgId int, body FinopsBillingInvoiceSchedulesCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingInvoiceSchedulesCreateRequest(c.Server, orgId, body)
 	if err != nil {
@@ -2127,6 +2486,11 @@ func (c *Client) FinopsBillingInvoiceSchedulesCreate(ctx context.Context, orgId 
 	return c.Client.Do(req)
 }
 
+// FinopsBillingInvoiceSchedulesShow Show an invoice schedule
+//
+// OpenAPI documentation:
+//
+// Shows a specified invoice schedule in the organization.
 func (c *Client) FinopsBillingInvoiceSchedulesShow(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingInvoiceSchedulesShowRequest(c.Server, orgId, id)
 	if err != nil {
@@ -2139,6 +2503,17 @@ func (c *Client) FinopsBillingInvoiceSchedulesShow(ctx context.Context, orgId in
 	return c.Client.Do(req)
 }
 
+// FinopsBillingInvoiceSchedulesUpdateWithBody Update an invoice schedule
+//
+// OpenAPI documentation:
+//
+// Partially updates an invoice schedule using JSON Merge Patch (RFC 7396) semantics: only fields present in the request body are changed and omitted fields remain unchanged. Supports optimistic locking through If-Match.
+//
+// Invoice numbering: invoiceNumberPrefix and invoiceNumberBase follow the same merge-patch rule, so omitting a field leaves it unchanged. A schedule created without numbering can have it set once through this endpoint, as long as it has not generated an invoice yet: invoiceNumberPrefix alone for prefix-only numbering, or invoiceNumberPrefix together with invoiceNumberBase for sequential numbering; invoiceNumberBase without a prefix is rejected with 400 invoice_number_prefix_required. Once the prefix, or prefix and base, is set, the two fields are frozen: a patch that carries either of them is rejected with 400 invoice_numbering_locked, whether it changes the value, clears it with "" or repeats the stored value, and whether or not an invoice was generated yet; leave both fields out to update anything else. Setting numbering on a schedule that already generated unnumbered invoices is rejected with the same error, so every invoice of a schedule carries the numbering mode it was created with.
+//
+// An inactive schedule accepts exactly three fields through this endpoint: status, invoiceNumberPrefix and invoiceNumberBase. Any other field is rejected. Use the activate endpoint to reactivate it.
+//
+// Setting status to inactive through this endpoint stops the schedule's future runs, exactly as the deactivate endpoint does, but it leaves endMonthYear unchanged. Use the deactivate endpoint when the schedule's end month should also be set to the current month in the schedule timezone.
 func (c *Client) FinopsBillingInvoiceSchedulesUpdateWithBody(ctx context.Context, orgId int, id string, params *FinopsBillingInvoiceSchedulesUpdateParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingInvoiceSchedulesUpdateRequestWithBody(c.Server, orgId, id, params, contentType, body)
 	if err != nil {
@@ -2151,6 +2526,17 @@ func (c *Client) FinopsBillingInvoiceSchedulesUpdateWithBody(ctx context.Context
 	return c.Client.Do(req)
 }
 
+// FinopsBillingInvoiceSchedulesUpdate Update an invoice schedule
+//
+// OpenAPI documentation:
+//
+// Partially updates an invoice schedule using JSON Merge Patch (RFC 7396) semantics: only fields present in the request body are changed and omitted fields remain unchanged. Supports optimistic locking through If-Match.
+//
+// Invoice numbering: invoiceNumberPrefix and invoiceNumberBase follow the same merge-patch rule, so omitting a field leaves it unchanged. A schedule created without numbering can have it set once through this endpoint, as long as it has not generated an invoice yet: invoiceNumberPrefix alone for prefix-only numbering, or invoiceNumberPrefix together with invoiceNumberBase for sequential numbering; invoiceNumberBase without a prefix is rejected with 400 invoice_number_prefix_required. Once the prefix, or prefix and base, is set, the two fields are frozen: a patch that carries either of them is rejected with 400 invoice_numbering_locked, whether it changes the value, clears it with "" or repeats the stored value, and whether or not an invoice was generated yet; leave both fields out to update anything else. Setting numbering on a schedule that already generated unnumbered invoices is rejected with the same error, so every invoice of a schedule carries the numbering mode it was created with.
+//
+// An inactive schedule accepts exactly three fields through this endpoint: status, invoiceNumberPrefix and invoiceNumberBase. Any other field is rejected. Use the activate endpoint to reactivate it.
+//
+// Setting status to inactive through this endpoint stops the schedule's future runs, exactly as the deactivate endpoint does, but it leaves endMonthYear unchanged. Use the deactivate endpoint when the schedule's end month should also be set to the current month in the schedule timezone.
 func (c *Client) FinopsBillingInvoiceSchedulesUpdate(ctx context.Context, orgId int, id string, params *FinopsBillingInvoiceSchedulesUpdateParams, body FinopsBillingInvoiceSchedulesUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingInvoiceSchedulesUpdateRequest(c.Server, orgId, id, params, body)
 	if err != nil {
@@ -2163,6 +2549,11 @@ func (c *Client) FinopsBillingInvoiceSchedulesUpdate(ctx context.Context, orgId 
 	return c.Client.Do(req)
 }
 
+// FinopsBillingInvoiceSchedulesActivate Activate an invoice schedule
+//
+// OpenAPI documentation:
+//
+// Activates an invoice schedule (reactivating a previously deactivated schedule) and restores its future runs. Supply endMonthYear to bound the reactivated schedule; omit it to make the schedule open-ended. While inactive, a schedule accepts exactly status, invoiceNumberPrefix and invoiceNumberBase through PATCH; any other change requires activating it first. Supports optimistic locking through If-Match.
 func (c *Client) FinopsBillingInvoiceSchedulesActivate(ctx context.Context, orgId int, id string, params *FinopsBillingInvoiceSchedulesActivateParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingInvoiceSchedulesActivateRequest(c.Server, orgId, id, params)
 	if err != nil {
@@ -2175,6 +2566,11 @@ func (c *Client) FinopsBillingInvoiceSchedulesActivate(ctx context.Context, orgI
 	return c.Client.Do(req)
 }
 
+// FinopsBillingInvoiceSchedulesDeactivate Deactivate an invoice schedule
+//
+// OpenAPI documentation:
+//
+// Deactivates an invoice schedule, sets endMonthYear to the current month in the schedule timezone, and stops its future runs. Supports optimistic locking through If-Match.
 func (c *Client) FinopsBillingInvoiceSchedulesDeactivate(ctx context.Context, orgId int, id string, params *FinopsBillingInvoiceSchedulesDeactivateParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingInvoiceSchedulesDeactivateRequest(c.Server, orgId, id, params)
 	if err != nil {
@@ -2187,6 +2583,13 @@ func (c *Client) FinopsBillingInvoiceSchedulesDeactivate(ctx context.Context, or
 	return c.Client.Do(req)
 }
 
+// FinopsBillingInvoiceScheduleInvoicesIndex Index invoices generated by a schedule
+//
+// OpenAPI documentation:
+//
+// Lists invoices generated by the specified invoice schedule.
+//
+// The invoiceNumber query parameter filters on an exact, case-sensitive invoice number. invoiceNumber is also accepted in orderBy, ascending and descending. Invoices with a sequence number sort numerically by it; invoices numbered with a prefix only follow, in byte order of the invoice number; invoices without a number come last in both directions, and ties are broken by id.
 func (c *Client) FinopsBillingInvoiceScheduleInvoicesIndex(ctx context.Context, orgId int, scheduleId string, params *FinopsBillingInvoiceScheduleInvoicesIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingInvoiceScheduleInvoicesIndexRequest(c.Server, orgId, scheduleId, params)
 	if err != nil {
@@ -2199,6 +2602,11 @@ func (c *Client) FinopsBillingInvoiceScheduleInvoicesIndex(ctx context.Context, 
 	return c.Client.Do(req)
 }
 
+// FinopsBillingInvoiceScheduleInvoicesShow Show an invoice generated by a schedule
+//
+// OpenAPI documentation:
+//
+// Shows one invoice generated by the specified invoice schedule.
 func (c *Client) FinopsBillingInvoiceScheduleInvoicesShow(ctx context.Context, orgId int, scheduleId string, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingInvoiceScheduleInvoicesShowRequest(c.Server, orgId, scheduleId, id)
 	if err != nil {
@@ -2211,6 +2619,11 @@ func (c *Client) FinopsBillingInvoiceScheduleInvoicesShow(ctx context.Context, o
 	return c.Client.Do(req)
 }
 
+// FinopsBillingInvoiceTemplatesIndex Index invoice templates
+//
+// OpenAPI documentation:
+//
+// Lists invoice templates in the organization, newest first.
 func (c *Client) FinopsBillingInvoiceTemplatesIndex(ctx context.Context, orgId int, params *FinopsBillingInvoiceTemplatesIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingInvoiceTemplatesIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -2223,6 +2636,11 @@ func (c *Client) FinopsBillingInvoiceTemplatesIndex(ctx context.Context, orgId i
 	return c.Client.Do(req)
 }
 
+// FinopsBillingInvoiceTemplatesCreateWithBody Create an invoice template
+//
+// OpenAPI documentation:
+//
+// Creates an invoice template in the organization.
 func (c *Client) FinopsBillingInvoiceTemplatesCreateWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingInvoiceTemplatesCreateRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -2235,6 +2653,11 @@ func (c *Client) FinopsBillingInvoiceTemplatesCreateWithBody(ctx context.Context
 	return c.Client.Do(req)
 }
 
+// FinopsBillingInvoiceTemplatesCreate Create an invoice template
+//
+// OpenAPI documentation:
+//
+// Creates an invoice template in the organization.
 func (c *Client) FinopsBillingInvoiceTemplatesCreate(ctx context.Context, orgId int, body FinopsBillingInvoiceTemplatesCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingInvoiceTemplatesCreateRequest(c.Server, orgId, body)
 	if err != nil {
@@ -2247,6 +2670,11 @@ func (c *Client) FinopsBillingInvoiceTemplatesCreate(ctx context.Context, orgId 
 	return c.Client.Do(req)
 }
 
+// FinopsBillingInvoiceTemplatesShow Show an invoice template
+//
+// OpenAPI documentation:
+//
+// Shows a specific invoice template in the organization.
 func (c *Client) FinopsBillingInvoiceTemplatesShow(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingInvoiceTemplatesShowRequest(c.Server, orgId, id)
 	if err != nil {
@@ -2259,6 +2687,11 @@ func (c *Client) FinopsBillingInvoiceTemplatesShow(ctx context.Context, orgId in
 	return c.Client.Do(req)
 }
 
+// FinopsBillingInvoiceTemplatesUpdateWithBody Update an invoice template
+//
+// OpenAPI documentation:
+//
+// Partially updates an invoice template using JSON Merge Patch (RFC 7396) semantics: only fields present in the request body are changed and omitted fields remain unchanged. The template id is taken from the path and cannot be modified. Supports optimistic locking through If-Match.
 func (c *Client) FinopsBillingInvoiceTemplatesUpdateWithBody(ctx context.Context, orgId int, id string, params *FinopsBillingInvoiceTemplatesUpdateParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingInvoiceTemplatesUpdateRequestWithBody(c.Server, orgId, id, params, contentType, body)
 	if err != nil {
@@ -2271,6 +2704,11 @@ func (c *Client) FinopsBillingInvoiceTemplatesUpdateWithBody(ctx context.Context
 	return c.Client.Do(req)
 }
 
+// FinopsBillingInvoiceTemplatesUpdate Update an invoice template
+//
+// OpenAPI documentation:
+//
+// Partially updates an invoice template using JSON Merge Patch (RFC 7396) semantics: only fields present in the request body are changed and omitted fields remain unchanged. The template id is taken from the path and cannot be modified. Supports optimistic locking through If-Match.
 func (c *Client) FinopsBillingInvoiceTemplatesUpdate(ctx context.Context, orgId int, id string, params *FinopsBillingInvoiceTemplatesUpdateParams, body FinopsBillingInvoiceTemplatesUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingInvoiceTemplatesUpdateRequest(c.Server, orgId, id, params, body)
 	if err != nil {
@@ -2283,6 +2721,13 @@ func (c *Client) FinopsBillingInvoiceTemplatesUpdate(ctx context.Context, orgId 
 	return c.Client.Do(req)
 }
 
+// FinopsBillingInvoicesIndex Index invoices
+//
+// OpenAPI documentation:
+//
+// Lists invoice export lifecycle records in the organization.
+//
+// The invoiceNumber query parameter filters on an exact, case-sensitive invoice number. invoiceNumber is also accepted in orderBy, ascending and descending. Invoices sort by byte order of the invoice number; invoices without a number come last in both directions, and ties are broken by id.
 func (c *Client) FinopsBillingInvoicesIndex(ctx context.Context, orgId int, params *FinopsBillingInvoicesIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingInvoicesIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -2295,6 +2740,22 @@ func (c *Client) FinopsBillingInvoicesIndex(ctx context.Context, orgId int, para
 	return c.Client.Do(req)
 }
 
+// FinopsBillingInvoicesCreateWithBody Create an invoice
+//
+// OpenAPI documentation:
+//
+// Creates invoice exports for one or more customers.
+//
+// The invoice configuration can be supplied in one of four ways:
+//
+// - direct fields: provide exportType, periodType, costMetric, and displayLogoWithinPdf without a template source
+// - existing template: provide invoiceTemplateId; omitted root configuration fields use the saved template's values
+// - create saved template: provide isCreateTemplate=true and template with templateName; the new template is used and its ID is returned
+// - one-time template: provide template without templateName and with isCreateTemplate=false (or omitted); it supplies omitted root configuration fields but is not saved
+//
+// Each customer may carry an optional invoiceNumberPrefix and, with it, an optional invoiceNumber; the invoice's number is the prefix followed by the number, or the prefix alone, and the combined value must not exceed 29 characters. The prefix is the required part: an invoiceNumber without an invoiceNumberPrefix is rejected with 400 invoice_number_prefix_required. The number is immutable after creation, and duplicates are allowed. The number of a generated invoice is allocated only after bill-lock passes; a failed generation keeps its number and a retry reuses it.
+//
+// Root configuration fields always override their corresponding template value when present. template cannot be combined with invoiceTemplateId. The four required root configuration fields (exportType, periodType, costMetric, displayLogoWithinPdf) are required only when neither invoiceTemplateId nor template is supplied. exportLayout is optional: PDF exports default to flatten, while nested selects the nested layout. Values are exact lowercase flatten or nested; omit exportLayout for CSV exports.
 func (c *Client) FinopsBillingInvoicesCreateWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingInvoicesCreateRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -2307,6 +2768,22 @@ func (c *Client) FinopsBillingInvoicesCreateWithBody(ctx context.Context, orgId 
 	return c.Client.Do(req)
 }
 
+// FinopsBillingInvoicesCreate Create an invoice
+//
+// OpenAPI documentation:
+//
+// Creates invoice exports for one or more customers.
+//
+// The invoice configuration can be supplied in one of four ways:
+//
+// - direct fields: provide exportType, periodType, costMetric, and displayLogoWithinPdf without a template source
+// - existing template: provide invoiceTemplateId; omitted root configuration fields use the saved template's values
+// - create saved template: provide isCreateTemplate=true and template with templateName; the new template is used and its ID is returned
+// - one-time template: provide template without templateName and with isCreateTemplate=false (or omitted); it supplies omitted root configuration fields but is not saved
+//
+// Each customer may carry an optional invoiceNumberPrefix and, with it, an optional invoiceNumber; the invoice's number is the prefix followed by the number, or the prefix alone, and the combined value must not exceed 29 characters. The prefix is the required part: an invoiceNumber without an invoiceNumberPrefix is rejected with 400 invoice_number_prefix_required. The number is immutable after creation, and duplicates are allowed. The number of a generated invoice is allocated only after bill-lock passes; a failed generation keeps its number and a retry reuses it.
+//
+// Root configuration fields always override their corresponding template value when present. template cannot be combined with invoiceTemplateId. The four required root configuration fields (exportType, periodType, costMetric, displayLogoWithinPdf) are required only when neither invoiceTemplateId nor template is supplied. exportLayout is optional: PDF exports default to flatten, while nested selects the nested layout. Values are exact lowercase flatten or nested; omit exportLayout for CSV exports.
 func (c *Client) FinopsBillingInvoicesCreate(ctx context.Context, orgId int, body FinopsBillingInvoicesCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingInvoicesCreateRequest(c.Server, orgId, body)
 	if err != nil {
@@ -2319,6 +2796,11 @@ func (c *Client) FinopsBillingInvoicesCreate(ctx context.Context, orgId int, bod
 	return c.Client.Do(req)
 }
 
+// FinopsBillingInvoicesCurrencyContextWithBody Resolve invoice currency context
+//
+// OpenAPI documentation:
+//
+// Returns the L2 and L1 configured base currencies and the distinct source currencies detected from invoice cost data for each selected customer. Detection uses the same date range, period type, cost metric and filter as invoice generation. This endpoint does not resolve exchange rates, convert costs or change customer configuration.
 func (c *Client) FinopsBillingInvoicesCurrencyContextWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingInvoicesCurrencyContextRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -2331,6 +2813,11 @@ func (c *Client) FinopsBillingInvoicesCurrencyContextWithBody(ctx context.Contex
 	return c.Client.Do(req)
 }
 
+// FinopsBillingInvoicesCurrencyContext Resolve invoice currency context
+//
+// OpenAPI documentation:
+//
+// Returns the L2 and L1 configured base currencies and the distinct source currencies detected from invoice cost data for each selected customer. Detection uses the same date range, period type, cost metric and filter as invoice generation. This endpoint does not resolve exchange rates, convert costs or change customer configuration.
 func (c *Client) FinopsBillingInvoicesCurrencyContext(ctx context.Context, orgId int, body FinopsBillingInvoicesCurrencyContextJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingInvoicesCurrencyContextRequest(c.Server, orgId, body)
 	if err != nil {
@@ -2343,6 +2830,11 @@ func (c *Client) FinopsBillingInvoicesCurrencyContext(ctx context.Context, orgId
 	return c.Client.Do(req)
 }
 
+// FinopsBillingInvoicesShow Show an invoice
+//
+// OpenAPI documentation:
+//
+// Shows a specific invoice export lifecycle record in the organization.
 func (c *Client) FinopsBillingInvoicesShow(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingInvoicesShowRequest(c.Server, orgId, id)
 	if err != nil {
@@ -2355,6 +2847,11 @@ func (c *Client) FinopsBillingInvoicesShow(ctx context.Context, orgId int, id st
 	return c.Client.Do(req)
 }
 
+// FinopsBillingInvoicesRetry Retry an invoice
+//
+// OpenAPI documentation:
+//
+// Retries a failed invoice export and returns the retried invoice in the standard invoice list response.
 func (c *Client) FinopsBillingInvoicesRetry(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingInvoicesRetryRequest(c.Server, orgId, id)
 	if err != nil {
@@ -2367,6 +2864,13 @@ func (c *Client) FinopsBillingInvoicesRetry(ctx context.Context, orgId int, id s
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingOrphansIndexAzureOrphanBillingAccounts List Azure billing accounts with orphaned charges
+//
+// OpenAPI documentation:
+//
+// Return the complete, unpaginated list of bill source and billing account pairs with eligible orphaned charges in the requested month.
+// Accounts remain visible even when all their eligible charges have stored assignments.
+// Each entry contains only billSource, billingAccountId, and the billing account name when available.
 func (c *Client) FinopsBillingBillingOrphansIndexAzureOrphanBillingAccounts(ctx context.Context, orgId int, params *FinopsBillingBillingOrphansIndexAzureOrphanBillingAccountsParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingOrphansIndexAzureOrphanBillingAccountsRequest(c.Server, orgId, params)
 	if err != nil {
@@ -2379,6 +2883,36 @@ func (c *Client) FinopsBillingBillingOrphansIndexAzureOrphanBillingAccounts(ctx 
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingOrphansIndexAzureUnallocatedCharges List unassigned Azure orphaned charges
+//
+// OpenAPI documentation:
+//
+// Query the orphaned-costs inventory and cross-reference stored assignments before filtering, counting, and pagination.
+// Eligible rows have cco_line_item_type = 'Purchase' and an originally null or empty
+// native SubscriptionId. chargeDescription is the exact FOCUS ChargeDescription,
+// not cco_line_item_type or ProductName. The line-item type is only an eligibility
+// filter, never an assignment selector.
+// Exclude matching recurring assignments regardless of discovery month, and exclude
+// one-time or unspecified-frequency assignments only for the matching month. Treat
+// null source frequencies as oneTime for assignment exclusion only. Match exact description and
+// frequency within organization, bill source, and billing account. A non-null mapping
+// productOrderId also requires the same source product order; a null or omitted
+// productOrderId matches any source order. Exclusion takes
+// effect on save, even before normalization applies the mapping. Clients cannot
+// disable this exclusion. Fail the request if assignment lookup is unavailable.
+//
+// Omitting billSource queries all sources within the organization, month, and billing
+// account. Creating mappings requires a specific billSource and validates the current
+// eligible rows for that source and the requested month.
+//
+// Display rows may be split by currency, billing profile, product order, and customer.
+// Selecting a description/frequency and optional productOrderId selects all eligible
+// matching rows in scope, including rows hidden by display filters. Other display
+// dimensions do not narrow the selection. Never sum different currencies.
+// Orderable/filterable fields are chargeDescription, chargeFrequency, billedCost,
+// billingProfileId, productOrderId, commitmentDiscountType, and customerId.
+// Pagination uses offsets over the current inventory; changes between pages can
+// cause rows to be skipped or repeated.
 func (c *Client) FinopsBillingBillingOrphansIndexAzureUnallocatedCharges(ctx context.Context, orgId int, params *FinopsBillingBillingOrphansIndexAzureUnallocatedChargesParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingOrphansIndexAzureUnallocatedChargesRequest(c.Server, orgId, params)
 	if err != nil {
@@ -2391,6 +2925,19 @@ func (c *Client) FinopsBillingBillingOrphansIndexAzureUnallocatedCharges(ctx con
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingOrphansIndexAzureCostAssignments List Azure cost assignments
+//
+// OpenAPI documentation:
+//
+// List individual assignments across all months, without grouping by destination.
+// Filterable and orderable fields are billMonth, chargeDescription, chargeFrequency,
+// targetSubAccountId, billingAccountId, billSource, billingProfileId, productOrderId,
+// and commitmentDiscountType. billMonth filters the stored assignment month: recurring
+// assignments omit billMonth and do not match a billMonth equality filter.
+// By default, order assignments by targetSubAccountId ascending.
+// Pagination applies to individual assignments. totalCount counts all matching
+// assignments before pagination. Return the persisted metadata directly on each assignment, including
+// billing amounts and customer IDs as observed at creation, not live billing data.
 func (c *Client) FinopsBillingBillingOrphansIndexAzureCostAssignments(ctx context.Context, orgId int, params *FinopsBillingBillingOrphansIndexAzureCostAssignmentsParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingOrphansIndexAzureCostAssignmentsRequest(c.Server, orgId, params)
 	if err != nil {
@@ -2403,6 +2950,35 @@ func (c *Client) FinopsBillingBillingOrphansIndexAzureCostAssignments(ctx contex
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingOrphansCreateAzureCostAssignmentsWithBody Create Azure cost assignments
+//
+// OpenAPI documentation:
+//
+// Atomically create one assignment per selected charge description, frequency, and optional product order.
+// Each charges entry contains an exact FOCUS ChargeDescription returned by
+// discovery, not a line-item type. A non-null productOrderId narrows the selection to
+// the same source order; null or omitted matches any source order. Other display
+// dimensions do not narrow the selection.
+// Each entry includes the discovery-time billing amount,
+// currency, billing profile, product order, and customer metadata. Validate submitted
+// metadata against current eligible rows and persist it directly on the mapping. Apart
+// from productOrderId, these values are display metadata, not matching criteria or
+// amounts applied by the pipeline. productOrderId is also returned for display.
+// Each charges entry may supply chargeFrequency. Omitted or null frequency remains
+// omitted in stored mappings and pipeline snapshots; the pipeline matches without
+// that key. Every request requires billMonth to validate current inventory.
+// One-time and unspecified-frequency mappings store that month; recurring mappings
+// never store it and remain month-independent.
+// Duplicate scoped description/frequency/productOrderId selections are invalid.
+// Distinct product orders can have separate mappings for the same scoped description
+// and frequency. If a wildcard-order mapping and an order-specific mapping both match
+// the same row, normalization leaves the ambiguous row unchanged. An existing mapping
+// for any selected identical scoped selector
+// returns 409 with no partial creation. Destination subscription parentage
+// is the caller's responsibility and is not validated by this API.
+// No native subscription or charge ID is accepted from the client.
+// The returned count means configuration saved, not normalization completed.
+// A lost-response retry can conflict; refresh assignments before retrying.
 func (c *Client) FinopsBillingBillingOrphansCreateAzureCostAssignmentsWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingOrphansCreateAzureCostAssignmentsRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -2415,6 +2991,35 @@ func (c *Client) FinopsBillingBillingOrphansCreateAzureCostAssignmentsWithBody(c
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingOrphansCreateAzureCostAssignments Create Azure cost assignments
+//
+// OpenAPI documentation:
+//
+// Atomically create one assignment per selected charge description, frequency, and optional product order.
+// Each charges entry contains an exact FOCUS ChargeDescription returned by
+// discovery, not a line-item type. A non-null productOrderId narrows the selection to
+// the same source order; null or omitted matches any source order. Other display
+// dimensions do not narrow the selection.
+// Each entry includes the discovery-time billing amount,
+// currency, billing profile, product order, and customer metadata. Validate submitted
+// metadata against current eligible rows and persist it directly on the mapping. Apart
+// from productOrderId, these values are display metadata, not matching criteria or
+// amounts applied by the pipeline. productOrderId is also returned for display.
+// Each charges entry may supply chargeFrequency. Omitted or null frequency remains
+// omitted in stored mappings and pipeline snapshots; the pipeline matches without
+// that key. Every request requires billMonth to validate current inventory.
+// One-time and unspecified-frequency mappings store that month; recurring mappings
+// never store it and remain month-independent.
+// Duplicate scoped description/frequency/productOrderId selections are invalid.
+// Distinct product orders can have separate mappings for the same scoped description
+// and frequency. If a wildcard-order mapping and an order-specific mapping both match
+// the same row, normalization leaves the ambiguous row unchanged. An existing mapping
+// for any selected identical scoped selector
+// returns 409 with no partial creation. Destination subscription parentage
+// is the caller's responsibility and is not validated by this API.
+// No native subscription or charge ID is accepted from the client.
+// The returned count means configuration saved, not normalization completed.
+// A lost-response retry can conflict; refresh assignments before retrying.
 func (c *Client) FinopsBillingBillingOrphansCreateAzureCostAssignments(ctx context.Context, orgId int, body FinopsBillingBillingOrphansCreateAzureCostAssignmentsJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingOrphansCreateAzureCostAssignmentsRequest(c.Server, orgId, body)
 	if err != nil {
@@ -2427,6 +3032,15 @@ func (c *Client) FinopsBillingBillingOrphansCreateAzureCostAssignments(ctx conte
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingOrphansDeleteAzureCostAssignment Delete an Azure cost assignment
+//
+// OpenAPI documentation:
+//
+// Delete an individual mapping. Optionally provide the ETag from show in If-Match to guard against concurrent modifications.
+// Eligible charges become discoverable again once the mapping is deleted.
+// Deletion does not immediately revert attribution in processed billing data;
+// normalization reprocessing is required. Existing work-order snapshots remain unchanged.
+// Without If-Match, no version check is performed; an outdated ETag returns 412.
 func (c *Client) FinopsBillingBillingOrphansDeleteAzureCostAssignment(ctx context.Context, orgId int, id openapi_types.UUID, params *FinopsBillingBillingOrphansDeleteAzureCostAssignmentParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingOrphansDeleteAzureCostAssignmentRequest(c.Server, orgId, id, params)
 	if err != nil {
@@ -2439,6 +3053,11 @@ func (c *Client) FinopsBillingBillingOrphansDeleteAzureCostAssignment(ctx contex
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingOrphansShowAzureCostAssignment Show an Azure cost assignment
+//
+// OpenAPI documentation:
+//
+// Return an individual assignment. Recurring resources omit billMonth even when opened from a month-filtered list.
 func (c *Client) FinopsBillingBillingOrphansShowAzureCostAssignment(ctx context.Context, orgId int, id openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingOrphansShowAzureCostAssignmentRequest(c.Server, orgId, id)
 	if err != nil {
@@ -2451,6 +3070,16 @@ func (c *Client) FinopsBillingBillingOrphansShowAzureCostAssignment(ctx context.
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingOrphansReplaceAzureCostAssignmentWithBody Replace an Azure cost assignment destination
+//
+// OpenAPI documentation:
+//
+// Replace the only mutable field, targetSubAccountId. Optionally provide the ETag from show in If-Match to guard against concurrent modifications.
+// Organization, source, billing account, frequency, optional month, description, and product order
+// are immutable. Destination parentage is the caller's responsibility. A changed destination requires
+// normalization reprocessing; an unchanged replacement does not reset applied state.
+// The saved display metadata is immutable and is preserved and returned unchanged.
+// Without If-Match, no version check is performed; an outdated ETag returns 412.
 func (c *Client) FinopsBillingBillingOrphansReplaceAzureCostAssignmentWithBody(ctx context.Context, orgId int, id openapi_types.UUID, params *FinopsBillingBillingOrphansReplaceAzureCostAssignmentParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingOrphansReplaceAzureCostAssignmentRequestWithBody(c.Server, orgId, id, params, contentType, body)
 	if err != nil {
@@ -2463,6 +3092,16 @@ func (c *Client) FinopsBillingBillingOrphansReplaceAzureCostAssignmentWithBody(c
 	return c.Client.Do(req)
 }
 
+// FinopsBillingBillingOrphansReplaceAzureCostAssignment Replace an Azure cost assignment destination
+//
+// OpenAPI documentation:
+//
+// Replace the only mutable field, targetSubAccountId. Optionally provide the ETag from show in If-Match to guard against concurrent modifications.
+// Organization, source, billing account, frequency, optional month, description, and product order
+// are immutable. Destination parentage is the caller's responsibility. A changed destination requires
+// normalization reprocessing; an unchanged replacement does not reset applied state.
+// The saved display metadata is immutable and is preserved and returned unchanged.
+// Without If-Match, no version check is performed; an outdated ETag returns 412.
 func (c *Client) FinopsBillingBillingOrphansReplaceAzureCostAssignment(ctx context.Context, orgId int, id openapi_types.UUID, params *FinopsBillingBillingOrphansReplaceAzureCostAssignmentParams, body FinopsBillingBillingOrphansReplaceAzureCostAssignmentJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingBillingOrphansReplaceAzureCostAssignmentRequest(c.Server, orgId, id, params, body)
 	if err != nil {
@@ -2475,6 +3114,11 @@ func (c *Client) FinopsBillingBillingOrphansReplaceAzureCostAssignment(ctx conte
 	return c.Client.Do(req)
 }
 
+// FinopsBillingSharedCostRulesIndex List shared cost rules
+//
+// OpenAPI documentation:
+//
+// Returns all shared cost rules for the organization, ordered by priority.
 func (c *Client) FinopsBillingSharedCostRulesIndex(ctx context.Context, orgId int, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingSharedCostRulesIndexRequest(c.Server, orgId)
 	if err != nil {
@@ -2487,6 +3131,11 @@ func (c *Client) FinopsBillingSharedCostRulesIndex(ctx context.Context, orgId in
 	return c.Client.Do(req)
 }
 
+// FinopsBillingSharedCostRulesCreateWithBody Create a shared cost rule
+//
+// OpenAPI documentation:
+//
+// Creates a new shared cost rule in the organization. The rule name must be unique within the organization. Source dimensions identify the costs to reallocate, and the allocation block defines how those costs are distributed. A dynamicProportionateSplit rule is created together with its first telemetry upload, named by telemetryUploadId; the upload's applied.monthsTouched then lists the months to reprocess.
 func (c *Client) FinopsBillingSharedCostRulesCreateWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingSharedCostRulesCreateRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -2499,6 +3148,11 @@ func (c *Client) FinopsBillingSharedCostRulesCreateWithBody(ctx context.Context,
 	return c.Client.Do(req)
 }
 
+// FinopsBillingSharedCostRulesCreate Create a shared cost rule
+//
+// OpenAPI documentation:
+//
+// Creates a new shared cost rule in the organization. The rule name must be unique within the organization. Source dimensions identify the costs to reallocate, and the allocation block defines how those costs are distributed. A dynamicProportionateSplit rule is created together with its first telemetry upload, named by telemetryUploadId; the upload's applied.monthsTouched then lists the months to reprocess.
 func (c *Client) FinopsBillingSharedCostRulesCreate(ctx context.Context, orgId int, body FinopsBillingSharedCostRulesCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingSharedCostRulesCreateRequest(c.Server, orgId, body)
 	if err != nil {
@@ -2511,6 +3165,11 @@ func (c *Client) FinopsBillingSharedCostRulesCreate(ctx context.Context, orgId i
 	return c.Client.Do(req)
 }
 
+// FinopsBillingSharedCostRulesReorderWithBody Reorder shared cost rules
+//
+// OpenAPI documentation:
+//
+// Updates the execution order (priority) of shared cost rules in the organization. Only rules whose priority is changing need to be included. Each entry assigns a new priority; duplicate priorities within the request are rejected. Rules not in the request keep their current priority. If a submitted priority collides with an unchanged rule, the server shifts the unchanged rule (and subsequent contiguous priorities) down by one. No duplicate rule IDs are allowed.
 func (c *Client) FinopsBillingSharedCostRulesReorderWithBody(ctx context.Context, orgId int, params *FinopsBillingSharedCostRulesReorderParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingSharedCostRulesReorderRequestWithBody(c.Server, orgId, params, contentType, body)
 	if err != nil {
@@ -2523,6 +3182,11 @@ func (c *Client) FinopsBillingSharedCostRulesReorderWithBody(ctx context.Context
 	return c.Client.Do(req)
 }
 
+// FinopsBillingSharedCostRulesReorder Reorder shared cost rules
+//
+// OpenAPI documentation:
+//
+// Updates the execution order (priority) of shared cost rules in the organization. Only rules whose priority is changing need to be included. Each entry assigns a new priority; duplicate priorities within the request are rejected. Rules not in the request keep their current priority. If a submitted priority collides with an unchanged rule, the server shifts the unchanged rule (and subsequent contiguous priorities) down by one. No duplicate rule IDs are allowed.
 func (c *Client) FinopsBillingSharedCostRulesReorder(ctx context.Context, orgId int, params *FinopsBillingSharedCostRulesReorderParams, body FinopsBillingSharedCostRulesReorderJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingSharedCostRulesReorderRequest(c.Server, orgId, params, body)
 	if err != nil {
@@ -2535,6 +3199,11 @@ func (c *Client) FinopsBillingSharedCostRulesReorder(ctx context.Context, orgId 
 	return c.Client.Do(req)
 }
 
+// FinopsBillingSharedCostRulesUploadTelemetryWithBody Upload a telemetry file
+//
+// OpenAPI documentation:
+//
+// Validates a telemetry CSV for a dynamicProportionateSplit rule, compares it with the rule's saved telemetry and stages the result for 24 hours. Returns the summary and every error and warning in the file, without rows; showTelemetryUpload pages the rows. Staging changes nothing; an upload is applied only by a rule save that names it. The request body must not exceed 50 MB. Either the create or the update privilege can stage a file; saving the rule that names it still needs create (new rule) or update (existing rule).
 func (c *Client) FinopsBillingSharedCostRulesUploadTelemetryWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingSharedCostRulesUploadTelemetryRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -2547,6 +3216,11 @@ func (c *Client) FinopsBillingSharedCostRulesUploadTelemetryWithBody(ctx context
 	return c.Client.Do(req)
 }
 
+// FinopsBillingSharedCostRulesShowTelemetryUpload Show a telemetry upload
+//
+// OpenAPI documentation:
+//
+// Returns a staged telemetry upload with the requested page of rows. summary and warnings always cover the whole file, whatever the page or filter. The file's errors are returned only by uploadTelemetry; each row still lists its own error and warning codes. Rows are paged by offset and limit because a staged upload never changes, so pages are stable.
 func (c *Client) FinopsBillingSharedCostRulesShowTelemetryUpload(ctx context.Context, orgId int, uploadId string, params *FinopsBillingSharedCostRulesShowTelemetryUploadParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingSharedCostRulesShowTelemetryUploadRequest(c.Server, orgId, uploadId, params)
 	if err != nil {
@@ -2559,6 +3233,11 @@ func (c *Client) FinopsBillingSharedCostRulesShowTelemetryUpload(ctx context.Con
 	return c.Client.Do(req)
 }
 
+// FinopsBillingSharedCostRulesDelete Delete a shared cost rule
+//
+// OpenAPI documentation:
+//
+// Deletes a shared cost rule from the organization.
 func (c *Client) FinopsBillingSharedCostRulesDelete(ctx context.Context, orgId int, id string, params *FinopsBillingSharedCostRulesDeleteParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingSharedCostRulesDeleteRequest(c.Server, orgId, id, params)
 	if err != nil {
@@ -2571,6 +3250,11 @@ func (c *Client) FinopsBillingSharedCostRulesDelete(ctx context.Context, orgId i
 	return c.Client.Do(req)
 }
 
+// FinopsBillingSharedCostRulesShow Show a shared cost rule
+//
+// OpenAPI documentation:
+//
+// Returns a single shared cost rule including its source dimensions, allocation, and full metadata.
 func (c *Client) FinopsBillingSharedCostRulesShow(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingSharedCostRulesShowRequest(c.Server, orgId, id)
 	if err != nil {
@@ -2583,6 +3267,11 @@ func (c *Client) FinopsBillingSharedCostRulesShow(ctx context.Context, orgId int
 	return c.Client.Do(req)
 }
 
+// FinopsBillingSharedCostRulesUpdateWithBody Update a shared cost rule
+//
+// OpenAPI documentation:
+//
+// Updates an existing shared cost rule. All fields in the request body are optional; only supplied fields are changed. The rule name, if provided, must remain unique within the organization. A dynamicProportionateSplit rule takes new telemetry through a save that names a staged upload in telemetryUploadId, which may be the only field; the upload's applied.monthsTouched then lists the months to reprocess.
 func (c *Client) FinopsBillingSharedCostRulesUpdateWithBody(ctx context.Context, orgId int, id string, params *FinopsBillingSharedCostRulesUpdateParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingSharedCostRulesUpdateRequestWithBody(c.Server, orgId, id, params, contentType, body)
 	if err != nil {
@@ -2595,6 +3284,11 @@ func (c *Client) FinopsBillingSharedCostRulesUpdateWithBody(ctx context.Context,
 	return c.Client.Do(req)
 }
 
+// FinopsBillingSharedCostRulesUpdate Update a shared cost rule
+//
+// OpenAPI documentation:
+//
+// Updates an existing shared cost rule. All fields in the request body are optional; only supplied fields are changed. The rule name, if provided, must remain unique within the organization. A dynamicProportionateSplit rule takes new telemetry through a save that names a staged upload in telemetryUploadId, which may be the only field; the upload's applied.monthsTouched then lists the months to reprocess.
 func (c *Client) FinopsBillingSharedCostRulesUpdate(ctx context.Context, orgId int, id string, params *FinopsBillingSharedCostRulesUpdateParams, body FinopsBillingSharedCostRulesUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingSharedCostRulesUpdateRequest(c.Server, orgId, id, params, body)
 	if err != nil {
@@ -2607,6 +3301,11 @@ func (c *Client) FinopsBillingSharedCostRulesUpdate(ctx context.Context, orgId i
 	return c.Client.Do(req)
 }
 
+// FinopsBillingSharedCostRulesDownloadTelemetry Download a rule's telemetry
+//
+// OpenAPI documentation:
+//
+// Downloads the telemetry a dynamicProportionateSplit rule holds now (Download History) as CSV with exactly the upload template's columns: Date (YYYY-MM-DD), the dimension's name and Metrics (>=0). Rows are sorted by date and then dimension value, with dates formatted YYYY-MM-DD; records deleted by an upload are not included. Dimension values starting with =, +, -, @ or ' are written with one extra leading ' so spreadsheets do not run them as formulas; an upload strips exactly one leading ' that comes before any of those characters, so the file can be uploaded again unchanged. A rule with no stored records downloads as the header alone.
 func (c *Client) FinopsBillingSharedCostRulesDownloadTelemetry(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewFinopsBillingSharedCostRulesDownloadTelemetryRequest(c.Server, orgId, id)
 	if err != nil {
@@ -2620,6 +3319,14 @@ func (c *Client) FinopsBillingSharedCostRulesDownloadTelemetry(ctx context.Conte
 }
 
 // NewFinopsBillingBillingShowCustomerStatusRequest generates requests for FinopsBillingBillingShowCustomerStatus
+//
+// # NewFinopsBillingBillingShowCustomerStatusRequest Show billing customer status
+//
+// OpenAPI documentation:
+//
+// Returns the billing adjustment status of child organizations within the MSP org.
+//
+// `withPlans` contains the IDs of child organizations that are currently assigned to at least one active billing adjustment plan.
 func NewFinopsBillingBillingShowCustomerStatusRequest(server string, orgId int) (*http.Request, error) {
 	var err error
 
@@ -2654,6 +3361,14 @@ func NewFinopsBillingBillingShowCustomerStatusRequest(server string, orgId int) 
 }
 
 // NewFinopsBillingBillingIndexPlansRequest generates requests for FinopsBillingBillingIndexPlans
+//
+// # NewFinopsBillingBillingIndexPlansRequest Index adjustment plans
+//
+// OpenAPI documentation:
+//
+// Lists some or all adjustment plans in the organization.
+//
+// See ShowPlan to retrieve adjustment rule details.
 func NewFinopsBillingBillingIndexPlansRequest(server string, orgId int, params *FinopsBillingBillingIndexPlansParams) (*http.Request, error) {
 	var err error
 
@@ -2739,6 +3454,12 @@ func NewFinopsBillingBillingIndexPlansRequest(server string, orgId int, params *
 }
 
 // NewFinopsBillingBillingCreatePlanRequest calls the generic FinopsBillingBillingCreatePlan builder with application/json body
+//
+// # NewFinopsBillingBillingCreatePlanRequest Create an adjustment plan
+//
+// OpenAPI documentation:
+//
+// Create a new adjustment plan. An adjustment plan lets you associate multiple customers to multiple adjustment plan rules.
 func NewFinopsBillingBillingCreatePlanRequest(server string, orgId int, body FinopsBillingBillingCreatePlanJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2750,6 +3471,12 @@ func NewFinopsBillingBillingCreatePlanRequest(server string, orgId int, body Fin
 }
 
 // NewFinopsBillingBillingCreatePlanRequestWithBody generates requests for FinopsBillingBillingCreatePlan with any type of body
+//
+// # NewFinopsBillingBillingCreatePlanRequestWithBody Create an adjustment plan
+//
+// OpenAPI documentation:
+//
+// Create a new adjustment plan. An adjustment plan lets you associate multiple customers to multiple adjustment plan rules.
 func NewFinopsBillingBillingCreatePlanRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2786,6 +3513,12 @@ func NewFinopsBillingBillingCreatePlanRequestWithBody(server string, orgId int, 
 }
 
 // NewFinopsBillingBillingDeletePlanRequest generates requests for FinopsBillingBillingDeletePlan
+//
+// # NewFinopsBillingBillingDeletePlanRequest Remove an adjustment plan
+//
+// OpenAPI documentation:
+//
+// Remove an adjustment plan.
 func NewFinopsBillingBillingDeletePlanRequest(server string, orgId int, id openapi_types.UUID, params *FinopsBillingBillingDeletePlanParams) (*http.Request, error) {
 	var err error
 
@@ -2842,6 +3575,12 @@ func NewFinopsBillingBillingDeletePlanRequest(server string, orgId int, id opena
 }
 
 // NewFinopsBillingBillingShowPlanRequest generates requests for FinopsBillingBillingShowPlan
+//
+// # NewFinopsBillingBillingShowPlanRequest Show an adjustment plan
+//
+// OpenAPI documentation:
+//
+// Show a single adjustment plan, including its rules.
 func NewFinopsBillingBillingShowPlanRequest(server string, orgId int, id openapi_types.UUID) (*http.Request, error) {
 	var err error
 
@@ -2883,6 +3622,14 @@ func NewFinopsBillingBillingShowPlanRequest(server string, orgId int, id openapi
 }
 
 // NewFinopsBillingBillingReplacePlanRequest calls the generic FinopsBillingBillingReplacePlan builder with application/json body
+//
+// # NewFinopsBillingBillingReplacePlanRequest Overwrite an adjustment plan
+//
+// OpenAPI documentation:
+//
+// Overwrite an adjustment plan, including the order of its rules.
+//
+// Note that omitting an optional attribute will generally reset its value.
 func NewFinopsBillingBillingReplacePlanRequest(server string, orgId int, id openapi_types.UUID, params *FinopsBillingBillingReplacePlanParams, body FinopsBillingBillingReplacePlanJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -2894,6 +3641,14 @@ func NewFinopsBillingBillingReplacePlanRequest(server string, orgId int, id open
 }
 
 // NewFinopsBillingBillingReplacePlanRequestWithBody generates requests for FinopsBillingBillingReplacePlan with any type of body
+//
+// # NewFinopsBillingBillingReplacePlanRequestWithBody Overwrite an adjustment plan
+//
+// OpenAPI documentation:
+//
+// Overwrite an adjustment plan, including the order of its rules.
+//
+// Note that omitting an optional attribute will generally reset its value.
 func NewFinopsBillingBillingReplacePlanRequestWithBody(server string, orgId int, id openapi_types.UUID, params *FinopsBillingBillingReplacePlanParams, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -2952,6 +3707,12 @@ func NewFinopsBillingBillingReplacePlanRequestWithBody(server string, orgId int,
 }
 
 // NewFinopsBillingBillingIndexRulesRequest generates requests for FinopsBillingBillingIndexRules
+//
+// # NewFinopsBillingBillingIndexRulesRequest Index adjustment plan rules
+//
+// OpenAPI documentation:
+//
+// Lists some or all adjustment plan rules in an adjustment plan.
 func NewFinopsBillingBillingIndexRulesRequest(server string, orgId int, planId openapi_types.UUID, params *FinopsBillingBillingIndexRulesParams) (*http.Request, error) {
 	var err error
 
@@ -3044,6 +3805,12 @@ func NewFinopsBillingBillingIndexRulesRequest(server string, orgId int, planId o
 }
 
 // NewFinopsBillingBillingCreateRuleRequest calls the generic FinopsBillingBillingCreateRule builder with application/json body
+//
+// # NewFinopsBillingBillingCreateRuleRequest Create an adjustment plan rule
+//
+// OpenAPI documentation:
+//
+// Create an adjustment plan rule and return its unique identifier.
 func NewFinopsBillingBillingCreateRuleRequest(server string, orgId int, planId openapi_types.UUID, body FinopsBillingBillingCreateRuleJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3055,6 +3822,12 @@ func NewFinopsBillingBillingCreateRuleRequest(server string, orgId int, planId o
 }
 
 // NewFinopsBillingBillingCreateRuleRequestWithBody generates requests for FinopsBillingBillingCreateRule with any type of body
+//
+// # NewFinopsBillingBillingCreateRuleRequestWithBody Create an adjustment plan rule
+//
+// OpenAPI documentation:
+//
+// Create an adjustment plan rule and return its unique identifier.
 func NewFinopsBillingBillingCreateRuleRequestWithBody(server string, orgId int, planId openapi_types.UUID, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3098,6 +3871,12 @@ func NewFinopsBillingBillingCreateRuleRequestWithBody(server string, orgId int, 
 }
 
 // NewFinopsBillingBillingDeleteRuleRequest generates requests for FinopsBillingBillingDeleteRule
+//
+// # NewFinopsBillingBillingDeleteRuleRequest Remove an adjustment plan rule
+//
+// OpenAPI documentation:
+//
+// Remove an adjustment plan rule.
 func NewFinopsBillingBillingDeleteRuleRequest(server string, orgId int, planId openapi_types.UUID, id openapi_types.UUID, params *FinopsBillingBillingDeleteRuleParams) (*http.Request, error) {
 	var err error
 
@@ -3161,6 +3940,14 @@ func NewFinopsBillingBillingDeleteRuleRequest(server string, orgId int, planId o
 }
 
 // NewFinopsBillingBillingReplaceRuleRequest calls the generic FinopsBillingBillingReplaceRule builder with application/json body
+//
+// # NewFinopsBillingBillingReplaceRuleRequest Overwrite an adjustment plan rule
+//
+// OpenAPI documentation:
+//
+// Overwrite an adjustment plan rule.
+//
+// Note that omitting an optional attribute will generally reset its value.
 func NewFinopsBillingBillingReplaceRuleRequest(server string, orgId int, planId openapi_types.UUID, id openapi_types.UUID, params *FinopsBillingBillingReplaceRuleParams, body FinopsBillingBillingReplaceRuleJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3172,6 +3959,14 @@ func NewFinopsBillingBillingReplaceRuleRequest(server string, orgId int, planId 
 }
 
 // NewFinopsBillingBillingReplaceRuleRequestWithBody generates requests for FinopsBillingBillingReplaceRule with any type of body
+//
+// # NewFinopsBillingBillingReplaceRuleRequestWithBody Overwrite an adjustment plan rule
+//
+// OpenAPI documentation:
+//
+// Overwrite an adjustment plan rule.
+//
+// Note that omitting an optional attribute will generally reset its value.
 func NewFinopsBillingBillingReplaceRuleRequestWithBody(server string, orgId int, planId openapi_types.UUID, id openapi_types.UUID, params *FinopsBillingBillingReplaceRuleParams, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3237,6 +4032,12 @@ func NewFinopsBillingBillingReplaceRuleRequestWithBody(server string, orgId int,
 }
 
 // NewFinopsBillingBillingIndexPostAdjustmentsRequest generates requests for FinopsBillingBillingIndexPostAdjustments
+//
+// # NewFinopsBillingBillingIndexPostAdjustmentsRequest Index adjustment rules that run after all plans
+//
+// OpenAPI documentation:
+//
+// Lists some or all adjustment rules in the organization that run after all plans
 func NewFinopsBillingBillingIndexPostAdjustmentsRequest(server string, orgId int, params *FinopsBillingBillingIndexPostAdjustmentsParams) (*http.Request, error) {
 	var err error
 
@@ -3322,6 +4123,12 @@ func NewFinopsBillingBillingIndexPostAdjustmentsRequest(server string, orgId int
 }
 
 // NewFinopsBillingBillingCreatePostAdjustmentRequest calls the generic FinopsBillingBillingCreatePostAdjustment builder with application/json body
+//
+// # NewFinopsBillingBillingCreatePostAdjustmentRequest Create an adjustment rule that runs after all plans
+//
+// OpenAPI documentation:
+//
+// Create an adjustment rule and return its unique identifier.
 func NewFinopsBillingBillingCreatePostAdjustmentRequest(server string, orgId int, body FinopsBillingBillingCreatePostAdjustmentJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3333,6 +4140,12 @@ func NewFinopsBillingBillingCreatePostAdjustmentRequest(server string, orgId int
 }
 
 // NewFinopsBillingBillingCreatePostAdjustmentRequestWithBody generates requests for FinopsBillingBillingCreatePostAdjustment with any type of body
+//
+// # NewFinopsBillingBillingCreatePostAdjustmentRequestWithBody Create an adjustment rule that runs after all plans
+//
+// OpenAPI documentation:
+//
+// Create an adjustment rule and return its unique identifier.
 func NewFinopsBillingBillingCreatePostAdjustmentRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3369,6 +4182,12 @@ func NewFinopsBillingBillingCreatePostAdjustmentRequestWithBody(server string, o
 }
 
 // NewFinopsBillingBillingDeletePostAdjustmentRequest generates requests for FinopsBillingBillingDeletePostAdjustment
+//
+// # NewFinopsBillingBillingDeletePostAdjustmentRequest Remove an adjustment rule that runs after all plans
+//
+// OpenAPI documentation:
+//
+// Remove an adjustment rule.
 func NewFinopsBillingBillingDeletePostAdjustmentRequest(server string, orgId int, id openapi_types.UUID, params *FinopsBillingBillingDeletePostAdjustmentParams) (*http.Request, error) {
 	var err error
 
@@ -3425,6 +4244,14 @@ func NewFinopsBillingBillingDeletePostAdjustmentRequest(server string, orgId int
 }
 
 // NewFinopsBillingBillingReplacePostAdjustmentRequest calls the generic FinopsBillingBillingReplacePostAdjustment builder with application/json body
+//
+// # NewFinopsBillingBillingReplacePostAdjustmentRequest Overwrite an adjustment rule that runs after all plans
+//
+// OpenAPI documentation:
+//
+// Overwrite an adjustment rule.
+//
+// Note that omitting an optional attribute will generally reset its value.
 func NewFinopsBillingBillingReplacePostAdjustmentRequest(server string, orgId int, id openapi_types.UUID, params *FinopsBillingBillingReplacePostAdjustmentParams, body FinopsBillingBillingReplacePostAdjustmentJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3436,6 +4263,14 @@ func NewFinopsBillingBillingReplacePostAdjustmentRequest(server string, orgId in
 }
 
 // NewFinopsBillingBillingReplacePostAdjustmentRequestWithBody generates requests for FinopsBillingBillingReplacePostAdjustment with any type of body
+//
+// # NewFinopsBillingBillingReplacePostAdjustmentRequestWithBody Overwrite an adjustment rule that runs after all plans
+//
+// OpenAPI documentation:
+//
+// Overwrite an adjustment rule.
+//
+// Note that omitting an optional attribute will generally reset its value.
 func NewFinopsBillingBillingReplacePostAdjustmentRequestWithBody(server string, orgId int, id openapi_types.UUID, params *FinopsBillingBillingReplacePostAdjustmentParams, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3494,6 +4329,12 @@ func NewFinopsBillingBillingReplacePostAdjustmentRequestWithBody(server string, 
 }
 
 // NewFinopsBillingBillingIndexPreAdjustmentsRequest generates requests for FinopsBillingBillingIndexPreAdjustments
+//
+// # NewFinopsBillingBillingIndexPreAdjustmentsRequest Index adjustment rules that run before all plans
+//
+// OpenAPI documentation:
+//
+// Lists some or all adjustment rules in the organization that run before all plans
 func NewFinopsBillingBillingIndexPreAdjustmentsRequest(server string, orgId int, params *FinopsBillingBillingIndexPreAdjustmentsParams) (*http.Request, error) {
 	var err error
 
@@ -3579,6 +4420,12 @@ func NewFinopsBillingBillingIndexPreAdjustmentsRequest(server string, orgId int,
 }
 
 // NewFinopsBillingBillingCreatePreAdjustmentRequest calls the generic FinopsBillingBillingCreatePreAdjustment builder with application/json body
+//
+// # NewFinopsBillingBillingCreatePreAdjustmentRequest Create an adjustment rule that runs before all plans
+//
+// OpenAPI documentation:
+//
+// Create an adjustment rule and return its unique identifier.
 func NewFinopsBillingBillingCreatePreAdjustmentRequest(server string, orgId int, body FinopsBillingBillingCreatePreAdjustmentJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3590,6 +4437,12 @@ func NewFinopsBillingBillingCreatePreAdjustmentRequest(server string, orgId int,
 }
 
 // NewFinopsBillingBillingCreatePreAdjustmentRequestWithBody generates requests for FinopsBillingBillingCreatePreAdjustment with any type of body
+//
+// # NewFinopsBillingBillingCreatePreAdjustmentRequestWithBody Create an adjustment rule that runs before all plans
+//
+// OpenAPI documentation:
+//
+// Create an adjustment rule and return its unique identifier.
 func NewFinopsBillingBillingCreatePreAdjustmentRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3626,6 +4479,12 @@ func NewFinopsBillingBillingCreatePreAdjustmentRequestWithBody(server string, or
 }
 
 // NewFinopsBillingBillingDeletePreAdjustmentRequest generates requests for FinopsBillingBillingDeletePreAdjustment
+//
+// # NewFinopsBillingBillingDeletePreAdjustmentRequest Remove an adjustment rule that runs before all plans
+//
+// OpenAPI documentation:
+//
+// Remove an adjustment rule.
 func NewFinopsBillingBillingDeletePreAdjustmentRequest(server string, orgId int, id openapi_types.UUID, params *FinopsBillingBillingDeletePreAdjustmentParams) (*http.Request, error) {
 	var err error
 
@@ -3682,6 +4541,14 @@ func NewFinopsBillingBillingDeletePreAdjustmentRequest(server string, orgId int,
 }
 
 // NewFinopsBillingBillingReplacePreAdjustmentRequest calls the generic FinopsBillingBillingReplacePreAdjustment builder with application/json body
+//
+// # NewFinopsBillingBillingReplacePreAdjustmentRequest Overwrite an adjustment rule that runs before all plans
+//
+// OpenAPI documentation:
+//
+// Overwrite an adjustment rule.
+//
+// Note that omitting an optional attribute will generally reset its value.
 func NewFinopsBillingBillingReplacePreAdjustmentRequest(server string, orgId int, id openapi_types.UUID, params *FinopsBillingBillingReplacePreAdjustmentParams, body FinopsBillingBillingReplacePreAdjustmentJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3693,6 +4560,14 @@ func NewFinopsBillingBillingReplacePreAdjustmentRequest(server string, orgId int
 }
 
 // NewFinopsBillingBillingReplacePreAdjustmentRequestWithBody generates requests for FinopsBillingBillingReplacePreAdjustment with any type of body
+//
+// # NewFinopsBillingBillingReplacePreAdjustmentRequestWithBody Overwrite an adjustment rule that runs before all plans
+//
+// OpenAPI documentation:
+//
+// Overwrite an adjustment rule.
+//
+// Note that omitting an optional attribute will generally reset its value.
 func NewFinopsBillingBillingReplacePreAdjustmentRequestWithBody(server string, orgId int, id openapi_types.UUID, params *FinopsBillingBillingReplacePreAdjustmentParams, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3751,6 +4626,12 @@ func NewFinopsBillingBillingReplacePreAdjustmentRequestWithBody(server string, o
 }
 
 // NewFinopsBillingBillingIndexEnterpriseRulesRequest generates requests for FinopsBillingBillingIndexEnterpriseRules
+//
+// # NewFinopsBillingBillingIndexEnterpriseRulesRequest Index enterprise adjustment rules
+//
+// OpenAPI documentation:
+//
+// Lists some or all enterprise adjustment rules in the organization.
 func NewFinopsBillingBillingIndexEnterpriseRulesRequest(server string, orgId int, params *FinopsBillingBillingIndexEnterpriseRulesParams) (*http.Request, error) {
 	var err error
 
@@ -3836,6 +4717,12 @@ func NewFinopsBillingBillingIndexEnterpriseRulesRequest(server string, orgId int
 }
 
 // NewFinopsBillingBillingCreateEnterpriseRuleRequest calls the generic FinopsBillingBillingCreateEnterpriseRule builder with application/json body
+//
+// # NewFinopsBillingBillingCreateEnterpriseRuleRequest Create an enterprise adjustment rule
+//
+// OpenAPI documentation:
+//
+// Create an enterprise adjustment rule and return its unique identifier.
 func NewFinopsBillingBillingCreateEnterpriseRuleRequest(server string, orgId int, body FinopsBillingBillingCreateEnterpriseRuleJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3847,6 +4734,12 @@ func NewFinopsBillingBillingCreateEnterpriseRuleRequest(server string, orgId int
 }
 
 // NewFinopsBillingBillingCreateEnterpriseRuleRequestWithBody generates requests for FinopsBillingBillingCreateEnterpriseRule with any type of body
+//
+// # NewFinopsBillingBillingCreateEnterpriseRuleRequestWithBody Create an enterprise adjustment rule
+//
+// OpenAPI documentation:
+//
+// Create an enterprise adjustment rule and return its unique identifier.
 func NewFinopsBillingBillingCreateEnterpriseRuleRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3883,6 +4776,14 @@ func NewFinopsBillingBillingCreateEnterpriseRuleRequestWithBody(server string, o
 }
 
 // NewFinopsBillingBillingReplaceEnterpriseRulesetRequest calls the generic FinopsBillingBillingReplaceEnterpriseRuleset builder with application/json body
+//
+// # NewFinopsBillingBillingReplaceEnterpriseRulesetRequest Overwrite enterprise adjustment rules
+//
+// OpenAPI documentation:
+//
+// Overwrite all enterprise adjustment rules, including the rule order.
+//
+// Use this endpoint to reorder rules and/or apply bulk updates in one request. This may not add or remove rules.
 func NewFinopsBillingBillingReplaceEnterpriseRulesetRequest(server string, orgId int, params *FinopsBillingBillingReplaceEnterpriseRulesetParams, body FinopsBillingBillingReplaceEnterpriseRulesetJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -3894,6 +4795,14 @@ func NewFinopsBillingBillingReplaceEnterpriseRulesetRequest(server string, orgId
 }
 
 // NewFinopsBillingBillingReplaceEnterpriseRulesetRequestWithBody generates requests for FinopsBillingBillingReplaceEnterpriseRuleset with any type of body
+//
+// # NewFinopsBillingBillingReplaceEnterpriseRulesetRequestWithBody Overwrite enterprise adjustment rules
+//
+// OpenAPI documentation:
+//
+// Overwrite all enterprise adjustment rules, including the rule order.
+//
+// Use this endpoint to reorder rules and/or apply bulk updates in one request. This may not add or remove rules.
 func NewFinopsBillingBillingReplaceEnterpriseRulesetRequestWithBody(server string, orgId int, params *FinopsBillingBillingReplaceEnterpriseRulesetParams, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -3945,6 +4854,12 @@ func NewFinopsBillingBillingReplaceEnterpriseRulesetRequestWithBody(server strin
 }
 
 // NewFinopsBillingBillingDeleteEnterpriseRuleRequest generates requests for FinopsBillingBillingDeleteEnterpriseRule
+//
+// # NewFinopsBillingBillingDeleteEnterpriseRuleRequest Remove an enterprise adjustment rule
+//
+// OpenAPI documentation:
+//
+// Remove an enterprise adjustment rule.
 func NewFinopsBillingBillingDeleteEnterpriseRuleRequest(server string, orgId int, id openapi_types.UUID, params *FinopsBillingBillingDeleteEnterpriseRuleParams) (*http.Request, error) {
 	var err error
 
@@ -4001,6 +4916,14 @@ func NewFinopsBillingBillingDeleteEnterpriseRuleRequest(server string, orgId int
 }
 
 // NewFinopsBillingBillingReplaceEnterpriseRuleRequest calls the generic FinopsBillingBillingReplaceEnterpriseRule builder with application/json body
+//
+// # NewFinopsBillingBillingReplaceEnterpriseRuleRequest Overwrite an enterprise adjustment rule
+//
+// OpenAPI documentation:
+//
+// Overwrite an enterprise adjustment rule.
+//
+// Note that omitting an optional attribute will generally reset its value.
 func NewFinopsBillingBillingReplaceEnterpriseRuleRequest(server string, orgId int, id openapi_types.UUID, params *FinopsBillingBillingReplaceEnterpriseRuleParams, body FinopsBillingBillingReplaceEnterpriseRuleJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -4012,6 +4935,14 @@ func NewFinopsBillingBillingReplaceEnterpriseRuleRequest(server string, orgId in
 }
 
 // NewFinopsBillingBillingReplaceEnterpriseRuleRequestWithBody generates requests for FinopsBillingBillingReplaceEnterpriseRule with any type of body
+//
+// # NewFinopsBillingBillingReplaceEnterpriseRuleRequestWithBody Overwrite an enterprise adjustment rule
+//
+// OpenAPI documentation:
+//
+// Overwrite an enterprise adjustment rule.
+//
+// Note that omitting an optional attribute will generally reset its value.
 func NewFinopsBillingBillingReplaceEnterpriseRuleRequestWithBody(server string, orgId int, id openapi_types.UUID, params *FinopsBillingBillingReplaceEnterpriseRuleParams, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -4070,6 +5001,12 @@ func NewFinopsBillingBillingReplaceEnterpriseRuleRequestWithBody(server string, 
 }
 
 // NewFinopsBillingSettingsShowSettingsRequest generates requests for FinopsBillingSettingsShowSettings
+//
+// # NewFinopsBillingSettingsShowSettingsRequest Get billing settings for the organization
+//
+// OpenAPI documentation:
+//
+// Returns the billing settings for the organization.
 func NewFinopsBillingSettingsShowSettingsRequest(server string, orgId int) (*http.Request, error) {
 	var err error
 
@@ -4104,6 +5041,12 @@ func NewFinopsBillingSettingsShowSettingsRequest(server string, orgId int) (*htt
 }
 
 // NewFinopsBillingSettingsReplaceSettingsRequest calls the generic FinopsBillingSettingsReplaceSettings builder with application/json body
+//
+// # NewFinopsBillingSettingsReplaceSettingsRequest Update billing settings for the organization
+//
+// OpenAPI documentation:
+//
+// Updates the billing settings for the organization.
 func NewFinopsBillingSettingsReplaceSettingsRequest(server string, orgId int, params *FinopsBillingSettingsReplaceSettingsParams, body FinopsBillingSettingsReplaceSettingsJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -4115,6 +5058,12 @@ func NewFinopsBillingSettingsReplaceSettingsRequest(server string, orgId int, pa
 }
 
 // NewFinopsBillingSettingsReplaceSettingsRequestWithBody generates requests for FinopsBillingSettingsReplaceSettings with any type of body
+//
+// # NewFinopsBillingSettingsReplaceSettingsRequestWithBody Update billing settings for the organization
+//
+// OpenAPI documentation:
+//
+// Updates the billing settings for the organization.
 func NewFinopsBillingSettingsReplaceSettingsRequestWithBody(server string, orgId int, params *FinopsBillingSettingsReplaceSettingsParams, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -4166,6 +5115,12 @@ func NewFinopsBillingSettingsReplaceSettingsRequestWithBody(server string, orgId
 }
 
 // NewFinopsBillingBillingAuditIndexAuditResultsRequest calls the generic FinopsBillingBillingAuditIndexAuditResults builder with application/json body
+//
+// # NewFinopsBillingBillingAuditIndexAuditResultsRequest Aggregate rule audit data for a month
+//
+// OpenAPI documentation:
+//
+// Group and sum audit-view rows by the requested columns for a single month (as defined by periodType), returning billed and effective cost impact per group.
 func NewFinopsBillingBillingAuditIndexAuditResultsRequest(server string, orgId int, body FinopsBillingBillingAuditIndexAuditResultsJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -4177,6 +5132,12 @@ func NewFinopsBillingBillingAuditIndexAuditResultsRequest(server string, orgId i
 }
 
 // NewFinopsBillingBillingAuditIndexAuditResultsRequestWithBody generates requests for FinopsBillingBillingAuditIndexAuditResults with any type of body
+//
+// # NewFinopsBillingBillingAuditIndexAuditResultsRequestWithBody Aggregate rule audit data for a month
+//
+// OpenAPI documentation:
+//
+// Group and sum audit-view rows by the requested columns for a single month (as defined by periodType), returning billed and effective cost impact per group.
 func NewFinopsBillingBillingAuditIndexAuditResultsRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -4213,6 +5174,12 @@ func NewFinopsBillingBillingAuditIndexAuditResultsRequestWithBody(server string,
 }
 
 // NewFinopsBillingBillingAuditShowCustomerImpactByRuleRequest generates requests for FinopsBillingBillingAuditShowCustomerImpactByRule
+//
+// # NewFinopsBillingBillingAuditShowCustomerImpactByRuleRequest Show customers affected by rules
+//
+// OpenAPI documentation:
+//
+// Returns a mapping of rules to the child organizations they have actually impacted.
 func NewFinopsBillingBillingAuditShowCustomerImpactByRuleRequest(server string, orgId int, params *FinopsBillingBillingAuditShowCustomerImpactByRuleParams) (*http.Request, error) {
 	var err error
 
@@ -4274,6 +5241,15 @@ func NewFinopsBillingBillingAuditShowCustomerImpactByRuleRequest(server string, 
 }
 
 // NewFinopsBillingBillingCreditsIndexCreditAssignmentsRequest generates requests for FinopsBillingBillingCreditsIndexCreditAssignments
+//
+// # NewFinopsBillingBillingCreditsIndexCreditAssignmentsRequest Index credit assignments
+//
+// OpenAPI documentation:
+//
+// Lists credit assignment summaries for an organization.
+//
+// A credit assignment reassigns, hides, or shows a set of credits as matched by its
+// CreditDescriptor entries.
 func NewFinopsBillingBillingCreditsIndexCreditAssignmentsRequest(server string, orgId int, params *FinopsBillingBillingCreditsIndexCreditAssignmentsParams) (*http.Request, error) {
 	var err error
 
@@ -4371,6 +5347,22 @@ func NewFinopsBillingBillingCreditsIndexCreditAssignmentsRequest(server string, 
 }
 
 // NewFinopsBillingBillingCreditsCreateCreditAssignmentRequest calls the generic FinopsBillingBillingCreditsCreateCreditAssignment builder with application/json body
+//
+// # NewFinopsBillingBillingCreditsCreateCreditAssignmentRequest Create a credit assignment
+//
+// OpenAPI documentation:
+//
+// Create a credit assignment.
+//
+// A credit assignment reassigns, hides, or shows a set of credits matched by the
+// CreditDescriptor entries in the assignment. Each descriptor matches billing rows by
+// description, subAccountId, and by the billMonth of the assignment.
+//
+// The chosen action is applied to all matching credits.
+// A credit assignment may have up to 50 CreditDescriptor entries.
+//
+// CreditDescriptor entries must be unique across all credit assignments for the same bill month.
+// A 409 Conflict is returned when a requested (description + subAccountId + billMonth) already exists.
 func NewFinopsBillingBillingCreditsCreateCreditAssignmentRequest(server string, orgId int, body FinopsBillingBillingCreditsCreateCreditAssignmentJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -4382,6 +5374,22 @@ func NewFinopsBillingBillingCreditsCreateCreditAssignmentRequest(server string, 
 }
 
 // NewFinopsBillingBillingCreditsCreateCreditAssignmentRequestWithBody generates requests for FinopsBillingBillingCreditsCreateCreditAssignment with any type of body
+//
+// # NewFinopsBillingBillingCreditsCreateCreditAssignmentRequestWithBody Create a credit assignment
+//
+// OpenAPI documentation:
+//
+// Create a credit assignment.
+//
+// A credit assignment reassigns, hides, or shows a set of credits matched by the
+// CreditDescriptor entries in the assignment. Each descriptor matches billing rows by
+// description, subAccountId, and by the billMonth of the assignment.
+//
+// The chosen action is applied to all matching credits.
+// A credit assignment may have up to 50 CreditDescriptor entries.
+//
+// CreditDescriptor entries must be unique across all credit assignments for the same bill month.
+// A 409 Conflict is returned when a requested (description + subAccountId + billMonth) already exists.
 func NewFinopsBillingBillingCreditsCreateCreditAssignmentRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -4418,6 +5426,12 @@ func NewFinopsBillingBillingCreditsCreateCreditAssignmentRequestWithBody(server 
 }
 
 // NewFinopsBillingBillingCreditsDeleteCreditAssignmentRequest generates requests for FinopsBillingBillingCreditsDeleteCreditAssignment
+//
+// # NewFinopsBillingBillingCreditsDeleteCreditAssignmentRequest Remove a credit assignment
+//
+// OpenAPI documentation:
+//
+// Deletes a single credit assignment by ID.
 func NewFinopsBillingBillingCreditsDeleteCreditAssignmentRequest(server string, orgId int, id openapi_types.UUID, params *FinopsBillingBillingCreditsDeleteCreditAssignmentParams) (*http.Request, error) {
 	var err error
 
@@ -4474,6 +5488,12 @@ func NewFinopsBillingBillingCreditsDeleteCreditAssignmentRequest(server string, 
 }
 
 // NewFinopsBillingBillingCreditsShowCreditAssignmentRequest generates requests for FinopsBillingBillingCreditsShowCreditAssignment
+//
+// # NewFinopsBillingBillingCreditsShowCreditAssignmentRequest Show a credit assignment
+//
+// OpenAPI documentation:
+//
+// Returns a single credit assignment by ID.
 func NewFinopsBillingBillingCreditsShowCreditAssignmentRequest(server string, orgId int, id openapi_types.UUID) (*http.Request, error) {
 	var err error
 
@@ -4515,6 +5535,24 @@ func NewFinopsBillingBillingCreditsShowCreditAssignmentRequest(server string, or
 }
 
 // NewFinopsBillingBillingCreditsReplaceCreditAssignmentRequest calls the generic FinopsBillingBillingCreditsReplaceCreditAssignment builder with application/json body
+//
+// # NewFinopsBillingBillingCreditsReplaceCreditAssignmentRequest Overwrite a credit assignment
+//
+// OpenAPI documentation:
+//
+// Rewrite a credit assignment.
+//
+// A credit assignment reassigns, hides, or shows a set of credits matched by the
+// CreditDescriptor entries in the assignment. Each descriptor matches billing rows by
+// description, subAccountId, and by the billMonth of the assignment.
+//
+// The chosen action is applied to all matching credits.
+// A credit assignment may have up to 50 CreditDescriptor entries.
+//
+// CreditDescriptor entries must be unique across all credit assignments for the same bill month.
+// A 409 Conflict is returned when a requested (description + subAccountId + billMonth) already exists.
+//
+// Provide the ETag from a prior show response to guard against concurrent modifications.
 func NewFinopsBillingBillingCreditsReplaceCreditAssignmentRequest(server string, orgId int, id openapi_types.UUID, params *FinopsBillingBillingCreditsReplaceCreditAssignmentParams, body FinopsBillingBillingCreditsReplaceCreditAssignmentJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -4526,6 +5564,24 @@ func NewFinopsBillingBillingCreditsReplaceCreditAssignmentRequest(server string,
 }
 
 // NewFinopsBillingBillingCreditsReplaceCreditAssignmentRequestWithBody generates requests for FinopsBillingBillingCreditsReplaceCreditAssignment with any type of body
+//
+// # NewFinopsBillingBillingCreditsReplaceCreditAssignmentRequestWithBody Overwrite a credit assignment
+//
+// OpenAPI documentation:
+//
+// Rewrite a credit assignment.
+//
+// A credit assignment reassigns, hides, or shows a set of credits matched by the
+// CreditDescriptor entries in the assignment. Each descriptor matches billing rows by
+// description, subAccountId, and by the billMonth of the assignment.
+//
+// The chosen action is applied to all matching credits.
+// A credit assignment may have up to 50 CreditDescriptor entries.
+//
+// CreditDescriptor entries must be unique across all credit assignments for the same bill month.
+// A 409 Conflict is returned when a requested (description + subAccountId + billMonth) already exists.
+//
+// Provide the ETag from a prior show response to guard against concurrent modifications.
 func NewFinopsBillingBillingCreditsReplaceCreditAssignmentRequestWithBody(server string, orgId int, id openapi_types.UUID, params *FinopsBillingBillingCreditsReplaceCreditAssignmentParams, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -4584,6 +5640,21 @@ func NewFinopsBillingBillingCreditsReplaceCreditAssignmentRequestWithBody(server
 }
 
 // NewFinopsBillingBillingCreditsIndexVendorCreditsRequest generates requests for FinopsBillingBillingCreditsIndexVendorCredits
+//
+// # NewFinopsBillingBillingCreditsIndexVendorCreditsRequest Index vendor credits for a bill month
+//
+// OpenAPI documentation:
+//
+// List vendor credits eligible for assignment.
+//
+// Each row represents the total credit amount across a unique combination of the following fields:
+//
+// - charge description
+// - type
+// - customer
+// - billing account
+// - sub-account
+// - provider
 func NewFinopsBillingBillingCreditsIndexVendorCreditsRequest(server string, orgId int, params *FinopsBillingBillingCreditsIndexVendorCreditsParams) (*http.Request, error) {
 	var err error
 
@@ -4681,6 +5752,12 @@ func NewFinopsBillingBillingCreditsIndexVendorCreditsRequest(server string, orgI
 }
 
 // NewFinopsBillingInvoiceSchedulesIndexRequest generates requests for FinopsBillingInvoiceSchedulesIndex
+//
+// # NewFinopsBillingInvoiceSchedulesIndexRequest Index invoice schedules
+//
+// OpenAPI documentation:
+//
+// Lists invoice schedules in the organization.
 func NewFinopsBillingInvoiceSchedulesIndexRequest(server string, orgId int, params *FinopsBillingInvoiceSchedulesIndexParams) (*http.Request, error) {
 	var err error
 
@@ -4814,6 +5891,22 @@ func NewFinopsBillingInvoiceSchedulesIndexRequest(server string, orgId int, para
 }
 
 // NewFinopsBillingInvoiceSchedulesCreateRequest calls the generic FinopsBillingInvoiceSchedulesCreate builder with application/json body
+//
+// # NewFinopsBillingInvoiceSchedulesCreateRequest Create an invoice schedule
+//
+// OpenAPI documentation:
+//
+// Creates one invoice schedule covering every customer in the request. Validation applies to the whole request: if any customer is invalid the entire request fails and nothing is created.
+//
+// The schedule's invoice template is selected one of three ways:
+//
+// - link an existing template: isCreateTemplate=false with invoiceTemplateId set
+// - create one: isCreateTemplate=true with template set, and the created template's id is returned as the schedule's invoiceTemplateId
+// - no template: isCreateTemplate=false with neither field, and the created schedule has no invoiceTemplateId
+//
+// Any other combination is rejected with 422.
+//
+// Invoice numbering is optional, and the prefix is its required part. Supply invoiceNumberPrefix alone to give every invoice the schedule generates the prefix as its invoice number, with no sequence (invoiceNumberingMode prefixOnly). Supply invoiceNumberPrefix with invoiceNumberBase to give every invoice the prefix followed by the next sequence number (invoiceNumberingMode sequential). invoiceNumberBase without invoiceNumberPrefix is rejected with 400 invoice_number_prefix_required. Once set, the prefix and base cannot be changed or cleared (see update). A number is allocated only after bill-lock passes: a failed generation keeps its number and a retry reuses it. If the sequence is exhausted the whole call fails with 409 invoice_number_sequence_exhausted (not retryable) and work already completed for earlier customers is retained. The schedule's counter is retained when the schedule is soft-deleted.
 func NewFinopsBillingInvoiceSchedulesCreateRequest(server string, orgId int, body FinopsBillingInvoiceSchedulesCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -4825,6 +5918,22 @@ func NewFinopsBillingInvoiceSchedulesCreateRequest(server string, orgId int, bod
 }
 
 // NewFinopsBillingInvoiceSchedulesCreateRequestWithBody generates requests for FinopsBillingInvoiceSchedulesCreate with any type of body
+//
+// # NewFinopsBillingInvoiceSchedulesCreateRequestWithBody Create an invoice schedule
+//
+// OpenAPI documentation:
+//
+// Creates one invoice schedule covering every customer in the request. Validation applies to the whole request: if any customer is invalid the entire request fails and nothing is created.
+//
+// The schedule's invoice template is selected one of three ways:
+//
+// - link an existing template: isCreateTemplate=false with invoiceTemplateId set
+// - create one: isCreateTemplate=true with template set, and the created template's id is returned as the schedule's invoiceTemplateId
+// - no template: isCreateTemplate=false with neither field, and the created schedule has no invoiceTemplateId
+//
+// Any other combination is rejected with 422.
+//
+// Invoice numbering is optional, and the prefix is its required part. Supply invoiceNumberPrefix alone to give every invoice the schedule generates the prefix as its invoice number, with no sequence (invoiceNumberingMode prefixOnly). Supply invoiceNumberPrefix with invoiceNumberBase to give every invoice the prefix followed by the next sequence number (invoiceNumberingMode sequential). invoiceNumberBase without invoiceNumberPrefix is rejected with 400 invoice_number_prefix_required. Once set, the prefix and base cannot be changed or cleared (see update). A number is allocated only after bill-lock passes: a failed generation keeps its number and a retry reuses it. If the sequence is exhausted the whole call fails with 409 invoice_number_sequence_exhausted (not retryable) and work already completed for earlier customers is retained. The schedule's counter is retained when the schedule is soft-deleted.
 func NewFinopsBillingInvoiceSchedulesCreateRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -4861,6 +5970,12 @@ func NewFinopsBillingInvoiceSchedulesCreateRequestWithBody(server string, orgId 
 }
 
 // NewFinopsBillingInvoiceSchedulesShowRequest generates requests for FinopsBillingInvoiceSchedulesShow
+//
+// # NewFinopsBillingInvoiceSchedulesShowRequest Show an invoice schedule
+//
+// OpenAPI documentation:
+//
+// Shows a specified invoice schedule in the organization.
 func NewFinopsBillingInvoiceSchedulesShowRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -4902,6 +6017,18 @@ func NewFinopsBillingInvoiceSchedulesShowRequest(server string, orgId int, id st
 }
 
 // NewFinopsBillingInvoiceSchedulesUpdateRequest calls the generic FinopsBillingInvoiceSchedulesUpdate builder with application/json body
+//
+// # NewFinopsBillingInvoiceSchedulesUpdateRequest Update an invoice schedule
+//
+// OpenAPI documentation:
+//
+// Partially updates an invoice schedule using JSON Merge Patch (RFC 7396) semantics: only fields present in the request body are changed and omitted fields remain unchanged. Supports optimistic locking through If-Match.
+//
+// Invoice numbering: invoiceNumberPrefix and invoiceNumberBase follow the same merge-patch rule, so omitting a field leaves it unchanged. A schedule created without numbering can have it set once through this endpoint, as long as it has not generated an invoice yet: invoiceNumberPrefix alone for prefix-only numbering, or invoiceNumberPrefix together with invoiceNumberBase for sequential numbering; invoiceNumberBase without a prefix is rejected with 400 invoice_number_prefix_required. Once the prefix, or prefix and base, is set, the two fields are frozen: a patch that carries either of them is rejected with 400 invoice_numbering_locked, whether it changes the value, clears it with "" or repeats the stored value, and whether or not an invoice was generated yet; leave both fields out to update anything else. Setting numbering on a schedule that already generated unnumbered invoices is rejected with the same error, so every invoice of a schedule carries the numbering mode it was created with.
+//
+// An inactive schedule accepts exactly three fields through this endpoint: status, invoiceNumberPrefix and invoiceNumberBase. Any other field is rejected. Use the activate endpoint to reactivate it.
+//
+// Setting status to inactive through this endpoint stops the schedule's future runs, exactly as the deactivate endpoint does, but it leaves endMonthYear unchanged. Use the deactivate endpoint when the schedule's end month should also be set to the current month in the schedule timezone.
 func NewFinopsBillingInvoiceSchedulesUpdateRequest(server string, orgId int, id string, params *FinopsBillingInvoiceSchedulesUpdateParams, body FinopsBillingInvoiceSchedulesUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -4913,6 +6040,18 @@ func NewFinopsBillingInvoiceSchedulesUpdateRequest(server string, orgId int, id 
 }
 
 // NewFinopsBillingInvoiceSchedulesUpdateRequestWithBody generates requests for FinopsBillingInvoiceSchedulesUpdate with any type of body
+//
+// # NewFinopsBillingInvoiceSchedulesUpdateRequestWithBody Update an invoice schedule
+//
+// OpenAPI documentation:
+//
+// Partially updates an invoice schedule using JSON Merge Patch (RFC 7396) semantics: only fields present in the request body are changed and omitted fields remain unchanged. Supports optimistic locking through If-Match.
+//
+// Invoice numbering: invoiceNumberPrefix and invoiceNumberBase follow the same merge-patch rule, so omitting a field leaves it unchanged. A schedule created without numbering can have it set once through this endpoint, as long as it has not generated an invoice yet: invoiceNumberPrefix alone for prefix-only numbering, or invoiceNumberPrefix together with invoiceNumberBase for sequential numbering; invoiceNumberBase without a prefix is rejected with 400 invoice_number_prefix_required. Once the prefix, or prefix and base, is set, the two fields are frozen: a patch that carries either of them is rejected with 400 invoice_numbering_locked, whether it changes the value, clears it with "" or repeats the stored value, and whether or not an invoice was generated yet; leave both fields out to update anything else. Setting numbering on a schedule that already generated unnumbered invoices is rejected with the same error, so every invoice of a schedule carries the numbering mode it was created with.
+//
+// An inactive schedule accepts exactly three fields through this endpoint: status, invoiceNumberPrefix and invoiceNumberBase. Any other field is rejected. Use the activate endpoint to reactivate it.
+//
+// Setting status to inactive through this endpoint stops the schedule's future runs, exactly as the deactivate endpoint does, but it leaves endMonthYear unchanged. Use the deactivate endpoint when the schedule's end month should also be set to the current month in the schedule timezone.
 func NewFinopsBillingInvoiceSchedulesUpdateRequestWithBody(server string, orgId int, id string, params *FinopsBillingInvoiceSchedulesUpdateParams, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -4969,6 +6108,12 @@ func NewFinopsBillingInvoiceSchedulesUpdateRequestWithBody(server string, orgId 
 }
 
 // NewFinopsBillingInvoiceSchedulesActivateRequest generates requests for FinopsBillingInvoiceSchedulesActivate
+//
+// # NewFinopsBillingInvoiceSchedulesActivateRequest Activate an invoice schedule
+//
+// OpenAPI documentation:
+//
+// Activates an invoice schedule (reactivating a previously deactivated schedule) and restores its future runs. Supply endMonthYear to bound the reactivated schedule; omit it to make the schedule open-ended. While inactive, a schedule accepts exactly status, invoiceNumberPrefix and invoiceNumberBase through PATCH; any other change requires activating it first. Supports optimistic locking through If-Match.
 func NewFinopsBillingInvoiceSchedulesActivateRequest(server string, orgId int, id string, params *FinopsBillingInvoiceSchedulesActivateParams) (*http.Request, error) {
 	var err error
 
@@ -5050,6 +6195,12 @@ func NewFinopsBillingInvoiceSchedulesActivateRequest(server string, orgId int, i
 }
 
 // NewFinopsBillingInvoiceSchedulesDeactivateRequest generates requests for FinopsBillingInvoiceSchedulesDeactivate
+//
+// # NewFinopsBillingInvoiceSchedulesDeactivateRequest Deactivate an invoice schedule
+//
+// OpenAPI documentation:
+//
+// Deactivates an invoice schedule, sets endMonthYear to the current month in the schedule timezone, and stops its future runs. Supports optimistic locking through If-Match.
 func NewFinopsBillingInvoiceSchedulesDeactivateRequest(server string, orgId int, id string, params *FinopsBillingInvoiceSchedulesDeactivateParams) (*http.Request, error) {
 	var err error
 
@@ -5104,6 +6255,14 @@ func NewFinopsBillingInvoiceSchedulesDeactivateRequest(server string, orgId int,
 }
 
 // NewFinopsBillingInvoiceScheduleInvoicesIndexRequest generates requests for FinopsBillingInvoiceScheduleInvoicesIndex
+//
+// # NewFinopsBillingInvoiceScheduleInvoicesIndexRequest Index invoices generated by a schedule
+//
+// OpenAPI documentation:
+//
+// Lists invoices generated by the specified invoice schedule.
+//
+// The invoiceNumber query parameter filters on an exact, case-sensitive invoice number. invoiceNumber is also accepted in orderBy, ascending and descending. Invoices with a sequence number sort numerically by it; invoices numbered with a prefix only follow, in byte order of the invoice number; invoices without a number come last in both directions, and ties are broken by id.
 func NewFinopsBillingInvoiceScheduleInvoicesIndexRequest(server string, orgId int, scheduleId string, params *FinopsBillingInvoiceScheduleInvoicesIndexParams) (*http.Request, error) {
 	var err error
 
@@ -5292,6 +6451,12 @@ func NewFinopsBillingInvoiceScheduleInvoicesIndexRequest(server string, orgId in
 }
 
 // NewFinopsBillingInvoiceScheduleInvoicesShowRequest generates requests for FinopsBillingInvoiceScheduleInvoicesShow
+//
+// # NewFinopsBillingInvoiceScheduleInvoicesShowRequest Show an invoice generated by a schedule
+//
+// OpenAPI documentation:
+//
+// Shows one invoice generated by the specified invoice schedule.
 func NewFinopsBillingInvoiceScheduleInvoicesShowRequest(server string, orgId int, scheduleId string, id string) (*http.Request, error) {
 	var err error
 
@@ -5340,6 +6505,12 @@ func NewFinopsBillingInvoiceScheduleInvoicesShowRequest(server string, orgId int
 }
 
 // NewFinopsBillingInvoiceTemplatesIndexRequest generates requests for FinopsBillingInvoiceTemplatesIndex
+//
+// # NewFinopsBillingInvoiceTemplatesIndexRequest Index invoice templates
+//
+// OpenAPI documentation:
+//
+// Lists invoice templates in the organization, newest first.
 func NewFinopsBillingInvoiceTemplatesIndexRequest(server string, orgId int, params *FinopsBillingInvoiceTemplatesIndexParams) (*http.Request, error) {
 	var err error
 
@@ -5437,6 +6608,12 @@ func NewFinopsBillingInvoiceTemplatesIndexRequest(server string, orgId int, para
 }
 
 // NewFinopsBillingInvoiceTemplatesCreateRequest calls the generic FinopsBillingInvoiceTemplatesCreate builder with application/json body
+//
+// # NewFinopsBillingInvoiceTemplatesCreateRequest Create an invoice template
+//
+// OpenAPI documentation:
+//
+// Creates an invoice template in the organization.
 func NewFinopsBillingInvoiceTemplatesCreateRequest(server string, orgId int, body FinopsBillingInvoiceTemplatesCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -5448,6 +6625,12 @@ func NewFinopsBillingInvoiceTemplatesCreateRequest(server string, orgId int, bod
 }
 
 // NewFinopsBillingInvoiceTemplatesCreateRequestWithBody generates requests for FinopsBillingInvoiceTemplatesCreate with any type of body
+//
+// # NewFinopsBillingInvoiceTemplatesCreateRequestWithBody Create an invoice template
+//
+// OpenAPI documentation:
+//
+// Creates an invoice template in the organization.
 func NewFinopsBillingInvoiceTemplatesCreateRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -5484,6 +6667,12 @@ func NewFinopsBillingInvoiceTemplatesCreateRequestWithBody(server string, orgId 
 }
 
 // NewFinopsBillingInvoiceTemplatesShowRequest generates requests for FinopsBillingInvoiceTemplatesShow
+//
+// # NewFinopsBillingInvoiceTemplatesShowRequest Show an invoice template
+//
+// OpenAPI documentation:
+//
+// Shows a specific invoice template in the organization.
 func NewFinopsBillingInvoiceTemplatesShowRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -5525,6 +6714,12 @@ func NewFinopsBillingInvoiceTemplatesShowRequest(server string, orgId int, id st
 }
 
 // NewFinopsBillingInvoiceTemplatesUpdateRequest calls the generic FinopsBillingInvoiceTemplatesUpdate builder with application/json body
+//
+// # NewFinopsBillingInvoiceTemplatesUpdateRequest Update an invoice template
+//
+// OpenAPI documentation:
+//
+// Partially updates an invoice template using JSON Merge Patch (RFC 7396) semantics: only fields present in the request body are changed and omitted fields remain unchanged. The template id is taken from the path and cannot be modified. Supports optimistic locking through If-Match.
 func NewFinopsBillingInvoiceTemplatesUpdateRequest(server string, orgId int, id string, params *FinopsBillingInvoiceTemplatesUpdateParams, body FinopsBillingInvoiceTemplatesUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -5536,6 +6731,12 @@ func NewFinopsBillingInvoiceTemplatesUpdateRequest(server string, orgId int, id 
 }
 
 // NewFinopsBillingInvoiceTemplatesUpdateRequestWithBody generates requests for FinopsBillingInvoiceTemplatesUpdate with any type of body
+//
+// # NewFinopsBillingInvoiceTemplatesUpdateRequestWithBody Update an invoice template
+//
+// OpenAPI documentation:
+//
+// Partially updates an invoice template using JSON Merge Patch (RFC 7396) semantics: only fields present in the request body are changed and omitted fields remain unchanged. The template id is taken from the path and cannot be modified. Supports optimistic locking through If-Match.
 func NewFinopsBillingInvoiceTemplatesUpdateRequestWithBody(server string, orgId int, id string, params *FinopsBillingInvoiceTemplatesUpdateParams, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -5592,6 +6793,14 @@ func NewFinopsBillingInvoiceTemplatesUpdateRequestWithBody(server string, orgId 
 }
 
 // NewFinopsBillingInvoicesIndexRequest generates requests for FinopsBillingInvoicesIndex
+//
+// # NewFinopsBillingInvoicesIndexRequest Index invoices
+//
+// OpenAPI documentation:
+//
+// Lists invoice export lifecycle records in the organization.
+//
+// The invoiceNumber query parameter filters on an exact, case-sensitive invoice number. invoiceNumber is also accepted in orderBy, ascending and descending. Invoices sort by byte order of the invoice number; invoices without a number come last in both directions, and ties are broken by id.
 func NewFinopsBillingInvoicesIndexRequest(server string, orgId int, params *FinopsBillingInvoicesIndexParams) (*http.Request, error) {
 	var err error
 
@@ -5773,6 +6982,23 @@ func NewFinopsBillingInvoicesIndexRequest(server string, orgId int, params *Fino
 }
 
 // NewFinopsBillingInvoicesCreateRequest calls the generic FinopsBillingInvoicesCreate builder with application/json body
+//
+// # NewFinopsBillingInvoicesCreateRequest Create an invoice
+//
+// OpenAPI documentation:
+//
+// Creates invoice exports for one or more customers.
+//
+// The invoice configuration can be supplied in one of four ways:
+//
+// - direct fields: provide exportType, periodType, costMetric, and displayLogoWithinPdf without a template source
+// - existing template: provide invoiceTemplateId; omitted root configuration fields use the saved template's values
+// - create saved template: provide isCreateTemplate=true and template with templateName; the new template is used and its ID is returned
+// - one-time template: provide template without templateName and with isCreateTemplate=false (or omitted); it supplies omitted root configuration fields but is not saved
+//
+// Each customer may carry an optional invoiceNumberPrefix and, with it, an optional invoiceNumber; the invoice's number is the prefix followed by the number, or the prefix alone, and the combined value must not exceed 29 characters. The prefix is the required part: an invoiceNumber without an invoiceNumberPrefix is rejected with 400 invoice_number_prefix_required. The number is immutable after creation, and duplicates are allowed. The number of a generated invoice is allocated only after bill-lock passes; a failed generation keeps its number and a retry reuses it.
+//
+// Root configuration fields always override their corresponding template value when present. template cannot be combined with invoiceTemplateId. The four required root configuration fields (exportType, periodType, costMetric, displayLogoWithinPdf) are required only when neither invoiceTemplateId nor template is supplied. exportLayout is optional: PDF exports default to flatten, while nested selects the nested layout. Values are exact lowercase flatten or nested; omit exportLayout for CSV exports.
 func NewFinopsBillingInvoicesCreateRequest(server string, orgId int, body FinopsBillingInvoicesCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -5784,6 +7010,23 @@ func NewFinopsBillingInvoicesCreateRequest(server string, orgId int, body Finops
 }
 
 // NewFinopsBillingInvoicesCreateRequestWithBody generates requests for FinopsBillingInvoicesCreate with any type of body
+//
+// # NewFinopsBillingInvoicesCreateRequestWithBody Create an invoice
+//
+// OpenAPI documentation:
+//
+// Creates invoice exports for one or more customers.
+//
+// The invoice configuration can be supplied in one of four ways:
+//
+// - direct fields: provide exportType, periodType, costMetric, and displayLogoWithinPdf without a template source
+// - existing template: provide invoiceTemplateId; omitted root configuration fields use the saved template's values
+// - create saved template: provide isCreateTemplate=true and template with templateName; the new template is used and its ID is returned
+// - one-time template: provide template without templateName and with isCreateTemplate=false (or omitted); it supplies omitted root configuration fields but is not saved
+//
+// Each customer may carry an optional invoiceNumberPrefix and, with it, an optional invoiceNumber; the invoice's number is the prefix followed by the number, or the prefix alone, and the combined value must not exceed 29 characters. The prefix is the required part: an invoiceNumber without an invoiceNumberPrefix is rejected with 400 invoice_number_prefix_required. The number is immutable after creation, and duplicates are allowed. The number of a generated invoice is allocated only after bill-lock passes; a failed generation keeps its number and a retry reuses it.
+//
+// Root configuration fields always override their corresponding template value when present. template cannot be combined with invoiceTemplateId. The four required root configuration fields (exportType, periodType, costMetric, displayLogoWithinPdf) are required only when neither invoiceTemplateId nor template is supplied. exportLayout is optional: PDF exports default to flatten, while nested selects the nested layout. Values are exact lowercase flatten or nested; omit exportLayout for CSV exports.
 func NewFinopsBillingInvoicesCreateRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -5820,6 +7063,12 @@ func NewFinopsBillingInvoicesCreateRequestWithBody(server string, orgId int, con
 }
 
 // NewFinopsBillingInvoicesCurrencyContextRequest calls the generic FinopsBillingInvoicesCurrencyContext builder with application/json body
+//
+// # NewFinopsBillingInvoicesCurrencyContextRequest Resolve invoice currency context
+//
+// OpenAPI documentation:
+//
+// Returns the L2 and L1 configured base currencies and the distinct source currencies detected from invoice cost data for each selected customer. Detection uses the same date range, period type, cost metric and filter as invoice generation. This endpoint does not resolve exchange rates, convert costs or change customer configuration.
 func NewFinopsBillingInvoicesCurrencyContextRequest(server string, orgId int, body FinopsBillingInvoicesCurrencyContextJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -5831,6 +7080,12 @@ func NewFinopsBillingInvoicesCurrencyContextRequest(server string, orgId int, bo
 }
 
 // NewFinopsBillingInvoicesCurrencyContextRequestWithBody generates requests for FinopsBillingInvoicesCurrencyContext with any type of body
+//
+// # NewFinopsBillingInvoicesCurrencyContextRequestWithBody Resolve invoice currency context
+//
+// OpenAPI documentation:
+//
+// Returns the L2 and L1 configured base currencies and the distinct source currencies detected from invoice cost data for each selected customer. Detection uses the same date range, period type, cost metric and filter as invoice generation. This endpoint does not resolve exchange rates, convert costs or change customer configuration.
 func NewFinopsBillingInvoicesCurrencyContextRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -5867,6 +7122,12 @@ func NewFinopsBillingInvoicesCurrencyContextRequestWithBody(server string, orgId
 }
 
 // NewFinopsBillingInvoicesShowRequest generates requests for FinopsBillingInvoicesShow
+//
+// # NewFinopsBillingInvoicesShowRequest Show an invoice
+//
+// OpenAPI documentation:
+//
+// Shows a specific invoice export lifecycle record in the organization.
 func NewFinopsBillingInvoicesShowRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -5908,6 +7169,12 @@ func NewFinopsBillingInvoicesShowRequest(server string, orgId int, id string) (*
 }
 
 // NewFinopsBillingInvoicesRetryRequest generates requests for FinopsBillingInvoicesRetry
+//
+// # NewFinopsBillingInvoicesRetryRequest Retry an invoice
+//
+// OpenAPI documentation:
+//
+// Retries a failed invoice export and returns the retried invoice in the standard invoice list response.
 func NewFinopsBillingInvoicesRetryRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -5949,6 +7216,14 @@ func NewFinopsBillingInvoicesRetryRequest(server string, orgId int, id string) (
 }
 
 // NewFinopsBillingBillingOrphansIndexAzureOrphanBillingAccountsRequest generates requests for FinopsBillingBillingOrphansIndexAzureOrphanBillingAccounts
+//
+// # NewFinopsBillingBillingOrphansIndexAzureOrphanBillingAccountsRequest List Azure billing accounts with orphaned charges
+//
+// OpenAPI documentation:
+//
+// Return the complete, unpaginated list of bill source and billing account pairs with eligible orphaned charges in the requested month.
+// Accounts remain visible even when all their eligible charges have stored assignments.
+// Each entry contains only billSource, billingAccountId, and the billing account name when available.
 func NewFinopsBillingBillingOrphansIndexAzureOrphanBillingAccountsRequest(server string, orgId int, params *FinopsBillingBillingOrphansIndexAzureOrphanBillingAccountsParams) (*http.Request, error) {
 	var err error
 
@@ -6042,6 +7317,37 @@ func NewFinopsBillingBillingOrphansIndexAzureOrphanBillingAccountsRequest(server
 }
 
 // NewFinopsBillingBillingOrphansIndexAzureUnallocatedChargesRequest generates requests for FinopsBillingBillingOrphansIndexAzureUnallocatedCharges
+//
+// # NewFinopsBillingBillingOrphansIndexAzureUnallocatedChargesRequest List unassigned Azure orphaned charges
+//
+// OpenAPI documentation:
+//
+// Query the orphaned-costs inventory and cross-reference stored assignments before filtering, counting, and pagination.
+// Eligible rows have cco_line_item_type = 'Purchase' and an originally null or empty
+// native SubscriptionId. chargeDescription is the exact FOCUS ChargeDescription,
+// not cco_line_item_type or ProductName. The line-item type is only an eligibility
+// filter, never an assignment selector.
+// Exclude matching recurring assignments regardless of discovery month, and exclude
+// one-time or unspecified-frequency assignments only for the matching month. Treat
+// null source frequencies as oneTime for assignment exclusion only. Match exact description and
+// frequency within organization, bill source, and billing account. A non-null mapping
+// productOrderId also requires the same source product order; a null or omitted
+// productOrderId matches any source order. Exclusion takes
+// effect on save, even before normalization applies the mapping. Clients cannot
+// disable this exclusion. Fail the request if assignment lookup is unavailable.
+//
+// Omitting billSource queries all sources within the organization, month, and billing
+// account. Creating mappings requires a specific billSource and validates the current
+// eligible rows for that source and the requested month.
+//
+// Display rows may be split by currency, billing profile, product order, and customer.
+// Selecting a description/frequency and optional productOrderId selects all eligible
+// matching rows in scope, including rows hidden by display filters. Other display
+// dimensions do not narrow the selection. Never sum different currencies.
+// Orderable/filterable fields are chargeDescription, chargeFrequency, billedCost,
+// billingProfileId, productOrderId, commitmentDiscountType, and customerId.
+// Pagination uses offsets over the current inventory; changes between pages can
+// cause rows to be skipped or repeated.
 func NewFinopsBillingBillingOrphansIndexAzureUnallocatedChargesRequest(server string, orgId int, params *FinopsBillingBillingOrphansIndexAzureUnallocatedChargesParams) (*http.Request, error) {
 	var err error
 
@@ -6167,6 +7473,20 @@ func NewFinopsBillingBillingOrphansIndexAzureUnallocatedChargesRequest(server st
 }
 
 // NewFinopsBillingBillingOrphansIndexAzureCostAssignmentsRequest generates requests for FinopsBillingBillingOrphansIndexAzureCostAssignments
+//
+// # NewFinopsBillingBillingOrphansIndexAzureCostAssignmentsRequest List Azure cost assignments
+//
+// OpenAPI documentation:
+//
+// List individual assignments across all months, without grouping by destination.
+// Filterable and orderable fields are billMonth, chargeDescription, chargeFrequency,
+// targetSubAccountId, billingAccountId, billSource, billingProfileId, productOrderId,
+// and commitmentDiscountType. billMonth filters the stored assignment month: recurring
+// assignments omit billMonth and do not match a billMonth equality filter.
+// By default, order assignments by targetSubAccountId ascending.
+// Pagination applies to individual assignments. totalCount counts all matching
+// assignments before pagination. Return the persisted metadata directly on each assignment, including
+// billing amounts and customer IDs as observed at creation, not live billing data.
 func NewFinopsBillingBillingOrphansIndexAzureCostAssignmentsRequest(server string, orgId int, params *FinopsBillingBillingOrphansIndexAzureCostAssignmentsParams) (*http.Request, error) {
 	var err error
 
@@ -6264,6 +7584,36 @@ func NewFinopsBillingBillingOrphansIndexAzureCostAssignmentsRequest(server strin
 }
 
 // NewFinopsBillingBillingOrphansCreateAzureCostAssignmentsRequest calls the generic FinopsBillingBillingOrphansCreateAzureCostAssignments builder with application/json body
+//
+// # NewFinopsBillingBillingOrphansCreateAzureCostAssignmentsRequest Create Azure cost assignments
+//
+// OpenAPI documentation:
+//
+// Atomically create one assignment per selected charge description, frequency, and optional product order.
+// Each charges entry contains an exact FOCUS ChargeDescription returned by
+// discovery, not a line-item type. A non-null productOrderId narrows the selection to
+// the same source order; null or omitted matches any source order. Other display
+// dimensions do not narrow the selection.
+// Each entry includes the discovery-time billing amount,
+// currency, billing profile, product order, and customer metadata. Validate submitted
+// metadata against current eligible rows and persist it directly on the mapping. Apart
+// from productOrderId, these values are display metadata, not matching criteria or
+// amounts applied by the pipeline. productOrderId is also returned for display.
+// Each charges entry may supply chargeFrequency. Omitted or null frequency remains
+// omitted in stored mappings and pipeline snapshots; the pipeline matches without
+// that key. Every request requires billMonth to validate current inventory.
+// One-time and unspecified-frequency mappings store that month; recurring mappings
+// never store it and remain month-independent.
+// Duplicate scoped description/frequency/productOrderId selections are invalid.
+// Distinct product orders can have separate mappings for the same scoped description
+// and frequency. If a wildcard-order mapping and an order-specific mapping both match
+// the same row, normalization leaves the ambiguous row unchanged. An existing mapping
+// for any selected identical scoped selector
+// returns 409 with no partial creation. Destination subscription parentage
+// is the caller's responsibility and is not validated by this API.
+// No native subscription or charge ID is accepted from the client.
+// The returned count means configuration saved, not normalization completed.
+// A lost-response retry can conflict; refresh assignments before retrying.
 func NewFinopsBillingBillingOrphansCreateAzureCostAssignmentsRequest(server string, orgId int, body FinopsBillingBillingOrphansCreateAzureCostAssignmentsJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -6275,6 +7625,36 @@ func NewFinopsBillingBillingOrphansCreateAzureCostAssignmentsRequest(server stri
 }
 
 // NewFinopsBillingBillingOrphansCreateAzureCostAssignmentsRequestWithBody generates requests for FinopsBillingBillingOrphansCreateAzureCostAssignments with any type of body
+//
+// # NewFinopsBillingBillingOrphansCreateAzureCostAssignmentsRequestWithBody Create Azure cost assignments
+//
+// OpenAPI documentation:
+//
+// Atomically create one assignment per selected charge description, frequency, and optional product order.
+// Each charges entry contains an exact FOCUS ChargeDescription returned by
+// discovery, not a line-item type. A non-null productOrderId narrows the selection to
+// the same source order; null or omitted matches any source order. Other display
+// dimensions do not narrow the selection.
+// Each entry includes the discovery-time billing amount,
+// currency, billing profile, product order, and customer metadata. Validate submitted
+// metadata against current eligible rows and persist it directly on the mapping. Apart
+// from productOrderId, these values are display metadata, not matching criteria or
+// amounts applied by the pipeline. productOrderId is also returned for display.
+// Each charges entry may supply chargeFrequency. Omitted or null frequency remains
+// omitted in stored mappings and pipeline snapshots; the pipeline matches without
+// that key. Every request requires billMonth to validate current inventory.
+// One-time and unspecified-frequency mappings store that month; recurring mappings
+// never store it and remain month-independent.
+// Duplicate scoped description/frequency/productOrderId selections are invalid.
+// Distinct product orders can have separate mappings for the same scoped description
+// and frequency. If a wildcard-order mapping and an order-specific mapping both match
+// the same row, normalization leaves the ambiguous row unchanged. An existing mapping
+// for any selected identical scoped selector
+// returns 409 with no partial creation. Destination subscription parentage
+// is the caller's responsibility and is not validated by this API.
+// No native subscription or charge ID is accepted from the client.
+// The returned count means configuration saved, not normalization completed.
+// A lost-response retry can conflict; refresh assignments before retrying.
 func NewFinopsBillingBillingOrphansCreateAzureCostAssignmentsRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -6311,6 +7691,16 @@ func NewFinopsBillingBillingOrphansCreateAzureCostAssignmentsRequestWithBody(ser
 }
 
 // NewFinopsBillingBillingOrphansDeleteAzureCostAssignmentRequest generates requests for FinopsBillingBillingOrphansDeleteAzureCostAssignment
+//
+// # NewFinopsBillingBillingOrphansDeleteAzureCostAssignmentRequest Delete an Azure cost assignment
+//
+// OpenAPI documentation:
+//
+// Delete an individual mapping. Optionally provide the ETag from show in If-Match to guard against concurrent modifications.
+// Eligible charges become discoverable again once the mapping is deleted.
+// Deletion does not immediately revert attribution in processed billing data;
+// normalization reprocessing is required. Existing work-order snapshots remain unchanged.
+// Without If-Match, no version check is performed; an outdated ETag returns 412.
 func NewFinopsBillingBillingOrphansDeleteAzureCostAssignmentRequest(server string, orgId int, id openapi_types.UUID, params *FinopsBillingBillingOrphansDeleteAzureCostAssignmentParams) (*http.Request, error) {
 	var err error
 
@@ -6367,6 +7757,12 @@ func NewFinopsBillingBillingOrphansDeleteAzureCostAssignmentRequest(server strin
 }
 
 // NewFinopsBillingBillingOrphansShowAzureCostAssignmentRequest generates requests for FinopsBillingBillingOrphansShowAzureCostAssignment
+//
+// # NewFinopsBillingBillingOrphansShowAzureCostAssignmentRequest Show an Azure cost assignment
+//
+// OpenAPI documentation:
+//
+// Return an individual assignment. Recurring resources omit billMonth even when opened from a month-filtered list.
 func NewFinopsBillingBillingOrphansShowAzureCostAssignmentRequest(server string, orgId int, id openapi_types.UUID) (*http.Request, error) {
 	var err error
 
@@ -6408,6 +7804,17 @@ func NewFinopsBillingBillingOrphansShowAzureCostAssignmentRequest(server string,
 }
 
 // NewFinopsBillingBillingOrphansReplaceAzureCostAssignmentRequest calls the generic FinopsBillingBillingOrphansReplaceAzureCostAssignment builder with application/json body
+//
+// # NewFinopsBillingBillingOrphansReplaceAzureCostAssignmentRequest Replace an Azure cost assignment destination
+//
+// OpenAPI documentation:
+//
+// Replace the only mutable field, targetSubAccountId. Optionally provide the ETag from show in If-Match to guard against concurrent modifications.
+// Organization, source, billing account, frequency, optional month, description, and product order
+// are immutable. Destination parentage is the caller's responsibility. A changed destination requires
+// normalization reprocessing; an unchanged replacement does not reset applied state.
+// The saved display metadata is immutable and is preserved and returned unchanged.
+// Without If-Match, no version check is performed; an outdated ETag returns 412.
 func NewFinopsBillingBillingOrphansReplaceAzureCostAssignmentRequest(server string, orgId int, id openapi_types.UUID, params *FinopsBillingBillingOrphansReplaceAzureCostAssignmentParams, body FinopsBillingBillingOrphansReplaceAzureCostAssignmentJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -6419,6 +7826,17 @@ func NewFinopsBillingBillingOrphansReplaceAzureCostAssignmentRequest(server stri
 }
 
 // NewFinopsBillingBillingOrphansReplaceAzureCostAssignmentRequestWithBody generates requests for FinopsBillingBillingOrphansReplaceAzureCostAssignment with any type of body
+//
+// # NewFinopsBillingBillingOrphansReplaceAzureCostAssignmentRequestWithBody Replace an Azure cost assignment destination
+//
+// OpenAPI documentation:
+//
+// Replace the only mutable field, targetSubAccountId. Optionally provide the ETag from show in If-Match to guard against concurrent modifications.
+// Organization, source, billing account, frequency, optional month, description, and product order
+// are immutable. Destination parentage is the caller's responsibility. A changed destination requires
+// normalization reprocessing; an unchanged replacement does not reset applied state.
+// The saved display metadata is immutable and is preserved and returned unchanged.
+// Without If-Match, no version check is performed; an outdated ETag returns 412.
 func NewFinopsBillingBillingOrphansReplaceAzureCostAssignmentRequestWithBody(server string, orgId int, id openapi_types.UUID, params *FinopsBillingBillingOrphansReplaceAzureCostAssignmentParams, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -6477,6 +7895,12 @@ func NewFinopsBillingBillingOrphansReplaceAzureCostAssignmentRequestWithBody(ser
 }
 
 // NewFinopsBillingSharedCostRulesIndexRequest generates requests for FinopsBillingSharedCostRulesIndex
+//
+// # NewFinopsBillingSharedCostRulesIndexRequest List shared cost rules
+//
+// OpenAPI documentation:
+//
+// Returns all shared cost rules for the organization, ordered by priority.
 func NewFinopsBillingSharedCostRulesIndexRequest(server string, orgId int) (*http.Request, error) {
 	var err error
 
@@ -6511,6 +7935,12 @@ func NewFinopsBillingSharedCostRulesIndexRequest(server string, orgId int) (*htt
 }
 
 // NewFinopsBillingSharedCostRulesCreateRequest calls the generic FinopsBillingSharedCostRulesCreate builder with application/json body
+//
+// # NewFinopsBillingSharedCostRulesCreateRequest Create a shared cost rule
+//
+// OpenAPI documentation:
+//
+// Creates a new shared cost rule in the organization. The rule name must be unique within the organization. Source dimensions identify the costs to reallocate, and the allocation block defines how those costs are distributed. A dynamicProportionateSplit rule is created together with its first telemetry upload, named by telemetryUploadId; the upload's applied.monthsTouched then lists the months to reprocess.
 func NewFinopsBillingSharedCostRulesCreateRequest(server string, orgId int, body FinopsBillingSharedCostRulesCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -6522,6 +7952,12 @@ func NewFinopsBillingSharedCostRulesCreateRequest(server string, orgId int, body
 }
 
 // NewFinopsBillingSharedCostRulesCreateRequestWithBody generates requests for FinopsBillingSharedCostRulesCreate with any type of body
+//
+// # NewFinopsBillingSharedCostRulesCreateRequestWithBody Create a shared cost rule
+//
+// OpenAPI documentation:
+//
+// Creates a new shared cost rule in the organization. The rule name must be unique within the organization. Source dimensions identify the costs to reallocate, and the allocation block defines how those costs are distributed. A dynamicProportionateSplit rule is created together with its first telemetry upload, named by telemetryUploadId; the upload's applied.monthsTouched then lists the months to reprocess.
 func NewFinopsBillingSharedCostRulesCreateRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -6558,6 +7994,12 @@ func NewFinopsBillingSharedCostRulesCreateRequestWithBody(server string, orgId i
 }
 
 // NewFinopsBillingSharedCostRulesReorderRequest calls the generic FinopsBillingSharedCostRulesReorder builder with application/json body
+//
+// # NewFinopsBillingSharedCostRulesReorderRequest Reorder shared cost rules
+//
+// OpenAPI documentation:
+//
+// Updates the execution order (priority) of shared cost rules in the organization. Only rules whose priority is changing need to be included. Each entry assigns a new priority; duplicate priorities within the request are rejected. Rules not in the request keep their current priority. If a submitted priority collides with an unchanged rule, the server shifts the unchanged rule (and subsequent contiguous priorities) down by one. No duplicate rule IDs are allowed.
 func NewFinopsBillingSharedCostRulesReorderRequest(server string, orgId int, params *FinopsBillingSharedCostRulesReorderParams, body FinopsBillingSharedCostRulesReorderJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -6569,6 +8011,12 @@ func NewFinopsBillingSharedCostRulesReorderRequest(server string, orgId int, par
 }
 
 // NewFinopsBillingSharedCostRulesReorderRequestWithBody generates requests for FinopsBillingSharedCostRulesReorder with any type of body
+//
+// # NewFinopsBillingSharedCostRulesReorderRequestWithBody Reorder shared cost rules
+//
+// OpenAPI documentation:
+//
+// Updates the execution order (priority) of shared cost rules in the organization. Only rules whose priority is changing need to be included. Each entry assigns a new priority; duplicate priorities within the request are rejected. Rules not in the request keep their current priority. If a submitted priority collides with an unchanged rule, the server shifts the unchanged rule (and subsequent contiguous priorities) down by one. No duplicate rule IDs are allowed.
 func NewFinopsBillingSharedCostRulesReorderRequestWithBody(server string, orgId int, params *FinopsBillingSharedCostRulesReorderParams, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -6620,6 +8068,12 @@ func NewFinopsBillingSharedCostRulesReorderRequestWithBody(server string, orgId 
 }
 
 // NewFinopsBillingSharedCostRulesUploadTelemetryRequestWithBody generates requests for FinopsBillingSharedCostRulesUploadTelemetry with any type of body
+//
+// # NewFinopsBillingSharedCostRulesUploadTelemetryRequestWithBody Upload a telemetry file
+//
+// OpenAPI documentation:
+//
+// Validates a telemetry CSV for a dynamicProportionateSplit rule, compares it with the rule's saved telemetry and stages the result for 24 hours. Returns the summary and every error and warning in the file, without rows; showTelemetryUpload pages the rows. Staging changes nothing; an upload is applied only by a rule save that names it. The request body must not exceed 50 MB. Either the create or the update privilege can stage a file; saving the rule that names it still needs create (new rule) or update (existing rule).
 func NewFinopsBillingSharedCostRulesUploadTelemetryRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -6656,6 +8110,12 @@ func NewFinopsBillingSharedCostRulesUploadTelemetryRequestWithBody(server string
 }
 
 // NewFinopsBillingSharedCostRulesShowTelemetryUploadRequest generates requests for FinopsBillingSharedCostRulesShowTelemetryUpload
+//
+// # NewFinopsBillingSharedCostRulesShowTelemetryUploadRequest Show a telemetry upload
+//
+// OpenAPI documentation:
+//
+// Returns a staged telemetry upload with the requested page of rows. summary and warnings always cover the whole file, whatever the page or filter. The file's errors are returned only by uploadTelemetry; each row still lists its own error and warning codes. Rows are paged by offset and limit because a staged upload never changes, so pages are stable.
 func NewFinopsBillingSharedCostRulesShowTelemetryUploadRequest(server string, orgId int, uploadId string, params *FinopsBillingSharedCostRulesShowTelemetryUploadParams) (*http.Request, error) {
 	var err error
 
@@ -6748,6 +8208,12 @@ func NewFinopsBillingSharedCostRulesShowTelemetryUploadRequest(server string, or
 }
 
 // NewFinopsBillingSharedCostRulesDeleteRequest generates requests for FinopsBillingSharedCostRulesDelete
+//
+// # NewFinopsBillingSharedCostRulesDeleteRequest Delete a shared cost rule
+//
+// OpenAPI documentation:
+//
+// Deletes a shared cost rule from the organization.
 func NewFinopsBillingSharedCostRulesDeleteRequest(server string, orgId int, id string, params *FinopsBillingSharedCostRulesDeleteParams) (*http.Request, error) {
 	var err error
 
@@ -6804,6 +8270,12 @@ func NewFinopsBillingSharedCostRulesDeleteRequest(server string, orgId int, id s
 }
 
 // NewFinopsBillingSharedCostRulesShowRequest generates requests for FinopsBillingSharedCostRulesShow
+//
+// # NewFinopsBillingSharedCostRulesShowRequest Show a shared cost rule
+//
+// OpenAPI documentation:
+//
+// Returns a single shared cost rule including its source dimensions, allocation, and full metadata.
 func NewFinopsBillingSharedCostRulesShowRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -6845,6 +8317,12 @@ func NewFinopsBillingSharedCostRulesShowRequest(server string, orgId int, id str
 }
 
 // NewFinopsBillingSharedCostRulesUpdateRequest calls the generic FinopsBillingSharedCostRulesUpdate builder with application/json body
+//
+// # NewFinopsBillingSharedCostRulesUpdateRequest Update a shared cost rule
+//
+// OpenAPI documentation:
+//
+// Updates an existing shared cost rule. All fields in the request body are optional; only supplied fields are changed. The rule name, if provided, must remain unique within the organization. A dynamicProportionateSplit rule takes new telemetry through a save that names a staged upload in telemetryUploadId, which may be the only field; the upload's applied.monthsTouched then lists the months to reprocess.
 func NewFinopsBillingSharedCostRulesUpdateRequest(server string, orgId int, id string, params *FinopsBillingSharedCostRulesUpdateParams, body FinopsBillingSharedCostRulesUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -6856,6 +8334,12 @@ func NewFinopsBillingSharedCostRulesUpdateRequest(server string, orgId int, id s
 }
 
 // NewFinopsBillingSharedCostRulesUpdateRequestWithBody generates requests for FinopsBillingSharedCostRulesUpdate with any type of body
+//
+// # NewFinopsBillingSharedCostRulesUpdateRequestWithBody Update a shared cost rule
+//
+// OpenAPI documentation:
+//
+// Updates an existing shared cost rule. All fields in the request body are optional; only supplied fields are changed. The rule name, if provided, must remain unique within the organization. A dynamicProportionateSplit rule takes new telemetry through a save that names a staged upload in telemetryUploadId, which may be the only field; the upload's applied.monthsTouched then lists the months to reprocess.
 func NewFinopsBillingSharedCostRulesUpdateRequestWithBody(server string, orgId int, id string, params *FinopsBillingSharedCostRulesUpdateParams, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -6914,6 +8398,12 @@ func NewFinopsBillingSharedCostRulesUpdateRequestWithBody(server string, orgId i
 }
 
 // NewFinopsBillingSharedCostRulesDownloadTelemetryRequest generates requests for FinopsBillingSharedCostRulesDownloadTelemetry
+//
+// # NewFinopsBillingSharedCostRulesDownloadTelemetryRequest Download a rule's telemetry
+//
+// OpenAPI documentation:
+//
+// Downloads the telemetry a dynamicProportionateSplit rule holds now (Download History) as CSV with exactly the upload template's columns: Date (YYYY-MM-DD), the dimension's name and Metrics (>=0). Rows are sorted by date and then dimension value, with dates formatted YYYY-MM-DD; records deleted by an upload are not included. Dimension values starting with =, +, -, @ or ' are written with one extra leading ' so spreadsheets do not run them as formulas; an upload strips exactly one leading ' that comes before any of those characters, so the file can be uploaded again unchanged. A rule with no stored records downloads as the header alone.
 func NewFinopsBillingSharedCostRulesDownloadTelemetryRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 

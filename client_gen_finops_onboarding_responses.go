@@ -8,7 +8,6 @@ import (
 	"io"
 	"net/http"
 	"strings"
-	"time"
 )
 
 // Defines values for FinopsOnboardingEnterpriseIndexResponseKind.
@@ -74,7 +73,7 @@ type FinopsOnboardingEnterpriseIndexResponse struct {
 	PrevPage *string `json:"prevPage,omitempty"`
 
 	// UpdatedAt Timestamp when this snapshot was generated.
-	UpdatedAt time.Time `json:"updatedAt"`
+	UpdatedAt string `json:"updatedAt"`
 
 	// Values Collection of bill month records, matching the specified criteria.
 	Values []FinopsOnboardingFlexeraFinopsOnboardingEnterpriseBillMonthItem `json:"values"`
@@ -113,10 +112,14 @@ type FinopsOnboardingEnterpriseReprocessResponse struct {
 // FinopsOnboardingEnterpriseReprocessResponseKind The resource's type
 type FinopsOnboardingEnterpriseReprocessResponseKind string
 
+// FinopsOnboardingBillConnectIndexResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectIndex.
 type FinopsOnboardingBillConnectIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *FinopsOnboardingGenericBillConnectItemList
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *FinopsOnboardingGenericBillConnectItemList
 }
 
 // Status returns HTTPResponse.Status
@@ -143,10 +146,14 @@ func (r FinopsOnboardingBillConnectIndexResponse) ContentType() string {
 	return ""
 }
 
+// FinopsOnboardingBillConnectAWSCreateIAMRoleResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectAWSCreateIAMRole.
 type FinopsOnboardingBillConnectAWSCreateIAMRoleResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON201      *FinopsOnboardingAWSBillConnect
+	// JSON201 contains the decoded response for the matching status and content type.
+	JSON201 *FinopsOnboardingAWSBillConnect
 }
 
 // Status returns HTTPResponse.Status
@@ -173,8 +180,11 @@ func (r FinopsOnboardingBillConnectAWSCreateIAMRoleResponse) ContentType() strin
 	return ""
 }
 
+// FinopsOnboardingBillConnectAWSUpdateIAMRoleResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectAWSUpdateIAMRole.
 type FinopsOnboardingBillConnectAWSUpdateIAMRoleResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -202,10 +212,14 @@ func (r FinopsOnboardingBillConnectAWSUpdateIAMRoleResponse) ContentType() strin
 	return ""
 }
 
+// FinopsOnboardingBillConnectAWSCreateIAMUserResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectAWSCreateIAMUser.
 type FinopsOnboardingBillConnectAWSCreateIAMUserResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON201      *FinopsOnboardingAWSBillConnect
+	// JSON201 contains the decoded response for the matching status and content type.
+	JSON201 *FinopsOnboardingAWSBillConnect
 }
 
 // Status returns HTTPResponse.Status
@@ -232,8 +246,11 @@ func (r FinopsOnboardingBillConnectAWSCreateIAMUserResponse) ContentType() strin
 	return ""
 }
 
+// FinopsOnboardingBillConnectAWSUpdateIAMUserResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectAWSUpdateIAMUser.
 type FinopsOnboardingBillConnectAWSUpdateIAMUserResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -261,8 +278,11 @@ func (r FinopsOnboardingBillConnectAWSUpdateIAMUserResponse) ContentType() strin
 	return ""
 }
 
+// FinopsOnboardingBillConnectAWSDeleteResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectAWSDelete.
 type FinopsOnboardingBillConnectAWSDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -290,10 +310,14 @@ func (r FinopsOnboardingBillConnectAWSDeleteResponse) ContentType() string {
 	return ""
 }
 
+// FinopsOnboardingBillConnectAWSShowResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectAWSShow.
 type FinopsOnboardingBillConnectAWSShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *FinopsOnboardingAWSBillConnect
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *FinopsOnboardingAWSBillConnect
 }
 
 // Status returns HTTPResponse.Status
@@ -320,10 +344,14 @@ func (r FinopsOnboardingBillConnectAWSShowResponse) ContentType() string {
 	return ""
 }
 
+// FinopsOnboardingBillConnectAWSValidateResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectAWSValidate.
 type FinopsOnboardingBillConnectAWSValidateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *FinopsOnboardingBillConnectCredentialValidationAWS
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *FinopsOnboardingBillConnectCredentialValidationAWS
 }
 
 // Status returns HTTPResponse.Status
@@ -350,10 +378,14 @@ func (r FinopsOnboardingBillConnectAWSValidateResponse) ContentType() string {
 	return ""
 }
 
+// FinopsOnboardingBillConnectAzureCSPCreateResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectAzureCSPCreate.
 type FinopsOnboardingBillConnectAzureCSPCreateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON201      *FinopsOnboardingAzureCspBillConnect
+	// JSON201 contains the decoded response for the matching status and content type.
+	JSON201 *FinopsOnboardingAzureCspBillConnect
 }
 
 // Status returns HTTPResponse.Status
@@ -380,8 +412,11 @@ func (r FinopsOnboardingBillConnectAzureCSPCreateResponse) ContentType() string 
 	return ""
 }
 
+// FinopsOnboardingBillConnectAzureCSPDeleteResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectAzureCSPDelete.
 type FinopsOnboardingBillConnectAzureCSPDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -409,10 +444,14 @@ func (r FinopsOnboardingBillConnectAzureCSPDeleteResponse) ContentType() string 
 	return ""
 }
 
+// FinopsOnboardingBillConnectAzureCSPShowResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectAzureCSPShow.
 type FinopsOnboardingBillConnectAzureCSPShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *FinopsOnboardingAzureCspBillConnect
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *FinopsOnboardingAzureCspBillConnect
 }
 
 // Status returns HTTPResponse.Status
@@ -439,8 +478,11 @@ func (r FinopsOnboardingBillConnectAzureCSPShowResponse) ContentType() string {
 	return ""
 }
 
+// FinopsOnboardingBillConnectAzureCSPUpdateResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectAzureCSPUpdate.
 type FinopsOnboardingBillConnectAzureCSPUpdateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -468,10 +510,14 @@ func (r FinopsOnboardingBillConnectAzureCSPUpdateResponse) ContentType() string 
 	return ""
 }
 
+// FinopsOnboardingBillConnectAzureCSPValidateResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectAzureCSPValidate.
 type FinopsOnboardingBillConnectAzureCSPValidateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *FinopsOnboardingBillConnectCredentialValidationAzureCsp
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *FinopsOnboardingBillConnectCredentialValidationAzureCsp
 }
 
 // Status returns HTTPResponse.Status
@@ -498,10 +544,14 @@ func (r FinopsOnboardingBillConnectAzureCSPValidateResponse) ContentType() strin
 	return ""
 }
 
+// FinopsOnboardingBillConnectAzureEAManagementCreateResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectAzureEAManagementCreate.
 type FinopsOnboardingBillConnectAzureEAManagementCreateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON201      *FinopsOnboardingAzureEAManagementBillConnect
+	// JSON201 contains the decoded response for the matching status and content type.
+	JSON201 *FinopsOnboardingAzureEAManagementBillConnect
 }
 
 // Status returns HTTPResponse.Status
@@ -528,8 +578,11 @@ func (r FinopsOnboardingBillConnectAzureEAManagementCreateResponse) ContentType(
 	return ""
 }
 
+// FinopsOnboardingBillConnectAzureEAManagementDeleteResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectAzureEAManagementDelete.
 type FinopsOnboardingBillConnectAzureEAManagementDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -557,10 +610,14 @@ func (r FinopsOnboardingBillConnectAzureEAManagementDeleteResponse) ContentType(
 	return ""
 }
 
+// FinopsOnboardingBillConnectAzureEAManagementShowResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectAzureEAManagementShow.
 type FinopsOnboardingBillConnectAzureEAManagementShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *FinopsOnboardingAzureEAManagementBillConnect
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *FinopsOnboardingAzureEAManagementBillConnect
 }
 
 // Status returns HTTPResponse.Status
@@ -587,8 +644,11 @@ func (r FinopsOnboardingBillConnectAzureEAManagementShowResponse) ContentType() 
 	return ""
 }
 
+// FinopsOnboardingBillConnectAzureEAManagementUpdateResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectAzureEAManagementUpdate.
 type FinopsOnboardingBillConnectAzureEAManagementUpdateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -616,10 +676,14 @@ func (r FinopsOnboardingBillConnectAzureEAManagementUpdateResponse) ContentType(
 	return ""
 }
 
+// FinopsOnboardingBillConnectAzureEAManagementValidateResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectAzureEAManagementValidate.
 type FinopsOnboardingBillConnectAzureEAManagementValidateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *FinopsOnboardingBillConnectCredentialValidationAzureEAManagement
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *FinopsOnboardingBillConnectCredentialValidationAzureEAManagement
 }
 
 // Status returns HTTPResponse.Status
@@ -646,10 +710,14 @@ func (r FinopsOnboardingBillConnectAzureEAManagementValidateResponse) ContentTyp
 	return ""
 }
 
+// FinopsOnboardingBillConnectAzureMCACreateMcaBillConnectResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectAzureMCACreateMcaBillConnect.
 type FinopsOnboardingBillConnectAzureMCACreateMcaBillConnectResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON201      *FinopsOnboardingAzureMcaBillConnect
+	// JSON201 contains the decoded response for the matching status and content type.
+	JSON201 *FinopsOnboardingAzureMcaBillConnect
 }
 
 // Status returns HTTPResponse.Status
@@ -676,8 +744,11 @@ func (r FinopsOnboardingBillConnectAzureMCACreateMcaBillConnectResponse) Content
 	return ""
 }
 
+// FinopsOnboardingBillConnectAzureMCADeleteResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectAzureMCADelete.
 type FinopsOnboardingBillConnectAzureMCADeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -705,10 +776,14 @@ func (r FinopsOnboardingBillConnectAzureMCADeleteResponse) ContentType() string 
 	return ""
 }
 
+// FinopsOnboardingBillConnectAzureMCAShowResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectAzureMCAShow.
 type FinopsOnboardingBillConnectAzureMCAShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *FinopsOnboardingAzureMcaBillConnect
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *FinopsOnboardingAzureMcaBillConnect
 }
 
 // Status returns HTTPResponse.Status
@@ -735,8 +810,11 @@ func (r FinopsOnboardingBillConnectAzureMCAShowResponse) ContentType() string {
 	return ""
 }
 
+// FinopsOnboardingBillConnectAzureMCAUpdateMcaBillConnectResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectAzureMCAUpdateMcaBillConnect.
 type FinopsOnboardingBillConnectAzureMCAUpdateMcaBillConnectResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -764,10 +842,14 @@ func (r FinopsOnboardingBillConnectAzureMCAUpdateMcaBillConnectResponse) Content
 	return ""
 }
 
+// FinopsOnboardingBillConnectAzureMCAValidateResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectAzureMCAValidate.
 type FinopsOnboardingBillConnectAzureMCAValidateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *FinopsOnboardingBillConnectCredentialValidationAzureMca
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *FinopsOnboardingBillConnectCredentialValidationAzureMca
 }
 
 // Status returns HTTPResponse.Status
@@ -794,10 +876,14 @@ func (r FinopsOnboardingBillConnectAzureMCAValidateResponse) ContentType() strin
 	return ""
 }
 
+// FinopsOnboardingBillConnectCommonBillIngestionCreateResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectCommonBillIngestionCreate.
 type FinopsOnboardingBillConnectCommonBillIngestionCreateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON201      *FinopsOnboardingCBIBillConnect
+	// JSON201 contains the decoded response for the matching status and content type.
+	JSON201 *FinopsOnboardingCBIBillConnect
 }
 
 // Status returns HTTPResponse.Status
@@ -824,8 +910,11 @@ func (r FinopsOnboardingBillConnectCommonBillIngestionCreateResponse) ContentTyp
 	return ""
 }
 
+// FinopsOnboardingBillConnectCommonBillIngestionDeleteResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectCommonBillIngestionDelete.
 type FinopsOnboardingBillConnectCommonBillIngestionDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -853,10 +942,14 @@ func (r FinopsOnboardingBillConnectCommonBillIngestionDeleteResponse) ContentTyp
 	return ""
 }
 
+// FinopsOnboardingBillConnectCommonBillIngestionShowResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectCommonBillIngestionShow.
 type FinopsOnboardingBillConnectCommonBillIngestionShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *FinopsOnboardingCBIBillConnect
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *FinopsOnboardingCBIBillConnect
 }
 
 // Status returns HTTPResponse.Status
@@ -883,8 +976,11 @@ func (r FinopsOnboardingBillConnectCommonBillIngestionShowResponse) ContentType(
 	return ""
 }
 
+// FinopsOnboardingBillConnectCommonBillIngestionUpdateResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectCommonBillIngestionUpdate.
 type FinopsOnboardingBillConnectCommonBillIngestionUpdateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -912,10 +1008,14 @@ func (r FinopsOnboardingBillConnectCommonBillIngestionUpdateResponse) ContentTyp
 	return ""
 }
 
+// FinopsOnboardingBillConnectCommonBillIngestionValidateResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectCommonBillIngestionValidate.
 type FinopsOnboardingBillConnectCommonBillIngestionValidateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *FinopsOnboardingBillConnectCredentialValidationCBI
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *FinopsOnboardingBillConnectCredentialValidationCBI
 }
 
 // Status returns HTTPResponse.Status
@@ -942,10 +1042,14 @@ func (r FinopsOnboardingBillConnectCommonBillIngestionValidateResponse) ContentT
 	return ""
 }
 
+// FinopsOnboardingBillConnectDatabricksCreateResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectDatabricksCreate.
 type FinopsOnboardingBillConnectDatabricksCreateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON201      *FinopsOnboardingDatabricksBillConnect
+	// JSON201 contains the decoded response for the matching status and content type.
+	JSON201 *FinopsOnboardingDatabricksBillConnect
 }
 
 // Status returns HTTPResponse.Status
@@ -972,8 +1076,11 @@ func (r FinopsOnboardingBillConnectDatabricksCreateResponse) ContentType() strin
 	return ""
 }
 
+// FinopsOnboardingBillConnectDatabricksDeleteResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectDatabricksDelete.
 type FinopsOnboardingBillConnectDatabricksDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1001,10 +1108,14 @@ func (r FinopsOnboardingBillConnectDatabricksDeleteResponse) ContentType() strin
 	return ""
 }
 
+// FinopsOnboardingBillConnectDatabricksShowResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectDatabricksShow.
 type FinopsOnboardingBillConnectDatabricksShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *FinopsOnboardingDatabricksBillConnect
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *FinopsOnboardingDatabricksBillConnect
 }
 
 // Status returns HTTPResponse.Status
@@ -1031,8 +1142,11 @@ func (r FinopsOnboardingBillConnectDatabricksShowResponse) ContentType() string 
 	return ""
 }
 
+// FinopsOnboardingBillConnectDatabricksUpdateResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectDatabricksUpdate.
 type FinopsOnboardingBillConnectDatabricksUpdateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1060,10 +1174,14 @@ func (r FinopsOnboardingBillConnectDatabricksUpdateResponse) ContentType() strin
 	return ""
 }
 
+// FinopsOnboardingBillConnectDatabricksValidateResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectDatabricksValidate.
 type FinopsOnboardingBillConnectDatabricksValidateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *FinopsOnboardingBillConnectCredentialValidationDatabricks
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *FinopsOnboardingBillConnectCredentialValidationDatabricks
 }
 
 // Status returns HTTPResponse.Status
@@ -1090,10 +1208,14 @@ func (r FinopsOnboardingBillConnectDatabricksValidateResponse) ContentType() str
 	return ""
 }
 
+// FinopsOnboardingBillConnectGCPCreateResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectGCPCreate.
 type FinopsOnboardingBillConnectGCPCreateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON201      *FinopsOnboardingGCPBillConnect
+	// JSON201 contains the decoded response for the matching status and content type.
+	JSON201 *FinopsOnboardingGCPBillConnect
 }
 
 // Status returns HTTPResponse.Status
@@ -1120,8 +1242,11 @@ func (r FinopsOnboardingBillConnectGCPCreateResponse) ContentType() string {
 	return ""
 }
 
+// FinopsOnboardingBillConnectGCPDeleteResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectGCPDelete.
 type FinopsOnboardingBillConnectGCPDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1149,10 +1274,14 @@ func (r FinopsOnboardingBillConnectGCPDeleteResponse) ContentType() string {
 	return ""
 }
 
+// FinopsOnboardingBillConnectGCPShowResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectGCPShow.
 type FinopsOnboardingBillConnectGCPShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *FinopsOnboardingGCPBillConnect
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *FinopsOnboardingGCPBillConnect
 }
 
 // Status returns HTTPResponse.Status
@@ -1179,8 +1308,11 @@ func (r FinopsOnboardingBillConnectGCPShowResponse) ContentType() string {
 	return ""
 }
 
+// FinopsOnboardingBillConnectGCPUpdateResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectGCPUpdate.
 type FinopsOnboardingBillConnectGCPUpdateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1208,10 +1340,14 @@ func (r FinopsOnboardingBillConnectGCPUpdateResponse) ContentType() string {
 	return ""
 }
 
+// FinopsOnboardingBillConnectGCPValidateResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectGCPValidate.
 type FinopsOnboardingBillConnectGCPValidateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *FinopsOnboardingBillConnectCredentialValidationGCP
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *FinopsOnboardingBillConnectCredentialValidationGCP
 }
 
 // Status returns HTTPResponse.Status
@@ -1238,10 +1374,14 @@ func (r FinopsOnboardingBillConnectGCPValidateResponse) ContentType() string {
 	return ""
 }
 
+// FinopsOnboardingBillConnectSnowflakeCreateResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectSnowflakeCreate.
 type FinopsOnboardingBillConnectSnowflakeCreateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON201      *FinopsOnboardingSnowflakeBillConnect
+	// JSON201 contains the decoded response for the matching status and content type.
+	JSON201 *FinopsOnboardingSnowflakeBillConnect
 }
 
 // Status returns HTTPResponse.Status
@@ -1268,8 +1408,11 @@ func (r FinopsOnboardingBillConnectSnowflakeCreateResponse) ContentType() string
 	return ""
 }
 
+// FinopsOnboardingBillConnectSnowflakeDeleteResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectSnowflakeDelete.
 type FinopsOnboardingBillConnectSnowflakeDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1297,10 +1440,14 @@ func (r FinopsOnboardingBillConnectSnowflakeDeleteResponse) ContentType() string
 	return ""
 }
 
+// FinopsOnboardingBillConnectSnowflakeShowResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectSnowflakeShow.
 type FinopsOnboardingBillConnectSnowflakeShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *FinopsOnboardingSnowflakeBillConnect
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *FinopsOnboardingSnowflakeBillConnect
 }
 
 // Status returns HTTPResponse.Status
@@ -1327,8 +1474,11 @@ func (r FinopsOnboardingBillConnectSnowflakeShowResponse) ContentType() string {
 	return ""
 }
 
+// FinopsOnboardingBillConnectSnowflakeUpdateResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectSnowflakeUpdate.
 type FinopsOnboardingBillConnectSnowflakeUpdateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1356,10 +1506,14 @@ func (r FinopsOnboardingBillConnectSnowflakeUpdateResponse) ContentType() string
 	return ""
 }
 
+// FinopsOnboardingBillConnectSnowflakeValidateResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectSnowflakeValidate.
 type FinopsOnboardingBillConnectSnowflakeValidateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *FinopsOnboardingBillConnectCredentialValidationSnowflake
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *FinopsOnboardingBillConnectCredentialValidationSnowflake
 }
 
 // Status returns HTTPResponse.Status
@@ -1386,10 +1540,14 @@ func (r FinopsOnboardingBillConnectSnowflakeValidateResponse) ContentType() stri
 	return ""
 }
 
+// FinopsOnboardingBillConnectValidateResponse contains the HTTP response and any decoded response body for FinopsOnboardingBillConnectValidate.
 type FinopsOnboardingBillConnectValidateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *FinopsOnboardingBillConnectCredentialValidationList
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *FinopsOnboardingBillConnectCredentialValidationList
 }
 
 // Status returns HTTPResponse.Status
@@ -1416,10 +1574,14 @@ func (r FinopsOnboardingBillConnectValidateResponse) ContentType() string {
 	return ""
 }
 
+// FinopsOnboardingProcessingHistoryShowResponse contains the HTTP response and any decoded response body for FinopsOnboardingProcessingHistoryShow.
 type FinopsOnboardingProcessingHistoryShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *FinopsOnboardingEnterpriseProcessingDetailsResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *FinopsOnboardingEnterpriseProcessingDetailsResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -1446,10 +1608,14 @@ func (r FinopsOnboardingProcessingHistoryShowResponse) ContentType() string {
 	return ""
 }
 
+// FinopsOnboardingProcessingHistoryIndexResponse contains the HTTP response and any decoded response body for FinopsOnboardingProcessingHistoryIndex.
 type FinopsOnboardingProcessingHistoryIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *FinopsOnboardingEnterpriseIndexResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *FinopsOnboardingEnterpriseIndexResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -1476,10 +1642,14 @@ func (r FinopsOnboardingProcessingHistoryIndexResponse) ContentType() string {
 	return ""
 }
 
+// FinopsOnboardingProcessingHistoryReprocessResponse contains the HTTP response and any decoded response body for FinopsOnboardingProcessingHistoryReprocess.
 type FinopsOnboardingProcessingHistoryReprocessResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *FinopsOnboardingEnterpriseReprocessResponse
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *FinopsOnboardingEnterpriseReprocessResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -1506,8 +1676,11 @@ func (r FinopsOnboardingProcessingHistoryReprocessResponse) ContentType() string
 	return ""
 }
 
+// FinopsOnboardingProcessingHistoryDownloadResponse contains the HTTP response and any decoded response body for FinopsOnboardingProcessingHistoryDownload.
 type FinopsOnboardingProcessingHistoryDownloadResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1536,6 +1709,12 @@ func (r FinopsOnboardingProcessingHistoryDownloadResponse) ContentType() string 
 }
 
 // FinopsOnboardingBillConnectIndexWithResponse request returning *FinopsOnboardingBillConnectIndexResponse
+//
+// # FinopsOnboardingBillConnectIndexWithResponse Index all bill connects
+//
+// OpenAPI documentation:
+//
+// Returns the list of all bill connects across all cloud vendors.
 func (c *ClientWithResponses) FinopsOnboardingBillConnectIndexWithResponse(ctx context.Context, orgId int, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectIndexResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectIndex(ctx, orgId, reqEditors...)
 	if err != nil {
@@ -1545,6 +1724,17 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectIndexWithResponse(ctx c
 }
 
 // FinopsOnboardingBillConnectAWSCreateIAMRoleWithBodyWithResponse request with arbitrary body returning *FinopsOnboardingBillConnectAWSCreateIAMRoleResponse
+//
+// # FinopsOnboardingBillConnectAWSCreateIAMRoleWithBodyWithResponse Creates an AWS bill connect using the IAM Role-based authorization method
+//
+// OpenAPI documentation:
+//
+// Creates an AWS bill connect using the IAM Role-based authorization method, users should set up
+//
+//	cross-account roles which allows to grant Flexera access to their account in a defined and constrained way.
+//
+// See here to set up
+// [cross-account roles](https://docs.flexera.com/flexera/EN/Administration/BillConnectConfigsAWS.htm#cloudsettings_2940581292_1190117)
 func (c *ClientWithResponses) FinopsOnboardingBillConnectAWSCreateIAMRoleWithBodyWithResponse(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectAWSCreateIAMRoleResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectAWSCreateIAMRoleWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1553,6 +1743,16 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectAWSCreateIAMRoleWithBod
 	return ParseFinopsOnboardingBillConnectAWSCreateIAMRoleResponse(rsp)
 }
 
+// FinopsOnboardingBillConnectAWSCreateIAMRoleWithResponse Creates an AWS bill connect using the IAM Role-based authorization method
+//
+// OpenAPI documentation:
+//
+// Creates an AWS bill connect using the IAM Role-based authorization method, users should set up
+//
+//	cross-account roles which allows to grant Flexera access to their account in a defined and constrained way.
+//
+// See here to set up
+// [cross-account roles](https://docs.flexera.com/flexera/EN/Administration/BillConnectConfigsAWS.htm#cloudsettings_2940581292_1190117)
 func (c *ClientWithResponses) FinopsOnboardingBillConnectAWSCreateIAMRoleWithResponse(ctx context.Context, orgId int, body FinopsOnboardingBillConnectAWSCreateIAMRoleJSONRequestBody, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectAWSCreateIAMRoleResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectAWSCreateIAMRole(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -1562,6 +1762,12 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectAWSCreateIAMRoleWithRes
 }
 
 // FinopsOnboardingBillConnectAWSUpdateIAMRoleWithBodyWithResponse request with arbitrary body returning *FinopsOnboardingBillConnectAWSUpdateIAMRoleResponse
+//
+// # FinopsOnboardingBillConnectAWSUpdateIAMRoleWithBodyWithResponse Update an AWS bill connect that was created using AWS IAM Role-based create method
+//
+// OpenAPI documentation:
+//
+// Updates an AWS bill connect that was created using the AWS IAM Role-based create method.
 func (c *ClientWithResponses) FinopsOnboardingBillConnectAWSUpdateIAMRoleWithBodyWithResponse(ctx context.Context, orgId int, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectAWSUpdateIAMRoleResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectAWSUpdateIAMRoleWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -1570,6 +1776,11 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectAWSUpdateIAMRoleWithBod
 	return ParseFinopsOnboardingBillConnectAWSUpdateIAMRoleResponse(rsp)
 }
 
+// FinopsOnboardingBillConnectAWSUpdateIAMRoleWithResponse Update an AWS bill connect that was created using AWS IAM Role-based create method
+//
+// OpenAPI documentation:
+//
+// Updates an AWS bill connect that was created using the AWS IAM Role-based create method.
 func (c *ClientWithResponses) FinopsOnboardingBillConnectAWSUpdateIAMRoleWithResponse(ctx context.Context, orgId int, id string, body FinopsOnboardingBillConnectAWSUpdateIAMRoleJSONRequestBody, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectAWSUpdateIAMRoleResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectAWSUpdateIAMRole(ctx, orgId, id, body, reqEditors...)
 	if err != nil {
@@ -1579,6 +1790,15 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectAWSUpdateIAMRoleWithRes
 }
 
 // FinopsOnboardingBillConnectAWSCreateIAMUserWithBodyWithResponse request with arbitrary body returning *FinopsOnboardingBillConnectAWSCreateIAMUserResponse
+//
+// # FinopsOnboardingBillConnectAWSCreateIAMUserWithBodyWithResponse Create an AWS bill connect using legacy IAM User-based authorization method
+//
+// OpenAPI documentation:
+//
+// Creates an AWS bill connect using the legacy IAM User-based authorization method.
+//
+// See here to configure
+// [IAM user](https://docs.flexera.com/flexera/EN/Administration/BillConnectConfigsAWS.htm#cloudsettings_2940581292_1190159)
 func (c *ClientWithResponses) FinopsOnboardingBillConnectAWSCreateIAMUserWithBodyWithResponse(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectAWSCreateIAMUserResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectAWSCreateIAMUserWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1587,6 +1807,14 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectAWSCreateIAMUserWithBod
 	return ParseFinopsOnboardingBillConnectAWSCreateIAMUserResponse(rsp)
 }
 
+// FinopsOnboardingBillConnectAWSCreateIAMUserWithResponse Create an AWS bill connect using legacy IAM User-based authorization method
+//
+// OpenAPI documentation:
+//
+// Creates an AWS bill connect using the legacy IAM User-based authorization method.
+//
+// See here to configure
+// [IAM user](https://docs.flexera.com/flexera/EN/Administration/BillConnectConfigsAWS.htm#cloudsettings_2940581292_1190159)
 func (c *ClientWithResponses) FinopsOnboardingBillConnectAWSCreateIAMUserWithResponse(ctx context.Context, orgId int, body FinopsOnboardingBillConnectAWSCreateIAMUserJSONRequestBody, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectAWSCreateIAMUserResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectAWSCreateIAMUser(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -1596,6 +1824,12 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectAWSCreateIAMUserWithRes
 }
 
 // FinopsOnboardingBillConnectAWSUpdateIAMUserWithBodyWithResponse request with arbitrary body returning *FinopsOnboardingBillConnectAWSUpdateIAMUserResponse
+//
+// # FinopsOnboardingBillConnectAWSUpdateIAMUserWithBodyWithResponse Update an AWS bill connect that was created using legacy AWS IAM User-based create method
+//
+// OpenAPI documentation:
+//
+// Modifies an existing AWS bill connect that was created using legacy AWS IAM User-based create method.
 func (c *ClientWithResponses) FinopsOnboardingBillConnectAWSUpdateIAMUserWithBodyWithResponse(ctx context.Context, orgId int, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectAWSUpdateIAMUserResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectAWSUpdateIAMUserWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -1604,6 +1838,11 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectAWSUpdateIAMUserWithBod
 	return ParseFinopsOnboardingBillConnectAWSUpdateIAMUserResponse(rsp)
 }
 
+// FinopsOnboardingBillConnectAWSUpdateIAMUserWithResponse Update an AWS bill connect that was created using legacy AWS IAM User-based create method
+//
+// OpenAPI documentation:
+//
+// Modifies an existing AWS bill connect that was created using legacy AWS IAM User-based create method.
 func (c *ClientWithResponses) FinopsOnboardingBillConnectAWSUpdateIAMUserWithResponse(ctx context.Context, orgId int, id string, body FinopsOnboardingBillConnectAWSUpdateIAMUserJSONRequestBody, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectAWSUpdateIAMUserResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectAWSUpdateIAMUser(ctx, orgId, id, body, reqEditors...)
 	if err != nil {
@@ -1613,6 +1852,12 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectAWSUpdateIAMUserWithRes
 }
 
 // FinopsOnboardingBillConnectAWSDeleteWithResponse request returning *FinopsOnboardingBillConnectAWSDeleteResponse
+//
+// # FinopsOnboardingBillConnectAWSDeleteWithResponse Delete an AWS bill connect
+//
+// OpenAPI documentation:
+//
+// Removes an AWS bill connect associated with a given bill connect ID.
 func (c *ClientWithResponses) FinopsOnboardingBillConnectAWSDeleteWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectAWSDeleteResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectAWSDelete(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -1622,6 +1867,12 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectAWSDeleteWithResponse(c
 }
 
 // FinopsOnboardingBillConnectAWSShowWithResponse request returning *FinopsOnboardingBillConnectAWSShowResponse
+//
+// # FinopsOnboardingBillConnectAWSShowWithResponse Show an AWS bill connect
+//
+// OpenAPI documentation:
+//
+// Shows the details of an AWS bill connect associated with a given bill connect ID.
 func (c *ClientWithResponses) FinopsOnboardingBillConnectAWSShowWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectAWSShowResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectAWSShow(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -1631,6 +1882,12 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectAWSShowWithResponse(ctx
 }
 
 // FinopsOnboardingBillConnectAWSValidateWithResponse request returning *FinopsOnboardingBillConnectAWSValidateResponse
+//
+// # FinopsOnboardingBillConnectAWSValidateWithResponse Validate credentials stored for AWS Bill Connect
+//
+// OpenAPI documentation:
+//
+// Validates the credentials stored for an AWS Bill Connect.
 func (c *ClientWithResponses) FinopsOnboardingBillConnectAWSValidateWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectAWSValidateResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectAWSValidate(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -1640,6 +1897,12 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectAWSValidateWithResponse
 }
 
 // FinopsOnboardingBillConnectAzureCSPCreateWithBodyWithResponse request with arbitrary body returning *FinopsOnboardingBillConnectAzureCSPCreateResponse
+//
+// # FinopsOnboardingBillConnectAzureCSPCreateWithBodyWithResponse Create an Azure CSP bill connect
+//
+// OpenAPI documentation:
+//
+// Creates an Azure CSP bill connect using the provided credentials.
 func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureCSPCreateWithBodyWithResponse(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectAzureCSPCreateResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectAzureCSPCreateWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1648,6 +1911,11 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureCSPCreateWithBodyW
 	return ParseFinopsOnboardingBillConnectAzureCSPCreateResponse(rsp)
 }
 
+// FinopsOnboardingBillConnectAzureCSPCreateWithResponse Create an Azure CSP bill connect
+//
+// OpenAPI documentation:
+//
+// Creates an Azure CSP bill connect using the provided credentials.
 func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureCSPCreateWithResponse(ctx context.Context, orgId int, body FinopsOnboardingBillConnectAzureCSPCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectAzureCSPCreateResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectAzureCSPCreate(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -1657,6 +1925,16 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureCSPCreateWithRespo
 }
 
 // FinopsOnboardingBillConnectAzureCSPDeleteWithResponse request returning *FinopsOnboardingBillConnectAzureCSPDeleteResponse
+//
+// # FinopsOnboardingBillConnectAzureCSPDeleteWithResponse Delete an Azure CSP bill connect
+//
+// OpenAPI documentation:
+//
+// Deletes an Azure CSP bill connect associated with a given bill connect ID.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureCSPDeleteWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectAzureCSPDeleteResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectAzureCSPDelete(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -1666,6 +1944,12 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureCSPDeleteWithRespo
 }
 
 // FinopsOnboardingBillConnectAzureCSPShowWithResponse request returning *FinopsOnboardingBillConnectAzureCSPShowResponse
+//
+// # FinopsOnboardingBillConnectAzureCSPShowWithResponse Show an Azure CSP bill connect
+//
+// OpenAPI documentation:
+//
+// Shows the details of an Azure CSP bill connect associated with a given bill connect ID.
 func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureCSPShowWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectAzureCSPShowResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectAzureCSPShow(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -1675,6 +1959,16 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureCSPShowWithRespons
 }
 
 // FinopsOnboardingBillConnectAzureCSPUpdateWithBodyWithResponse request with arbitrary body returning *FinopsOnboardingBillConnectAzureCSPUpdateResponse
+//
+// # FinopsOnboardingBillConnectAzureCSPUpdateWithBodyWithResponse Update an Azure CSP bill connect
+//
+// OpenAPI documentation:
+//
+// Updates an Azure CSP bill connect using the provided credentials.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureCSPUpdateWithBodyWithResponse(ctx context.Context, orgId int, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectAzureCSPUpdateResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectAzureCSPUpdateWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -1683,6 +1977,15 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureCSPUpdateWithBodyW
 	return ParseFinopsOnboardingBillConnectAzureCSPUpdateResponse(rsp)
 }
 
+// FinopsOnboardingBillConnectAzureCSPUpdateWithResponse Update an Azure CSP bill connect
+//
+// OpenAPI documentation:
+//
+// Updates an Azure CSP bill connect using the provided credentials.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureCSPUpdateWithResponse(ctx context.Context, orgId int, id string, body FinopsOnboardingBillConnectAzureCSPUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectAzureCSPUpdateResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectAzureCSPUpdate(ctx, orgId, id, body, reqEditors...)
 	if err != nil {
@@ -1692,6 +1995,12 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureCSPUpdateWithRespo
 }
 
 // FinopsOnboardingBillConnectAzureCSPValidateWithResponse request returning *FinopsOnboardingBillConnectAzureCSPValidateResponse
+//
+// # FinopsOnboardingBillConnectAzureCSPValidateWithResponse Validate the credentials stored for an Azure CSP bill connect
+//
+// OpenAPI documentation:
+//
+// Validates the credentials stored for an Azure CSP bill connect associated with the provided bill connect ID.
 func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureCSPValidateWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectAzureCSPValidateResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectAzureCSPValidate(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -1701,6 +2010,12 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureCSPValidateWithRes
 }
 
 // FinopsOnboardingBillConnectAzureEAManagementCreateWithBodyWithResponse request with arbitrary body returning *FinopsOnboardingBillConnectAzureEAManagementCreateResponse
+//
+// # FinopsOnboardingBillConnectAzureEAManagementCreateWithBodyWithResponse Create an Azure EA (Enterprise Agreement) Management bill connect
+//
+// OpenAPI documentation:
+//
+// Creates an Azure EA (Enterprise Agreement) Management bill connect using the provided SPN (Service Principal Name) Credentials.
 func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureEAManagementCreateWithBodyWithResponse(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectAzureEAManagementCreateResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectAzureEAManagementCreateWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1709,6 +2024,11 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureEAManagementCreate
 	return ParseFinopsOnboardingBillConnectAzureEAManagementCreateResponse(rsp)
 }
 
+// FinopsOnboardingBillConnectAzureEAManagementCreateWithResponse Create an Azure EA (Enterprise Agreement) Management bill connect
+//
+// OpenAPI documentation:
+//
+// Creates an Azure EA (Enterprise Agreement) Management bill connect using the provided SPN (Service Principal Name) Credentials.
 func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureEAManagementCreateWithResponse(ctx context.Context, orgId int, body FinopsOnboardingBillConnectAzureEAManagementCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectAzureEAManagementCreateResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectAzureEAManagementCreate(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -1718,6 +2038,16 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureEAManagementCreate
 }
 
 // FinopsOnboardingBillConnectAzureEAManagementDeleteWithResponse request returning *FinopsOnboardingBillConnectAzureEAManagementDeleteResponse
+//
+// # FinopsOnboardingBillConnectAzureEAManagementDeleteWithResponse Delete an Azure EA (Enterprise Agreement) Management bill connect
+//
+// OpenAPI documentation:
+//
+// Removes an Azure EA (Enterprise Agreement) Management bill connect associated with a given bill connect ID.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureEAManagementDeleteWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectAzureEAManagementDeleteResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectAzureEAManagementDelete(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -1727,6 +2057,12 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureEAManagementDelete
 }
 
 // FinopsOnboardingBillConnectAzureEAManagementShowWithResponse request returning *FinopsOnboardingBillConnectAzureEAManagementShowResponse
+//
+// # FinopsOnboardingBillConnectAzureEAManagementShowWithResponse Show an Azure EA (Enterprise Agreement) Management bill connect
+//
+// OpenAPI documentation:
+//
+// Shows the details of an Azure EA (Enterprise Agreement) Management bill connect associated with a given bill connect ID.
 func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureEAManagementShowWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectAzureEAManagementShowResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectAzureEAManagementShow(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -1736,6 +2072,16 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureEAManagementShowWi
 }
 
 // FinopsOnboardingBillConnectAzureEAManagementUpdateWithBodyWithResponse request with arbitrary body returning *FinopsOnboardingBillConnectAzureEAManagementUpdateResponse
+//
+// # FinopsOnboardingBillConnectAzureEAManagementUpdateWithBodyWithResponse Update an Azure EA (Enterprise Agreement) Management bill connect
+//
+// OpenAPI documentation:
+//
+// Modifies an existing Azure EA (Enterprise Agreement) Management bill connect associated with a given bill connect ID.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureEAManagementUpdateWithBodyWithResponse(ctx context.Context, orgId int, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectAzureEAManagementUpdateResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectAzureEAManagementUpdateWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -1744,6 +2090,15 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureEAManagementUpdate
 	return ParseFinopsOnboardingBillConnectAzureEAManagementUpdateResponse(rsp)
 }
 
+// FinopsOnboardingBillConnectAzureEAManagementUpdateWithResponse Update an Azure EA (Enterprise Agreement) Management bill connect
+//
+// OpenAPI documentation:
+//
+// Modifies an existing Azure EA (Enterprise Agreement) Management bill connect associated with a given bill connect ID.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureEAManagementUpdateWithResponse(ctx context.Context, orgId int, id string, body FinopsOnboardingBillConnectAzureEAManagementUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectAzureEAManagementUpdateResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectAzureEAManagementUpdate(ctx, orgId, id, body, reqEditors...)
 	if err != nil {
@@ -1753,6 +2108,12 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureEAManagementUpdate
 }
 
 // FinopsOnboardingBillConnectAzureEAManagementValidateWithResponse request returning *FinopsOnboardingBillConnectAzureEAManagementValidateResponse
+//
+// # FinopsOnboardingBillConnectAzureEAManagementValidateWithResponse Validate the credentials stored for an Azure EA (Enterprise Agreement) Management bill connect
+//
+// OpenAPI documentation:
+//
+// Validates the credentials stored for an Azure EA (Enterprise Agreement) Management bill connect associated with the provided bill connect ID.
 func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureEAManagementValidateWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectAzureEAManagementValidateResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectAzureEAManagementValidate(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -1762,6 +2123,12 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureEAManagementValida
 }
 
 // FinopsOnboardingBillConnectAzureMCACreateMcaBillConnectWithBodyWithResponse request with arbitrary body returning *FinopsOnboardingBillConnectAzureMCACreateMcaBillConnectResponse
+//
+// # FinopsOnboardingBillConnectAzureMCACreateMcaBillConnectWithBodyWithResponse Create an Azure MCA bill connect
+//
+// OpenAPI documentation:
+//
+// Creates an Azure MCA bill connect using the provided credentials.
 func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureMCACreateMcaBillConnectWithBodyWithResponse(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectAzureMCACreateMcaBillConnectResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectAzureMCACreateMcaBillConnectWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1770,6 +2137,11 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureMCACreateMcaBillCo
 	return ParseFinopsOnboardingBillConnectAzureMCACreateMcaBillConnectResponse(rsp)
 }
 
+// FinopsOnboardingBillConnectAzureMCACreateMcaBillConnectWithResponse Create an Azure MCA bill connect
+//
+// OpenAPI documentation:
+//
+// Creates an Azure MCA bill connect using the provided credentials.
 func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureMCACreateMcaBillConnectWithResponse(ctx context.Context, orgId int, body FinopsOnboardingBillConnectAzureMCACreateMcaBillConnectJSONRequestBody, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectAzureMCACreateMcaBillConnectResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectAzureMCACreateMcaBillConnect(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -1779,6 +2151,16 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureMCACreateMcaBillCo
 }
 
 // FinopsOnboardingBillConnectAzureMCADeleteWithResponse request returning *FinopsOnboardingBillConnectAzureMCADeleteResponse
+//
+// # FinopsOnboardingBillConnectAzureMCADeleteWithResponse Delete an Azure MCA bill connect
+//
+// OpenAPI documentation:
+//
+// Removes an Azure MCA bill connect associated with a given bill connect ID.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureMCADeleteWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectAzureMCADeleteResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectAzureMCADelete(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -1788,6 +2170,12 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureMCADeleteWithRespo
 }
 
 // FinopsOnboardingBillConnectAzureMCAShowWithResponse request returning *FinopsOnboardingBillConnectAzureMCAShowResponse
+//
+// # FinopsOnboardingBillConnectAzureMCAShowWithResponse Show an Azure MCA bill connect
+//
+// OpenAPI documentation:
+//
+// Shows the details of an Azure MCA bill connect associated with a given bill connect ID.
 func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureMCAShowWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectAzureMCAShowResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectAzureMCAShow(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -1797,6 +2185,16 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureMCAShowWithRespons
 }
 
 // FinopsOnboardingBillConnectAzureMCAUpdateMcaBillConnectWithBodyWithResponse request with arbitrary body returning *FinopsOnboardingBillConnectAzureMCAUpdateMcaBillConnectResponse
+//
+// # FinopsOnboardingBillConnectAzureMCAUpdateMcaBillConnectWithBodyWithResponse Update an Azure MCA bill connect
+//
+// OpenAPI documentation:
+//
+// Modifies an existing Azure MCA bill connect associated with a given bill connect ID.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureMCAUpdateMcaBillConnectWithBodyWithResponse(ctx context.Context, orgId int, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectAzureMCAUpdateMcaBillConnectResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectAzureMCAUpdateMcaBillConnectWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -1805,6 +2203,15 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureMCAUpdateMcaBillCo
 	return ParseFinopsOnboardingBillConnectAzureMCAUpdateMcaBillConnectResponse(rsp)
 }
 
+// FinopsOnboardingBillConnectAzureMCAUpdateMcaBillConnectWithResponse Update an Azure MCA bill connect
+//
+// OpenAPI documentation:
+//
+// Modifies an existing Azure MCA bill connect associated with a given bill connect ID.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureMCAUpdateMcaBillConnectWithResponse(ctx context.Context, orgId int, id string, body FinopsOnboardingBillConnectAzureMCAUpdateMcaBillConnectJSONRequestBody, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectAzureMCAUpdateMcaBillConnectResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectAzureMCAUpdateMcaBillConnect(ctx, orgId, id, body, reqEditors...)
 	if err != nil {
@@ -1814,6 +2221,12 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureMCAUpdateMcaBillCo
 }
 
 // FinopsOnboardingBillConnectAzureMCAValidateWithResponse request returning *FinopsOnboardingBillConnectAzureMCAValidateResponse
+//
+// # FinopsOnboardingBillConnectAzureMCAValidateWithResponse Validate the credentials stored for an Azure MCA bill connect
+//
+// OpenAPI documentation:
+//
+// Validates the credentials stored for an Azure MCA bill connect associated with the provided bill connect ID.
 func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureMCAValidateWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectAzureMCAValidateResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectAzureMCAValidate(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -1823,6 +2236,12 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectAzureMCAValidateWithRes
 }
 
 // FinopsOnboardingBillConnectCommonBillIngestionCreateWithBodyWithResponse request with arbitrary body returning *FinopsOnboardingBillConnectCommonBillIngestionCreateResponse
+//
+// # FinopsOnboardingBillConnectCommonBillIngestionCreateWithBodyWithResponse Create a CBI bill connect
+//
+// OpenAPI documentation:
+//
+// Creates a CBI(Common Bill Ingest) Bill Connect.
 func (c *ClientWithResponses) FinopsOnboardingBillConnectCommonBillIngestionCreateWithBodyWithResponse(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectCommonBillIngestionCreateResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectCommonBillIngestionCreateWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1831,6 +2250,11 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectCommonBillIngestionCrea
 	return ParseFinopsOnboardingBillConnectCommonBillIngestionCreateResponse(rsp)
 }
 
+// FinopsOnboardingBillConnectCommonBillIngestionCreateWithResponse Create a CBI bill connect
+//
+// OpenAPI documentation:
+//
+// Creates a CBI(Common Bill Ingest) Bill Connect.
 func (c *ClientWithResponses) FinopsOnboardingBillConnectCommonBillIngestionCreateWithResponse(ctx context.Context, orgId int, body FinopsOnboardingBillConnectCommonBillIngestionCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectCommonBillIngestionCreateResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectCommonBillIngestionCreate(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -1840,6 +2264,14 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectCommonBillIngestionCrea
 }
 
 // FinopsOnboardingBillConnectCommonBillIngestionDeleteWithResponse request returning *FinopsOnboardingBillConnectCommonBillIngestionDeleteResponse
+//
+// # FinopsOnboardingBillConnectCommonBillIngestionDeleteWithResponse Delete a CBI bill connect
+//
+// OpenAPI documentation:
+//
+// Removes a CBI bill connect associated with a given bill connect ID; you will no longer be able to
+//
+//	use it to upload bills (but bills uploaded so far remain in the system).
 func (c *ClientWithResponses) FinopsOnboardingBillConnectCommonBillIngestionDeleteWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectCommonBillIngestionDeleteResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectCommonBillIngestionDelete(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -1849,6 +2281,12 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectCommonBillIngestionDele
 }
 
 // FinopsOnboardingBillConnectCommonBillIngestionShowWithResponse request returning *FinopsOnboardingBillConnectCommonBillIngestionShowResponse
+//
+// # FinopsOnboardingBillConnectCommonBillIngestionShowWithResponse Show an CBI bill connect
+//
+// OpenAPI documentation:
+//
+// Shows the details of a CBI bill connect associated with a given bill connect ID.
 func (c *ClientWithResponses) FinopsOnboardingBillConnectCommonBillIngestionShowWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectCommonBillIngestionShowResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectCommonBillIngestionShow(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -1858,6 +2296,12 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectCommonBillIngestionShow
 }
 
 // FinopsOnboardingBillConnectCommonBillIngestionUpdateWithBodyWithResponse request with arbitrary body returning *FinopsOnboardingBillConnectCommonBillIngestionUpdateResponse
+//
+// # FinopsOnboardingBillConnectCommonBillIngestionUpdateWithBodyWithResponse Update a CBI bill connect
+//
+// OpenAPI documentation:
+//
+// Modifies an existing CBI bill connect associated with a given bill connect ID, e.g. to change the name.
 func (c *ClientWithResponses) FinopsOnboardingBillConnectCommonBillIngestionUpdateWithBodyWithResponse(ctx context.Context, orgId int, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectCommonBillIngestionUpdateResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectCommonBillIngestionUpdateWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -1866,6 +2310,11 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectCommonBillIngestionUpda
 	return ParseFinopsOnboardingBillConnectCommonBillIngestionUpdateResponse(rsp)
 }
 
+// FinopsOnboardingBillConnectCommonBillIngestionUpdateWithResponse Update a CBI bill connect
+//
+// OpenAPI documentation:
+//
+// Modifies an existing CBI bill connect associated with a given bill connect ID, e.g. to change the name.
 func (c *ClientWithResponses) FinopsOnboardingBillConnectCommonBillIngestionUpdateWithResponse(ctx context.Context, orgId int, id string, body FinopsOnboardingBillConnectCommonBillIngestionUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectCommonBillIngestionUpdateResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectCommonBillIngestionUpdate(ctx, orgId, id, body, reqEditors...)
 	if err != nil {
@@ -1875,6 +2324,12 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectCommonBillIngestionUpda
 }
 
 // FinopsOnboardingBillConnectCommonBillIngestionValidateWithResponse request returning *FinopsOnboardingBillConnectCommonBillIngestionValidateResponse
+//
+// # FinopsOnboardingBillConnectCommonBillIngestionValidateWithResponse Validate the credentials stored for an cbi bill connect
+//
+// OpenAPI documentation:
+//
+// Validates the credentials stored for a CBI bill connect.
 func (c *ClientWithResponses) FinopsOnboardingBillConnectCommonBillIngestionValidateWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectCommonBillIngestionValidateResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectCommonBillIngestionValidate(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -1884,6 +2339,12 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectCommonBillIngestionVali
 }
 
 // FinopsOnboardingBillConnectDatabricksCreateWithBodyWithResponse request with arbitrary body returning *FinopsOnboardingBillConnectDatabricksCreateResponse
+//
+// # FinopsOnboardingBillConnectDatabricksCreateWithBodyWithResponse Create a Databricks bill connect
+//
+// OpenAPI documentation:
+//
+// Creates a new Databricks bill connect using Account API credentials.
 func (c *ClientWithResponses) FinopsOnboardingBillConnectDatabricksCreateWithBodyWithResponse(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectDatabricksCreateResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectDatabricksCreateWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1892,6 +2353,11 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectDatabricksCreateWithBod
 	return ParseFinopsOnboardingBillConnectDatabricksCreateResponse(rsp)
 }
 
+// FinopsOnboardingBillConnectDatabricksCreateWithResponse Create a Databricks bill connect
+//
+// OpenAPI documentation:
+//
+// Creates a new Databricks bill connect using Account API credentials.
 func (c *ClientWithResponses) FinopsOnboardingBillConnectDatabricksCreateWithResponse(ctx context.Context, orgId int, body FinopsOnboardingBillConnectDatabricksCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectDatabricksCreateResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectDatabricksCreate(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -1901,6 +2367,16 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectDatabricksCreateWithRes
 }
 
 // FinopsOnboardingBillConnectDatabricksDeleteWithResponse request returning *FinopsOnboardingBillConnectDatabricksDeleteResponse
+//
+// # FinopsOnboardingBillConnectDatabricksDeleteWithResponse Delete a Databricks bill connect
+//
+// OpenAPI documentation:
+//
+// Deletes a Databricks bill connect.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func (c *ClientWithResponses) FinopsOnboardingBillConnectDatabricksDeleteWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectDatabricksDeleteResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectDatabricksDelete(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -1910,6 +2386,12 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectDatabricksDeleteWithRes
 }
 
 // FinopsOnboardingBillConnectDatabricksShowWithResponse request returning *FinopsOnboardingBillConnectDatabricksShowResponse
+//
+// # FinopsOnboardingBillConnectDatabricksShowWithResponse Show a Databricks bill connect
+//
+// OpenAPI documentation:
+//
+// Shows the details of a Databricks bill connect associated with a given bill connect ID.
 func (c *ClientWithResponses) FinopsOnboardingBillConnectDatabricksShowWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectDatabricksShowResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectDatabricksShow(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -1919,6 +2401,16 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectDatabricksShowWithRespo
 }
 
 // FinopsOnboardingBillConnectDatabricksUpdateWithBodyWithResponse request with arbitrary body returning *FinopsOnboardingBillConnectDatabricksUpdateResponse
+//
+// # FinopsOnboardingBillConnectDatabricksUpdateWithBodyWithResponse Update a Databricks bill connect
+//
+// OpenAPI documentation:
+//
+// Updates an existing Databricks bill connect.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func (c *ClientWithResponses) FinopsOnboardingBillConnectDatabricksUpdateWithBodyWithResponse(ctx context.Context, orgId int, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectDatabricksUpdateResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectDatabricksUpdateWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -1927,6 +2419,15 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectDatabricksUpdateWithBod
 	return ParseFinopsOnboardingBillConnectDatabricksUpdateResponse(rsp)
 }
 
+// FinopsOnboardingBillConnectDatabricksUpdateWithResponse Update a Databricks bill connect
+//
+// OpenAPI documentation:
+//
+// Updates an existing Databricks bill connect.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func (c *ClientWithResponses) FinopsOnboardingBillConnectDatabricksUpdateWithResponse(ctx context.Context, orgId int, id string, body FinopsOnboardingBillConnectDatabricksUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectDatabricksUpdateResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectDatabricksUpdate(ctx, orgId, id, body, reqEditors...)
 	if err != nil {
@@ -1936,6 +2437,12 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectDatabricksUpdateWithRes
 }
 
 // FinopsOnboardingBillConnectDatabricksValidateWithResponse request returning *FinopsOnboardingBillConnectDatabricksValidateResponse
+//
+// # FinopsOnboardingBillConnectDatabricksValidateWithResponse Validate a Databricks bill connect
+//
+// OpenAPI documentation:
+//
+// Validates the credentials of a Databricks bill connect.
 func (c *ClientWithResponses) FinopsOnboardingBillConnectDatabricksValidateWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectDatabricksValidateResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectDatabricksValidate(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -1945,6 +2452,12 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectDatabricksValidateWithR
 }
 
 // FinopsOnboardingBillConnectGCPCreateWithBodyWithResponse request with arbitrary body returning *FinopsOnboardingBillConnectGCPCreateResponse
+//
+// # FinopsOnboardingBillConnectGCPCreateWithBodyWithResponse Create a GCP bill connect
+//
+// OpenAPI documentation:
+//
+// Creates a GCP bill connect.
 func (c *ClientWithResponses) FinopsOnboardingBillConnectGCPCreateWithBodyWithResponse(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectGCPCreateResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectGCPCreateWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -1953,6 +2466,11 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectGCPCreateWithBodyWithRe
 	return ParseFinopsOnboardingBillConnectGCPCreateResponse(rsp)
 }
 
+// FinopsOnboardingBillConnectGCPCreateWithResponse Create a GCP bill connect
+//
+// OpenAPI documentation:
+//
+// Creates a GCP bill connect.
 func (c *ClientWithResponses) FinopsOnboardingBillConnectGCPCreateWithResponse(ctx context.Context, orgId int, body FinopsOnboardingBillConnectGCPCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectGCPCreateResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectGCPCreate(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -1962,6 +2480,16 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectGCPCreateWithResponse(c
 }
 
 // FinopsOnboardingBillConnectGCPDeleteWithResponse request returning *FinopsOnboardingBillConnectGCPDeleteResponse
+//
+// # FinopsOnboardingBillConnectGCPDeleteWithResponse Delete a GCP bill connect
+//
+// OpenAPI documentation:
+//
+// Removes a GCP bill connect associated with a given bill connect ID.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func (c *ClientWithResponses) FinopsOnboardingBillConnectGCPDeleteWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectGCPDeleteResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectGCPDelete(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -1971,6 +2499,12 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectGCPDeleteWithResponse(c
 }
 
 // FinopsOnboardingBillConnectGCPShowWithResponse request returning *FinopsOnboardingBillConnectGCPShowResponse
+//
+// # FinopsOnboardingBillConnectGCPShowWithResponse Show a GCP bill connect
+//
+// OpenAPI documentation:
+//
+// Shows the details of a GCP bill connect associated with a given bill connect ID.
 func (c *ClientWithResponses) FinopsOnboardingBillConnectGCPShowWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectGCPShowResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectGCPShow(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -1980,6 +2514,16 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectGCPShowWithResponse(ctx
 }
 
 // FinopsOnboardingBillConnectGCPUpdateWithBodyWithResponse request with arbitrary body returning *FinopsOnboardingBillConnectGCPUpdateResponse
+//
+// # FinopsOnboardingBillConnectGCPUpdateWithBodyWithResponse Update a GCP bill connect
+//
+// OpenAPI documentation:
+//
+// Modifies an existing GCP bill connect associated with a given bill connect ID.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func (c *ClientWithResponses) FinopsOnboardingBillConnectGCPUpdateWithBodyWithResponse(ctx context.Context, orgId int, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectGCPUpdateResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectGCPUpdateWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -1988,6 +2532,15 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectGCPUpdateWithBodyWithRe
 	return ParseFinopsOnboardingBillConnectGCPUpdateResponse(rsp)
 }
 
+// FinopsOnboardingBillConnectGCPUpdateWithResponse Update a GCP bill connect
+//
+// OpenAPI documentation:
+//
+// Modifies an existing GCP bill connect associated with a given bill connect ID.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func (c *ClientWithResponses) FinopsOnboardingBillConnectGCPUpdateWithResponse(ctx context.Context, orgId int, id string, body FinopsOnboardingBillConnectGCPUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectGCPUpdateResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectGCPUpdate(ctx, orgId, id, body, reqEditors...)
 	if err != nil {
@@ -1997,6 +2550,12 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectGCPUpdateWithResponse(c
 }
 
 // FinopsOnboardingBillConnectGCPValidateWithResponse request returning *FinopsOnboardingBillConnectGCPValidateResponse
+//
+// # FinopsOnboardingBillConnectGCPValidateWithResponse Validate the credentials stored for a GCP bill connect
+//
+// OpenAPI documentation:
+//
+// Validates the credentials stored for a GCP bill connect.
 func (c *ClientWithResponses) FinopsOnboardingBillConnectGCPValidateWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectGCPValidateResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectGCPValidate(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -2006,6 +2565,12 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectGCPValidateWithResponse
 }
 
 // FinopsOnboardingBillConnectSnowflakeCreateWithBodyWithResponse request with arbitrary body returning *FinopsOnboardingBillConnectSnowflakeCreateResponse
+//
+// # FinopsOnboardingBillConnectSnowflakeCreateWithBodyWithResponse Create a Snowflake bill connect
+//
+// OpenAPI documentation:
+//
+// Creates a new Snowflake bill connect using Snowflake Account API credentials and a Programmatic Access Token (PAT).
 func (c *ClientWithResponses) FinopsOnboardingBillConnectSnowflakeCreateWithBodyWithResponse(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectSnowflakeCreateResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectSnowflakeCreateWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2014,6 +2579,11 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectSnowflakeCreateWithBody
 	return ParseFinopsOnboardingBillConnectSnowflakeCreateResponse(rsp)
 }
 
+// FinopsOnboardingBillConnectSnowflakeCreateWithResponse Create a Snowflake bill connect
+//
+// OpenAPI documentation:
+//
+// Creates a new Snowflake bill connect using Snowflake Account API credentials and a Programmatic Access Token (PAT).
 func (c *ClientWithResponses) FinopsOnboardingBillConnectSnowflakeCreateWithResponse(ctx context.Context, orgId int, body FinopsOnboardingBillConnectSnowflakeCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectSnowflakeCreateResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectSnowflakeCreate(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -2023,6 +2593,16 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectSnowflakeCreateWithResp
 }
 
 // FinopsOnboardingBillConnectSnowflakeDeleteWithResponse request returning *FinopsOnboardingBillConnectSnowflakeDeleteResponse
+//
+// # FinopsOnboardingBillConnectSnowflakeDeleteWithResponse Delete a Snowflake bill connect
+//
+// OpenAPI documentation:
+//
+// Deletes a Snowflake bill connect.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func (c *ClientWithResponses) FinopsOnboardingBillConnectSnowflakeDeleteWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectSnowflakeDeleteResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectSnowflakeDelete(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -2032,6 +2612,12 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectSnowflakeDeleteWithResp
 }
 
 // FinopsOnboardingBillConnectSnowflakeShowWithResponse request returning *FinopsOnboardingBillConnectSnowflakeShowResponse
+//
+// # FinopsOnboardingBillConnectSnowflakeShowWithResponse Show a Snowflake bill connect
+//
+// OpenAPI documentation:
+//
+// Shows the details of a Snowflake bill connect associated with a given bill connect ID.
 func (c *ClientWithResponses) FinopsOnboardingBillConnectSnowflakeShowWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectSnowflakeShowResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectSnowflakeShow(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -2041,6 +2627,16 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectSnowflakeShowWithRespon
 }
 
 // FinopsOnboardingBillConnectSnowflakeUpdateWithBodyWithResponse request with arbitrary body returning *FinopsOnboardingBillConnectSnowflakeUpdateResponse
+//
+// # FinopsOnboardingBillConnectSnowflakeUpdateWithBodyWithResponse Update a Snowflake bill connect
+//
+// OpenAPI documentation:
+//
+// Updates an existing Snowflake bill connect.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func (c *ClientWithResponses) FinopsOnboardingBillConnectSnowflakeUpdateWithBodyWithResponse(ctx context.Context, orgId int, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectSnowflakeUpdateResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectSnowflakeUpdateWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -2049,6 +2645,15 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectSnowflakeUpdateWithBody
 	return ParseFinopsOnboardingBillConnectSnowflakeUpdateResponse(rsp)
 }
 
+// FinopsOnboardingBillConnectSnowflakeUpdateWithResponse Update a Snowflake bill connect
+//
+// OpenAPI documentation:
+//
+// Updates an existing Snowflake bill connect.
+// Bill Connects provisioned through Unified Onboarding are read-only in this API. Update and delete operations will be rejected with a 403 Forbidden. Use Unified Onboarding to manage these resources.
+// You can identify these Bill Connects by the onboardingOrigin field:
+// - "platform": created via Unified Onboarding
+// - "finops": created and managed through this API (default)
 func (c *ClientWithResponses) FinopsOnboardingBillConnectSnowflakeUpdateWithResponse(ctx context.Context, orgId int, id string, body FinopsOnboardingBillConnectSnowflakeUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectSnowflakeUpdateResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectSnowflakeUpdate(ctx, orgId, id, body, reqEditors...)
 	if err != nil {
@@ -2058,6 +2663,12 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectSnowflakeUpdateWithResp
 }
 
 // FinopsOnboardingBillConnectSnowflakeValidateWithResponse request returning *FinopsOnboardingBillConnectSnowflakeValidateResponse
+//
+// # FinopsOnboardingBillConnectSnowflakeValidateWithResponse Validate a Snowflake bill connect
+//
+// OpenAPI documentation:
+//
+// Validates the credentials of a Snowflake bill connect by verifying connectivity to the Snowflake platform.
 func (c *ClientWithResponses) FinopsOnboardingBillConnectSnowflakeValidateWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectSnowflakeValidateResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectSnowflakeValidate(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -2067,6 +2678,12 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectSnowflakeValidateWithRe
 }
 
 // FinopsOnboardingBillConnectValidateWithResponse request returning *FinopsOnboardingBillConnectValidateResponse
+//
+// # FinopsOnboardingBillConnectValidateWithResponse Validate the credentials of all bill connects across all cloud vendors
+//
+// OpenAPI documentation:
+//
+// Validates the credentials stored for all cloud vendors.
 func (c *ClientWithResponses) FinopsOnboardingBillConnectValidateWithResponse(ctx context.Context, orgId int, reqEditors ...RequestEditorFn) (*FinopsOnboardingBillConnectValidateResponse, error) {
 	rsp, err := c.FinopsOnboardingBillConnectValidate(ctx, orgId, reqEditors...)
 	if err != nil {
@@ -2076,6 +2693,18 @@ func (c *ClientWithResponses) FinopsOnboardingBillConnectValidateWithResponse(ct
 }
 
 // FinopsOnboardingProcessingHistoryShowWithResponse request returning *FinopsOnboardingProcessingHistoryShowResponse
+//
+// # FinopsOnboardingProcessingHistoryShowWithResponse Get enterprise bill processing details
+//
+// OpenAPI documentation:
+//
+// Returns the ordered processing stages, customer-safe errors, and warnings for the selected enterprise bill month execution.
+//
+// Only stages applicable to that execution are returned. Loading Bill Month Data is included when the execution loads or normalizes bill data and is omitted for reprocessing that starts at currency conversion. Currency conversion is omitted when confirmed unnecessary.
+//
+// An inProgress stage identifies the next expected work and does not necessarily mean a worker is running. Warnings do not prevent a stage from completing. Finishing Up completes only when the processing request or importer execution has completed.
+//
+// This operation is read-only and is available only to enterprise organizations without the Billing capability.
 func (c *ClientWithResponses) FinopsOnboardingProcessingHistoryShowWithResponse(ctx context.Context, orgId int, billConnectId string, billMonth string, reqEditors ...RequestEditorFn) (*FinopsOnboardingProcessingHistoryShowResponse, error) {
 	rsp, err := c.FinopsOnboardingProcessingHistoryShow(ctx, orgId, billConnectId, billMonth, reqEditors...)
 	if err != nil {
@@ -2085,6 +2714,12 @@ func (c *ClientWithResponses) FinopsOnboardingProcessingHistoryShowWithResponse(
 }
 
 // FinopsOnboardingProcessingHistoryIndexWithResponse request returning *FinopsOnboardingProcessingHistoryIndexResponse
+//
+// # FinopsOnboardingProcessingHistoryIndexWithResponse List enterprise bill months
+//
+// OpenAPI documentation:
+//
+// Lists enterprise bill months with their BLS processing outcomes: processing, warning, error, or completed. Clear skipToken when changing filters or sorting so a new search is performed.
 func (c *ClientWithResponses) FinopsOnboardingProcessingHistoryIndexWithResponse(ctx context.Context, orgId int, params *FinopsOnboardingProcessingHistoryIndexParams, reqEditors ...RequestEditorFn) (*FinopsOnboardingProcessingHistoryIndexResponse, error) {
 	rsp, err := c.FinopsOnboardingProcessingHistoryIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -2094,6 +2729,12 @@ func (c *ClientWithResponses) FinopsOnboardingProcessingHistoryIndexWithResponse
 }
 
 // FinopsOnboardingProcessingHistoryReprocessWithBodyWithResponse request with arbitrary body returning *FinopsOnboardingProcessingHistoryReprocessResponse
+//
+// # FinopsOnboardingProcessingHistoryReprocessWithBodyWithResponse Reprocess one or more enterprise bill months
+//
+// OpenAPI documentation:
+//
+// Reprocess enterprise bill months
 func (c *ClientWithResponses) FinopsOnboardingProcessingHistoryReprocessWithBodyWithResponse(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*FinopsOnboardingProcessingHistoryReprocessResponse, error) {
 	rsp, err := c.FinopsOnboardingProcessingHistoryReprocessWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2102,6 +2743,11 @@ func (c *ClientWithResponses) FinopsOnboardingProcessingHistoryReprocessWithBody
 	return ParseFinopsOnboardingProcessingHistoryReprocessResponse(rsp)
 }
 
+// FinopsOnboardingProcessingHistoryReprocessWithResponse Reprocess one or more enterprise bill months
+//
+// OpenAPI documentation:
+//
+// Reprocess enterprise bill months
 func (c *ClientWithResponses) FinopsOnboardingProcessingHistoryReprocessWithResponse(ctx context.Context, orgId int, body FinopsOnboardingProcessingHistoryReprocessJSONRequestBody, reqEditors ...RequestEditorFn) (*FinopsOnboardingProcessingHistoryReprocessResponse, error) {
 	rsp, err := c.FinopsOnboardingProcessingHistoryReprocess(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -2111,6 +2757,12 @@ func (c *ClientWithResponses) FinopsOnboardingProcessingHistoryReprocessWithResp
 }
 
 // FinopsOnboardingProcessingHistoryDownloadWithResponse request returning *FinopsOnboardingProcessingHistoryDownloadResponse
+//
+// # FinopsOnboardingProcessingHistoryDownloadWithResponse Download enterprise bill months in CSV
+//
+// OpenAPI documentation:
+//
+// Download enterprise bill months in CSV format. Currently only CSV format is supported.
 func (c *ClientWithResponses) FinopsOnboardingProcessingHistoryDownloadWithResponse(ctx context.Context, orgId int, params *FinopsOnboardingProcessingHistoryDownloadParams, reqEditors ...RequestEditorFn) (*FinopsOnboardingProcessingHistoryDownloadResponse, error) {
 	rsp, err := c.FinopsOnboardingProcessingHistoryDownload(ctx, orgId, params, reqEditors...)
 	if err != nil {

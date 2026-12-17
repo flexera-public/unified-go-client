@@ -54,6 +54,14 @@ type BillUploadBillUploadCreateJSONRequestBody = BillUploadBillUploadCreateReque
 // BillUploadBillUploadCreateOperationJSONRequestBody defines body for BillUploadBillUploadCreateOperation for application/json ContentType.
 type BillUploadBillUploadCreateOperationJSONRequestBody = BillUploadBillUploadCreateOperationRequestBody
 
+// BillUploadBillUploadIndex sends the request.
+//
+// OpenAPI documentation:
+//
+// Lists existing bill uploads. You can filter by bill upload and/or billing period, too..
+//
+// **Required security scopes for JWTAuth**:
+//   - `optima:bill_upload:index+optima:bill_connect:index+common:org:own`
 func (c *Client) BillUploadBillUploadIndex(ctx context.Context, orgId int, params *BillUploadBillUploadIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillUploadBillUploadIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -66,6 +74,14 @@ func (c *Client) BillUploadBillUploadIndex(ctx context.Context, orgId int, param
 	return c.Client.Do(req)
 }
 
+// BillUploadBillUploadCreateWithBody sends the request.
+//
+// OpenAPI documentation:
+//
+// Creates a new bill upload, for a given [bill connect](https://reference.rightscale.com/optima-bill/#/CBIBillConnects) and billing period (month, yyyy-mm). Committing and processing a bill upload replaces that month of data for the bill connect/org.
+//
+// **Required security scopes for JWTAuth**:
+//   - `optima:bill_upload:create+optima:bill_connect:create+common:org:own`
 func (c *Client) BillUploadBillUploadCreateWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillUploadBillUploadCreateRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -78,6 +94,14 @@ func (c *Client) BillUploadBillUploadCreateWithBody(ctx context.Context, orgId i
 	return c.Client.Do(req)
 }
 
+// BillUploadBillUploadCreate sends the request.
+//
+// OpenAPI documentation:
+//
+// Creates a new bill upload, for a given [bill connect](https://reference.rightscale.com/optima-bill/#/CBIBillConnects) and billing period (month, yyyy-mm). Committing and processing a bill upload replaces that month of data for the bill connect/org.
+//
+// **Required security scopes for JWTAuth**:
+//   - `optima:bill_upload:create+optima:bill_connect:create+common:org:own`
 func (c *Client) BillUploadBillUploadCreate(ctx context.Context, orgId int, body BillUploadBillUploadCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillUploadBillUploadCreateRequest(c.Server, orgId, body)
 	if err != nil {
@@ -90,6 +114,14 @@ func (c *Client) BillUploadBillUploadCreate(ctx context.Context, orgId int, body
 	return c.Client.Do(req)
 }
 
+// BillUploadBillUploadDelete sends the request.
+//
+// OpenAPI documentation:
+//
+// Deletes a bill upload, provided  it is in the aborted state.
+//
+// **Required security scopes for JWTAuth**:
+//   - `optima:bill_upload:delete+optima:bill_connect:delete+common:org:own`
 func (c *Client) BillUploadBillUploadDelete(ctx context.Context, orgId int, billUploadId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillUploadBillUploadDeleteRequest(c.Server, orgId, billUploadId)
 	if err != nil {
@@ -102,6 +134,14 @@ func (c *Client) BillUploadBillUploadDelete(ctx context.Context, orgId int, bill
 	return c.Client.Do(req)
 }
 
+// BillUploadBillUploadShow sends the request.
+//
+// OpenAPI documentation:
+//
+// Shows the details of a bill upload, including the list of successfully uploaded files so far.
+//
+// **Required security scopes for JWTAuth**:
+//   - `optima:bill_upload:show+optima:bill_connect:show+common:org:own`
 func (c *Client) BillUploadBillUploadShow(ctx context.Context, orgId int, billUploadId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillUploadBillUploadShowRequest(c.Server, orgId, billUploadId)
 	if err != nil {
@@ -114,6 +154,16 @@ func (c *Client) BillUploadBillUploadShow(ctx context.Context, orgId int, billUp
 	return c.Client.Do(req)
 }
 
+// BillUploadBillUploadCreateFileWithBody sends the request.
+//
+// OpenAPI documentation:
+//
+// Uploads a file, adding it to the given bill upload.
+// Note, by default, you can only upload 500 files max per bill upload, and each must be smaller than 1000 MB.
+// If the upload is successful, a MD5 hash is returned, so that you can verify its integrity.
+//
+// **Required security scopes for JWTAuth**:
+//   - `optima:bill_upload:create+optima:bill_connect:create+common:org:own`
 func (c *Client) BillUploadBillUploadCreateFileWithBody(ctx context.Context, orgId int, billUploadId openapi_types.UUID, fileId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillUploadBillUploadCreateFileRequestWithBody(c.Server, orgId, billUploadId, fileId, contentType, body)
 	if err != nil {
@@ -126,6 +176,14 @@ func (c *Client) BillUploadBillUploadCreateFileWithBody(ctx context.Context, org
 	return c.Client.Do(req)
 }
 
+// BillUploadBillUploadCreateOperationWithBody sends the request.
+//
+// OpenAPI documentation:
+//
+// Performs an operation (i.e. commit or abort) on a bill upload. Committing triggers processing of all uploaded files and replaces that month of data for the bill connect/org; aborting closes the upload and any uploaded files will not be processed.
+//
+// **Required security scopes for JWTAuth**:
+//   - `optima:bill_upload:create+optima:bill_connect:create+common:org:own`
 func (c *Client) BillUploadBillUploadCreateOperationWithBody(ctx context.Context, orgId int, billUploadId openapi_types.UUID, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillUploadBillUploadCreateOperationRequestWithBody(c.Server, orgId, billUploadId, contentType, body)
 	if err != nil {
@@ -138,6 +196,14 @@ func (c *Client) BillUploadBillUploadCreateOperationWithBody(ctx context.Context
 	return c.Client.Do(req)
 }
 
+// BillUploadBillUploadCreateOperation sends the request.
+//
+// OpenAPI documentation:
+//
+// Performs an operation (i.e. commit or abort) on a bill upload. Committing triggers processing of all uploaded files and replaces that month of data for the bill connect/org; aborting closes the upload and any uploaded files will not be processed.
+//
+// **Required security scopes for JWTAuth**:
+//   - `optima:bill_upload:create+optima:bill_connect:create+common:org:own`
 func (c *Client) BillUploadBillUploadCreateOperation(ctx context.Context, orgId int, billUploadId openapi_types.UUID, body BillUploadBillUploadCreateOperationJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillUploadBillUploadCreateOperationRequest(c.Server, orgId, billUploadId, body)
 	if err != nil {
@@ -151,6 +217,15 @@ func (c *Client) BillUploadBillUploadCreateOperation(ctx context.Context, orgId 
 }
 
 // NewBillUploadBillUploadIndexRequest generates requests for BillUploadBillUploadIndex
+//
+// NewBillUploadBillUploadIndexRequest constructs the request.
+//
+// OpenAPI documentation:
+//
+// Lists existing bill uploads. You can filter by bill upload and/or billing period, too..
+//
+// **Required security scopes for JWTAuth**:
+//   - `optima:bill_upload:index+optima:bill_connect:index+common:org:own`
 func NewBillUploadBillUploadIndexRequest(server string, orgId int, params *BillUploadBillUploadIndexParams) (*http.Request, error) {
 	var err error
 
@@ -224,6 +299,15 @@ func NewBillUploadBillUploadIndexRequest(server string, orgId int, params *BillU
 }
 
 // NewBillUploadBillUploadCreateRequest calls the generic BillUploadBillUploadCreate builder with application/json body
+//
+// NewBillUploadBillUploadCreateRequest constructs the request.
+//
+// OpenAPI documentation:
+//
+// Creates a new bill upload, for a given [bill connect](https://reference.rightscale.com/optima-bill/#/CBIBillConnects) and billing period (month, yyyy-mm). Committing and processing a bill upload replaces that month of data for the bill connect/org.
+//
+// **Required security scopes for JWTAuth**:
+//   - `optima:bill_upload:create+optima:bill_connect:create+common:org:own`
 func NewBillUploadBillUploadCreateRequest(server string, orgId int, body BillUploadBillUploadCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -235,6 +319,15 @@ func NewBillUploadBillUploadCreateRequest(server string, orgId int, body BillUpl
 }
 
 // NewBillUploadBillUploadCreateRequestWithBody generates requests for BillUploadBillUploadCreate with any type of body
+//
+// NewBillUploadBillUploadCreateRequestWithBody constructs the request.
+//
+// OpenAPI documentation:
+//
+// Creates a new bill upload, for a given [bill connect](https://reference.rightscale.com/optima-bill/#/CBIBillConnects) and billing period (month, yyyy-mm). Committing and processing a bill upload replaces that month of data for the bill connect/org.
+//
+// **Required security scopes for JWTAuth**:
+//   - `optima:bill_upload:create+optima:bill_connect:create+common:org:own`
 func NewBillUploadBillUploadCreateRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -271,6 +364,15 @@ func NewBillUploadBillUploadCreateRequestWithBody(server string, orgId int, cont
 }
 
 // NewBillUploadBillUploadDeleteRequest generates requests for BillUploadBillUploadDelete
+//
+// NewBillUploadBillUploadDeleteRequest constructs the request.
+//
+// OpenAPI documentation:
+//
+// Deletes a bill upload, provided  it is in the aborted state.
+//
+// **Required security scopes for JWTAuth**:
+//   - `optima:bill_upload:delete+optima:bill_connect:delete+common:org:own`
 func NewBillUploadBillUploadDeleteRequest(server string, orgId int, billUploadId openapi_types.UUID) (*http.Request, error) {
 	var err error
 
@@ -312,6 +414,15 @@ func NewBillUploadBillUploadDeleteRequest(server string, orgId int, billUploadId
 }
 
 // NewBillUploadBillUploadShowRequest generates requests for BillUploadBillUploadShow
+//
+// NewBillUploadBillUploadShowRequest constructs the request.
+//
+// OpenAPI documentation:
+//
+// Shows the details of a bill upload, including the list of successfully uploaded files so far.
+//
+// **Required security scopes for JWTAuth**:
+//   - `optima:bill_upload:show+optima:bill_connect:show+common:org:own`
 func NewBillUploadBillUploadShowRequest(server string, orgId int, billUploadId openapi_types.UUID) (*http.Request, error) {
 	var err error
 
@@ -353,6 +464,17 @@ func NewBillUploadBillUploadShowRequest(server string, orgId int, billUploadId o
 }
 
 // NewBillUploadBillUploadCreateFileRequestWithBody generates requests for BillUploadBillUploadCreateFile with any type of body
+//
+// NewBillUploadBillUploadCreateFileRequestWithBody constructs the request.
+//
+// OpenAPI documentation:
+//
+// Uploads a file, adding it to the given bill upload.
+// Note, by default, you can only upload 500 files max per bill upload, and each must be smaller than 1000 MB.
+// If the upload is successful, a MD5 hash is returned, so that you can verify its integrity.
+//
+// **Required security scopes for JWTAuth**:
+//   - `optima:bill_upload:create+optima:bill_connect:create+common:org:own`
 func NewBillUploadBillUploadCreateFileRequestWithBody(server string, orgId int, billUploadId openapi_types.UUID, fileId string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -403,6 +525,15 @@ func NewBillUploadBillUploadCreateFileRequestWithBody(server string, orgId int, 
 }
 
 // NewBillUploadBillUploadCreateOperationRequest calls the generic BillUploadBillUploadCreateOperation builder with application/json body
+//
+// NewBillUploadBillUploadCreateOperationRequest constructs the request.
+//
+// OpenAPI documentation:
+//
+// Performs an operation (i.e. commit or abort) on a bill upload. Committing triggers processing of all uploaded files and replaces that month of data for the bill connect/org; aborting closes the upload and any uploaded files will not be processed.
+//
+// **Required security scopes for JWTAuth**:
+//   - `optima:bill_upload:create+optima:bill_connect:create+common:org:own`
 func NewBillUploadBillUploadCreateOperationRequest(server string, orgId int, billUploadId openapi_types.UUID, body BillUploadBillUploadCreateOperationJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -414,6 +545,15 @@ func NewBillUploadBillUploadCreateOperationRequest(server string, orgId int, bil
 }
 
 // NewBillUploadBillUploadCreateOperationRequestWithBody generates requests for BillUploadBillUploadCreateOperation with any type of body
+//
+// NewBillUploadBillUploadCreateOperationRequestWithBody constructs the request.
+//
+// OpenAPI documentation:
+//
+// Performs an operation (i.e. commit or abort) on a bill upload. Committing triggers processing of all uploaded files and replaces that month of data for the bill connect/org; aborting closes the upload and any uploaded files will not be processed.
+//
+// **Required security scopes for JWTAuth**:
+//   - `optima:bill_upload:create+optima:bill_connect:create+common:org:own`
 func NewBillUploadBillUploadCreateOperationRequestWithBody(server string, orgId int, billUploadId openapi_types.UUID, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 

@@ -52,6 +52,11 @@ type GraphqlGraphqlTableSchemaParams struct {
 // GraphqlGraphqlTableSchemaJSONRequestBody defines body for GraphqlGraphqlTableSchema for application/json ContentType.
 type GraphqlGraphqlTableSchemaJSONRequestBody = GraphqlTableSchemaRequestBody
 
+// GraphqlGraphqlQuery query graphql
+//
+// OpenAPI documentation:
+//
+// Standard GraphQL query end-point.
 func (c *Client) GraphqlGraphqlQuery(ctx context.Context, orgId int64, params *GraphqlGraphqlQueryParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewGraphqlGraphqlQueryRequest(c.Server, orgId, params)
 	if err != nil {
@@ -64,6 +69,11 @@ func (c *Client) GraphqlGraphqlQuery(ctx context.Context, orgId int64, params *G
 	return c.Client.Do(req)
 }
 
+// GraphqlGraphqlTableSchemaWithBody tableSchema graphql
+//
+// OpenAPI documentation:
+//
+// Returns a table schema which includes all possible fields.
 func (c *Client) GraphqlGraphqlTableSchemaWithBody(ctx context.Context, orgId int64, params *GraphqlGraphqlTableSchemaParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewGraphqlGraphqlTableSchemaRequestWithBody(c.Server, orgId, params, contentType, body)
 	if err != nil {
@@ -76,6 +86,11 @@ func (c *Client) GraphqlGraphqlTableSchemaWithBody(ctx context.Context, orgId in
 	return c.Client.Do(req)
 }
 
+// GraphqlGraphqlTableSchema tableSchema graphql
+//
+// OpenAPI documentation:
+//
+// Returns a table schema which includes all possible fields.
 func (c *Client) GraphqlGraphqlTableSchema(ctx context.Context, orgId int64, params *GraphqlGraphqlTableSchemaParams, body GraphqlGraphqlTableSchemaJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewGraphqlGraphqlTableSchemaRequest(c.Server, orgId, params, body)
 	if err != nil {
@@ -89,6 +104,12 @@ func (c *Client) GraphqlGraphqlTableSchema(ctx context.Context, orgId int64, par
 }
 
 // NewGraphqlGraphqlQueryRequest generates requests for GraphqlGraphqlQuery
+//
+// # NewGraphqlGraphqlQueryRequest query graphql
+//
+// OpenAPI documentation:
+//
+// Standard GraphQL query end-point.
 func NewGraphqlGraphqlQueryRequest(server string, orgId int64, params *GraphqlGraphqlQueryParams) (*http.Request, error) {
 	var err error
 
@@ -182,6 +203,12 @@ func NewGraphqlGraphqlQueryRequest(server string, orgId int64, params *GraphqlGr
 }
 
 // NewGraphqlGraphqlTableSchemaRequest calls the generic GraphqlGraphqlTableSchema builder with application/json body
+//
+// # NewGraphqlGraphqlTableSchemaRequest tableSchema graphql
+//
+// OpenAPI documentation:
+//
+// Returns a table schema which includes all possible fields.
 func NewGraphqlGraphqlTableSchemaRequest(server string, orgId int64, params *GraphqlGraphqlTableSchemaParams, body GraphqlGraphqlTableSchemaJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -193,6 +220,12 @@ func NewGraphqlGraphqlTableSchemaRequest(server string, orgId int64, params *Gra
 }
 
 // NewGraphqlGraphqlTableSchemaRequestWithBody generates requests for GraphqlGraphqlTableSchema with any type of body
+//
+// # NewGraphqlGraphqlTableSchemaRequestWithBody tableSchema graphql
+//
+// OpenAPI documentation:
+//
+// Returns a table schema which includes all possible fields.
 func NewGraphqlGraphqlTableSchemaRequestWithBody(server string, orgId int64, params *GraphqlGraphqlTableSchemaParams, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 

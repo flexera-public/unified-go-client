@@ -425,6 +425,15 @@ type OptimaRecommendationsRecommendationsSavingsSummaryParams struct {
 // OptimaRecommendationsRecommendationsUpdateStatusJSONRequestBody defines body for OptimaRecommendationsRecommendationsUpdateStatus for application/json ContentType.
 type OptimaRecommendationsRecommendationsUpdateStatusJSONRequestBody = OptimaRecommendationsRecommendationsUpdateStatusRequestBody
 
+// OptimaRecommendationsRecommendationsIndex List all recommendations
+//
+// OpenAPI documentation:
+//
+// List all recommendations.
+// User must have the 'optima:recommendation:index' privilege on the org or on the specified billing center(s) to make this call.
+//
+// **Required security scopes for GlobalSession**:
+//   - `common:org:affiliated+common:org:own`
 func (c *Client) OptimaRecommendationsRecommendationsIndex(ctx context.Context, orgId int, params *OptimaRecommendationsRecommendationsIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewOptimaRecommendationsRecommendationsIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -437,6 +446,14 @@ func (c *Client) OptimaRecommendationsRecommendationsIndex(ctx context.Context, 
 	return c.Client.Do(req)
 }
 
+// OptimaRecommendationsRecommendationsExport Export recommendations as CSV
+//
+// OpenAPI documentation:
+//
+// Exports recommendations as a CSV file: every recommendation the paged list returns for the same `filter` and `orderBy`, with the same billing center rules, one row each, with the given columns.
+//
+// **Required security scopes for GlobalSession**:
+//   - `common:org:affiliated+common:org:own`
 func (c *Client) OptimaRecommendationsRecommendationsExport(ctx context.Context, orgId int, params *OptimaRecommendationsRecommendationsExportParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewOptimaRecommendationsRecommendationsExportRequest(c.Server, orgId, params)
 	if err != nil {
@@ -449,6 +466,16 @@ func (c *Client) OptimaRecommendationsRecommendationsExport(ctx context.Context,
 	return c.Client.Do(req)
 }
 
+// OptimaRecommendationsRecommendationsGroupTree Group recommendations into a tree
+//
+// OpenAPI documentation:
+//
+// Groups recommendations into a tree, one level per `groupBy` field, with the number of recommendations and the total savings of every group.
+// The recommendations are selected by `filter`, in the same way as for the paged list, and the same billing center rules apply: User must have the 'optima:recommendation:index' privilege on every billing center the filter's billingCenterID clause(s) select with eq/in. If it selects none, the request covers every billing center the user can access: the whole org for a user with org-level access, otherwise the billing centers they have been granted (403 if none). Results are always confined to the billing centers the call was authorized for, whatever else the filter says.
+// When `groupBy` includes billingCenterID, each recommendation is grouped under the authorized billing center it belongs to.
+//
+// **Required security scopes for GlobalSession**:
+//   - `common:org:affiliated+common:org:own`
 func (c *Client) OptimaRecommendationsRecommendationsGroupTree(ctx context.Context, orgId int, params *OptimaRecommendationsRecommendationsGroupTreeParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewOptimaRecommendationsRecommendationsGroupTreeRequest(c.Server, orgId, params)
 	if err != nil {
@@ -461,6 +488,16 @@ func (c *Client) OptimaRecommendationsRecommendationsGroupTree(ctx context.Conte
 	return c.Client.Do(req)
 }
 
+// OptimaRecommendationsRecommendationsRecommendationsPaged List recommendations (filtered, sorted, cursor-paginated)
+//
+// OpenAPI documentation:
+//
+// List recommendations, filtered and sorted via a generic filter/orderBy expression, cursor-paginated.
+// billingCenterID and status scoping are done via `filter` (e.g. `billingCenterID in ['bc1'] and status in ['active']`), not separate discrete parameters, matching explorer_service's own contract for this endpoint.
+// User must have the 'optima:recommendation:index' privilege on every billing center the filter's billingCenterID clause(s) select with eq/in. If it selects none (no billingCenterID clause, or only exclusions such as ne/not), the request covers every billing center the user can access: the whole org for a user with org-level access, otherwise the billing centers they have been granted (403 if none). Results are always confined to the billing centers the call was authorized for, whatever else the filter says.
+//
+// **Required security scopes for GlobalSession**:
+//   - `common:org:affiliated+common:org:own`
 func (c *Client) OptimaRecommendationsRecommendationsRecommendationsPaged(ctx context.Context, orgId int, params *OptimaRecommendationsRecommendationsRecommendationsPagedParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewOptimaRecommendationsRecommendationsRecommendationsPagedRequest(c.Server, orgId, params)
 	if err != nil {
@@ -473,6 +510,15 @@ func (c *Client) OptimaRecommendationsRecommendationsRecommendationsPaged(ctx co
 	return c.Client.Do(req)
 }
 
+// OptimaRecommendationsRecommendationsSavingsSummary Summary data for the Optimization overview page widgets
+//
+// OpenAPI documentation:
+//
+// Summary data for the Optimization overview page widgets (Total Potential Savings, Rate Reduction Savings, Usage Reduction Savings).
+// User must have the 'optima:recommendation:index' privilege on the org or on the specified billing center(s) to make this call.
+//
+// **Required security scopes for GlobalSession**:
+//   - `common:org:affiliated+common:org:own`
 func (c *Client) OptimaRecommendationsRecommendationsSavingsSummary(ctx context.Context, orgId int, params *OptimaRecommendationsRecommendationsSavingsSummaryParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewOptimaRecommendationsRecommendationsSavingsSummaryRequest(c.Server, orgId, params)
 	if err != nil {
@@ -485,6 +531,14 @@ func (c *Client) OptimaRecommendationsRecommendationsSavingsSummary(ctx context.
 	return c.Client.Do(req)
 }
 
+// OptimaRecommendationsRecommendationsUpdateStatusWithBody updateStatus Recommendations
+//
+// OpenAPI documentation:
+//
+// # Update the status of a recommendation
+//
+// **Required security scopes for GlobalSession**:
+//   - `common:org:affiliated+common:org:own`
 func (c *Client) OptimaRecommendationsRecommendationsUpdateStatusWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewOptimaRecommendationsRecommendationsUpdateStatusRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -497,6 +551,14 @@ func (c *Client) OptimaRecommendationsRecommendationsUpdateStatusWithBody(ctx co
 	return c.Client.Do(req)
 }
 
+// OptimaRecommendationsRecommendationsUpdateStatus updateStatus Recommendations
+//
+// OpenAPI documentation:
+//
+// # Update the status of a recommendation
+//
+// **Required security scopes for GlobalSession**:
+//   - `common:org:affiliated+common:org:own`
 func (c *Client) OptimaRecommendationsRecommendationsUpdateStatus(ctx context.Context, orgId int, body OptimaRecommendationsRecommendationsUpdateStatusJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewOptimaRecommendationsRecommendationsUpdateStatusRequest(c.Server, orgId, body)
 	if err != nil {
@@ -510,6 +572,16 @@ func (c *Client) OptimaRecommendationsRecommendationsUpdateStatus(ctx context.Co
 }
 
 // NewOptimaRecommendationsRecommendationsIndexRequest generates requests for OptimaRecommendationsRecommendationsIndex
+//
+// # NewOptimaRecommendationsRecommendationsIndexRequest List all recommendations
+//
+// OpenAPI documentation:
+//
+// List all recommendations.
+// User must have the 'optima:recommendation:index' privilege on the org or on the specified billing center(s) to make this call.
+//
+// **Required security scopes for GlobalSession**:
+//   - `common:org:affiliated+common:org:own`
 func NewOptimaRecommendationsRecommendationsIndexRequest(server string, orgId int, params *OptimaRecommendationsRecommendationsIndexParams) (*http.Request, error) {
 	var err error
 
@@ -595,6 +667,15 @@ func NewOptimaRecommendationsRecommendationsIndexRequest(server string, orgId in
 }
 
 // NewOptimaRecommendationsRecommendationsExportRequest generates requests for OptimaRecommendationsRecommendationsExport
+//
+// # NewOptimaRecommendationsRecommendationsExportRequest Export recommendations as CSV
+//
+// OpenAPI documentation:
+//
+// Exports recommendations as a CSV file: every recommendation the paged list returns for the same `filter` and `orderBy`, with the same billing center rules, one row each, with the given columns.
+//
+// **Required security scopes for GlobalSession**:
+//   - `common:org:affiliated+common:org:own`
 func NewOptimaRecommendationsRecommendationsExportRequest(server string, orgId int, params *OptimaRecommendationsRecommendationsExportParams) (*http.Request, error) {
 	var err error
 
@@ -680,6 +761,17 @@ func NewOptimaRecommendationsRecommendationsExportRequest(server string, orgId i
 }
 
 // NewOptimaRecommendationsRecommendationsGroupTreeRequest generates requests for OptimaRecommendationsRecommendationsGroupTree
+//
+// # NewOptimaRecommendationsRecommendationsGroupTreeRequest Group recommendations into a tree
+//
+// OpenAPI documentation:
+//
+// Groups recommendations into a tree, one level per `groupBy` field, with the number of recommendations and the total savings of every group.
+// The recommendations are selected by `filter`, in the same way as for the paged list, and the same billing center rules apply: User must have the 'optima:recommendation:index' privilege on every billing center the filter's billingCenterID clause(s) select with eq/in. If it selects none, the request covers every billing center the user can access: the whole org for a user with org-level access, otherwise the billing centers they have been granted (403 if none). Results are always confined to the billing centers the call was authorized for, whatever else the filter says.
+// When `groupBy` includes billingCenterID, each recommendation is grouped under the authorized billing center it belongs to.
+//
+// **Required security scopes for GlobalSession**:
+//   - `common:org:affiliated+common:org:own`
 func NewOptimaRecommendationsRecommendationsGroupTreeRequest(server string, orgId int, params *OptimaRecommendationsRecommendationsGroupTreeParams) (*http.Request, error) {
 	var err error
 
@@ -749,6 +841,17 @@ func NewOptimaRecommendationsRecommendationsGroupTreeRequest(server string, orgI
 }
 
 // NewOptimaRecommendationsRecommendationsRecommendationsPagedRequest generates requests for OptimaRecommendationsRecommendationsRecommendationsPaged
+//
+// NewOptimaRecommendationsRecommendationsRecommendationsPagedRequest List recommendations (filtered, sorted, cursor-paginated)
+//
+// OpenAPI documentation:
+//
+// List recommendations, filtered and sorted via a generic filter/orderBy expression, cursor-paginated.
+// billingCenterID and status scoping are done via `filter` (e.g. `billingCenterID in ['bc1'] and status in ['active']`), not separate discrete parameters, matching explorer_service's own contract for this endpoint.
+// User must have the 'optima:recommendation:index' privilege on every billing center the filter's billingCenterID clause(s) select with eq/in. If it selects none (no billingCenterID clause, or only exclusions such as ne/not), the request covers every billing center the user can access: the whole org for a user with org-level access, otherwise the billing centers they have been granted (403 if none). Results are always confined to the billing centers the call was authorized for, whatever else the filter says.
+//
+// **Required security scopes for GlobalSession**:
+//   - `common:org:affiliated+common:org:own`
 func NewOptimaRecommendationsRecommendationsRecommendationsPagedRequest(server string, orgId int, params *OptimaRecommendationsRecommendationsRecommendationsPagedParams) (*http.Request, error) {
 	var err error
 
@@ -858,6 +961,16 @@ func NewOptimaRecommendationsRecommendationsRecommendationsPagedRequest(server s
 }
 
 // NewOptimaRecommendationsRecommendationsSavingsSummaryRequest generates requests for OptimaRecommendationsRecommendationsSavingsSummary
+//
+// # NewOptimaRecommendationsRecommendationsSavingsSummaryRequest Summary data for the Optimization overview page widgets
+//
+// OpenAPI documentation:
+//
+// Summary data for the Optimization overview page widgets (Total Potential Savings, Rate Reduction Savings, Usage Reduction Savings).
+// User must have the 'optima:recommendation:index' privilege on the org or on the specified billing center(s) to make this call.
+//
+// **Required security scopes for GlobalSession**:
+//   - `common:org:affiliated+common:org:own`
 func NewOptimaRecommendationsRecommendationsSavingsSummaryRequest(server string, orgId int, params *OptimaRecommendationsRecommendationsSavingsSummaryParams) (*http.Request, error) {
 	var err error
 
@@ -919,6 +1032,15 @@ func NewOptimaRecommendationsRecommendationsSavingsSummaryRequest(server string,
 }
 
 // NewOptimaRecommendationsRecommendationsUpdateStatusRequest calls the generic OptimaRecommendationsRecommendationsUpdateStatus builder with application/json body
+//
+// # NewOptimaRecommendationsRecommendationsUpdateStatusRequest updateStatus Recommendations
+//
+// OpenAPI documentation:
+//
+// # Update the status of a recommendation
+//
+// **Required security scopes for GlobalSession**:
+//   - `common:org:affiliated+common:org:own`
 func NewOptimaRecommendationsRecommendationsUpdateStatusRequest(server string, orgId int, body OptimaRecommendationsRecommendationsUpdateStatusJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -930,6 +1052,15 @@ func NewOptimaRecommendationsRecommendationsUpdateStatusRequest(server string, o
 }
 
 // NewOptimaRecommendationsRecommendationsUpdateStatusRequestWithBody generates requests for OptimaRecommendationsRecommendationsUpdateStatus with any type of body
+//
+// # NewOptimaRecommendationsRecommendationsUpdateStatusRequestWithBody updateStatus Recommendations
+//
+// OpenAPI documentation:
+//
+// # Update the status of a recommendation
+//
+// **Required security scopes for GlobalSession**:
+//   - `common:org:affiliated+common:org:own`
 func NewOptimaRecommendationsRecommendationsUpdateStatusRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 

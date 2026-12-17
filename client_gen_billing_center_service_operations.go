@@ -235,6 +235,14 @@ type BillingCenterServiceBillingCenterAccessRulesRevokeJSONRequestBody = Billing
 // BillingCenterServiceBillingCentersUpsertAllocationTableJSONRequestBody defines body for BillingCenterServiceBillingCentersUpsertAllocationTable for application/json ContentType.
 type BillingCenterServiceBillingCentersUpsertAllocationTableJSONRequestBody = BillingCenterServiceBillingCentersUpsertAllocationTableRequestBody
 
+// BillingCenterServiceAllocationTableShow List the AllocationTable rules for a given Org
+//
+// OpenAPI documentation:
+//
+// # List the AllocationTable rules for a given Org
+//
+// **Required security scopes for GlobalSession**:
+//   - `optima:billing_center:show+common:org:own`
 func (c *Client) BillingCenterServiceAllocationTableShow(ctx context.Context, orgId int, params *BillingCenterServiceAllocationTableShowParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillingCenterServiceAllocationTableShowRequest(c.Server, orgId, params)
 	if err != nil {
@@ -247,6 +255,14 @@ func (c *Client) BillingCenterServiceAllocationTableShow(ctx context.Context, or
 	return c.Client.Do(req)
 }
 
+// BillingCenterServiceAllocationTableUpsertWithBody Update an AllocationTable or create it if it doesn't exist
+//
+// OpenAPI documentation:
+//
+// # Update an AllocationTable
+//
+// **Required security scopes for GlobalSession**:
+//   - `optima:billing_center:update+common:org:own`
 func (c *Client) BillingCenterServiceAllocationTableUpsertWithBody(ctx context.Context, orgId int, params *BillingCenterServiceAllocationTableUpsertParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillingCenterServiceAllocationTableUpsertRequestWithBody(c.Server, orgId, params, contentType, body)
 	if err != nil {
@@ -259,6 +275,14 @@ func (c *Client) BillingCenterServiceAllocationTableUpsertWithBody(ctx context.C
 	return c.Client.Do(req)
 }
 
+// BillingCenterServiceAllocationTableUpsert Update an AllocationTable or create it if it doesn't exist
+//
+// OpenAPI documentation:
+//
+// # Update an AllocationTable
+//
+// **Required security scopes for GlobalSession**:
+//   - `optima:billing_center:update+common:org:own`
 func (c *Client) BillingCenterServiceAllocationTableUpsert(ctx context.Context, orgId int, params *BillingCenterServiceAllocationTableUpsertParams, body BillingCenterServiceAllocationTableUpsertJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillingCenterServiceAllocationTableUpsertRequest(c.Server, orgId, params, body)
 	if err != nil {
@@ -271,6 +295,14 @@ func (c *Client) BillingCenterServiceAllocationTableUpsert(ctx context.Context, 
 	return c.Client.Do(req)
 }
 
+// BillingCenterServiceBillingCentersIndex List all BillingCenters in a given Org.
+//
+// OpenAPI documentation:
+//
+// # List all the BillingCenter resources in a given Org
+//
+// **Required security scopes for GlobalSession**:
+//   - `optima:billing_center:index+common:org:own`
 func (c *Client) BillingCenterServiceBillingCentersIndex(ctx context.Context, orgId int, params *BillingCenterServiceBillingCentersIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillingCenterServiceBillingCentersIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -283,6 +315,14 @@ func (c *Client) BillingCenterServiceBillingCentersIndex(ctx context.Context, or
 	return c.Client.Do(req)
 }
 
+// BillingCenterServiceBillingCentersCreateWithBody Create a new BillingCenter
+//
+// OpenAPI documentation:
+//
+// # Create a new BillingCenter
+//
+// **Required security scopes for GlobalSession**:
+//   - `optima:billing_center:create+common:org:own`
 func (c *Client) BillingCenterServiceBillingCentersCreateWithBody(ctx context.Context, orgId int, params *BillingCenterServiceBillingCentersCreateParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillingCenterServiceBillingCentersCreateRequestWithBody(c.Server, orgId, params, contentType, body)
 	if err != nil {
@@ -295,6 +335,14 @@ func (c *Client) BillingCenterServiceBillingCentersCreateWithBody(ctx context.Co
 	return c.Client.Do(req)
 }
 
+// BillingCenterServiceBillingCentersCreate Create a new BillingCenter
+//
+// OpenAPI documentation:
+//
+// # Create a new BillingCenter
+//
+// **Required security scopes for GlobalSession**:
+//   - `optima:billing_center:create+common:org:own`
 func (c *Client) BillingCenterServiceBillingCentersCreate(ctx context.Context, orgId int, params *BillingCenterServiceBillingCentersCreateParams, body BillingCenterServiceBillingCentersCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillingCenterServiceBillingCentersCreateRequest(c.Server, orgId, params, body)
 	if err != nil {
@@ -307,6 +355,14 @@ func (c *Client) BillingCenterServiceBillingCentersCreate(ctx context.Context, o
 	return c.Client.Do(req)
 }
 
+// BillingCenterServiceBillingCentersDelete Delete a BillingCenter
+//
+// OpenAPI documentation:
+//
+// # Delete a BillingCenter
+//
+// **Required security scopes for GlobalSession**:
+//   - `optima:billing_center:delete+common:org:own`
 func (c *Client) BillingCenterServiceBillingCentersDelete(ctx context.Context, orgId int, billingCenter string, params *BillingCenterServiceBillingCentersDeleteParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillingCenterServiceBillingCentersDeleteRequest(c.Server, orgId, billingCenter, params)
 	if err != nil {
@@ -319,6 +375,14 @@ func (c *Client) BillingCenterServiceBillingCentersDelete(ctx context.Context, o
 	return c.Client.Do(req)
 }
 
+// BillingCenterServiceBillingCentersShow Show a single BillingCenter
+//
+// OpenAPI documentation:
+//
+// # Show a single BillingCenter
+//
+// **Required security scopes for GlobalSession**:
+//   - `optima:billing_center:show+common:org:own`
 func (c *Client) BillingCenterServiceBillingCentersShow(ctx context.Context, orgId int, billingCenter string, params *BillingCenterServiceBillingCentersShowParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillingCenterServiceBillingCentersShowRequest(c.Server, orgId, billingCenter, params)
 	if err != nil {
@@ -331,6 +395,14 @@ func (c *Client) BillingCenterServiceBillingCentersShow(ctx context.Context, org
 	return c.Client.Do(req)
 }
 
+// BillingCenterServiceBillingCentersUpdateWithBody Update a BillingCenter
+//
+// OpenAPI documentation:
+//
+// # Update a BillingCenter
+//
+// **Required security scopes for GlobalSession**:
+//   - `optima:billing_center:update+common:org:own`
 func (c *Client) BillingCenterServiceBillingCentersUpdateWithBody(ctx context.Context, orgId int, billingCenter string, params *BillingCenterServiceBillingCentersUpdateParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillingCenterServiceBillingCentersUpdateRequestWithBody(c.Server, orgId, billingCenter, params, contentType, body)
 	if err != nil {
@@ -343,6 +415,14 @@ func (c *Client) BillingCenterServiceBillingCentersUpdateWithBody(ctx context.Co
 	return c.Client.Do(req)
 }
 
+// BillingCenterServiceBillingCentersUpdate Update a BillingCenter
+//
+// OpenAPI documentation:
+//
+// # Update a BillingCenter
+//
+// **Required security scopes for GlobalSession**:
+//   - `optima:billing_center:update+common:org:own`
 func (c *Client) BillingCenterServiceBillingCentersUpdate(ctx context.Context, orgId int, billingCenter string, params *BillingCenterServiceBillingCentersUpdateParams, body BillingCenterServiceBillingCentersUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillingCenterServiceBillingCentersUpdateRequest(c.Server, orgId, billingCenter, params, body)
 	if err != nil {
@@ -355,6 +435,14 @@ func (c *Client) BillingCenterServiceBillingCentersUpdate(ctx context.Context, o
 	return c.Client.Do(req)
 }
 
+// BillingCenterServiceBillingCenterAccessRulesGrantWithBody Create an AccessRule for the given BillingCenter
+//
+// OpenAPI documentation:
+//
+// # Create an AccessRule for the given BillingCenter
+//
+// **Required security scopes for GlobalSession**:
+//   - `iam:access_rule:grant+optima:access_rule:grant+common:org:own`
 func (c *Client) BillingCenterServiceBillingCenterAccessRulesGrantWithBody(ctx context.Context, orgId int, billingCenter string, params *BillingCenterServiceBillingCenterAccessRulesGrantParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillingCenterServiceBillingCenterAccessRulesGrantRequestWithBody(c.Server, orgId, billingCenter, params, contentType, body)
 	if err != nil {
@@ -367,6 +455,14 @@ func (c *Client) BillingCenterServiceBillingCenterAccessRulesGrantWithBody(ctx c
 	return c.Client.Do(req)
 }
 
+// BillingCenterServiceBillingCenterAccessRulesGrant Create an AccessRule for the given BillingCenter
+//
+// OpenAPI documentation:
+//
+// # Create an AccessRule for the given BillingCenter
+//
+// **Required security scopes for GlobalSession**:
+//   - `iam:access_rule:grant+optima:access_rule:grant+common:org:own`
 func (c *Client) BillingCenterServiceBillingCenterAccessRulesGrant(ctx context.Context, orgId int, billingCenter string, params *BillingCenterServiceBillingCenterAccessRulesGrantParams, body BillingCenterServiceBillingCenterAccessRulesGrantJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillingCenterServiceBillingCenterAccessRulesGrantRequest(c.Server, orgId, billingCenter, params, body)
 	if err != nil {
@@ -379,6 +475,19 @@ func (c *Client) BillingCenterServiceBillingCenterAccessRulesGrant(ctx context.C
 	return c.Client.Do(req)
 }
 
+// BillingCenterServiceBillingCenterAccessRulesReport List roles of users, groups or service accounts
+//
+// OpenAPI documentation:
+//
+// List every user, group and service account with access to this billing
+// center and the roles granted to each. Does not "unroll" group memberships,
+// i.e. if some group has been granted access, then the response contains
+// one RoleReport for the group as a whole, and no reports about any of the
+// users _in_ that group unless they have been granted individual roles distinct
+// from their membership in the group.
+//
+// **Required security scopes for GlobalSession**:
+//   - `iam:access_rule:index+optima:access_rule:index+common:org:own`
 func (c *Client) BillingCenterServiceBillingCenterAccessRulesReport(ctx context.Context, orgId int, billingCenter string, params *BillingCenterServiceBillingCenterAccessRulesReportParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillingCenterServiceBillingCenterAccessRulesReportRequest(c.Server, orgId, billingCenter, params)
 	if err != nil {
@@ -391,6 +500,14 @@ func (c *Client) BillingCenterServiceBillingCenterAccessRulesReport(ctx context.
 	return c.Client.Do(req)
 }
 
+// BillingCenterServiceBillingCenterAccessRulesRevokeWithBody Revoke a given Role from the Subject on this BillingCenter
+//
+// OpenAPI documentation:
+//
+// # Revoke a given Role from the Subject on this BillingCenter
+//
+// **Required security scopes for GlobalSession**:
+//   - `iam:access_rule:revoke+optima:access_rule:revoke+common:org:own`
 func (c *Client) BillingCenterServiceBillingCenterAccessRulesRevokeWithBody(ctx context.Context, orgId int, billingCenter string, params *BillingCenterServiceBillingCenterAccessRulesRevokeParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillingCenterServiceBillingCenterAccessRulesRevokeRequestWithBody(c.Server, orgId, billingCenter, params, contentType, body)
 	if err != nil {
@@ -403,6 +520,14 @@ func (c *Client) BillingCenterServiceBillingCenterAccessRulesRevokeWithBody(ctx 
 	return c.Client.Do(req)
 }
 
+// BillingCenterServiceBillingCenterAccessRulesRevoke Revoke a given Role from the Subject on this BillingCenter
+//
+// OpenAPI documentation:
+//
+// # Revoke a given Role from the Subject on this BillingCenter
+//
+// **Required security scopes for GlobalSession**:
+//   - `iam:access_rule:revoke+optima:access_rule:revoke+common:org:own`
 func (c *Client) BillingCenterServiceBillingCenterAccessRulesRevoke(ctx context.Context, orgId int, billingCenter string, params *BillingCenterServiceBillingCenterAccessRulesRevokeParams, body BillingCenterServiceBillingCenterAccessRulesRevokeJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillingCenterServiceBillingCenterAccessRulesRevokeRequest(c.Server, orgId, billingCenter, params, body)
 	if err != nil {
@@ -415,6 +540,14 @@ func (c *Client) BillingCenterServiceBillingCenterAccessRulesRevoke(ctx context.
 	return c.Client.Do(req)
 }
 
+// BillingCenterServiceBillingCentersShowAllocationTable List the AllocationTable rules for a given BC
+//
+// OpenAPI documentation:
+//
+// # List the AllocationTable rules for a given BC
+//
+// **Required security scopes for GlobalSession**:
+//   - `optima:billing_center:show+common:org:own`
 func (c *Client) BillingCenterServiceBillingCentersShowAllocationTable(ctx context.Context, orgId int, billingCenter string, params *BillingCenterServiceBillingCentersShowAllocationTableParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillingCenterServiceBillingCentersShowAllocationTableRequest(c.Server, orgId, billingCenter, params)
 	if err != nil {
@@ -427,6 +560,14 @@ func (c *Client) BillingCenterServiceBillingCentersShowAllocationTable(ctx conte
 	return c.Client.Do(req)
 }
 
+// BillingCenterServiceBillingCentersUpsertAllocationTableWithBody Update a BC AllocationTable or create it if it doesn't exist
+//
+// OpenAPI documentation:
+//
+// # Update a BC AllocationTable
+//
+// **Required security scopes for GlobalSession**:
+//   - `optima:billing_center:update+common:org:own`
 func (c *Client) BillingCenterServiceBillingCentersUpsertAllocationTableWithBody(ctx context.Context, orgId int, billingCenter string, params *BillingCenterServiceBillingCentersUpsertAllocationTableParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillingCenterServiceBillingCentersUpsertAllocationTableRequestWithBody(c.Server, orgId, billingCenter, params, contentType, body)
 	if err != nil {
@@ -439,6 +580,14 @@ func (c *Client) BillingCenterServiceBillingCentersUpsertAllocationTableWithBody
 	return c.Client.Do(req)
 }
 
+// BillingCenterServiceBillingCentersUpsertAllocationTable Update a BC AllocationTable or create it if it doesn't exist
+//
+// OpenAPI documentation:
+//
+// # Update a BC AllocationTable
+//
+// **Required security scopes for GlobalSession**:
+//   - `optima:billing_center:update+common:org:own`
 func (c *Client) BillingCenterServiceBillingCentersUpsertAllocationTable(ctx context.Context, orgId int, billingCenter string, params *BillingCenterServiceBillingCentersUpsertAllocationTableParams, body BillingCenterServiceBillingCentersUpsertAllocationTableJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillingCenterServiceBillingCentersUpsertAllocationTableRequest(c.Server, orgId, billingCenter, params, body)
 	if err != nil {
@@ -451,6 +600,14 @@ func (c *Client) BillingCenterServiceBillingCentersUpsertAllocationTable(ctx con
 	return c.Client.Do(req)
 }
 
+// BillingCenterServiceAccessRulesGroupReport List group's roles in every BillingCenter.
+//
+// OpenAPI documentation:
+//
+// List every BillingCenter the group has access to, and their directly-assigned roles in each.
+//
+// **Required security scopes for GlobalSession**:
+//   - `iam:access_rule:index+optima:access_rule:index+common:org:own`
 func (c *Client) BillingCenterServiceAccessRulesGroupReport(ctx context.Context, orgId int, group int, params *BillingCenterServiceAccessRulesGroupReportParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillingCenterServiceAccessRulesGroupReportRequest(c.Server, orgId, group, params)
 	if err != nil {
@@ -463,6 +620,14 @@ func (c *Client) BillingCenterServiceAccessRulesGroupReport(ctx context.Context,
 	return c.Client.Do(req)
 }
 
+// BillingCenterServiceAccessRulesUserReport List user's roles in every BillingCenter.
+//
+// OpenAPI documentation:
+//
+// List every BillingCenter the user has access to, and their directly-assigned roles in each.
+//
+// **Required security scopes for GlobalSession**:
+//   - `iam:access_rule:index+optima:access_rule:index+common:org:own`
 func (c *Client) BillingCenterServiceAccessRulesUserReport(ctx context.Context, orgId int, user int, params *BillingCenterServiceAccessRulesUserReportParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillingCenterServiceAccessRulesUserReportRequest(c.Server, orgId, user, params)
 	if err != nil {
@@ -475,6 +640,14 @@ func (c *Client) BillingCenterServiceAccessRulesUserReport(ctx context.Context, 
 	return c.Client.Do(req)
 }
 
+// BillingCenterServiceUserBillingCentersIndex List BillingCenters
+//
+// OpenAPI documentation:
+//
+// List highest BillingCenters for which the user has the 'optima:billing_center:show' privilege.
+//
+// **Required security scopes for SameUser**:
+//   - `common:org:affiliated`
 func (c *Client) BillingCenterServiceUserBillingCentersIndex(ctx context.Context, user int, orgId int, params *BillingCenterServiceUserBillingCentersIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillingCenterServiceUserBillingCentersIndexRequest(c.Server, user, orgId, params)
 	if err != nil {
@@ -487,6 +660,14 @@ func (c *Client) BillingCenterServiceUserBillingCentersIndex(ctx context.Context
 	return c.Client.Do(req)
 }
 
+// BillingCenterServiceUserBillingCentersShow List BillingCenters with privileges.
+//
+// OpenAPI documentation:
+//
+// Describe BillingCenter assuming user has access to and enumerate its privileges.
+//
+// **Required security scopes for SameUser**:
+//   - `common:org:affiliated`
 func (c *Client) BillingCenterServiceUserBillingCentersShow(ctx context.Context, user int, orgId int, billingCenter string, params *BillingCenterServiceUserBillingCentersShowParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBillingCenterServiceUserBillingCentersShowRequest(c.Server, user, orgId, billingCenter, params)
 	if err != nil {
@@ -500,6 +681,15 @@ func (c *Client) BillingCenterServiceUserBillingCentersShow(ctx context.Context,
 }
 
 // NewBillingCenterServiceAllocationTableShowRequest generates requests for BillingCenterServiceAllocationTableShow
+//
+// # NewBillingCenterServiceAllocationTableShowRequest List the AllocationTable rules for a given Org
+//
+// OpenAPI documentation:
+//
+// # List the AllocationTable rules for a given Org
+//
+// **Required security scopes for GlobalSession**:
+//   - `optima:billing_center:show+common:org:own`
 func NewBillingCenterServiceAllocationTableShowRequest(server string, orgId int, params *BillingCenterServiceAllocationTableShowParams) (*http.Request, error) {
 	var err error
 
@@ -547,6 +737,15 @@ func NewBillingCenterServiceAllocationTableShowRequest(server string, orgId int,
 }
 
 // NewBillingCenterServiceAllocationTableUpsertRequest calls the generic BillingCenterServiceAllocationTableUpsert builder with application/json body
+//
+// NewBillingCenterServiceAllocationTableUpsertRequest Update an AllocationTable or create it if it doesn't exist
+//
+// OpenAPI documentation:
+//
+// # Update an AllocationTable
+//
+// **Required security scopes for GlobalSession**:
+//   - `optima:billing_center:update+common:org:own`
 func NewBillingCenterServiceAllocationTableUpsertRequest(server string, orgId int, params *BillingCenterServiceAllocationTableUpsertParams, body BillingCenterServiceAllocationTableUpsertJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -558,6 +757,15 @@ func NewBillingCenterServiceAllocationTableUpsertRequest(server string, orgId in
 }
 
 // NewBillingCenterServiceAllocationTableUpsertRequestWithBody generates requests for BillingCenterServiceAllocationTableUpsert with any type of body
+//
+// NewBillingCenterServiceAllocationTableUpsertRequestWithBody Update an AllocationTable or create it if it doesn't exist
+//
+// OpenAPI documentation:
+//
+// # Update an AllocationTable
+//
+// **Required security scopes for GlobalSession**:
+//   - `optima:billing_center:update+common:org:own`
 func NewBillingCenterServiceAllocationTableUpsertRequestWithBody(server string, orgId int, params *BillingCenterServiceAllocationTableUpsertParams, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -634,6 +842,15 @@ func NewBillingCenterServiceAllocationTableUpsertRequestWithBody(server string, 
 }
 
 // NewBillingCenterServiceBillingCentersIndexRequest generates requests for BillingCenterServiceBillingCentersIndex
+//
+// NewBillingCenterServiceBillingCentersIndexRequest List all BillingCenters in a given Org.
+//
+// OpenAPI documentation:
+//
+// # List all the BillingCenter resources in a given Org
+//
+// **Required security scopes for GlobalSession**:
+//   - `optima:billing_center:index+common:org:own`
 func NewBillingCenterServiceBillingCentersIndexRequest(server string, orgId int, params *BillingCenterServiceBillingCentersIndexParams) (*http.Request, error) {
 	var err error
 
@@ -708,6 +925,15 @@ func NewBillingCenterServiceBillingCentersIndexRequest(server string, orgId int,
 }
 
 // NewBillingCenterServiceBillingCentersCreateRequest calls the generic BillingCenterServiceBillingCentersCreate builder with application/json body
+//
+// # NewBillingCenterServiceBillingCentersCreateRequest Create a new BillingCenter
+//
+// OpenAPI documentation:
+//
+// # Create a new BillingCenter
+//
+// **Required security scopes for GlobalSession**:
+//   - `optima:billing_center:create+common:org:own`
 func NewBillingCenterServiceBillingCentersCreateRequest(server string, orgId int, params *BillingCenterServiceBillingCentersCreateParams, body BillingCenterServiceBillingCentersCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -719,6 +945,15 @@ func NewBillingCenterServiceBillingCentersCreateRequest(server string, orgId int
 }
 
 // NewBillingCenterServiceBillingCentersCreateRequestWithBody generates requests for BillingCenterServiceBillingCentersCreate with any type of body
+//
+// # NewBillingCenterServiceBillingCentersCreateRequestWithBody Create a new BillingCenter
+//
+// OpenAPI documentation:
+//
+// # Create a new BillingCenter
+//
+// **Required security scopes for GlobalSession**:
+//   - `optima:billing_center:create+common:org:own`
 func NewBillingCenterServiceBillingCentersCreateRequestWithBody(server string, orgId int, params *BillingCenterServiceBillingCentersCreateParams, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -768,6 +1003,15 @@ func NewBillingCenterServiceBillingCentersCreateRequestWithBody(server string, o
 }
 
 // NewBillingCenterServiceBillingCentersDeleteRequest generates requests for BillingCenterServiceBillingCentersDelete
+//
+// # NewBillingCenterServiceBillingCentersDeleteRequest Delete a BillingCenter
+//
+// OpenAPI documentation:
+//
+// # Delete a BillingCenter
+//
+// **Required security scopes for GlobalSession**:
+//   - `optima:billing_center:delete+common:org:own`
 func NewBillingCenterServiceBillingCentersDeleteRequest(server string, orgId int, billingCenter string, params *BillingCenterServiceBillingCentersDeleteParams) (*http.Request, error) {
 	var err error
 
@@ -822,6 +1066,15 @@ func NewBillingCenterServiceBillingCentersDeleteRequest(server string, orgId int
 }
 
 // NewBillingCenterServiceBillingCentersShowRequest generates requests for BillingCenterServiceBillingCentersShow
+//
+// # NewBillingCenterServiceBillingCentersShowRequest Show a single BillingCenter
+//
+// OpenAPI documentation:
+//
+// # Show a single BillingCenter
+//
+// **Required security scopes for GlobalSession**:
+//   - `optima:billing_center:show+common:org:own`
 func NewBillingCenterServiceBillingCentersShowRequest(server string, orgId int, billingCenter string, params *BillingCenterServiceBillingCentersShowParams) (*http.Request, error) {
 	var err error
 
@@ -876,6 +1129,15 @@ func NewBillingCenterServiceBillingCentersShowRequest(server string, orgId int, 
 }
 
 // NewBillingCenterServiceBillingCentersUpdateRequest calls the generic BillingCenterServiceBillingCentersUpdate builder with application/json body
+//
+// # NewBillingCenterServiceBillingCentersUpdateRequest Update a BillingCenter
+//
+// OpenAPI documentation:
+//
+// # Update a BillingCenter
+//
+// **Required security scopes for GlobalSession**:
+//   - `optima:billing_center:update+common:org:own`
 func NewBillingCenterServiceBillingCentersUpdateRequest(server string, orgId int, billingCenter string, params *BillingCenterServiceBillingCentersUpdateParams, body BillingCenterServiceBillingCentersUpdateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -887,6 +1149,15 @@ func NewBillingCenterServiceBillingCentersUpdateRequest(server string, orgId int
 }
 
 // NewBillingCenterServiceBillingCentersUpdateRequestWithBody generates requests for BillingCenterServiceBillingCentersUpdate with any type of body
+//
+// # NewBillingCenterServiceBillingCentersUpdateRequestWithBody Update a BillingCenter
+//
+// OpenAPI documentation:
+//
+// # Update a BillingCenter
+//
+// **Required security scopes for GlobalSession**:
+//   - `optima:billing_center:update+common:org:own`
 func NewBillingCenterServiceBillingCentersUpdateRequestWithBody(server string, orgId int, billingCenter string, params *BillingCenterServiceBillingCentersUpdateParams, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -943,6 +1214,15 @@ func NewBillingCenterServiceBillingCentersUpdateRequestWithBody(server string, o
 }
 
 // NewBillingCenterServiceBillingCenterAccessRulesGrantRequest calls the generic BillingCenterServiceBillingCenterAccessRulesGrant builder with application/json body
+//
+// # NewBillingCenterServiceBillingCenterAccessRulesGrantRequest Create an AccessRule for the given BillingCenter
+//
+// OpenAPI documentation:
+//
+// # Create an AccessRule for the given BillingCenter
+//
+// **Required security scopes for GlobalSession**:
+//   - `iam:access_rule:grant+optima:access_rule:grant+common:org:own`
 func NewBillingCenterServiceBillingCenterAccessRulesGrantRequest(server string, orgId int, billingCenter string, params *BillingCenterServiceBillingCenterAccessRulesGrantParams, body BillingCenterServiceBillingCenterAccessRulesGrantJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -954,6 +1234,15 @@ func NewBillingCenterServiceBillingCenterAccessRulesGrantRequest(server string, 
 }
 
 // NewBillingCenterServiceBillingCenterAccessRulesGrantRequestWithBody generates requests for BillingCenterServiceBillingCenterAccessRulesGrant with any type of body
+//
+// # NewBillingCenterServiceBillingCenterAccessRulesGrantRequestWithBody Create an AccessRule for the given BillingCenter
+//
+// OpenAPI documentation:
+//
+// # Create an AccessRule for the given BillingCenter
+//
+// **Required security scopes for GlobalSession**:
+//   - `iam:access_rule:grant+optima:access_rule:grant+common:org:own`
 func NewBillingCenterServiceBillingCenterAccessRulesGrantRequestWithBody(server string, orgId int, billingCenter string, params *BillingCenterServiceBillingCenterAccessRulesGrantParams, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1010,6 +1299,20 @@ func NewBillingCenterServiceBillingCenterAccessRulesGrantRequestWithBody(server 
 }
 
 // NewBillingCenterServiceBillingCenterAccessRulesReportRequest generates requests for BillingCenterServiceBillingCenterAccessRulesReport
+//
+// # NewBillingCenterServiceBillingCenterAccessRulesReportRequest List roles of users, groups or service accounts
+//
+// OpenAPI documentation:
+//
+// List every user, group and service account with access to this billing
+// center and the roles granted to each. Does not "unroll" group memberships,
+// i.e. if some group has been granted access, then the response contains
+// one RoleReport for the group as a whole, and no reports about any of the
+// users _in_ that group unless they have been granted individual roles distinct
+// from their membership in the group.
+//
+// **Required security scopes for GlobalSession**:
+//   - `iam:access_rule:index+optima:access_rule:index+common:org:own`
 func NewBillingCenterServiceBillingCenterAccessRulesReportRequest(server string, orgId int, billingCenter string, params *BillingCenterServiceBillingCenterAccessRulesReportParams) (*http.Request, error) {
 	var err error
 
@@ -1064,6 +1367,15 @@ func NewBillingCenterServiceBillingCenterAccessRulesReportRequest(server string,
 }
 
 // NewBillingCenterServiceBillingCenterAccessRulesRevokeRequest calls the generic BillingCenterServiceBillingCenterAccessRulesRevoke builder with application/json body
+//
+// # NewBillingCenterServiceBillingCenterAccessRulesRevokeRequest Revoke a given Role from the Subject on this BillingCenter
+//
+// OpenAPI documentation:
+//
+// # Revoke a given Role from the Subject on this BillingCenter
+//
+// **Required security scopes for GlobalSession**:
+//   - `iam:access_rule:revoke+optima:access_rule:revoke+common:org:own`
 func NewBillingCenterServiceBillingCenterAccessRulesRevokeRequest(server string, orgId int, billingCenter string, params *BillingCenterServiceBillingCenterAccessRulesRevokeParams, body BillingCenterServiceBillingCenterAccessRulesRevokeJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -1075,6 +1387,15 @@ func NewBillingCenterServiceBillingCenterAccessRulesRevokeRequest(server string,
 }
 
 // NewBillingCenterServiceBillingCenterAccessRulesRevokeRequestWithBody generates requests for BillingCenterServiceBillingCenterAccessRulesRevoke with any type of body
+//
+// # NewBillingCenterServiceBillingCenterAccessRulesRevokeRequestWithBody Revoke a given Role from the Subject on this BillingCenter
+//
+// OpenAPI documentation:
+//
+// # Revoke a given Role from the Subject on this BillingCenter
+//
+// **Required security scopes for GlobalSession**:
+//   - `iam:access_rule:revoke+optima:access_rule:revoke+common:org:own`
 func NewBillingCenterServiceBillingCenterAccessRulesRevokeRequestWithBody(server string, orgId int, billingCenter string, params *BillingCenterServiceBillingCenterAccessRulesRevokeParams, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1131,6 +1452,15 @@ func NewBillingCenterServiceBillingCenterAccessRulesRevokeRequestWithBody(server
 }
 
 // NewBillingCenterServiceBillingCentersShowAllocationTableRequest generates requests for BillingCenterServiceBillingCentersShowAllocationTable
+//
+// # NewBillingCenterServiceBillingCentersShowAllocationTableRequest List the AllocationTable rules for a given BC
+//
+// OpenAPI documentation:
+//
+// # List the AllocationTable rules for a given BC
+//
+// **Required security scopes for GlobalSession**:
+//   - `optima:billing_center:show+common:org:own`
 func NewBillingCenterServiceBillingCentersShowAllocationTableRequest(server string, orgId int, billingCenter string, params *BillingCenterServiceBillingCentersShowAllocationTableParams) (*http.Request, error) {
 	var err error
 
@@ -1185,6 +1515,15 @@ func NewBillingCenterServiceBillingCentersShowAllocationTableRequest(server stri
 }
 
 // NewBillingCenterServiceBillingCentersUpsertAllocationTableRequest calls the generic BillingCenterServiceBillingCentersUpsertAllocationTable builder with application/json body
+//
+// NewBillingCenterServiceBillingCentersUpsertAllocationTableRequest Update a BC AllocationTable or create it if it doesn't exist
+//
+// OpenAPI documentation:
+//
+// # Update a BC AllocationTable
+//
+// **Required security scopes for GlobalSession**:
+//   - `optima:billing_center:update+common:org:own`
 func NewBillingCenterServiceBillingCentersUpsertAllocationTableRequest(server string, orgId int, billingCenter string, params *BillingCenterServiceBillingCentersUpsertAllocationTableParams, body BillingCenterServiceBillingCentersUpsertAllocationTableJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -1196,6 +1535,15 @@ func NewBillingCenterServiceBillingCentersUpsertAllocationTableRequest(server st
 }
 
 // NewBillingCenterServiceBillingCentersUpsertAllocationTableRequestWithBody generates requests for BillingCenterServiceBillingCentersUpsertAllocationTable with any type of body
+//
+// NewBillingCenterServiceBillingCentersUpsertAllocationTableRequestWithBody Update a BC AllocationTable or create it if it doesn't exist
+//
+// OpenAPI documentation:
+//
+// # Update a BC AllocationTable
+//
+// **Required security scopes for GlobalSession**:
+//   - `optima:billing_center:update+common:org:own`
 func NewBillingCenterServiceBillingCentersUpsertAllocationTableRequestWithBody(server string, orgId int, billingCenter string, params *BillingCenterServiceBillingCentersUpsertAllocationTableParams, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -1279,6 +1627,15 @@ func NewBillingCenterServiceBillingCentersUpsertAllocationTableRequestWithBody(s
 }
 
 // NewBillingCenterServiceAccessRulesGroupReportRequest generates requests for BillingCenterServiceAccessRulesGroupReport
+//
+// NewBillingCenterServiceAccessRulesGroupReportRequest List group's roles in every BillingCenter.
+//
+// OpenAPI documentation:
+//
+// List every BillingCenter the group has access to, and their directly-assigned roles in each.
+//
+// **Required security scopes for GlobalSession**:
+//   - `iam:access_rule:index+optima:access_rule:index+common:org:own`
 func NewBillingCenterServiceAccessRulesGroupReportRequest(server string, orgId int, group int, params *BillingCenterServiceAccessRulesGroupReportParams) (*http.Request, error) {
 	var err error
 
@@ -1333,6 +1690,15 @@ func NewBillingCenterServiceAccessRulesGroupReportRequest(server string, orgId i
 }
 
 // NewBillingCenterServiceAccessRulesUserReportRequest generates requests for BillingCenterServiceAccessRulesUserReport
+//
+// NewBillingCenterServiceAccessRulesUserReportRequest List user's roles in every BillingCenter.
+//
+// OpenAPI documentation:
+//
+// List every BillingCenter the user has access to, and their directly-assigned roles in each.
+//
+// **Required security scopes for GlobalSession**:
+//   - `iam:access_rule:index+optima:access_rule:index+common:org:own`
 func NewBillingCenterServiceAccessRulesUserReportRequest(server string, orgId int, user int, params *BillingCenterServiceAccessRulesUserReportParams) (*http.Request, error) {
 	var err error
 
@@ -1387,6 +1753,15 @@ func NewBillingCenterServiceAccessRulesUserReportRequest(server string, orgId in
 }
 
 // NewBillingCenterServiceUserBillingCentersIndexRequest generates requests for BillingCenterServiceUserBillingCentersIndex
+//
+// # NewBillingCenterServiceUserBillingCentersIndexRequest List BillingCenters
+//
+// OpenAPI documentation:
+//
+// List highest BillingCenters for which the user has the 'optima:billing_center:show' privilege.
+//
+// **Required security scopes for SameUser**:
+//   - `common:org:affiliated`
 func NewBillingCenterServiceUserBillingCentersIndexRequest(server string, user int, orgId int, params *BillingCenterServiceUserBillingCentersIndexParams) (*http.Request, error) {
 	var err error
 
@@ -1480,6 +1855,15 @@ func NewBillingCenterServiceUserBillingCentersIndexRequest(server string, user i
 }
 
 // NewBillingCenterServiceUserBillingCentersShowRequest generates requests for BillingCenterServiceUserBillingCentersShow
+//
+// NewBillingCenterServiceUserBillingCentersShowRequest List BillingCenters with privileges.
+//
+// OpenAPI documentation:
+//
+// Describe BillingCenter assuming user has access to and enumerate its privileges.
+//
+// **Required security scopes for SameUser**:
+//   - `common:org:affiliated`
 func NewBillingCenterServiceUserBillingCentersShowRequest(server string, user int, orgId int, billingCenter string, params *BillingCenterServiceUserBillingCentersShowParams) (*http.Request, error) {
 	var err error
 

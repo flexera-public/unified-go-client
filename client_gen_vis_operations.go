@@ -143,6 +143,21 @@ type VisDeviceDeleteJSONRequestBody = VisEstimateDeleteRequestBody
 // VisQueryCreateJSONRequestBody defines body for VisQueryCreate for application/json ContentType.
 type VisQueryCreateJSONRequestBody = VisCreateRequestBody
 
+// VisDeviceEstimateDeleteWithBody Estimate device evidence deletion
+//
+// OpenAPI documentation:
+//
+// Estimates the device evidence that would be deleted for the specified device IDs, grouped by datasource.
+//
+// A datasource is included if it matches any datasource selector. If no datasource selectors are provided, evidence from every datasource associated with the specified devices is included.
+//
+// The estimate reflects the inventory available when the request is made. Because inventory may change, it does not guarantee that a later request will delete the same evidence.
+//
+// ### Client guidance
+// * Submit no more than 500 unique device IDs per request. This recommendation is not enforced, but larger requests provide no processing benefit and may increase latency or timeout risk.
+// * Split larger workloads into batches and process them sequentially. Use the same datasource selectors for every batch in one logical operation.
+// * There is currently no specific concurrency limit or hard cap in place. We recommend that customers test and tune their request volume based on their network conditions, performance requirements, and business needs.
+// * The API does not automatically retry failed estimate requests. Clients may retry transient failures using exponential backoff with jitter.
 func (c *Client) VisDeviceEstimateDeleteWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewVisDeviceEstimateDeleteRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -155,6 +170,21 @@ func (c *Client) VisDeviceEstimateDeleteWithBody(ctx context.Context, orgId int,
 	return c.Client.Do(req)
 }
 
+// VisDeviceEstimateDelete Estimate device evidence deletion
+//
+// OpenAPI documentation:
+//
+// Estimates the device evidence that would be deleted for the specified device IDs, grouped by datasource.
+//
+// A datasource is included if it matches any datasource selector. If no datasource selectors are provided, evidence from every datasource associated with the specified devices is included.
+//
+// The estimate reflects the inventory available when the request is made. Because inventory may change, it does not guarantee that a later request will delete the same evidence.
+//
+// ### Client guidance
+// * Submit no more than 500 unique device IDs per request. This recommendation is not enforced, but larger requests provide no processing benefit and may increase latency or timeout risk.
+// * Split larger workloads into batches and process them sequentially. Use the same datasource selectors for every batch in one logical operation.
+// * There is currently no specific concurrency limit or hard cap in place. We recommend that customers test and tune their request volume based on their network conditions, performance requirements, and business needs.
+// * The API does not automatically retry failed estimate requests. Clients may retry transient failures using exponential backoff with jitter.
 func (c *Client) VisDeviceEstimateDelete(ctx context.Context, orgId int, body VisDeviceEstimateDeleteJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewVisDeviceEstimateDeleteRequest(c.Server, orgId, body)
 	if err != nil {
@@ -167,6 +197,23 @@ func (c *Client) VisDeviceEstimateDelete(ctx context.Context, orgId int, body Vi
 	return c.Client.Do(req)
 }
 
+// VisDeviceDeleteWithBody Delete device evidence
+//
+// OpenAPI documentation:
+//
+// Submits a request to delete device evidence for the specified device IDs.
+//
+// A datasource is included if it matches any datasource selector. If no datasource selectors are provided, evidence from every datasource associated with the specified devices is included.
+//
+// Submitting a deletion request does not guarantee that all selected evidence will be deleted because inventory may change while the request is processed. If a device remains active in the environment, its evidence may reappear after new inventory data is collected.
+//
+// Repeating a deletion request is allowed and does not return an error when the selected evidence has already been deleted.
+//
+// ### Client guidance
+// * Submit no more than 500 unique device IDs per request. This recommendation is not enforced, but larger requests provide no processing benefit and may increase latency or timeout risk.
+// * Split larger workloads into batches and process one batch at a time per organization. Use the same datasource selectors for every batch in one logical operation.
+// * There is currently no specific concurrency limit or hard cap in place. We recommend that customers test and tune their request volume based on their network conditions, performance requirements, and business needs.
+// * The API does not automatically retry failed deletion requests. Clients must not automatically retry timed-out requests because inventory may change and the original deletion may already have been submitted.
 func (c *Client) VisDeviceDeleteWithBody(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewVisDeviceDeleteRequestWithBody(c.Server, orgId, contentType, body)
 	if err != nil {
@@ -179,6 +226,23 @@ func (c *Client) VisDeviceDeleteWithBody(ctx context.Context, orgId int, content
 	return c.Client.Do(req)
 }
 
+// VisDeviceDelete Delete device evidence
+//
+// OpenAPI documentation:
+//
+// Submits a request to delete device evidence for the specified device IDs.
+//
+// A datasource is included if it matches any datasource selector. If no datasource selectors are provided, evidence from every datasource associated with the specified devices is included.
+//
+// Submitting a deletion request does not guarantee that all selected evidence will be deleted because inventory may change while the request is processed. If a device remains active in the environment, its evidence may reappear after new inventory data is collected.
+//
+// Repeating a deletion request is allowed and does not return an error when the selected evidence has already been deleted.
+//
+// ### Client guidance
+// * Submit no more than 500 unique device IDs per request. This recommendation is not enforced, but larger requests provide no processing benefit and may increase latency or timeout risk.
+// * Split larger workloads into batches and process one batch at a time per organization. Use the same datasource selectors for every batch in one logical operation.
+// * There is currently no specific concurrency limit or hard cap in place. We recommend that customers test and tune their request volume based on their network conditions, performance requirements, and business needs.
+// * The API does not automatically retry failed deletion requests. Clients must not automatically retry timed-out requests because inventory may change and the original deletion may already have been submitted.
 func (c *Client) VisDeviceDelete(ctx context.Context, orgId int, body VisDeviceDeleteJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewVisDeviceDeleteRequest(c.Server, orgId, body)
 	if err != nil {
@@ -191,6 +255,13 @@ func (c *Client) VisDeviceDelete(ctx context.Context, orgId int, body VisDeviceD
 	return c.Client.Do(req)
 }
 
+// VisExportIndex List all inventory exports
+//
+// OpenAPI documentation:
+//
+// Index returns a list of inventory exports to which an org has access.
+//
+//	Retrieves file list by filter params
 func (c *Client) VisExportIndex(ctx context.Context, orgId int, params *VisExportIndexParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewVisExportIndexRequest(c.Server, orgId, params)
 	if err != nil {
@@ -203,6 +274,11 @@ func (c *Client) VisExportIndex(ctx context.Context, orgId int, params *VisExpor
 	return c.Client.Do(req)
 }
 
+// VisExportDownload Download specified export file
+//
+// OpenAPI documentation:
+//
+// Download returns the specified export file.
 func (c *Client) VisExportDownload(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewVisExportDownloadRequest(c.Server, orgId, id)
 	if err != nil {
@@ -215,6 +291,11 @@ func (c *Client) VisExportDownload(ctx context.Context, orgId int, id string, re
 	return c.Client.Do(req)
 }
 
+// VisQueryCreateWithBody Execute a query on the delta export data
+//
+// OpenAPI documentation:
+//
+// Executes the specified query on the delta export data. Supports optional gzip compression for output files by including the query parameter "outputCompression=gzip".
 func (c *Client) VisQueryCreateWithBody(ctx context.Context, orgId int, params *VisQueryCreateParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewVisQueryCreateRequestWithBody(c.Server, orgId, params, contentType, body)
 	if err != nil {
@@ -227,6 +308,11 @@ func (c *Client) VisQueryCreateWithBody(ctx context.Context, orgId int, params *
 	return c.Client.Do(req)
 }
 
+// VisQueryCreate Execute a query on the delta export data
+//
+// OpenAPI documentation:
+//
+// Executes the specified query on the delta export data. Supports optional gzip compression for output files by including the query parameter "outputCompression=gzip".
 func (c *Client) VisQueryCreate(ctx context.Context, orgId int, params *VisQueryCreateParams, body VisQueryCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewVisQueryCreateRequest(c.Server, orgId, params, body)
 	if err != nil {
@@ -239,6 +325,11 @@ func (c *Client) VisQueryCreate(ctx context.Context, orgId int, params *VisQuery
 	return c.Client.Do(req)
 }
 
+// VisQueryShow Show an executed query
+//
+// OpenAPI documentation:
+//
+// Show details of an executed query.
 func (c *Client) VisQueryShow(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewVisQueryShowRequest(c.Server, orgId, id)
 	if err != nil {
@@ -251,6 +342,11 @@ func (c *Client) VisQueryShow(ctx context.Context, orgId int, id string, reqEdit
 	return c.Client.Do(req)
 }
 
+// VisQueryDownload Download query results
+//
+// OpenAPI documentation:
+//
+// Download the specified query results.
 func (c *Client) VisQueryDownload(ctx context.Context, orgId int, id string, params *VisQueryDownloadParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewVisQueryDownloadRequest(c.Server, orgId, id, params)
 	if err != nil {
@@ -264,6 +360,22 @@ func (c *Client) VisQueryDownload(ctx context.Context, orgId int, id string, par
 }
 
 // NewVisDeviceEstimateDeleteRequest calls the generic VisDeviceEstimateDelete builder with application/json body
+//
+// # NewVisDeviceEstimateDeleteRequest Estimate device evidence deletion
+//
+// OpenAPI documentation:
+//
+// Estimates the device evidence that would be deleted for the specified device IDs, grouped by datasource.
+//
+// A datasource is included if it matches any datasource selector. If no datasource selectors are provided, evidence from every datasource associated with the specified devices is included.
+//
+// The estimate reflects the inventory available when the request is made. Because inventory may change, it does not guarantee that a later request will delete the same evidence.
+//
+// ### Client guidance
+// * Submit no more than 500 unique device IDs per request. This recommendation is not enforced, but larger requests provide no processing benefit and may increase latency or timeout risk.
+// * Split larger workloads into batches and process them sequentially. Use the same datasource selectors for every batch in one logical operation.
+// * There is currently no specific concurrency limit or hard cap in place. We recommend that customers test and tune their request volume based on their network conditions, performance requirements, and business needs.
+// * The API does not automatically retry failed estimate requests. Clients may retry transient failures using exponential backoff with jitter.
 func NewVisDeviceEstimateDeleteRequest(server string, orgId int, body VisDeviceEstimateDeleteJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -275,6 +387,22 @@ func NewVisDeviceEstimateDeleteRequest(server string, orgId int, body VisDeviceE
 }
 
 // NewVisDeviceEstimateDeleteRequestWithBody generates requests for VisDeviceEstimateDelete with any type of body
+//
+// # NewVisDeviceEstimateDeleteRequestWithBody Estimate device evidence deletion
+//
+// OpenAPI documentation:
+//
+// Estimates the device evidence that would be deleted for the specified device IDs, grouped by datasource.
+//
+// A datasource is included if it matches any datasource selector. If no datasource selectors are provided, evidence from every datasource associated with the specified devices is included.
+//
+// The estimate reflects the inventory available when the request is made. Because inventory may change, it does not guarantee that a later request will delete the same evidence.
+//
+// ### Client guidance
+// * Submit no more than 500 unique device IDs per request. This recommendation is not enforced, but larger requests provide no processing benefit and may increase latency or timeout risk.
+// * Split larger workloads into batches and process them sequentially. Use the same datasource selectors for every batch in one logical operation.
+// * There is currently no specific concurrency limit or hard cap in place. We recommend that customers test and tune their request volume based on their network conditions, performance requirements, and business needs.
+// * The API does not automatically retry failed estimate requests. Clients may retry transient failures using exponential backoff with jitter.
 func NewVisDeviceEstimateDeleteRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -311,6 +439,24 @@ func NewVisDeviceEstimateDeleteRequestWithBody(server string, orgId int, content
 }
 
 // NewVisDeviceDeleteRequest calls the generic VisDeviceDelete builder with application/json body
+//
+// # NewVisDeviceDeleteRequest Delete device evidence
+//
+// OpenAPI documentation:
+//
+// Submits a request to delete device evidence for the specified device IDs.
+//
+// A datasource is included if it matches any datasource selector. If no datasource selectors are provided, evidence from every datasource associated with the specified devices is included.
+//
+// Submitting a deletion request does not guarantee that all selected evidence will be deleted because inventory may change while the request is processed. If a device remains active in the environment, its evidence may reappear after new inventory data is collected.
+//
+// Repeating a deletion request is allowed and does not return an error when the selected evidence has already been deleted.
+//
+// ### Client guidance
+// * Submit no more than 500 unique device IDs per request. This recommendation is not enforced, but larger requests provide no processing benefit and may increase latency or timeout risk.
+// * Split larger workloads into batches and process one batch at a time per organization. Use the same datasource selectors for every batch in one logical operation.
+// * There is currently no specific concurrency limit or hard cap in place. We recommend that customers test and tune their request volume based on their network conditions, performance requirements, and business needs.
+// * The API does not automatically retry failed deletion requests. Clients must not automatically retry timed-out requests because inventory may change and the original deletion may already have been submitted.
 func NewVisDeviceDeleteRequest(server string, orgId int, body VisDeviceDeleteJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -322,6 +468,24 @@ func NewVisDeviceDeleteRequest(server string, orgId int, body VisDeviceDeleteJSO
 }
 
 // NewVisDeviceDeleteRequestWithBody generates requests for VisDeviceDelete with any type of body
+//
+// # NewVisDeviceDeleteRequestWithBody Delete device evidence
+//
+// OpenAPI documentation:
+//
+// Submits a request to delete device evidence for the specified device IDs.
+//
+// A datasource is included if it matches any datasource selector. If no datasource selectors are provided, evidence from every datasource associated with the specified devices is included.
+//
+// Submitting a deletion request does not guarantee that all selected evidence will be deleted because inventory may change while the request is processed. If a device remains active in the environment, its evidence may reappear after new inventory data is collected.
+//
+// Repeating a deletion request is allowed and does not return an error when the selected evidence has already been deleted.
+//
+// ### Client guidance
+// * Submit no more than 500 unique device IDs per request. This recommendation is not enforced, but larger requests provide no processing benefit and may increase latency or timeout risk.
+// * Split larger workloads into batches and process one batch at a time per organization. Use the same datasource selectors for every batch in one logical operation.
+// * There is currently no specific concurrency limit or hard cap in place. We recommend that customers test and tune their request volume based on their network conditions, performance requirements, and business needs.
+// * The API does not automatically retry failed deletion requests. Clients must not automatically retry timed-out requests because inventory may change and the original deletion may already have been submitted.
 func NewVisDeviceDeleteRequestWithBody(server string, orgId int, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -358,6 +522,14 @@ func NewVisDeviceDeleteRequestWithBody(server string, orgId int, contentType str
 }
 
 // NewVisExportIndexRequest generates requests for VisExportIndex
+//
+// # NewVisExportIndexRequest List all inventory exports
+//
+// OpenAPI documentation:
+//
+// Index returns a list of inventory exports to which an org has access.
+//
+//	Retrieves file list by filter params
 func NewVisExportIndexRequest(server string, orgId int, params *VisExportIndexParams) (*http.Request, error) {
 	var err error
 
@@ -431,6 +603,12 @@ func NewVisExportIndexRequest(server string, orgId int, params *VisExportIndexPa
 }
 
 // NewVisExportDownloadRequest generates requests for VisExportDownload
+//
+// # NewVisExportDownloadRequest Download specified export file
+//
+// OpenAPI documentation:
+//
+// Download returns the specified export file.
 func NewVisExportDownloadRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -472,6 +650,12 @@ func NewVisExportDownloadRequest(server string, orgId int, id string) (*http.Req
 }
 
 // NewVisQueryCreateRequest calls the generic VisQueryCreate builder with application/json body
+//
+// # NewVisQueryCreateRequest Execute a query on the delta export data
+//
+// OpenAPI documentation:
+//
+// Executes the specified query on the delta export data. Supports optional gzip compression for output files by including the query parameter "outputCompression=gzip".
 func NewVisQueryCreateRequest(server string, orgId int, params *VisQueryCreateParams, body VisQueryCreateJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
@@ -483,6 +667,12 @@ func NewVisQueryCreateRequest(server string, orgId int, params *VisQueryCreatePa
 }
 
 // NewVisQueryCreateRequestWithBody generates requests for VisQueryCreate with any type of body
+//
+// # NewVisQueryCreateRequestWithBody Execute a query on the delta export data
+//
+// OpenAPI documentation:
+//
+// Executes the specified query on the delta export data. Supports optional gzip compression for output files by including the query parameter "outputCompression=gzip".
 func NewVisQueryCreateRequestWithBody(server string, orgId int, params *VisQueryCreateParams, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
@@ -558,6 +748,12 @@ func NewVisQueryCreateRequestWithBody(server string, orgId int, params *VisQuery
 }
 
 // NewVisQueryShowRequest generates requests for VisQueryShow
+//
+// # NewVisQueryShowRequest Show an executed query
+//
+// OpenAPI documentation:
+//
+// Show details of an executed query.
 func NewVisQueryShowRequest(server string, orgId int, id string) (*http.Request, error) {
 	var err error
 
@@ -599,6 +795,12 @@ func NewVisQueryShowRequest(server string, orgId int, id string) (*http.Request,
 }
 
 // NewVisQueryDownloadRequest generates requests for VisQueryDownload
+//
+// # NewVisQueryDownloadRequest Download query results
+//
+// OpenAPI documentation:
+//
+// Download the specified query results.
 func NewVisQueryDownloadRequest(server string, orgId int, id string, params *VisQueryDownloadParams) (*http.Request, error) {
 	var err error
 

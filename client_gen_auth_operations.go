@@ -53,6 +53,11 @@ type AuthTokenRequestBodyGrantType string
 // AuthTokenTokenFormdataRequestBody defines body for AuthTokenToken for application/x-www-form-urlencoded ContentType.
 type AuthTokenTokenFormdataRequestBody = AuthTokenRequestBody
 
+// AuthTokenTokenWithBody Generate access token
+//
+// OpenAPI documentation:
+//
+// Generate a Flexera One access token for either a service account (client_credentials) or a user refresh token (refresh_token).
 func (c *Client) AuthTokenTokenWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewAuthTokenTokenRequestWithBody(c.Server, contentType, body)
 	if err != nil {
@@ -65,6 +70,11 @@ func (c *Client) AuthTokenTokenWithBody(ctx context.Context, contentType string,
 	return c.Client.Do(req)
 }
 
+// AuthTokenTokenWithFormdataBody Generate access token
+//
+// OpenAPI documentation:
+//
+// Generate a Flexera One access token for either a service account (client_credentials) or a user refresh token (refresh_token).
 func (c *Client) AuthTokenTokenWithFormdataBody(ctx context.Context, body AuthTokenTokenFormdataRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewAuthTokenTokenRequestWithFormdataBody(c.Server, body)
 	if err != nil {
@@ -78,6 +88,12 @@ func (c *Client) AuthTokenTokenWithFormdataBody(ctx context.Context, body AuthTo
 }
 
 // NewAuthTokenTokenRequestWithFormdataBody calls the generic AuthTokenToken builder with application/x-www-form-urlencoded body
+//
+// # NewAuthTokenTokenRequestWithFormdataBody Generate access token
+//
+// OpenAPI documentation:
+//
+// Generate a Flexera One access token for either a service account (client_credentials) or a user refresh token (refresh_token).
 func NewAuthTokenTokenRequestWithFormdataBody(server string, body AuthTokenTokenFormdataRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	bodyStr, err := runtime.MarshalForm(body, nil)
@@ -89,6 +105,12 @@ func NewAuthTokenTokenRequestWithFormdataBody(server string, body AuthTokenToken
 }
 
 // NewAuthTokenTokenRequestWithBody generates requests for AuthTokenToken with any type of body
+//
+// # NewAuthTokenTokenRequestWithBody Generate access token
+//
+// OpenAPI documentation:
+//
+// Generate a Flexera One access token for either a service account (client_credentials) or a user refresh token (refresh_token).
 func NewAuthTokenTokenRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 

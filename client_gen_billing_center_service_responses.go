@@ -2551,19 +2551,32 @@ type BillingCenterServiceUserBillingCentersShowUnauthorizedResponseBody struct {
 // BillingCenterServiceUserBillingCentersUserBillingCenterResponseCollection IndexResponseBody is the result type for an array of UserBillingCenterResponse (default view)
 type BillingCenterServiceUserBillingCentersUserBillingCenterResponseCollection = []BillingCenterServiceUserBillingCenterResponse
 
+// BillingCenterServiceAllocationTableShowResponse contains the HTTP response and any decoded response body for BillingCenterServiceAllocationTableShow.
 type BillingCenterServiceAllocationTableShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillingCenterServiceAllocationTableShowResponseBody
-	XML200       *BillingCenterServiceAllocationTableShowResponseBody
-	JSON403      *BillingCenterServiceAllocationTableShowForbiddenResponseBody
-	XML403       *BillingCenterServiceAllocationTableShowForbiddenResponseBody
-	JSON404      *BillingCenterServiceAllocationTableShowNotFoundResponseBody
-	XML404       *BillingCenterServiceAllocationTableShowNotFoundResponseBody
-	JSON500      *BillingCenterServiceAllocationTableShowInternalErrorResponseBody
-	XML500       *BillingCenterServiceAllocationTableShowInternalErrorResponseBody
-	JSON502      *BillingCenterServiceAllocationTableShowBadGatewayResponseBody
-	XML502       *BillingCenterServiceAllocationTableShowBadGatewayResponseBody
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillingCenterServiceAllocationTableShowResponseBody
+	// XML200 contains the decoded response for the matching status and content type.
+	XML200 *BillingCenterServiceAllocationTableShowResponseBody
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *BillingCenterServiceAllocationTableShowForbiddenResponseBody
+	// XML403 contains the decoded response for the matching status and content type.
+	XML403 *BillingCenterServiceAllocationTableShowForbiddenResponseBody
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *BillingCenterServiceAllocationTableShowNotFoundResponseBody
+	// XML404 contains the decoded response for the matching status and content type.
+	XML404 *BillingCenterServiceAllocationTableShowNotFoundResponseBody
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *BillingCenterServiceAllocationTableShowInternalErrorResponseBody
+	// XML500 contains the decoded response for the matching status and content type.
+	XML500 *BillingCenterServiceAllocationTableShowInternalErrorResponseBody
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *BillingCenterServiceAllocationTableShowBadGatewayResponseBody
+	// XML502 contains the decoded response for the matching status and content type.
+	XML502 *BillingCenterServiceAllocationTableShowBadGatewayResponseBody
 }
 
 // Status returns HTTPResponse.Status
@@ -2590,23 +2603,40 @@ func (r BillingCenterServiceAllocationTableShowResponse) ContentType() string {
 	return ""
 }
 
+// BillingCenterServiceAllocationTableUpsertResponse contains the HTTP response and any decoded response body for BillingCenterServiceAllocationTableUpsert.
 type BillingCenterServiceAllocationTableUpsertResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON400      *BillingCenterServiceAllocationTableUpsertBadRequestResponseBody
-	XML400       *BillingCenterServiceAllocationTableUpsertBadRequestResponseBody
-	JSON403      *BillingCenterServiceAllocationTableUpsertForbiddenResponseBody
-	XML403       *BillingCenterServiceAllocationTableUpsertForbiddenResponseBody
-	JSON404      *BillingCenterServiceAllocationTableUpsertNotFoundResponseBody
-	XML404       *BillingCenterServiceAllocationTableUpsertNotFoundResponseBody
-	JSON409      *BillingCenterServiceAllocationTableUpsertConflictResponseBody
-	XML409       *BillingCenterServiceAllocationTableUpsertConflictResponseBody
-	JSON422      *[]BillingCenterServiceInvalidAllocationTableRuleErrorResponse
-	XML422       *[]BillingCenterServiceInvalidAllocationTableRuleErrorResponse
-	JSON500      *BillingCenterServiceAllocationTableUpsertInternalErrorResponseBody
-	XML500       *BillingCenterServiceAllocationTableUpsertInternalErrorResponseBody
-	JSON502      *BillingCenterServiceAllocationTableUpsertBadGatewayResponseBody
-	XML502       *BillingCenterServiceAllocationTableUpsertBadGatewayResponseBody
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *BillingCenterServiceAllocationTableUpsertBadRequestResponseBody
+	// XML400 contains the decoded response for the matching status and content type.
+	XML400 *BillingCenterServiceAllocationTableUpsertBadRequestResponseBody
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *BillingCenterServiceAllocationTableUpsertForbiddenResponseBody
+	// XML403 contains the decoded response for the matching status and content type.
+	XML403 *BillingCenterServiceAllocationTableUpsertForbiddenResponseBody
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *BillingCenterServiceAllocationTableUpsertNotFoundResponseBody
+	// XML404 contains the decoded response for the matching status and content type.
+	XML404 *BillingCenterServiceAllocationTableUpsertNotFoundResponseBody
+	// JSON409 contains the decoded response for the matching status and content type.
+	JSON409 *BillingCenterServiceAllocationTableUpsertConflictResponseBody
+	// XML409 contains the decoded response for the matching status and content type.
+	XML409 *BillingCenterServiceAllocationTableUpsertConflictResponseBody
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *[]BillingCenterServiceInvalidAllocationTableRuleErrorResponse
+	// XML422 contains the decoded response for the matching status and content type.
+	XML422 *[]BillingCenterServiceInvalidAllocationTableRuleErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *BillingCenterServiceAllocationTableUpsertInternalErrorResponseBody
+	// XML500 contains the decoded response for the matching status and content type.
+	XML500 *BillingCenterServiceAllocationTableUpsertInternalErrorResponseBody
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *BillingCenterServiceAllocationTableUpsertBadGatewayResponseBody
+	// XML502 contains the decoded response for the matching status and content type.
+	XML502 *BillingCenterServiceAllocationTableUpsertBadGatewayResponseBody
 }
 
 // Status returns HTTPResponse.Status
@@ -2633,23 +2663,40 @@ func (r BillingCenterServiceAllocationTableUpsertResponse) ContentType() string 
 	return ""
 }
 
+// BillingCenterServiceBillingCentersIndexResponse contains the HTTP response and any decoded response body for BillingCenterServiceBillingCentersIndex.
 type BillingCenterServiceBillingCentersIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillingCenterServiceBillingCentersBillingCenterResponseCollection
-	XML200       *BillingCenterServiceBillingCentersBillingCenterResponseCollection
-	JSON401      *BillingCenterServiceBillingCentersIndexUnauthorizedResponseBody
-	XML401       *BillingCenterServiceBillingCentersIndexUnauthorizedResponseBody
-	JSON403      *BillingCenterServiceBillingCentersIndexForbiddenResponseBody
-	XML403       *BillingCenterServiceBillingCentersIndexForbiddenResponseBody
-	JSON404      *BillingCenterServiceBillingCentersIndexNotFoundResponseBody
-	XML404       *BillingCenterServiceBillingCentersIndexNotFoundResponseBody
-	JSON500      *BillingCenterServiceBillingCentersIndexInternalErrorResponseBody
-	XML500       *BillingCenterServiceBillingCentersIndexInternalErrorResponseBody
-	JSON502      *BillingCenterServiceBillingCentersIndexBadGatewayResponseBody
-	XML502       *BillingCenterServiceBillingCentersIndexBadGatewayResponseBody
-	JSON503      *BillingCenterServiceBillingCentersIndexServiceUnavailableResponseBody
-	XML503       *BillingCenterServiceBillingCentersIndexServiceUnavailableResponseBody
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillingCenterServiceBillingCentersBillingCenterResponseCollection
+	// XML200 contains the decoded response for the matching status and content type.
+	XML200 *BillingCenterServiceBillingCentersBillingCenterResponseCollection
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *BillingCenterServiceBillingCentersIndexUnauthorizedResponseBody
+	// XML401 contains the decoded response for the matching status and content type.
+	XML401 *BillingCenterServiceBillingCentersIndexUnauthorizedResponseBody
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *BillingCenterServiceBillingCentersIndexForbiddenResponseBody
+	// XML403 contains the decoded response for the matching status and content type.
+	XML403 *BillingCenterServiceBillingCentersIndexForbiddenResponseBody
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *BillingCenterServiceBillingCentersIndexNotFoundResponseBody
+	// XML404 contains the decoded response for the matching status and content type.
+	XML404 *BillingCenterServiceBillingCentersIndexNotFoundResponseBody
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *BillingCenterServiceBillingCentersIndexInternalErrorResponseBody
+	// XML500 contains the decoded response for the matching status and content type.
+	XML500 *BillingCenterServiceBillingCentersIndexInternalErrorResponseBody
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *BillingCenterServiceBillingCentersIndexBadGatewayResponseBody
+	// XML502 contains the decoded response for the matching status and content type.
+	XML502 *BillingCenterServiceBillingCentersIndexBadGatewayResponseBody
+	// JSON503 contains the decoded response for the matching status and content type.
+	JSON503 *BillingCenterServiceBillingCentersIndexServiceUnavailableResponseBody
+	// XML503 contains the decoded response for the matching status and content type.
+	XML503 *BillingCenterServiceBillingCentersIndexServiceUnavailableResponseBody
 }
 
 // Status returns HTTPResponse.Status
@@ -2676,29 +2723,52 @@ func (r BillingCenterServiceBillingCentersIndexResponse) ContentType() string {
 	return ""
 }
 
+// BillingCenterServiceBillingCentersCreateResponse contains the HTTP response and any decoded response body for BillingCenterServiceBillingCentersCreate.
 type BillingCenterServiceBillingCentersCreateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON201      *BillingCenterServiceBillingCentersCreateResponseBody
-	XML201       *BillingCenterServiceBillingCentersCreateResponseBody
-	JSON400      *BillingCenterServiceBillingCentersCreateBadRequestResponseBody
-	XML400       *BillingCenterServiceBillingCentersCreateBadRequestResponseBody
-	JSON401      *BillingCenterServiceBillingCentersCreateUnauthorizedResponseBody
-	XML401       *BillingCenterServiceBillingCentersCreateUnauthorizedResponseBody
-	JSON403      *BillingCenterServiceBillingCentersCreateForbiddenResponseBody
-	XML403       *BillingCenterServiceBillingCentersCreateForbiddenResponseBody
-	JSON404      *BillingCenterServiceBillingCentersCreateNotFoundResponseBody
-	XML404       *BillingCenterServiceBillingCentersCreateNotFoundResponseBody
-	JSON409      *BillingCenterServiceBillingCentersCreateConflictResponseBody
-	XML409       *BillingCenterServiceBillingCentersCreateConflictResponseBody
-	JSON422      *BillingCenterServiceBillingCentersCreateUnprocessableEntityResponseBody
-	XML422       *BillingCenterServiceBillingCentersCreateUnprocessableEntityResponseBody
-	JSON500      *BillingCenterServiceBillingCentersCreateInternalErrorResponseBody
-	XML500       *BillingCenterServiceBillingCentersCreateInternalErrorResponseBody
-	JSON502      *BillingCenterServiceBillingCentersCreateBadGatewayResponseBody
-	XML502       *BillingCenterServiceBillingCentersCreateBadGatewayResponseBody
-	JSON503      *BillingCenterServiceBillingCentersCreateServiceUnavailableResponseBody
-	XML503       *BillingCenterServiceBillingCentersCreateServiceUnavailableResponseBody
+	// JSON201 contains the decoded response for the matching status and content type.
+	JSON201 *BillingCenterServiceBillingCentersCreateResponseBody
+	// XML201 contains the decoded response for the matching status and content type.
+	XML201 *BillingCenterServiceBillingCentersCreateResponseBody
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *BillingCenterServiceBillingCentersCreateBadRequestResponseBody
+	// XML400 contains the decoded response for the matching status and content type.
+	XML400 *BillingCenterServiceBillingCentersCreateBadRequestResponseBody
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *BillingCenterServiceBillingCentersCreateUnauthorizedResponseBody
+	// XML401 contains the decoded response for the matching status and content type.
+	XML401 *BillingCenterServiceBillingCentersCreateUnauthorizedResponseBody
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *BillingCenterServiceBillingCentersCreateForbiddenResponseBody
+	// XML403 contains the decoded response for the matching status and content type.
+	XML403 *BillingCenterServiceBillingCentersCreateForbiddenResponseBody
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *BillingCenterServiceBillingCentersCreateNotFoundResponseBody
+	// XML404 contains the decoded response for the matching status and content type.
+	XML404 *BillingCenterServiceBillingCentersCreateNotFoundResponseBody
+	// JSON409 contains the decoded response for the matching status and content type.
+	JSON409 *BillingCenterServiceBillingCentersCreateConflictResponseBody
+	// XML409 contains the decoded response for the matching status and content type.
+	XML409 *BillingCenterServiceBillingCentersCreateConflictResponseBody
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *BillingCenterServiceBillingCentersCreateUnprocessableEntityResponseBody
+	// XML422 contains the decoded response for the matching status and content type.
+	XML422 *BillingCenterServiceBillingCentersCreateUnprocessableEntityResponseBody
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *BillingCenterServiceBillingCentersCreateInternalErrorResponseBody
+	// XML500 contains the decoded response for the matching status and content type.
+	XML500 *BillingCenterServiceBillingCentersCreateInternalErrorResponseBody
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *BillingCenterServiceBillingCentersCreateBadGatewayResponseBody
+	// XML502 contains the decoded response for the matching status and content type.
+	XML502 *BillingCenterServiceBillingCentersCreateBadGatewayResponseBody
+	// JSON503 contains the decoded response for the matching status and content type.
+	JSON503 *BillingCenterServiceBillingCentersCreateServiceUnavailableResponseBody
+	// XML503 contains the decoded response for the matching status and content type.
+	XML503 *BillingCenterServiceBillingCentersCreateServiceUnavailableResponseBody
 }
 
 // Status returns HTTPResponse.Status
@@ -2725,23 +2795,40 @@ func (r BillingCenterServiceBillingCentersCreateResponse) ContentType() string {
 	return ""
 }
 
+// BillingCenterServiceBillingCentersDeleteResponse contains the HTTP response and any decoded response body for BillingCenterServiceBillingCentersDelete.
 type BillingCenterServiceBillingCentersDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON401      *BillingCenterServiceBillingCentersDeleteUnauthorizedResponseBody
-	XML401       *BillingCenterServiceBillingCentersDeleteUnauthorizedResponseBody
-	JSON403      *BillingCenterServiceBillingCentersDeleteForbiddenResponseBody
-	XML403       *BillingCenterServiceBillingCentersDeleteForbiddenResponseBody
-	JSON404      *BillingCenterServiceBillingCentersDeleteNotFoundResponseBody
-	XML404       *BillingCenterServiceBillingCentersDeleteNotFoundResponseBody
-	JSON405      *BillingCenterServiceBillingCentersDeleteMethodNotAllowedResponseBody
-	XML405       *BillingCenterServiceBillingCentersDeleteMethodNotAllowedResponseBody
-	JSON500      *BillingCenterServiceBillingCentersDeleteInternalErrorResponseBody
-	XML500       *BillingCenterServiceBillingCentersDeleteInternalErrorResponseBody
-	JSON502      *BillingCenterServiceBillingCentersDeleteBadGatewayResponseBody
-	XML502       *BillingCenterServiceBillingCentersDeleteBadGatewayResponseBody
-	JSON503      *BillingCenterServiceBillingCentersDeleteServiceUnavailableResponseBody
-	XML503       *BillingCenterServiceBillingCentersDeleteServiceUnavailableResponseBody
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *BillingCenterServiceBillingCentersDeleteUnauthorizedResponseBody
+	// XML401 contains the decoded response for the matching status and content type.
+	XML401 *BillingCenterServiceBillingCentersDeleteUnauthorizedResponseBody
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *BillingCenterServiceBillingCentersDeleteForbiddenResponseBody
+	// XML403 contains the decoded response for the matching status and content type.
+	XML403 *BillingCenterServiceBillingCentersDeleteForbiddenResponseBody
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *BillingCenterServiceBillingCentersDeleteNotFoundResponseBody
+	// XML404 contains the decoded response for the matching status and content type.
+	XML404 *BillingCenterServiceBillingCentersDeleteNotFoundResponseBody
+	// JSON405 contains the decoded response for the matching status and content type.
+	JSON405 *BillingCenterServiceBillingCentersDeleteMethodNotAllowedResponseBody
+	// XML405 contains the decoded response for the matching status and content type.
+	XML405 *BillingCenterServiceBillingCentersDeleteMethodNotAllowedResponseBody
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *BillingCenterServiceBillingCentersDeleteInternalErrorResponseBody
+	// XML500 contains the decoded response for the matching status and content type.
+	XML500 *BillingCenterServiceBillingCentersDeleteInternalErrorResponseBody
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *BillingCenterServiceBillingCentersDeleteBadGatewayResponseBody
+	// XML502 contains the decoded response for the matching status and content type.
+	XML502 *BillingCenterServiceBillingCentersDeleteBadGatewayResponseBody
+	// JSON503 contains the decoded response for the matching status and content type.
+	JSON503 *BillingCenterServiceBillingCentersDeleteServiceUnavailableResponseBody
+	// XML503 contains the decoded response for the matching status and content type.
+	XML503 *BillingCenterServiceBillingCentersDeleteServiceUnavailableResponseBody
 }
 
 // Status returns HTTPResponse.Status
@@ -2768,23 +2855,40 @@ func (r BillingCenterServiceBillingCentersDeleteResponse) ContentType() string {
 	return ""
 }
 
+// BillingCenterServiceBillingCentersShowResponse contains the HTTP response and any decoded response body for BillingCenterServiceBillingCentersShow.
 type BillingCenterServiceBillingCentersShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillingCenterServiceBillingCentersShowResponseBody
-	XML200       *BillingCenterServiceBillingCentersShowResponseBody
-	JSON401      *BillingCenterServiceBillingCentersShowUnauthorizedResponseBody
-	XML401       *BillingCenterServiceBillingCentersShowUnauthorizedResponseBody
-	JSON403      *BillingCenterServiceBillingCentersShowForbiddenResponseBody
-	XML403       *BillingCenterServiceBillingCentersShowForbiddenResponseBody
-	JSON404      *BillingCenterServiceBillingCentersShowNotFoundResponseBody
-	XML404       *BillingCenterServiceBillingCentersShowNotFoundResponseBody
-	JSON500      *BillingCenterServiceBillingCentersShowInternalErrorResponseBody
-	XML500       *BillingCenterServiceBillingCentersShowInternalErrorResponseBody
-	JSON502      *BillingCenterServiceBillingCentersShowBadGatewayResponseBody
-	XML502       *BillingCenterServiceBillingCentersShowBadGatewayResponseBody
-	JSON503      *BillingCenterServiceBillingCentersShowServiceUnavailableResponseBody
-	XML503       *BillingCenterServiceBillingCentersShowServiceUnavailableResponseBody
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillingCenterServiceBillingCentersShowResponseBody
+	// XML200 contains the decoded response for the matching status and content type.
+	XML200 *BillingCenterServiceBillingCentersShowResponseBody
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *BillingCenterServiceBillingCentersShowUnauthorizedResponseBody
+	// XML401 contains the decoded response for the matching status and content type.
+	XML401 *BillingCenterServiceBillingCentersShowUnauthorizedResponseBody
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *BillingCenterServiceBillingCentersShowForbiddenResponseBody
+	// XML403 contains the decoded response for the matching status and content type.
+	XML403 *BillingCenterServiceBillingCentersShowForbiddenResponseBody
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *BillingCenterServiceBillingCentersShowNotFoundResponseBody
+	// XML404 contains the decoded response for the matching status and content type.
+	XML404 *BillingCenterServiceBillingCentersShowNotFoundResponseBody
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *BillingCenterServiceBillingCentersShowInternalErrorResponseBody
+	// XML500 contains the decoded response for the matching status and content type.
+	XML500 *BillingCenterServiceBillingCentersShowInternalErrorResponseBody
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *BillingCenterServiceBillingCentersShowBadGatewayResponseBody
+	// XML502 contains the decoded response for the matching status and content type.
+	XML502 *BillingCenterServiceBillingCentersShowBadGatewayResponseBody
+	// JSON503 contains the decoded response for the matching status and content type.
+	JSON503 *BillingCenterServiceBillingCentersShowServiceUnavailableResponseBody
+	// XML503 contains the decoded response for the matching status and content type.
+	XML503 *BillingCenterServiceBillingCentersShowServiceUnavailableResponseBody
 }
 
 // Status returns HTTPResponse.Status
@@ -2811,27 +2915,48 @@ func (r BillingCenterServiceBillingCentersShowResponse) ContentType() string {
 	return ""
 }
 
+// BillingCenterServiceBillingCentersUpdateResponse contains the HTTP response and any decoded response body for BillingCenterServiceBillingCentersUpdate.
 type BillingCenterServiceBillingCentersUpdateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON400      *BillingCenterServiceBillingCentersUpdateBadRequestResponseBody
-	XML400       *BillingCenterServiceBillingCentersUpdateBadRequestResponseBody
-	JSON401      *BillingCenterServiceBillingCentersUpdateUnauthorizedResponseBody
-	XML401       *BillingCenterServiceBillingCentersUpdateUnauthorizedResponseBody
-	JSON403      *BillingCenterServiceBillingCentersUpdateForbiddenResponseBody
-	XML403       *BillingCenterServiceBillingCentersUpdateForbiddenResponseBody
-	JSON404      *BillingCenterServiceBillingCentersUpdateNotFoundResponseBody
-	XML404       *BillingCenterServiceBillingCentersUpdateNotFoundResponseBody
-	JSON405      *BillingCenterServiceBillingCentersUpdateMethodNotAllowedResponseBody
-	XML405       *BillingCenterServiceBillingCentersUpdateMethodNotAllowedResponseBody
-	JSON409      *BillingCenterServiceBillingCentersUpdateConflictResponseBody
-	XML409       *BillingCenterServiceBillingCentersUpdateConflictResponseBody
-	JSON500      *BillingCenterServiceBillingCentersUpdateInternalErrorResponseBody
-	XML500       *BillingCenterServiceBillingCentersUpdateInternalErrorResponseBody
-	JSON502      *BillingCenterServiceBillingCentersUpdateBadGatewayResponseBody
-	XML502       *BillingCenterServiceBillingCentersUpdateBadGatewayResponseBody
-	JSON503      *BillingCenterServiceBillingCentersUpdateServiceUnavailableResponseBody
-	XML503       *BillingCenterServiceBillingCentersUpdateServiceUnavailableResponseBody
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *BillingCenterServiceBillingCentersUpdateBadRequestResponseBody
+	// XML400 contains the decoded response for the matching status and content type.
+	XML400 *BillingCenterServiceBillingCentersUpdateBadRequestResponseBody
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *BillingCenterServiceBillingCentersUpdateUnauthorizedResponseBody
+	// XML401 contains the decoded response for the matching status and content type.
+	XML401 *BillingCenterServiceBillingCentersUpdateUnauthorizedResponseBody
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *BillingCenterServiceBillingCentersUpdateForbiddenResponseBody
+	// XML403 contains the decoded response for the matching status and content type.
+	XML403 *BillingCenterServiceBillingCentersUpdateForbiddenResponseBody
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *BillingCenterServiceBillingCentersUpdateNotFoundResponseBody
+	// XML404 contains the decoded response for the matching status and content type.
+	XML404 *BillingCenterServiceBillingCentersUpdateNotFoundResponseBody
+	// JSON405 contains the decoded response for the matching status and content type.
+	JSON405 *BillingCenterServiceBillingCentersUpdateMethodNotAllowedResponseBody
+	// XML405 contains the decoded response for the matching status and content type.
+	XML405 *BillingCenterServiceBillingCentersUpdateMethodNotAllowedResponseBody
+	// JSON409 contains the decoded response for the matching status and content type.
+	JSON409 *BillingCenterServiceBillingCentersUpdateConflictResponseBody
+	// XML409 contains the decoded response for the matching status and content type.
+	XML409 *BillingCenterServiceBillingCentersUpdateConflictResponseBody
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *BillingCenterServiceBillingCentersUpdateInternalErrorResponseBody
+	// XML500 contains the decoded response for the matching status and content type.
+	XML500 *BillingCenterServiceBillingCentersUpdateInternalErrorResponseBody
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *BillingCenterServiceBillingCentersUpdateBadGatewayResponseBody
+	// XML502 contains the decoded response for the matching status and content type.
+	XML502 *BillingCenterServiceBillingCentersUpdateBadGatewayResponseBody
+	// JSON503 contains the decoded response for the matching status and content type.
+	JSON503 *BillingCenterServiceBillingCentersUpdateServiceUnavailableResponseBody
+	// XML503 contains the decoded response for the matching status and content type.
+	XML503 *BillingCenterServiceBillingCentersUpdateServiceUnavailableResponseBody
 }
 
 // Status returns HTTPResponse.Status
@@ -2858,17 +2983,28 @@ func (r BillingCenterServiceBillingCentersUpdateResponse) ContentType() string {
 	return ""
 }
 
+// BillingCenterServiceBillingCenterAccessRulesGrantResponse contains the HTTP response and any decoded response body for BillingCenterServiceBillingCenterAccessRulesGrant.
 type BillingCenterServiceBillingCenterAccessRulesGrantResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON400      *BillingCenterServiceBillingCenterAccessRulesGrantBadRequestResponseBody
-	XML400       *BillingCenterServiceBillingCenterAccessRulesGrantBadRequestResponseBody
-	JSON403      *BillingCenterServiceBillingCenterAccessRulesGrantForbiddenResponseBody
-	XML403       *BillingCenterServiceBillingCenterAccessRulesGrantForbiddenResponseBody
-	JSON500      *BillingCenterServiceBillingCenterAccessRulesGrantInternalErrorResponseBody
-	XML500       *BillingCenterServiceBillingCenterAccessRulesGrantInternalErrorResponseBody
-	JSON502      *BillingCenterServiceBillingCenterAccessRulesGrantBadGatewayResponseBody
-	XML502       *BillingCenterServiceBillingCenterAccessRulesGrantBadGatewayResponseBody
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *BillingCenterServiceBillingCenterAccessRulesGrantBadRequestResponseBody
+	// XML400 contains the decoded response for the matching status and content type.
+	XML400 *BillingCenterServiceBillingCenterAccessRulesGrantBadRequestResponseBody
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *BillingCenterServiceBillingCenterAccessRulesGrantForbiddenResponseBody
+	// XML403 contains the decoded response for the matching status and content type.
+	XML403 *BillingCenterServiceBillingCenterAccessRulesGrantForbiddenResponseBody
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *BillingCenterServiceBillingCenterAccessRulesGrantInternalErrorResponseBody
+	// XML500 contains the decoded response for the matching status and content type.
+	XML500 *BillingCenterServiceBillingCenterAccessRulesGrantInternalErrorResponseBody
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *BillingCenterServiceBillingCenterAccessRulesGrantBadGatewayResponseBody
+	// XML502 contains the decoded response for the matching status and content type.
+	XML502 *BillingCenterServiceBillingCenterAccessRulesGrantBadGatewayResponseBody
 }
 
 // Status returns HTTPResponse.Status
@@ -2895,19 +3031,32 @@ func (r BillingCenterServiceBillingCenterAccessRulesGrantResponse) ContentType()
 	return ""
 }
 
+// BillingCenterServiceBillingCenterAccessRulesReportResponse contains the HTTP response and any decoded response body for BillingCenterServiceBillingCenterAccessRulesReport.
 type BillingCenterServiceBillingCenterAccessRulesReportResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillingCenterServiceBillingCenterAccessRulesSubjectRoleReportResponseCollection
-	XML200       *BillingCenterServiceBillingCenterAccessRulesSubjectRoleReportResponseCollection
-	JSON403      *BillingCenterServiceBillingCenterAccessRulesReportForbiddenResponseBody
-	XML403       *BillingCenterServiceBillingCenterAccessRulesReportForbiddenResponseBody
-	JSON404      *BillingCenterServiceBillingCenterAccessRulesReportNotFoundResponseBody
-	XML404       *BillingCenterServiceBillingCenterAccessRulesReportNotFoundResponseBody
-	JSON500      *BillingCenterServiceBillingCenterAccessRulesReportInternalErrorResponseBody
-	XML500       *BillingCenterServiceBillingCenterAccessRulesReportInternalErrorResponseBody
-	JSON502      *BillingCenterServiceBillingCenterAccessRulesReportBadGatewayResponseBody
-	XML502       *BillingCenterServiceBillingCenterAccessRulesReportBadGatewayResponseBody
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillingCenterServiceBillingCenterAccessRulesSubjectRoleReportResponseCollection
+	// XML200 contains the decoded response for the matching status and content type.
+	XML200 *BillingCenterServiceBillingCenterAccessRulesSubjectRoleReportResponseCollection
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *BillingCenterServiceBillingCenterAccessRulesReportForbiddenResponseBody
+	// XML403 contains the decoded response for the matching status and content type.
+	XML403 *BillingCenterServiceBillingCenterAccessRulesReportForbiddenResponseBody
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *BillingCenterServiceBillingCenterAccessRulesReportNotFoundResponseBody
+	// XML404 contains the decoded response for the matching status and content type.
+	XML404 *BillingCenterServiceBillingCenterAccessRulesReportNotFoundResponseBody
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *BillingCenterServiceBillingCenterAccessRulesReportInternalErrorResponseBody
+	// XML500 contains the decoded response for the matching status and content type.
+	XML500 *BillingCenterServiceBillingCenterAccessRulesReportInternalErrorResponseBody
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *BillingCenterServiceBillingCenterAccessRulesReportBadGatewayResponseBody
+	// XML502 contains the decoded response for the matching status and content type.
+	XML502 *BillingCenterServiceBillingCenterAccessRulesReportBadGatewayResponseBody
 }
 
 // Status returns HTTPResponse.Status
@@ -2934,17 +3083,28 @@ func (r BillingCenterServiceBillingCenterAccessRulesReportResponse) ContentType(
 	return ""
 }
 
+// BillingCenterServiceBillingCenterAccessRulesRevokeResponse contains the HTTP response and any decoded response body for BillingCenterServiceBillingCenterAccessRulesRevoke.
 type BillingCenterServiceBillingCenterAccessRulesRevokeResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON400      *BillingCenterServiceBillingCenterAccessRulesRevokeBadRequestResponseBody
-	XML400       *BillingCenterServiceBillingCenterAccessRulesRevokeBadRequestResponseBody
-	JSON403      *BillingCenterServiceBillingCenterAccessRulesRevokeForbiddenResponseBody
-	XML403       *BillingCenterServiceBillingCenterAccessRulesRevokeForbiddenResponseBody
-	JSON500      *BillingCenterServiceBillingCenterAccessRulesRevokeInternalErrorResponseBody
-	XML500       *BillingCenterServiceBillingCenterAccessRulesRevokeInternalErrorResponseBody
-	JSON502      *BillingCenterServiceBillingCenterAccessRulesRevokeBadGatewayResponseBody
-	XML502       *BillingCenterServiceBillingCenterAccessRulesRevokeBadGatewayResponseBody
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *BillingCenterServiceBillingCenterAccessRulesRevokeBadRequestResponseBody
+	// XML400 contains the decoded response for the matching status and content type.
+	XML400 *BillingCenterServiceBillingCenterAccessRulesRevokeBadRequestResponseBody
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *BillingCenterServiceBillingCenterAccessRulesRevokeForbiddenResponseBody
+	// XML403 contains the decoded response for the matching status and content type.
+	XML403 *BillingCenterServiceBillingCenterAccessRulesRevokeForbiddenResponseBody
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *BillingCenterServiceBillingCenterAccessRulesRevokeInternalErrorResponseBody
+	// XML500 contains the decoded response for the matching status and content type.
+	XML500 *BillingCenterServiceBillingCenterAccessRulesRevokeInternalErrorResponseBody
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *BillingCenterServiceBillingCenterAccessRulesRevokeBadGatewayResponseBody
+	// XML502 contains the decoded response for the matching status and content type.
+	XML502 *BillingCenterServiceBillingCenterAccessRulesRevokeBadGatewayResponseBody
 }
 
 // Status returns HTTPResponse.Status
@@ -2971,23 +3131,40 @@ func (r BillingCenterServiceBillingCenterAccessRulesRevokeResponse) ContentType(
 	return ""
 }
 
+// BillingCenterServiceBillingCentersShowAllocationTableResponse contains the HTTP response and any decoded response body for BillingCenterServiceBillingCentersShowAllocationTable.
 type BillingCenterServiceBillingCentersShowAllocationTableResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillingCenterServiceBillingCentersShowAllocationTableResponseBody
-	XML200       *BillingCenterServiceBillingCentersShowAllocationTableResponseBody
-	JSON401      *BillingCenterServiceBillingCentersShowAllocationTableUnauthorizedResponseBody
-	XML401       *BillingCenterServiceBillingCentersShowAllocationTableUnauthorizedResponseBody
-	JSON403      *BillingCenterServiceBillingCentersShowAllocationTableForbiddenResponseBody
-	XML403       *BillingCenterServiceBillingCentersShowAllocationTableForbiddenResponseBody
-	JSON404      *BillingCenterServiceBillingCentersShowAllocationTableNotFoundResponseBody
-	XML404       *BillingCenterServiceBillingCentersShowAllocationTableNotFoundResponseBody
-	JSON500      *BillingCenterServiceBillingCentersShowAllocationTableInternalErrorResponseBody
-	XML500       *BillingCenterServiceBillingCentersShowAllocationTableInternalErrorResponseBody
-	JSON502      *BillingCenterServiceBillingCentersShowAllocationTableBadGatewayResponseBody
-	XML502       *BillingCenterServiceBillingCentersShowAllocationTableBadGatewayResponseBody
-	JSON503      *BillingCenterServiceBillingCentersShowAllocationTableServiceUnavailableResponseBody
-	XML503       *BillingCenterServiceBillingCentersShowAllocationTableServiceUnavailableResponseBody
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillingCenterServiceBillingCentersShowAllocationTableResponseBody
+	// XML200 contains the decoded response for the matching status and content type.
+	XML200 *BillingCenterServiceBillingCentersShowAllocationTableResponseBody
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *BillingCenterServiceBillingCentersShowAllocationTableUnauthorizedResponseBody
+	// XML401 contains the decoded response for the matching status and content type.
+	XML401 *BillingCenterServiceBillingCentersShowAllocationTableUnauthorizedResponseBody
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *BillingCenterServiceBillingCentersShowAllocationTableForbiddenResponseBody
+	// XML403 contains the decoded response for the matching status and content type.
+	XML403 *BillingCenterServiceBillingCentersShowAllocationTableForbiddenResponseBody
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *BillingCenterServiceBillingCentersShowAllocationTableNotFoundResponseBody
+	// XML404 contains the decoded response for the matching status and content type.
+	XML404 *BillingCenterServiceBillingCentersShowAllocationTableNotFoundResponseBody
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *BillingCenterServiceBillingCentersShowAllocationTableInternalErrorResponseBody
+	// XML500 contains the decoded response for the matching status and content type.
+	XML500 *BillingCenterServiceBillingCentersShowAllocationTableInternalErrorResponseBody
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *BillingCenterServiceBillingCentersShowAllocationTableBadGatewayResponseBody
+	// XML502 contains the decoded response for the matching status and content type.
+	XML502 *BillingCenterServiceBillingCentersShowAllocationTableBadGatewayResponseBody
+	// JSON503 contains the decoded response for the matching status and content type.
+	JSON503 *BillingCenterServiceBillingCentersShowAllocationTableServiceUnavailableResponseBody
+	// XML503 contains the decoded response for the matching status and content type.
+	XML503 *BillingCenterServiceBillingCentersShowAllocationTableServiceUnavailableResponseBody
 }
 
 // Status returns HTTPResponse.Status
@@ -3014,27 +3191,48 @@ func (r BillingCenterServiceBillingCentersShowAllocationTableResponse) ContentTy
 	return ""
 }
 
+// BillingCenterServiceBillingCentersUpsertAllocationTableResponse contains the HTTP response and any decoded response body for BillingCenterServiceBillingCentersUpsertAllocationTable.
 type BillingCenterServiceBillingCentersUpsertAllocationTableResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON400      *BillingCenterServiceBillingCentersUpsertAllocationTableBadRequestResponseBody
-	XML400       *BillingCenterServiceBillingCentersUpsertAllocationTableBadRequestResponseBody
-	JSON401      *BillingCenterServiceBillingCentersUpsertAllocationTableUnauthorizedResponseBody
-	XML401       *BillingCenterServiceBillingCentersUpsertAllocationTableUnauthorizedResponseBody
-	JSON403      *BillingCenterServiceBillingCentersUpsertAllocationTableForbiddenResponseBody
-	XML403       *BillingCenterServiceBillingCentersUpsertAllocationTableForbiddenResponseBody
-	JSON404      *BillingCenterServiceBillingCentersUpsertAllocationTableNotFoundResponseBody
-	XML404       *BillingCenterServiceBillingCentersUpsertAllocationTableNotFoundResponseBody
-	JSON409      *BillingCenterServiceBillingCentersUpsertAllocationTableConflictResponseBody
-	XML409       *BillingCenterServiceBillingCentersUpsertAllocationTableConflictResponseBody
-	JSON422      *[]BillingCenterServiceInvalidAllocationTableRuleErrorResponse
-	XML422       *[]BillingCenterServiceInvalidAllocationTableRuleErrorResponse
-	JSON500      *BillingCenterServiceBillingCentersUpsertAllocationTableInternalErrorResponseBody
-	XML500       *BillingCenterServiceBillingCentersUpsertAllocationTableInternalErrorResponseBody
-	JSON502      *BillingCenterServiceBillingCentersUpsertAllocationTableBadGatewayResponseBody
-	XML502       *BillingCenterServiceBillingCentersUpsertAllocationTableBadGatewayResponseBody
-	JSON503      *BillingCenterServiceBillingCentersUpsertAllocationTableServiceUnavailableResponseBody
-	XML503       *BillingCenterServiceBillingCentersUpsertAllocationTableServiceUnavailableResponseBody
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *BillingCenterServiceBillingCentersUpsertAllocationTableBadRequestResponseBody
+	// XML400 contains the decoded response for the matching status and content type.
+	XML400 *BillingCenterServiceBillingCentersUpsertAllocationTableBadRequestResponseBody
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *BillingCenterServiceBillingCentersUpsertAllocationTableUnauthorizedResponseBody
+	// XML401 contains the decoded response for the matching status and content type.
+	XML401 *BillingCenterServiceBillingCentersUpsertAllocationTableUnauthorizedResponseBody
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *BillingCenterServiceBillingCentersUpsertAllocationTableForbiddenResponseBody
+	// XML403 contains the decoded response for the matching status and content type.
+	XML403 *BillingCenterServiceBillingCentersUpsertAllocationTableForbiddenResponseBody
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *BillingCenterServiceBillingCentersUpsertAllocationTableNotFoundResponseBody
+	// XML404 contains the decoded response for the matching status and content type.
+	XML404 *BillingCenterServiceBillingCentersUpsertAllocationTableNotFoundResponseBody
+	// JSON409 contains the decoded response for the matching status and content type.
+	JSON409 *BillingCenterServiceBillingCentersUpsertAllocationTableConflictResponseBody
+	// XML409 contains the decoded response for the matching status and content type.
+	XML409 *BillingCenterServiceBillingCentersUpsertAllocationTableConflictResponseBody
+	// JSON422 contains the decoded response for the matching status and content type.
+	JSON422 *[]BillingCenterServiceInvalidAllocationTableRuleErrorResponse
+	// XML422 contains the decoded response for the matching status and content type.
+	XML422 *[]BillingCenterServiceInvalidAllocationTableRuleErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *BillingCenterServiceBillingCentersUpsertAllocationTableInternalErrorResponseBody
+	// XML500 contains the decoded response for the matching status and content type.
+	XML500 *BillingCenterServiceBillingCentersUpsertAllocationTableInternalErrorResponseBody
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *BillingCenterServiceBillingCentersUpsertAllocationTableBadGatewayResponseBody
+	// XML502 contains the decoded response for the matching status and content type.
+	XML502 *BillingCenterServiceBillingCentersUpsertAllocationTableBadGatewayResponseBody
+	// JSON503 contains the decoded response for the matching status and content type.
+	JSON503 *BillingCenterServiceBillingCentersUpsertAllocationTableServiceUnavailableResponseBody
+	// XML503 contains the decoded response for the matching status and content type.
+	XML503 *BillingCenterServiceBillingCentersUpsertAllocationTableServiceUnavailableResponseBody
 }
 
 // Status returns HTTPResponse.Status
@@ -3061,21 +3259,36 @@ func (r BillingCenterServiceBillingCentersUpsertAllocationTableResponse) Content
 	return ""
 }
 
+// BillingCenterServiceAccessRulesGroupReportResponse contains the HTTP response and any decoded response body for BillingCenterServiceAccessRulesGroupReport.
 type BillingCenterServiceAccessRulesGroupReportResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillingCenterServiceAccessRulesScopeRoleReportResponseCollection
-	XML200       *BillingCenterServiceAccessRulesScopeRoleReportResponseCollection
-	JSON401      *BillingCenterServiceAccessRulesGroupReportUnauthorizedResponseBody
-	XML401       *BillingCenterServiceAccessRulesGroupReportUnauthorizedResponseBody
-	JSON403      *BillingCenterServiceAccessRulesGroupReportForbiddenResponseBody
-	XML403       *BillingCenterServiceAccessRulesGroupReportForbiddenResponseBody
-	JSON404      *BillingCenterServiceAccessRulesGroupReportNotFoundResponseBody
-	XML404       *BillingCenterServiceAccessRulesGroupReportNotFoundResponseBody
-	JSON500      *BillingCenterServiceAccessRulesGroupReportInternalErrorResponseBody
-	XML500       *BillingCenterServiceAccessRulesGroupReportInternalErrorResponseBody
-	JSON502      *BillingCenterServiceAccessRulesGroupReportBadGatewayResponseBody
-	XML502       *BillingCenterServiceAccessRulesGroupReportBadGatewayResponseBody
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillingCenterServiceAccessRulesScopeRoleReportResponseCollection
+	// XML200 contains the decoded response for the matching status and content type.
+	XML200 *BillingCenterServiceAccessRulesScopeRoleReportResponseCollection
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *BillingCenterServiceAccessRulesGroupReportUnauthorizedResponseBody
+	// XML401 contains the decoded response for the matching status and content type.
+	XML401 *BillingCenterServiceAccessRulesGroupReportUnauthorizedResponseBody
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *BillingCenterServiceAccessRulesGroupReportForbiddenResponseBody
+	// XML403 contains the decoded response for the matching status and content type.
+	XML403 *BillingCenterServiceAccessRulesGroupReportForbiddenResponseBody
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *BillingCenterServiceAccessRulesGroupReportNotFoundResponseBody
+	// XML404 contains the decoded response for the matching status and content type.
+	XML404 *BillingCenterServiceAccessRulesGroupReportNotFoundResponseBody
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *BillingCenterServiceAccessRulesGroupReportInternalErrorResponseBody
+	// XML500 contains the decoded response for the matching status and content type.
+	XML500 *BillingCenterServiceAccessRulesGroupReportInternalErrorResponseBody
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *BillingCenterServiceAccessRulesGroupReportBadGatewayResponseBody
+	// XML502 contains the decoded response for the matching status and content type.
+	XML502 *BillingCenterServiceAccessRulesGroupReportBadGatewayResponseBody
 }
 
 // Status returns HTTPResponse.Status
@@ -3102,21 +3315,36 @@ func (r BillingCenterServiceAccessRulesGroupReportResponse) ContentType() string
 	return ""
 }
 
+// BillingCenterServiceAccessRulesUserReportResponse contains the HTTP response and any decoded response body for BillingCenterServiceAccessRulesUserReport.
 type BillingCenterServiceAccessRulesUserReportResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillingCenterServiceAccessRulesScopeRoleReportResponseCollection
-	XML200       *BillingCenterServiceAccessRulesScopeRoleReportResponseCollection
-	JSON401      *BillingCenterServiceAccessRulesUserReportUnauthorizedResponseBody
-	XML401       *BillingCenterServiceAccessRulesUserReportUnauthorizedResponseBody
-	JSON403      *BillingCenterServiceAccessRulesUserReportForbiddenResponseBody
-	XML403       *BillingCenterServiceAccessRulesUserReportForbiddenResponseBody
-	JSON404      *BillingCenterServiceAccessRulesUserReportNotFoundResponseBody
-	XML404       *BillingCenterServiceAccessRulesUserReportNotFoundResponseBody
-	JSON500      *BillingCenterServiceAccessRulesUserReportInternalErrorResponseBody
-	XML500       *BillingCenterServiceAccessRulesUserReportInternalErrorResponseBody
-	JSON502      *BillingCenterServiceAccessRulesUserReportBadGatewayResponseBody
-	XML502       *BillingCenterServiceAccessRulesUserReportBadGatewayResponseBody
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillingCenterServiceAccessRulesScopeRoleReportResponseCollection
+	// XML200 contains the decoded response for the matching status and content type.
+	XML200 *BillingCenterServiceAccessRulesScopeRoleReportResponseCollection
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *BillingCenterServiceAccessRulesUserReportUnauthorizedResponseBody
+	// XML401 contains the decoded response for the matching status and content type.
+	XML401 *BillingCenterServiceAccessRulesUserReportUnauthorizedResponseBody
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *BillingCenterServiceAccessRulesUserReportForbiddenResponseBody
+	// XML403 contains the decoded response for the matching status and content type.
+	XML403 *BillingCenterServiceAccessRulesUserReportForbiddenResponseBody
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *BillingCenterServiceAccessRulesUserReportNotFoundResponseBody
+	// XML404 contains the decoded response for the matching status and content type.
+	XML404 *BillingCenterServiceAccessRulesUserReportNotFoundResponseBody
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *BillingCenterServiceAccessRulesUserReportInternalErrorResponseBody
+	// XML500 contains the decoded response for the matching status and content type.
+	XML500 *BillingCenterServiceAccessRulesUserReportInternalErrorResponseBody
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *BillingCenterServiceAccessRulesUserReportBadGatewayResponseBody
+	// XML502 contains the decoded response for the matching status and content type.
+	XML502 *BillingCenterServiceAccessRulesUserReportBadGatewayResponseBody
 }
 
 // Status returns HTTPResponse.Status
@@ -3143,21 +3371,36 @@ func (r BillingCenterServiceAccessRulesUserReportResponse) ContentType() string 
 	return ""
 }
 
+// BillingCenterServiceUserBillingCentersIndexResponse contains the HTTP response and any decoded response body for BillingCenterServiceUserBillingCentersIndex.
 type BillingCenterServiceUserBillingCentersIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillingCenterServiceUserBillingCentersUserBillingCenterResponseCollection
-	XML200       *BillingCenterServiceUserBillingCentersUserBillingCenterResponseCollection
-	JSON401      *BillingCenterServiceUserBillingCentersIndexUnauthorizedResponseBody
-	XML401       *BillingCenterServiceUserBillingCentersIndexUnauthorizedResponseBody
-	JSON403      *BillingCenterServiceUserBillingCentersIndexForbiddenResponseBody
-	XML403       *BillingCenterServiceUserBillingCentersIndexForbiddenResponseBody
-	JSON404      *BillingCenterServiceUserBillingCentersIndexNotFoundResponseBody
-	XML404       *BillingCenterServiceUserBillingCentersIndexNotFoundResponseBody
-	JSON500      *BillingCenterServiceUserBillingCentersIndexInternalErrorResponseBody
-	XML500       *BillingCenterServiceUserBillingCentersIndexInternalErrorResponseBody
-	JSON502      *BillingCenterServiceUserBillingCentersIndexBadGatewayResponseBody
-	XML502       *BillingCenterServiceUserBillingCentersIndexBadGatewayResponseBody
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillingCenterServiceUserBillingCentersUserBillingCenterResponseCollection
+	// XML200 contains the decoded response for the matching status and content type.
+	XML200 *BillingCenterServiceUserBillingCentersUserBillingCenterResponseCollection
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *BillingCenterServiceUserBillingCentersIndexUnauthorizedResponseBody
+	// XML401 contains the decoded response for the matching status and content type.
+	XML401 *BillingCenterServiceUserBillingCentersIndexUnauthorizedResponseBody
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *BillingCenterServiceUserBillingCentersIndexForbiddenResponseBody
+	// XML403 contains the decoded response for the matching status and content type.
+	XML403 *BillingCenterServiceUserBillingCentersIndexForbiddenResponseBody
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *BillingCenterServiceUserBillingCentersIndexNotFoundResponseBody
+	// XML404 contains the decoded response for the matching status and content type.
+	XML404 *BillingCenterServiceUserBillingCentersIndexNotFoundResponseBody
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *BillingCenterServiceUserBillingCentersIndexInternalErrorResponseBody
+	// XML500 contains the decoded response for the matching status and content type.
+	XML500 *BillingCenterServiceUserBillingCentersIndexInternalErrorResponseBody
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *BillingCenterServiceUserBillingCentersIndexBadGatewayResponseBody
+	// XML502 contains the decoded response for the matching status and content type.
+	XML502 *BillingCenterServiceUserBillingCentersIndexBadGatewayResponseBody
 }
 
 // Status returns HTTPResponse.Status
@@ -3184,21 +3427,36 @@ func (r BillingCenterServiceUserBillingCentersIndexResponse) ContentType() strin
 	return ""
 }
 
+// BillingCenterServiceUserBillingCentersShowResponse contains the HTTP response and any decoded response body for BillingCenterServiceUserBillingCentersShow.
 type BillingCenterServiceUserBillingCentersShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BillingCenterServiceUserBillingCentersShowResponseBody
-	XML200       *BillingCenterServiceUserBillingCentersShowResponseBody
-	JSON401      *BillingCenterServiceUserBillingCentersShowUnauthorizedResponseBody
-	XML401       *BillingCenterServiceUserBillingCentersShowUnauthorizedResponseBody
-	JSON403      *BillingCenterServiceUserBillingCentersShowForbiddenResponseBody
-	XML403       *BillingCenterServiceUserBillingCentersShowForbiddenResponseBody
-	JSON404      *BillingCenterServiceUserBillingCentersShowNotFoundResponseBody
-	XML404       *BillingCenterServiceUserBillingCentersShowNotFoundResponseBody
-	JSON500      *BillingCenterServiceUserBillingCentersShowInternalErrorResponseBody
-	XML500       *BillingCenterServiceUserBillingCentersShowInternalErrorResponseBody
-	JSON502      *BillingCenterServiceUserBillingCentersShowBadGatewayResponseBody
-	XML502       *BillingCenterServiceUserBillingCentersShowBadGatewayResponseBody
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BillingCenterServiceUserBillingCentersShowResponseBody
+	// XML200 contains the decoded response for the matching status and content type.
+	XML200 *BillingCenterServiceUserBillingCentersShowResponseBody
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *BillingCenterServiceUserBillingCentersShowUnauthorizedResponseBody
+	// XML401 contains the decoded response for the matching status and content type.
+	XML401 *BillingCenterServiceUserBillingCentersShowUnauthorizedResponseBody
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *BillingCenterServiceUserBillingCentersShowForbiddenResponseBody
+	// XML403 contains the decoded response for the matching status and content type.
+	XML403 *BillingCenterServiceUserBillingCentersShowForbiddenResponseBody
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *BillingCenterServiceUserBillingCentersShowNotFoundResponseBody
+	// XML404 contains the decoded response for the matching status and content type.
+	XML404 *BillingCenterServiceUserBillingCentersShowNotFoundResponseBody
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *BillingCenterServiceUserBillingCentersShowInternalErrorResponseBody
+	// XML500 contains the decoded response for the matching status and content type.
+	XML500 *BillingCenterServiceUserBillingCentersShowInternalErrorResponseBody
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *BillingCenterServiceUserBillingCentersShowBadGatewayResponseBody
+	// XML502 contains the decoded response for the matching status and content type.
+	XML502 *BillingCenterServiceUserBillingCentersShowBadGatewayResponseBody
 }
 
 // Status returns HTTPResponse.Status
@@ -3226,6 +3484,15 @@ func (r BillingCenterServiceUserBillingCentersShowResponse) ContentType() string
 }
 
 // BillingCenterServiceAllocationTableShowWithResponse request returning *BillingCenterServiceAllocationTableShowResponse
+//
+// # BillingCenterServiceAllocationTableShowWithResponse List the AllocationTable rules for a given Org
+//
+// OpenAPI documentation:
+//
+// # List the AllocationTable rules for a given Org
+//
+// **Required security scopes for GlobalSession**:
+//   - `optima:billing_center:show+common:org:own`
 func (c *ClientWithResponses) BillingCenterServiceAllocationTableShowWithResponse(ctx context.Context, orgId int, params *BillingCenterServiceAllocationTableShowParams, reqEditors ...RequestEditorFn) (*BillingCenterServiceAllocationTableShowResponse, error) {
 	rsp, err := c.BillingCenterServiceAllocationTableShow(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -3235,6 +3502,15 @@ func (c *ClientWithResponses) BillingCenterServiceAllocationTableShowWithRespons
 }
 
 // BillingCenterServiceAllocationTableUpsertWithBodyWithResponse request with arbitrary body returning *BillingCenterServiceAllocationTableUpsertResponse
+//
+// BillingCenterServiceAllocationTableUpsertWithBodyWithResponse Update an AllocationTable or create it if it doesn't exist
+//
+// OpenAPI documentation:
+//
+// # Update an AllocationTable
+//
+// **Required security scopes for GlobalSession**:
+//   - `optima:billing_center:update+common:org:own`
 func (c *ClientWithResponses) BillingCenterServiceAllocationTableUpsertWithBodyWithResponse(ctx context.Context, orgId int, params *BillingCenterServiceAllocationTableUpsertParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*BillingCenterServiceAllocationTableUpsertResponse, error) {
 	rsp, err := c.BillingCenterServiceAllocationTableUpsertWithBody(ctx, orgId, params, contentType, body, reqEditors...)
 	if err != nil {
@@ -3243,6 +3519,14 @@ func (c *ClientWithResponses) BillingCenterServiceAllocationTableUpsertWithBodyW
 	return ParseBillingCenterServiceAllocationTableUpsertResponse(rsp)
 }
 
+// BillingCenterServiceAllocationTableUpsertWithResponse Update an AllocationTable or create it if it doesn't exist
+//
+// OpenAPI documentation:
+//
+// # Update an AllocationTable
+//
+// **Required security scopes for GlobalSession**:
+//   - `optima:billing_center:update+common:org:own`
 func (c *ClientWithResponses) BillingCenterServiceAllocationTableUpsertWithResponse(ctx context.Context, orgId int, params *BillingCenterServiceAllocationTableUpsertParams, body BillingCenterServiceAllocationTableUpsertJSONRequestBody, reqEditors ...RequestEditorFn) (*BillingCenterServiceAllocationTableUpsertResponse, error) {
 	rsp, err := c.BillingCenterServiceAllocationTableUpsert(ctx, orgId, params, body, reqEditors...)
 	if err != nil {
@@ -3252,6 +3536,15 @@ func (c *ClientWithResponses) BillingCenterServiceAllocationTableUpsertWithRespo
 }
 
 // BillingCenterServiceBillingCentersIndexWithResponse request returning *BillingCenterServiceBillingCentersIndexResponse
+//
+// BillingCenterServiceBillingCentersIndexWithResponse List all BillingCenters in a given Org.
+//
+// OpenAPI documentation:
+//
+// # List all the BillingCenter resources in a given Org
+//
+// **Required security scopes for GlobalSession**:
+//   - `optima:billing_center:index+common:org:own`
 func (c *ClientWithResponses) BillingCenterServiceBillingCentersIndexWithResponse(ctx context.Context, orgId int, params *BillingCenterServiceBillingCentersIndexParams, reqEditors ...RequestEditorFn) (*BillingCenterServiceBillingCentersIndexResponse, error) {
 	rsp, err := c.BillingCenterServiceBillingCentersIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -3261,6 +3554,15 @@ func (c *ClientWithResponses) BillingCenterServiceBillingCentersIndexWithRespons
 }
 
 // BillingCenterServiceBillingCentersCreateWithBodyWithResponse request with arbitrary body returning *BillingCenterServiceBillingCentersCreateResponse
+//
+// # BillingCenterServiceBillingCentersCreateWithBodyWithResponse Create a new BillingCenter
+//
+// OpenAPI documentation:
+//
+// # Create a new BillingCenter
+//
+// **Required security scopes for GlobalSession**:
+//   - `optima:billing_center:create+common:org:own`
 func (c *ClientWithResponses) BillingCenterServiceBillingCentersCreateWithBodyWithResponse(ctx context.Context, orgId int, params *BillingCenterServiceBillingCentersCreateParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*BillingCenterServiceBillingCentersCreateResponse, error) {
 	rsp, err := c.BillingCenterServiceBillingCentersCreateWithBody(ctx, orgId, params, contentType, body, reqEditors...)
 	if err != nil {
@@ -3269,6 +3571,14 @@ func (c *ClientWithResponses) BillingCenterServiceBillingCentersCreateWithBodyWi
 	return ParseBillingCenterServiceBillingCentersCreateResponse(rsp)
 }
 
+// BillingCenterServiceBillingCentersCreateWithResponse Create a new BillingCenter
+//
+// OpenAPI documentation:
+//
+// # Create a new BillingCenter
+//
+// **Required security scopes for GlobalSession**:
+//   - `optima:billing_center:create+common:org:own`
 func (c *ClientWithResponses) BillingCenterServiceBillingCentersCreateWithResponse(ctx context.Context, orgId int, params *BillingCenterServiceBillingCentersCreateParams, body BillingCenterServiceBillingCentersCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*BillingCenterServiceBillingCentersCreateResponse, error) {
 	rsp, err := c.BillingCenterServiceBillingCentersCreate(ctx, orgId, params, body, reqEditors...)
 	if err != nil {
@@ -3278,6 +3588,15 @@ func (c *ClientWithResponses) BillingCenterServiceBillingCentersCreateWithRespon
 }
 
 // BillingCenterServiceBillingCentersDeleteWithResponse request returning *BillingCenterServiceBillingCentersDeleteResponse
+//
+// # BillingCenterServiceBillingCentersDeleteWithResponse Delete a BillingCenter
+//
+// OpenAPI documentation:
+//
+// # Delete a BillingCenter
+//
+// **Required security scopes for GlobalSession**:
+//   - `optima:billing_center:delete+common:org:own`
 func (c *ClientWithResponses) BillingCenterServiceBillingCentersDeleteWithResponse(ctx context.Context, orgId int, billingCenter string, params *BillingCenterServiceBillingCentersDeleteParams, reqEditors ...RequestEditorFn) (*BillingCenterServiceBillingCentersDeleteResponse, error) {
 	rsp, err := c.BillingCenterServiceBillingCentersDelete(ctx, orgId, billingCenter, params, reqEditors...)
 	if err != nil {
@@ -3287,6 +3606,15 @@ func (c *ClientWithResponses) BillingCenterServiceBillingCentersDeleteWithRespon
 }
 
 // BillingCenterServiceBillingCentersShowWithResponse request returning *BillingCenterServiceBillingCentersShowResponse
+//
+// # BillingCenterServiceBillingCentersShowWithResponse Show a single BillingCenter
+//
+// OpenAPI documentation:
+//
+// # Show a single BillingCenter
+//
+// **Required security scopes for GlobalSession**:
+//   - `optima:billing_center:show+common:org:own`
 func (c *ClientWithResponses) BillingCenterServiceBillingCentersShowWithResponse(ctx context.Context, orgId int, billingCenter string, params *BillingCenterServiceBillingCentersShowParams, reqEditors ...RequestEditorFn) (*BillingCenterServiceBillingCentersShowResponse, error) {
 	rsp, err := c.BillingCenterServiceBillingCentersShow(ctx, orgId, billingCenter, params, reqEditors...)
 	if err != nil {
@@ -3296,6 +3624,15 @@ func (c *ClientWithResponses) BillingCenterServiceBillingCentersShowWithResponse
 }
 
 // BillingCenterServiceBillingCentersUpdateWithBodyWithResponse request with arbitrary body returning *BillingCenterServiceBillingCentersUpdateResponse
+//
+// # BillingCenterServiceBillingCentersUpdateWithBodyWithResponse Update a BillingCenter
+//
+// OpenAPI documentation:
+//
+// # Update a BillingCenter
+//
+// **Required security scopes for GlobalSession**:
+//   - `optima:billing_center:update+common:org:own`
 func (c *ClientWithResponses) BillingCenterServiceBillingCentersUpdateWithBodyWithResponse(ctx context.Context, orgId int, billingCenter string, params *BillingCenterServiceBillingCentersUpdateParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*BillingCenterServiceBillingCentersUpdateResponse, error) {
 	rsp, err := c.BillingCenterServiceBillingCentersUpdateWithBody(ctx, orgId, billingCenter, params, contentType, body, reqEditors...)
 	if err != nil {
@@ -3304,6 +3641,14 @@ func (c *ClientWithResponses) BillingCenterServiceBillingCentersUpdateWithBodyWi
 	return ParseBillingCenterServiceBillingCentersUpdateResponse(rsp)
 }
 
+// BillingCenterServiceBillingCentersUpdateWithResponse Update a BillingCenter
+//
+// OpenAPI documentation:
+//
+// # Update a BillingCenter
+//
+// **Required security scopes for GlobalSession**:
+//   - `optima:billing_center:update+common:org:own`
 func (c *ClientWithResponses) BillingCenterServiceBillingCentersUpdateWithResponse(ctx context.Context, orgId int, billingCenter string, params *BillingCenterServiceBillingCentersUpdateParams, body BillingCenterServiceBillingCentersUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*BillingCenterServiceBillingCentersUpdateResponse, error) {
 	rsp, err := c.BillingCenterServiceBillingCentersUpdate(ctx, orgId, billingCenter, params, body, reqEditors...)
 	if err != nil {
@@ -3313,6 +3658,15 @@ func (c *ClientWithResponses) BillingCenterServiceBillingCentersUpdateWithRespon
 }
 
 // BillingCenterServiceBillingCenterAccessRulesGrantWithBodyWithResponse request with arbitrary body returning *BillingCenterServiceBillingCenterAccessRulesGrantResponse
+//
+// # BillingCenterServiceBillingCenterAccessRulesGrantWithBodyWithResponse Create an AccessRule for the given BillingCenter
+//
+// OpenAPI documentation:
+//
+// # Create an AccessRule for the given BillingCenter
+//
+// **Required security scopes for GlobalSession**:
+//   - `iam:access_rule:grant+optima:access_rule:grant+common:org:own`
 func (c *ClientWithResponses) BillingCenterServiceBillingCenterAccessRulesGrantWithBodyWithResponse(ctx context.Context, orgId int, billingCenter string, params *BillingCenterServiceBillingCenterAccessRulesGrantParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*BillingCenterServiceBillingCenterAccessRulesGrantResponse, error) {
 	rsp, err := c.BillingCenterServiceBillingCenterAccessRulesGrantWithBody(ctx, orgId, billingCenter, params, contentType, body, reqEditors...)
 	if err != nil {
@@ -3321,6 +3675,14 @@ func (c *ClientWithResponses) BillingCenterServiceBillingCenterAccessRulesGrantW
 	return ParseBillingCenterServiceBillingCenterAccessRulesGrantResponse(rsp)
 }
 
+// BillingCenterServiceBillingCenterAccessRulesGrantWithResponse Create an AccessRule for the given BillingCenter
+//
+// OpenAPI documentation:
+//
+// # Create an AccessRule for the given BillingCenter
+//
+// **Required security scopes for GlobalSession**:
+//   - `iam:access_rule:grant+optima:access_rule:grant+common:org:own`
 func (c *ClientWithResponses) BillingCenterServiceBillingCenterAccessRulesGrantWithResponse(ctx context.Context, orgId int, billingCenter string, params *BillingCenterServiceBillingCenterAccessRulesGrantParams, body BillingCenterServiceBillingCenterAccessRulesGrantJSONRequestBody, reqEditors ...RequestEditorFn) (*BillingCenterServiceBillingCenterAccessRulesGrantResponse, error) {
 	rsp, err := c.BillingCenterServiceBillingCenterAccessRulesGrant(ctx, orgId, billingCenter, params, body, reqEditors...)
 	if err != nil {
@@ -3330,6 +3692,20 @@ func (c *ClientWithResponses) BillingCenterServiceBillingCenterAccessRulesGrantW
 }
 
 // BillingCenterServiceBillingCenterAccessRulesReportWithResponse request returning *BillingCenterServiceBillingCenterAccessRulesReportResponse
+//
+// # BillingCenterServiceBillingCenterAccessRulesReportWithResponse List roles of users, groups or service accounts
+//
+// OpenAPI documentation:
+//
+// List every user, group and service account with access to this billing
+// center and the roles granted to each. Does not "unroll" group memberships,
+// i.e. if some group has been granted access, then the response contains
+// one RoleReport for the group as a whole, and no reports about any of the
+// users _in_ that group unless they have been granted individual roles distinct
+// from their membership in the group.
+//
+// **Required security scopes for GlobalSession**:
+//   - `iam:access_rule:index+optima:access_rule:index+common:org:own`
 func (c *ClientWithResponses) BillingCenterServiceBillingCenterAccessRulesReportWithResponse(ctx context.Context, orgId int, billingCenter string, params *BillingCenterServiceBillingCenterAccessRulesReportParams, reqEditors ...RequestEditorFn) (*BillingCenterServiceBillingCenterAccessRulesReportResponse, error) {
 	rsp, err := c.BillingCenterServiceBillingCenterAccessRulesReport(ctx, orgId, billingCenter, params, reqEditors...)
 	if err != nil {
@@ -3339,6 +3715,15 @@ func (c *ClientWithResponses) BillingCenterServiceBillingCenterAccessRulesReport
 }
 
 // BillingCenterServiceBillingCenterAccessRulesRevokeWithBodyWithResponse request with arbitrary body returning *BillingCenterServiceBillingCenterAccessRulesRevokeResponse
+//
+// # BillingCenterServiceBillingCenterAccessRulesRevokeWithBodyWithResponse Revoke a given Role from the Subject on this BillingCenter
+//
+// OpenAPI documentation:
+//
+// # Revoke a given Role from the Subject on this BillingCenter
+//
+// **Required security scopes for GlobalSession**:
+//   - `iam:access_rule:revoke+optima:access_rule:revoke+common:org:own`
 func (c *ClientWithResponses) BillingCenterServiceBillingCenterAccessRulesRevokeWithBodyWithResponse(ctx context.Context, orgId int, billingCenter string, params *BillingCenterServiceBillingCenterAccessRulesRevokeParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*BillingCenterServiceBillingCenterAccessRulesRevokeResponse, error) {
 	rsp, err := c.BillingCenterServiceBillingCenterAccessRulesRevokeWithBody(ctx, orgId, billingCenter, params, contentType, body, reqEditors...)
 	if err != nil {
@@ -3347,6 +3732,14 @@ func (c *ClientWithResponses) BillingCenterServiceBillingCenterAccessRulesRevoke
 	return ParseBillingCenterServiceBillingCenterAccessRulesRevokeResponse(rsp)
 }
 
+// BillingCenterServiceBillingCenterAccessRulesRevokeWithResponse Revoke a given Role from the Subject on this BillingCenter
+//
+// OpenAPI documentation:
+//
+// # Revoke a given Role from the Subject on this BillingCenter
+//
+// **Required security scopes for GlobalSession**:
+//   - `iam:access_rule:revoke+optima:access_rule:revoke+common:org:own`
 func (c *ClientWithResponses) BillingCenterServiceBillingCenterAccessRulesRevokeWithResponse(ctx context.Context, orgId int, billingCenter string, params *BillingCenterServiceBillingCenterAccessRulesRevokeParams, body BillingCenterServiceBillingCenterAccessRulesRevokeJSONRequestBody, reqEditors ...RequestEditorFn) (*BillingCenterServiceBillingCenterAccessRulesRevokeResponse, error) {
 	rsp, err := c.BillingCenterServiceBillingCenterAccessRulesRevoke(ctx, orgId, billingCenter, params, body, reqEditors...)
 	if err != nil {
@@ -3356,6 +3749,15 @@ func (c *ClientWithResponses) BillingCenterServiceBillingCenterAccessRulesRevoke
 }
 
 // BillingCenterServiceBillingCentersShowAllocationTableWithResponse request returning *BillingCenterServiceBillingCentersShowAllocationTableResponse
+//
+// # BillingCenterServiceBillingCentersShowAllocationTableWithResponse List the AllocationTable rules for a given BC
+//
+// OpenAPI documentation:
+//
+// # List the AllocationTable rules for a given BC
+//
+// **Required security scopes for GlobalSession**:
+//   - `optima:billing_center:show+common:org:own`
 func (c *ClientWithResponses) BillingCenterServiceBillingCentersShowAllocationTableWithResponse(ctx context.Context, orgId int, billingCenter string, params *BillingCenterServiceBillingCentersShowAllocationTableParams, reqEditors ...RequestEditorFn) (*BillingCenterServiceBillingCentersShowAllocationTableResponse, error) {
 	rsp, err := c.BillingCenterServiceBillingCentersShowAllocationTable(ctx, orgId, billingCenter, params, reqEditors...)
 	if err != nil {
@@ -3365,6 +3767,15 @@ func (c *ClientWithResponses) BillingCenterServiceBillingCentersShowAllocationTa
 }
 
 // BillingCenterServiceBillingCentersUpsertAllocationTableWithBodyWithResponse request with arbitrary body returning *BillingCenterServiceBillingCentersUpsertAllocationTableResponse
+//
+// BillingCenterServiceBillingCentersUpsertAllocationTableWithBodyWithResponse Update a BC AllocationTable or create it if it doesn't exist
+//
+// OpenAPI documentation:
+//
+// # Update a BC AllocationTable
+//
+// **Required security scopes for GlobalSession**:
+//   - `optima:billing_center:update+common:org:own`
 func (c *ClientWithResponses) BillingCenterServiceBillingCentersUpsertAllocationTableWithBodyWithResponse(ctx context.Context, orgId int, billingCenter string, params *BillingCenterServiceBillingCentersUpsertAllocationTableParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*BillingCenterServiceBillingCentersUpsertAllocationTableResponse, error) {
 	rsp, err := c.BillingCenterServiceBillingCentersUpsertAllocationTableWithBody(ctx, orgId, billingCenter, params, contentType, body, reqEditors...)
 	if err != nil {
@@ -3373,6 +3784,14 @@ func (c *ClientWithResponses) BillingCenterServiceBillingCentersUpsertAllocation
 	return ParseBillingCenterServiceBillingCentersUpsertAllocationTableResponse(rsp)
 }
 
+// BillingCenterServiceBillingCentersUpsertAllocationTableWithResponse Update a BC AllocationTable or create it if it doesn't exist
+//
+// OpenAPI documentation:
+//
+// # Update a BC AllocationTable
+//
+// **Required security scopes for GlobalSession**:
+//   - `optima:billing_center:update+common:org:own`
 func (c *ClientWithResponses) BillingCenterServiceBillingCentersUpsertAllocationTableWithResponse(ctx context.Context, orgId int, billingCenter string, params *BillingCenterServiceBillingCentersUpsertAllocationTableParams, body BillingCenterServiceBillingCentersUpsertAllocationTableJSONRequestBody, reqEditors ...RequestEditorFn) (*BillingCenterServiceBillingCentersUpsertAllocationTableResponse, error) {
 	rsp, err := c.BillingCenterServiceBillingCentersUpsertAllocationTable(ctx, orgId, billingCenter, params, body, reqEditors...)
 	if err != nil {
@@ -3382,6 +3801,15 @@ func (c *ClientWithResponses) BillingCenterServiceBillingCentersUpsertAllocation
 }
 
 // BillingCenterServiceAccessRulesGroupReportWithResponse request returning *BillingCenterServiceAccessRulesGroupReportResponse
+//
+// BillingCenterServiceAccessRulesGroupReportWithResponse List group's roles in every BillingCenter.
+//
+// OpenAPI documentation:
+//
+// List every BillingCenter the group has access to, and their directly-assigned roles in each.
+//
+// **Required security scopes for GlobalSession**:
+//   - `iam:access_rule:index+optima:access_rule:index+common:org:own`
 func (c *ClientWithResponses) BillingCenterServiceAccessRulesGroupReportWithResponse(ctx context.Context, orgId int, group int, params *BillingCenterServiceAccessRulesGroupReportParams, reqEditors ...RequestEditorFn) (*BillingCenterServiceAccessRulesGroupReportResponse, error) {
 	rsp, err := c.BillingCenterServiceAccessRulesGroupReport(ctx, orgId, group, params, reqEditors...)
 	if err != nil {
@@ -3391,6 +3819,15 @@ func (c *ClientWithResponses) BillingCenterServiceAccessRulesGroupReportWithResp
 }
 
 // BillingCenterServiceAccessRulesUserReportWithResponse request returning *BillingCenterServiceAccessRulesUserReportResponse
+//
+// BillingCenterServiceAccessRulesUserReportWithResponse List user's roles in every BillingCenter.
+//
+// OpenAPI documentation:
+//
+// List every BillingCenter the user has access to, and their directly-assigned roles in each.
+//
+// **Required security scopes for GlobalSession**:
+//   - `iam:access_rule:index+optima:access_rule:index+common:org:own`
 func (c *ClientWithResponses) BillingCenterServiceAccessRulesUserReportWithResponse(ctx context.Context, orgId int, user int, params *BillingCenterServiceAccessRulesUserReportParams, reqEditors ...RequestEditorFn) (*BillingCenterServiceAccessRulesUserReportResponse, error) {
 	rsp, err := c.BillingCenterServiceAccessRulesUserReport(ctx, orgId, user, params, reqEditors...)
 	if err != nil {
@@ -3400,6 +3837,15 @@ func (c *ClientWithResponses) BillingCenterServiceAccessRulesUserReportWithRespo
 }
 
 // BillingCenterServiceUserBillingCentersIndexWithResponse request returning *BillingCenterServiceUserBillingCentersIndexResponse
+//
+// # BillingCenterServiceUserBillingCentersIndexWithResponse List BillingCenters
+//
+// OpenAPI documentation:
+//
+// List highest BillingCenters for which the user has the 'optima:billing_center:show' privilege.
+//
+// **Required security scopes for SameUser**:
+//   - `common:org:affiliated`
 func (c *ClientWithResponses) BillingCenterServiceUserBillingCentersIndexWithResponse(ctx context.Context, user int, orgId int, params *BillingCenterServiceUserBillingCentersIndexParams, reqEditors ...RequestEditorFn) (*BillingCenterServiceUserBillingCentersIndexResponse, error) {
 	rsp, err := c.BillingCenterServiceUserBillingCentersIndex(ctx, user, orgId, params, reqEditors...)
 	if err != nil {
@@ -3409,6 +3855,15 @@ func (c *ClientWithResponses) BillingCenterServiceUserBillingCentersIndexWithRes
 }
 
 // BillingCenterServiceUserBillingCentersShowWithResponse request returning *BillingCenterServiceUserBillingCentersShowResponse
+//
+// BillingCenterServiceUserBillingCentersShowWithResponse List BillingCenters with privileges.
+//
+// OpenAPI documentation:
+//
+// Describe BillingCenter assuming user has access to and enumerate its privileges.
+//
+// **Required security scopes for SameUser**:
+//   - `common:org:affiliated`
 func (c *ClientWithResponses) BillingCenterServiceUserBillingCentersShowWithResponse(ctx context.Context, user int, orgId int, billingCenter string, params *BillingCenterServiceUserBillingCentersShowParams, reqEditors ...RequestEditorFn) (*BillingCenterServiceUserBillingCentersShowResponse, error) {
 	rsp, err := c.BillingCenterServiceUserBillingCentersShow(ctx, user, orgId, billingCenter, params, reqEditors...)
 	if err != nil {

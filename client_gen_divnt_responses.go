@@ -26,17 +26,28 @@ type DivntOkResponseAny struct {
 	Values *[]interface{} `json:"values,omitempty"`
 }
 
+// DivntTriggerOnboardingPostDataInventoryV1OrgsOrgIdOnboardingPostResponse contains the HTTP response and any decoded response body for DivntTriggerOnboardingPostDataInventoryV1OrgsOrgIdOnboardingPost.
 type DivntTriggerOnboardingPostDataInventoryV1OrgsOrgIdOnboardingPostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON202      *DivntOkResponseAny
-	JSON400      *DivntErrorResponse
-	JSON401      *DivntErrorResponse
-	JSON403      *DivntErrorResponse
-	JSON404      *DivntErrorResponse
-	JSON429      *DivntErrorResponse
-	JSON500      *DivntErrorResponse
-	JSON502      *DivntErrorResponse
+	// JSON202 contains the decoded response for the matching status and content type.
+	JSON202 *DivntOkResponseAny
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *DivntErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *DivntErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *DivntErrorResponse
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *DivntErrorResponse
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *DivntErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *DivntErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *DivntErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -63,17 +74,28 @@ func (r DivntTriggerOnboardingPostDataInventoryV1OrgsOrgIdOnboardingPostResponse
 	return ""
 }
 
+// DivntTriggerOnboardingDeleteDataInventoryV1OrgsOrgIdOnboardingConnectorIdDeleteResponse contains the HTTP response and any decoded response body for DivntTriggerOnboardingDeleteDataInventoryV1OrgsOrgIdOnboardingConnectorIdDelete.
 type DivntTriggerOnboardingDeleteDataInventoryV1OrgsOrgIdOnboardingConnectorIdDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON202      *DivntOkResponseAny
-	JSON400      *DivntErrorResponse
-	JSON401      *DivntErrorResponse
-	JSON403      *DivntErrorResponse
-	JSON404      *DivntErrorResponse
-	JSON429      *DivntErrorResponse
-	JSON500      *DivntErrorResponse
-	JSON502      *DivntErrorResponse
+	// JSON202 contains the decoded response for the matching status and content type.
+	JSON202 *DivntOkResponseAny
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *DivntErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *DivntErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *DivntErrorResponse
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *DivntErrorResponse
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *DivntErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *DivntErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *DivntErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -100,17 +122,28 @@ func (r DivntTriggerOnboardingDeleteDataInventoryV1OrgsOrgIdOnboardingConnectorI
 	return ""
 }
 
+// DivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPutResponse contains the HTTP response and any decoded response body for DivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPut.
 type DivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPutResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON202      *DivntOkResponseAny
-	JSON400      *DivntErrorResponse
-	JSON401      *DivntErrorResponse
-	JSON403      *DivntErrorResponse
-	JSON404      *DivntErrorResponse
-	JSON429      *DivntErrorResponse
-	JSON500      *DivntErrorResponse
-	JSON502      *DivntErrorResponse
+	// JSON202 contains the decoded response for the matching status and content type.
+	JSON202 *DivntOkResponseAny
+	// JSON400 contains the decoded response for the matching status and content type.
+	JSON400 *DivntErrorResponse
+	// JSON401 contains the decoded response for the matching status and content type.
+	JSON401 *DivntErrorResponse
+	// JSON403 contains the decoded response for the matching status and content type.
+	JSON403 *DivntErrorResponse
+	// JSON404 contains the decoded response for the matching status and content type.
+	JSON404 *DivntErrorResponse
+	// JSON429 contains the decoded response for the matching status and content type.
+	JSON429 *DivntErrorResponse
+	// JSON500 contains the decoded response for the matching status and content type.
+	JSON500 *DivntErrorResponse
+	// JSON502 contains the decoded response for the matching status and content type.
+	JSON502 *DivntErrorResponse
 }
 
 // Status returns HTTPResponse.Status
@@ -138,6 +171,12 @@ func (r DivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPu
 }
 
 // DivntTriggerOnboardingPostDataInventoryV1OrgsOrgIdOnboardingPostWithBodyWithResponse request with arbitrary body returning *DivntTriggerOnboardingPostDataInventoryV1OrgsOrgIdOnboardingPostResponse
+//
+// DivntTriggerOnboardingPostDataInventoryV1OrgsOrgIdOnboardingPostWithBodyWithResponse Onboarding: Create
+//
+// OpenAPI documentation:
+//
+// Onboard a new cloud connector.
 func (c *ClientWithResponses) DivntTriggerOnboardingPostDataInventoryV1OrgsOrgIdOnboardingPostWithBodyWithResponse(ctx context.Context, orgId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DivntTriggerOnboardingPostDataInventoryV1OrgsOrgIdOnboardingPostResponse, error) {
 	rsp, err := c.DivntTriggerOnboardingPostDataInventoryV1OrgsOrgIdOnboardingPostWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -146,6 +185,11 @@ func (c *ClientWithResponses) DivntTriggerOnboardingPostDataInventoryV1OrgsOrgId
 	return ParseDivntTriggerOnboardingPostDataInventoryV1OrgsOrgIdOnboardingPostResponse(rsp)
 }
 
+// DivntTriggerOnboardingPostDataInventoryV1OrgsOrgIdOnboardingPostWithResponse Onboarding: Create
+//
+// OpenAPI documentation:
+//
+// Onboard a new cloud connector.
 func (c *ClientWithResponses) DivntTriggerOnboardingPostDataInventoryV1OrgsOrgIdOnboardingPostWithResponse(ctx context.Context, orgId string, body DivntTriggerOnboardingPostDataInventoryV1OrgsOrgIdOnboardingPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DivntTriggerOnboardingPostDataInventoryV1OrgsOrgIdOnboardingPostResponse, error) {
 	rsp, err := c.DivntTriggerOnboardingPostDataInventoryV1OrgsOrgIdOnboardingPost(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -155,6 +199,12 @@ func (c *ClientWithResponses) DivntTriggerOnboardingPostDataInventoryV1OrgsOrgId
 }
 
 // DivntTriggerOnboardingDeleteDataInventoryV1OrgsOrgIdOnboardingConnectorIdDeleteWithResponse request returning *DivntTriggerOnboardingDeleteDataInventoryV1OrgsOrgIdOnboardingConnectorIdDeleteResponse
+//
+// DivntTriggerOnboardingDeleteDataInventoryV1OrgsOrgIdOnboardingConnectorIdDeleteWithResponse Onboarding: Delete
+//
+// OpenAPI documentation:
+//
+// Remove an existing cloud connector.
 func (c *ClientWithResponses) DivntTriggerOnboardingDeleteDataInventoryV1OrgsOrgIdOnboardingConnectorIdDeleteWithResponse(ctx context.Context, orgId string, connectorId string, params *DivntTriggerOnboardingDeleteDataInventoryV1OrgsOrgIdOnboardingConnectorIdDeleteParams, reqEditors ...RequestEditorFn) (*DivntTriggerOnboardingDeleteDataInventoryV1OrgsOrgIdOnboardingConnectorIdDeleteResponse, error) {
 	rsp, err := c.DivntTriggerOnboardingDeleteDataInventoryV1OrgsOrgIdOnboardingConnectorIdDelete(ctx, orgId, connectorId, params, reqEditors...)
 	if err != nil {
@@ -164,6 +214,12 @@ func (c *ClientWithResponses) DivntTriggerOnboardingDeleteDataInventoryV1OrgsOrg
 }
 
 // DivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPutWithBodyWithResponse request with arbitrary body returning *DivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPutResponse
+//
+// DivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPutWithBodyWithResponse Onboarding: Update
+//
+// OpenAPI documentation:
+//
+// Update an existing cloud connector.
 func (c *ClientWithResponses) DivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPutWithBodyWithResponse(ctx context.Context, orgId string, connectorId string, params *DivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPutParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPutResponse, error) {
 	rsp, err := c.DivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPutWithBody(ctx, orgId, connectorId, params, contentType, body, reqEditors...)
 	if err != nil {
@@ -172,6 +228,11 @@ func (c *ClientWithResponses) DivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdO
 	return ParseDivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPutResponse(rsp)
 }
 
+// DivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPutWithResponse Onboarding: Update
+//
+// OpenAPI documentation:
+//
+// Update an existing cloud connector.
 func (c *ClientWithResponses) DivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPutWithResponse(ctx context.Context, orgId string, connectorId string, params *DivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPutParams, body DivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPutJSONRequestBody, reqEditors ...RequestEditorFn) (*DivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPutResponse, error) {
 	rsp, err := c.DivntTriggerOnboardingPutDataInventoryV1OrgsOrgIdOnboardingConnectorIdPut(ctx, orgId, connectorId, params, body, reqEditors...)
 	if err != nil {

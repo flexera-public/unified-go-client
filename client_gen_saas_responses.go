@@ -10,10 +10,14 @@ import (
 	"strings"
 )
 
+// SaasManagedApplicationEventIndexResponse contains the HTTP response and any decoded response body for SaasManagedApplicationEventIndex.
 type SaasManagedApplicationEventIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasManagedApplicationEvents
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasManagedApplicationEvents
 }
 
 // Status returns HTTPResponse.Status
@@ -40,10 +44,14 @@ func (r SaasManagedApplicationEventIndexResponse) ContentType() string {
 	return ""
 }
 
+// SaasManagedApplicationEventShowResponse contains the HTTP response and any decoded response body for SaasManagedApplicationEventShow.
 type SaasManagedApplicationEventShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasFlexeraFsmManagedapplicationevent
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasFlexeraFsmManagedapplicationevent
 }
 
 // Status returns HTTPResponse.Status
@@ -70,10 +78,14 @@ func (r SaasManagedApplicationEventShowResponse) ContentType() string {
 	return ""
 }
 
+// SaasManagedApplicationUserIndexResponse contains the HTTP response and any decoded response body for SaasManagedApplicationUserIndex.
 type SaasManagedApplicationUserIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasManagedApplicationUsers
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasManagedApplicationUsers
 }
 
 // Status returns HTTPResponse.Status
@@ -100,10 +112,14 @@ func (r SaasManagedApplicationUserIndexResponse) ContentType() string {
 	return ""
 }
 
+// SaasManagedApplicationUserShowResponse contains the HTTP response and any decoded response body for SaasManagedApplicationUserShow.
 type SaasManagedApplicationUserShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasFlexeraFsmManagedapplicationuser
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasFlexeraFsmManagedapplicationuser
 }
 
 // Status returns HTTPResponse.Status
@@ -130,10 +146,14 @@ func (r SaasManagedApplicationUserShowResponse) ContentType() string {
 	return ""
 }
 
+// SaasManagedApplicationUserIndexHistoryResponse contains the HTTP response and any decoded response body for SaasManagedApplicationUserIndexHistory.
 type SaasManagedApplicationUserIndexHistoryResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasMangedApplicationUserHistories
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasMangedApplicationUserHistories
 }
 
 // Status returns HTTPResponse.Status
@@ -160,10 +180,14 @@ func (r SaasManagedApplicationUserIndexHistoryResponse) ContentType() string {
 	return ""
 }
 
+// SaasApplicationUserActivityCountIndexActivityCountByRangesResponse contains the HTTP response and any decoded response body for SaasApplicationUserActivityCountIndexActivityCountByRanges.
 type SaasApplicationUserActivityCountIndexActivityCountByRangesResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasApplicationUserActivityCountByRanges
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasApplicationUserActivityCountByRanges
 }
 
 // Status returns HTTPResponse.Status
@@ -190,10 +214,14 @@ func (r SaasApplicationUserActivityCountIndexActivityCountByRangesResponse) Cont
 	return ""
 }
 
+// SaasCustomerGroupTypeIndexResponse contains the HTTP response and any decoded response body for SaasCustomerGroupTypeIndex.
 type SaasCustomerGroupTypeIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasCustomerGroupTypes
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasCustomerGroupTypes
 }
 
 // Status returns HTTPResponse.Status
@@ -220,10 +248,14 @@ func (r SaasCustomerGroupTypeIndexResponse) ContentType() string {
 	return ""
 }
 
+// SaasCustomerGroupTypeShowResponse contains the HTTP response and any decoded response body for SaasCustomerGroupTypeShow.
 type SaasCustomerGroupTypeShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasApplicationVndFlexeraFsmCustomerGroupType
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasApplicationVndFlexeraFsmCustomerGroupType
 }
 
 // Status returns HTTPResponse.Status
@@ -250,10 +282,14 @@ func (r SaasCustomerGroupTypeShowResponse) ContentType() string {
 	return ""
 }
 
+// SaasCustomerGroupTypeSummaryResponse contains the HTTP response and any decoded response body for SaasCustomerGroupTypeSummary.
 type SaasCustomerGroupTypeSummaryResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasCustomerGroupSummaries
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasCustomerGroupSummaries
 }
 
 // Status returns HTTPResponse.Status
@@ -280,10 +316,14 @@ func (r SaasCustomerGroupTypeSummaryResponse) ContentType() string {
 	return ""
 }
 
+// SaasCustomerGroupIndexResponse contains the HTTP response and any decoded response body for SaasCustomerGroupIndex.
 type SaasCustomerGroupIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasCustomerGroups
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasCustomerGroups
 }
 
 // Status returns HTTPResponse.Status
@@ -310,10 +350,14 @@ func (r SaasCustomerGroupIndexResponse) ContentType() string {
 	return ""
 }
 
+// SaasCustomerGroupShowResponse contains the HTTP response and any decoded response body for SaasCustomerGroupShow.
 type SaasCustomerGroupShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasApplicationVndFlexeraFsmCustomerGroup
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasApplicationVndFlexeraFsmCustomerGroup
 }
 
 // Status returns HTTPResponse.Status
@@ -340,10 +384,14 @@ func (r SaasCustomerGroupShowResponse) ContentType() string {
 	return ""
 }
 
+// SaasDiscoveredApplicationUsageResponse contains the HTTP response and any decoded response body for SaasDiscoveredApplicationUsage.
 type SaasDiscoveredApplicationUsageResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasDiscoveredAppUsageResults
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasDiscoveredAppUsageResults
 }
 
 // Status returns HTTPResponse.Status
@@ -370,10 +418,14 @@ func (r SaasDiscoveredApplicationUsageResponse) ContentType() string {
 	return ""
 }
 
+// SaasImportJobIndexResponse contains the HTTP response and any decoded response body for SaasImportJobIndex.
 type SaasImportJobIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasImportJobList
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasImportJobList
 }
 
 // Status returns HTTPResponse.Status
@@ -400,8 +452,11 @@ func (r SaasImportJobIndexResponse) ContentType() string {
 	return ""
 }
 
+// SaasImportJobCreateManagedAppImportJobResponse contains the HTTP response and any decoded response body for SaasImportJobCreateManagedAppImportJob.
 type SaasImportJobCreateManagedAppImportJobResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -429,10 +484,14 @@ func (r SaasImportJobCreateManagedAppImportJobResponse) ContentType() string {
 	return ""
 }
 
+// SaasImportJobShowResponse contains the HTTP response and any decoded response body for SaasImportJobShow.
 type SaasImportJobShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasFlexeraFsmImportjob
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasFlexeraFsmImportjob
 }
 
 // Status returns HTTPResponse.Status
@@ -459,10 +518,14 @@ func (r SaasImportJobShowResponse) ContentType() string {
 	return ""
 }
 
+// SaasLicenseIndexResponse contains the HTTP response and any decoded response body for SaasLicenseIndex.
 type SaasLicenseIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasDenormalizedLicenseAgreements
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasDenormalizedLicenseAgreements
 }
 
 // Status returns HTTPResponse.Status
@@ -489,10 +552,14 @@ func (r SaasLicenseIndexResponse) ContentType() string {
 	return ""
 }
 
+// SaasLicenseCreateResponse contains the HTTP response and any decoded response body for SaasLicenseCreate.
 type SaasLicenseCreateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasLicenseAgreement
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasLicenseAgreement
 }
 
 // Status returns HTTPResponse.Status
@@ -519,8 +586,11 @@ func (r SaasLicenseCreateResponse) ContentType() string {
 	return ""
 }
 
+// SaasLicenseDeleteResponse contains the HTTP response and any decoded response body for SaasLicenseDelete.
 type SaasLicenseDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -548,10 +618,14 @@ func (r SaasLicenseDeleteResponse) ContentType() string {
 	return ""
 }
 
+// SaasLicenseShowResponse contains the HTTP response and any decoded response body for SaasLicenseShow.
 type SaasLicenseShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasFlexeraFsmDenormalizedlicenseagreement
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasFlexeraFsmDenormalizedlicenseagreement
 }
 
 // Status returns HTTPResponse.Status
@@ -578,8 +652,11 @@ func (r SaasLicenseShowResponse) ContentType() string {
 	return ""
 }
 
+// SaasLicenseUpdateResponse contains the HTTP response and any decoded response body for SaasLicenseUpdate.
 type SaasLicenseUpdateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -607,10 +684,14 @@ func (r SaasLicenseUpdateResponse) ContentType() string {
 	return ""
 }
 
+// SaasLicenseFeeIndexResponse contains the HTTP response and any decoded response body for SaasLicenseFeeIndex.
 type SaasLicenseFeeIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasLicenseAgreementMiscFees
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasLicenseAgreementMiscFees
 }
 
 // Status returns HTTPResponse.Status
@@ -637,10 +718,14 @@ func (r SaasLicenseFeeIndexResponse) ContentType() string {
 	return ""
 }
 
+// SaasLicenseFeeCreateResponse contains the HTTP response and any decoded response body for SaasLicenseFeeCreate.
 type SaasLicenseFeeCreateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasFlexeraFsmLicenseagreementmiscfee
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasFlexeraFsmLicenseagreementmiscfee
 }
 
 // Status returns HTTPResponse.Status
@@ -667,8 +752,11 @@ func (r SaasLicenseFeeCreateResponse) ContentType() string {
 	return ""
 }
 
+// SaasLicenseFeeDeleteResponse contains the HTTP response and any decoded response body for SaasLicenseFeeDelete.
 type SaasLicenseFeeDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -696,10 +784,14 @@ func (r SaasLicenseFeeDeleteResponse) ContentType() string {
 	return ""
 }
 
+// SaasLicenseFeeShowResponse contains the HTTP response and any decoded response body for SaasLicenseFeeShow.
 type SaasLicenseFeeShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasFlexeraFsmLicenseagreementmiscfee
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasFlexeraFsmLicenseagreementmiscfee
 }
 
 // Status returns HTTPResponse.Status
@@ -726,8 +818,11 @@ func (r SaasLicenseFeeShowResponse) ContentType() string {
 	return ""
 }
 
+// SaasLicenseFeeUpdateResponse contains the HTTP response and any decoded response body for SaasLicenseFeeUpdate.
 type SaasLicenseFeeUpdateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -755,10 +850,14 @@ func (r SaasLicenseFeeUpdateResponse) ContentType() string {
 	return ""
 }
 
+// SaasLicenseNoteIndexResponse contains the HTTP response and any decoded response body for SaasLicenseNoteIndex.
 type SaasLicenseNoteIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *[]SaasFlexeraFsmNote
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *[]SaasFlexeraFsmNote
 }
 
 // Status returns HTTPResponse.Status
@@ -785,8 +884,11 @@ func (r SaasLicenseNoteIndexResponse) ContentType() string {
 	return ""
 }
 
+// SaasLicenseNoteCreateResponse contains the HTTP response and any decoded response body for SaasLicenseNoteCreate.
 type SaasLicenseNoteCreateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -814,8 +916,11 @@ func (r SaasLicenseNoteCreateResponse) ContentType() string {
 	return ""
 }
 
+// SaasLicenseNoteDeleteResponse contains the HTTP response and any decoded response body for SaasLicenseNoteDelete.
 type SaasLicenseNoteDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -843,10 +948,14 @@ func (r SaasLicenseNoteDeleteResponse) ContentType() string {
 	return ""
 }
 
+// SaasLicenseNoteShowResponse contains the HTTP response and any decoded response body for SaasLicenseNoteShow.
 type SaasLicenseNoteShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasFlexeraFsmNote
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasFlexeraFsmNote
 }
 
 // Status returns HTTPResponse.Status
@@ -873,8 +982,11 @@ func (r SaasLicenseNoteShowResponse) ContentType() string {
 	return ""
 }
 
+// SaasLicenseNoteUpdateResponse contains the HTTP response and any decoded response body for SaasLicenseNoteUpdate.
 type SaasLicenseNoteUpdateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -902,10 +1014,14 @@ func (r SaasLicenseNoteUpdateResponse) ContentType() string {
 	return ""
 }
 
+// SaasLicenseTermIndexResponse contains the HTTP response and any decoded response body for SaasLicenseTermIndex.
 type SaasLicenseTermIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasLicenseTerms
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasLicenseTerms
 }
 
 // Status returns HTTPResponse.Status
@@ -932,10 +1048,14 @@ func (r SaasLicenseTermIndexResponse) ContentType() string {
 	return ""
 }
 
+// SaasLicenseTermCreateResponse contains the HTTP response and any decoded response body for SaasLicenseTermCreate.
 type SaasLicenseTermCreateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasFlexeraFsmLicenseterm
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasFlexeraFsmLicenseterm
 }
 
 // Status returns HTTPResponse.Status
@@ -962,8 +1082,11 @@ func (r SaasLicenseTermCreateResponse) ContentType() string {
 	return ""
 }
 
+// SaasLicenseTermDeleteResponse contains the HTTP response and any decoded response body for SaasLicenseTermDelete.
 type SaasLicenseTermDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -991,10 +1114,14 @@ func (r SaasLicenseTermDeleteResponse) ContentType() string {
 	return ""
 }
 
+// SaasLicenseTermShowResponse contains the HTTP response and any decoded response body for SaasLicenseTermShow.
 type SaasLicenseTermShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasFlexeraFsmLicenseterm
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasFlexeraFsmLicenseterm
 }
 
 // Status returns HTTPResponse.Status
@@ -1021,8 +1148,11 @@ func (r SaasLicenseTermShowResponse) ContentType() string {
 	return ""
 }
 
+// SaasLicenseTermUpdateResponse contains the HTTP response and any decoded response body for SaasLicenseTermUpdate.
 type SaasLicenseTermUpdateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1050,10 +1180,14 @@ func (r SaasLicenseTermUpdateResponse) ContentType() string {
 	return ""
 }
 
+// SaasLicensePurchaseIndexResponse contains the HTTP response and any decoded response body for SaasLicensePurchaseIndex.
 type SaasLicensePurchaseIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *[]SaasFlexeraFsmPurchase
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *[]SaasFlexeraFsmPurchase
 }
 
 // Status returns HTTPResponse.Status
@@ -1080,10 +1214,14 @@ func (r SaasLicensePurchaseIndexResponse) ContentType() string {
 	return ""
 }
 
+// SaasLicensePurchaseCreateResponse contains the HTTP response and any decoded response body for SaasLicensePurchaseCreate.
 type SaasLicensePurchaseCreateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasFlexeraFsmPurchase
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasFlexeraFsmPurchase
 }
 
 // Status returns HTTPResponse.Status
@@ -1110,8 +1248,11 @@ func (r SaasLicensePurchaseCreateResponse) ContentType() string {
 	return ""
 }
 
+// SaasLicensePurchaseDeleteResponse contains the HTTP response and any decoded response body for SaasLicensePurchaseDelete.
 type SaasLicensePurchaseDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1139,10 +1280,14 @@ func (r SaasLicensePurchaseDeleteResponse) ContentType() string {
 	return ""
 }
 
+// SaasLicensePurchaseShowResponse contains the HTTP response and any decoded response body for SaasLicensePurchaseShow.
 type SaasLicensePurchaseShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasFlexeraFsmPurchase
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasFlexeraFsmPurchase
 }
 
 // Status returns HTTPResponse.Status
@@ -1169,8 +1314,11 @@ func (r SaasLicensePurchaseShowResponse) ContentType() string {
 	return ""
 }
 
+// SaasLicensePurchaseUpdateResponse contains the HTTP response and any decoded response body for SaasLicensePurchaseUpdate.
 type SaasLicensePurchaseUpdateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1198,10 +1346,14 @@ func (r SaasLicensePurchaseUpdateResponse) ContentType() string {
 	return ""
 }
 
+// SaasLicenseAllocationIndexResponse contains the HTTP response and any decoded response body for SaasLicenseAllocationIndex.
 type SaasLicenseAllocationIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasAllocationRule
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasAllocationRule
 }
 
 // Status returns HTTPResponse.Status
@@ -1228,10 +1380,14 @@ func (r SaasLicenseAllocationIndexResponse) ContentType() string {
 	return ""
 }
 
+// SaasLicenseAllocationCreateResponse contains the HTTP response and any decoded response body for SaasLicenseAllocationCreate.
 type SaasLicenseAllocationCreateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasAllocationRule
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasAllocationRule
 }
 
 // Status returns HTTPResponse.Status
@@ -1258,8 +1414,11 @@ func (r SaasLicenseAllocationCreateResponse) ContentType() string {
 	return ""
 }
 
+// SaasLicenseAllocationDeleteResponse contains the HTTP response and any decoded response body for SaasLicenseAllocationDelete.
 type SaasLicenseAllocationDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1287,10 +1446,14 @@ func (r SaasLicenseAllocationDeleteResponse) ContentType() string {
 	return ""
 }
 
+// SaasLicenseAllocationUpdateResponse contains the HTTP response and any decoded response body for SaasLicenseAllocationUpdate.
 type SaasLicenseAllocationUpdateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasAllocationRule
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasAllocationRule
 }
 
 // Status returns HTTPResponse.Status
@@ -1317,10 +1480,14 @@ func (r SaasLicenseAllocationUpdateResponse) ContentType() string {
 	return ""
 }
 
+// SaasManagedApplicationIndexResponse contains the HTTP response and any decoded response body for SaasManagedApplicationIndex.
 type SaasManagedApplicationIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasManagedApplications
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasManagedApplications
 }
 
 // Status returns HTTPResponse.Status
@@ -1347,8 +1514,11 @@ func (r SaasManagedApplicationIndexResponse) ContentType() string {
 	return ""
 }
 
+// SaasManagedApplicationDeleteResponse contains the HTTP response and any decoded response body for SaasManagedApplicationDelete.
 type SaasManagedApplicationDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1376,10 +1546,14 @@ func (r SaasManagedApplicationDeleteResponse) ContentType() string {
 	return ""
 }
 
+// SaasManagedApplicationShowResponse contains the HTTP response and any decoded response body for SaasManagedApplicationShow.
 type SaasManagedApplicationShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasFlexeraFsmManagedapplication
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasFlexeraFsmManagedapplication
 }
 
 // Status returns HTTPResponse.Status
@@ -1406,8 +1580,11 @@ func (r SaasManagedApplicationShowResponse) ContentType() string {
 	return ""
 }
 
+// SaasManagedApplicationUpdateResponse contains the HTTP response and any decoded response body for SaasManagedApplicationUpdate.
 type SaasManagedApplicationUpdateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1435,10 +1612,14 @@ func (r SaasManagedApplicationUpdateResponse) ContentType() string {
 	return ""
 }
 
+// SaasManagedApplicationIndexEventsResponse contains the HTTP response and any decoded response body for SaasManagedApplicationIndexEvents.
 type SaasManagedApplicationIndexEventsResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasManagedApplicationEvents
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasManagedApplicationEvents
 }
 
 // Status returns HTTPResponse.Status
@@ -1465,10 +1646,14 @@ func (r SaasManagedApplicationIndexEventsResponse) ContentType() string {
 	return ""
 }
 
+// SaasManagedApplicationIndexUsersResponse contains the HTTP response and any decoded response body for SaasManagedApplicationIndexUsers.
 type SaasManagedApplicationIndexUsersResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasManagedApplicationUsers
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasManagedApplicationUsers
 }
 
 // Status returns HTTPResponse.Status
@@ -1495,10 +1680,14 @@ func (r SaasManagedApplicationIndexUsersResponse) ContentType() string {
 	return ""
 }
 
+// SaasObjectDefinitionIndexResponse contains the HTTP response and any decoded response body for SaasObjectDefinitionIndex.
 type SaasObjectDefinitionIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasObjectDefinitions
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasObjectDefinitions
 }
 
 // Status returns HTTPResponse.Status
@@ -1525,10 +1714,14 @@ func (r SaasObjectDefinitionIndexResponse) ContentType() string {
 	return ""
 }
 
+// SaasObjectDefinitionShowResponse contains the HTTP response and any decoded response body for SaasObjectDefinitionShow.
 type SaasObjectDefinitionShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasFlexeraFsmObjectdefinition
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasFlexeraFsmObjectdefinition
 }
 
 // Status returns HTTPResponse.Status
@@ -1555,10 +1748,14 @@ func (r SaasObjectDefinitionShowResponse) ContentType() string {
 	return ""
 }
 
+// SaasSaaSDataIndexResponse contains the HTTP response and any decoded response body for SaasSaaSDataIndex.
 type SaasSaaSDataIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasSaasDataList
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasSaasDataList
 }
 
 // Status returns HTTPResponse.Status
@@ -1585,8 +1782,11 @@ func (r SaasSaaSDataIndexResponse) ContentType() string {
 	return ""
 }
 
+// SaasSaaSDataCreateResponse contains the HTTP response and any decoded response body for SaasSaaSDataCreate.
 type SaasSaaSDataCreateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1614,10 +1814,14 @@ func (r SaasSaaSDataCreateResponse) ContentType() string {
 	return ""
 }
 
+// SaasSaaSDataShowResponse contains the HTTP response and any decoded response body for SaasSaaSDataShow.
 type SaasSaaSDataShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasFlexeraFsmFiledata
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasFlexeraFsmFiledata
 }
 
 // Status returns HTTPResponse.Status
@@ -1644,8 +1848,11 @@ func (r SaasSaaSDataShowResponse) ContentType() string {
 	return ""
 }
 
+// SaasSaaSDataUploadResponse contains the HTTP response and any decoded response body for SaasSaaSDataUpload.
 type SaasSaaSDataUploadResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1673,10 +1880,14 @@ func (r SaasSaaSDataUploadResponse) ContentType() string {
 	return ""
 }
 
+// SaasMetricQueryEventCountsByTypeResponse contains the HTTP response and any decoded response body for SaasMetricQueryEventCountsByType.
 type SaasMetricQueryEventCountsByTypeResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasEventsOverTimeResult
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasEventsOverTimeResult
 }
 
 // Status returns HTTPResponse.Status
@@ -1703,10 +1914,14 @@ func (r SaasMetricQueryEventCountsByTypeResponse) ContentType() string {
 	return ""
 }
 
+// SaasMetricQueryTotalEventCountsResponse contains the HTTP response and any decoded response body for SaasMetricQueryTotalEventCounts.
 type SaasMetricQueryTotalEventCountsResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasTotalEventCountsResult
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasTotalEventCountsResult
 }
 
 // Status returns HTTPResponse.Status
@@ -1733,10 +1948,14 @@ func (r SaasMetricQueryTotalEventCountsResponse) ContentType() string {
 	return ""
 }
 
+// SaasMetricQueryUserCountsByEventsPerformedResponse contains the HTTP response and any decoded response body for SaasMetricQueryUserCountsByEventsPerformed.
 type SaasMetricQueryUserCountsByEventsPerformedResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasUserCountsByEventsPerformedResult
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasUserCountsByEventsPerformedResult
 }
 
 // Status returns HTTPResponse.Status
@@ -1763,10 +1982,14 @@ func (r SaasMetricQueryUserCountsByEventsPerformedResponse) ContentType() string
 	return ""
 }
 
+// SaasMetricQueryQueryResponse contains the HTTP response and any decoded response body for SaasMetricQueryQuery.
 type SaasMetricQueryQueryResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasMetricQueryResultCollection
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasMetricQueryResultCollection
 }
 
 // Status returns HTTPResponse.Status
@@ -1793,10 +2016,14 @@ func (r SaasMetricQueryQueryResponse) ContentType() string {
 	return ""
 }
 
+// SaasUsageGroupIndexResponse contains the HTTP response and any decoded response body for SaasUsageGroupIndex.
 type SaasUsageGroupIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasSaaSUsageGroups
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasSaaSUsageGroups
 }
 
 // Status returns HTTPResponse.Status
@@ -1823,10 +2050,14 @@ func (r SaasUsageGroupIndexResponse) ContentType() string {
 	return ""
 }
 
+// SaasUsageGroupCreateResponse contains the HTTP response and any decoded response body for SaasUsageGroupCreate.
 type SaasUsageGroupCreateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasSaaSUsageGroup
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasSaaSUsageGroup
 }
 
 // Status returns HTTPResponse.Status
@@ -1853,8 +2084,11 @@ func (r SaasUsageGroupCreateResponse) ContentType() string {
 	return ""
 }
 
+// SaasUsageGroupDeleteResponse contains the HTTP response and any decoded response body for SaasUsageGroupDelete.
 type SaasUsageGroupDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1882,10 +2116,14 @@ func (r SaasUsageGroupDeleteResponse) ContentType() string {
 	return ""
 }
 
+// SaasUsageGroupShowResponse contains the HTTP response and any decoded response body for SaasUsageGroupShow.
 type SaasUsageGroupShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasSaaSUsageGroup
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasSaaSUsageGroup
 }
 
 // Status returns HTTPResponse.Status
@@ -1912,8 +2150,11 @@ func (r SaasUsageGroupShowResponse) ContentType() string {
 	return ""
 }
 
+// SaasUsageGroupUpdateResponse contains the HTTP response and any decoded response body for SaasUsageGroupUpdate.
 type SaasUsageGroupUpdateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -1941,10 +2182,14 @@ func (r SaasUsageGroupUpdateResponse) ContentType() string {
 	return ""
 }
 
+// SaasUsageGroupCreateCostResponse contains the HTTP response and any decoded response body for SaasUsageGroupCreateCost.
 type SaasUsageGroupCreateCostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasSaaSUsageCost
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasSaaSUsageCost
 }
 
 // Status returns HTTPResponse.Status
@@ -1971,8 +2216,11 @@ func (r SaasUsageGroupCreateCostResponse) ContentType() string {
 	return ""
 }
 
+// SaasUsageGroupDeleteCostResponse contains the HTTP response and any decoded response body for SaasUsageGroupDeleteCost.
 type SaasUsageGroupDeleteCostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -2000,10 +2248,14 @@ func (r SaasUsageGroupDeleteCostResponse) ContentType() string {
 	return ""
 }
 
+// SaasUsageGroupShowCostResponse contains the HTTP response and any decoded response body for SaasUsageGroupShowCost.
 type SaasUsageGroupShowCostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasSaaSUsageCost
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasSaaSUsageCost
 }
 
 // Status returns HTTPResponse.Status
@@ -2030,8 +2282,11 @@ func (r SaasUsageGroupShowCostResponse) ContentType() string {
 	return ""
 }
 
+// SaasUsageGroupUpdateCostResponse contains the HTTP response and any decoded response body for SaasUsageGroupUpdateCost.
 type SaasUsageGroupUpdateCostResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -2059,10 +2314,14 @@ func (r SaasUsageGroupUpdateCostResponse) ContentType() string {
 	return ""
 }
 
+// SaasUsageMessageQueryIndexResponse contains the HTTP response and any decoded response body for SaasUsageMessageQueryIndex.
 type SaasUsageMessageQueryIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *SaasUsageMessageResults
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *SaasUsageMessageResults
 }
 
 // Status returns HTTPResponse.Status
@@ -2090,6 +2349,12 @@ func (r SaasUsageMessageQueryIndexResponse) ContentType() string {
 }
 
 // SaasManagedApplicationEventIndexWithResponse request returning *SaasManagedApplicationEventIndexResponse
+//
+// # SaasManagedApplicationEventIndexWithResponse List managed application events
+//
+// OpenAPI documentation:
+//
+// Retrieves a collection of managed application events.
 func (c *ClientWithResponses) SaasManagedApplicationEventIndexWithResponse(ctx context.Context, orgId int, params *SaasManagedApplicationEventIndexParams, reqEditors ...RequestEditorFn) (*SaasManagedApplicationEventIndexResponse, error) {
 	rsp, err := c.SaasManagedApplicationEventIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -2099,6 +2364,12 @@ func (c *ClientWithResponses) SaasManagedApplicationEventIndexWithResponse(ctx c
 }
 
 // SaasManagedApplicationEventShowWithResponse request returning *SaasManagedApplicationEventShowResponse
+//
+// # SaasManagedApplicationEventShowWithResponse Show managed application event
+//
+// OpenAPI documentation:
+//
+// Retrieves a managed application event identified by Id
 func (c *ClientWithResponses) SaasManagedApplicationEventShowWithResponse(ctx context.Context, orgId int, eventId string, reqEditors ...RequestEditorFn) (*SaasManagedApplicationEventShowResponse, error) {
 	rsp, err := c.SaasManagedApplicationEventShow(ctx, orgId, eventId, reqEditors...)
 	if err != nil {
@@ -2108,6 +2379,12 @@ func (c *ClientWithResponses) SaasManagedApplicationEventShowWithResponse(ctx co
 }
 
 // SaasManagedApplicationUserIndexWithResponse request returning *SaasManagedApplicationUserIndexResponse
+//
+// # SaasManagedApplicationUserIndexWithResponse List managed application users
+//
+// OpenAPI documentation:
+//
+// Retrieves a collection of managed application users.
 func (c *ClientWithResponses) SaasManagedApplicationUserIndexWithResponse(ctx context.Context, orgId int, params *SaasManagedApplicationUserIndexParams, reqEditors ...RequestEditorFn) (*SaasManagedApplicationUserIndexResponse, error) {
 	rsp, err := c.SaasManagedApplicationUserIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -2117,6 +2394,12 @@ func (c *ClientWithResponses) SaasManagedApplicationUserIndexWithResponse(ctx co
 }
 
 // SaasManagedApplicationUserShowWithResponse request returning *SaasManagedApplicationUserShowResponse
+//
+// # SaasManagedApplicationUserShowWithResponse Show managed application user
+//
+// OpenAPI documentation:
+//
+// Retrieves a managed application user identified by user ID.
 func (c *ClientWithResponses) SaasManagedApplicationUserShowWithResponse(ctx context.Context, orgId int, userId string, params *SaasManagedApplicationUserShowParams, reqEditors ...RequestEditorFn) (*SaasManagedApplicationUserShowResponse, error) {
 	rsp, err := c.SaasManagedApplicationUserShow(ctx, orgId, userId, params, reqEditors...)
 	if err != nil {
@@ -2126,6 +2409,12 @@ func (c *ClientWithResponses) SaasManagedApplicationUserShowWithResponse(ctx con
 }
 
 // SaasManagedApplicationUserIndexHistoryWithResponse request returning *SaasManagedApplicationUserIndexHistoryResponse
+//
+// # SaasManagedApplicationUserIndexHistoryWithResponse List user's history
+//
+// OpenAPI documentation:
+//
+// Retrieves a managed application user's history identified by user ID.
 func (c *ClientWithResponses) SaasManagedApplicationUserIndexHistoryWithResponse(ctx context.Context, orgId int, userId string, reqEditors ...RequestEditorFn) (*SaasManagedApplicationUserIndexHistoryResponse, error) {
 	rsp, err := c.SaasManagedApplicationUserIndexHistory(ctx, orgId, userId, reqEditors...)
 	if err != nil {
@@ -2135,6 +2424,16 @@ func (c *ClientWithResponses) SaasManagedApplicationUserIndexHistoryWithResponse
 }
 
 // SaasApplicationUserActivityCountIndexActivityCountByRangesWithBodyWithResponse request with arbitrary body returning *SaasApplicationUserActivityCountIndexActivityCountByRangesResponse
+//
+// # SaasApplicationUserActivityCountIndexActivityCountByRangesWithBodyWithResponse List activity counts of the user
+//
+// OpenAPI documentation:
+//
+// Retrieves the activity counts of the user for all the ranges. Possible ranges are:
+//
+//	fifteen(0-15), thirty(16-30), fortyfive(31-45), sixty(46-60), ninety(61-90), onetwenty(91-120), onetwentyplus(121+)
+//
+//	The activity count is calculated by number of days past the current date.
 func (c *ClientWithResponses) SaasApplicationUserActivityCountIndexActivityCountByRangesWithBodyWithResponse(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SaasApplicationUserActivityCountIndexActivityCountByRangesResponse, error) {
 	rsp, err := c.SaasApplicationUserActivityCountIndexActivityCountByRangesWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2143,6 +2442,15 @@ func (c *ClientWithResponses) SaasApplicationUserActivityCountIndexActivityCount
 	return ParseSaasApplicationUserActivityCountIndexActivityCountByRangesResponse(rsp)
 }
 
+// SaasApplicationUserActivityCountIndexActivityCountByRangesWithResponse List activity counts of the user
+//
+// OpenAPI documentation:
+//
+// Retrieves the activity counts of the user for all the ranges. Possible ranges are:
+//
+//	fifteen(0-15), thirty(16-30), fortyfive(31-45), sixty(46-60), ninety(61-90), onetwenty(91-120), onetwentyplus(121+)
+//
+//	The activity count is calculated by number of days past the current date.
 func (c *ClientWithResponses) SaasApplicationUserActivityCountIndexActivityCountByRangesWithResponse(ctx context.Context, orgId int, body SaasApplicationUserActivityCountIndexActivityCountByRangesJSONRequestBody, reqEditors ...RequestEditorFn) (*SaasApplicationUserActivityCountIndexActivityCountByRangesResponse, error) {
 	rsp, err := c.SaasApplicationUserActivityCountIndexActivityCountByRanges(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -2152,6 +2460,12 @@ func (c *ClientWithResponses) SaasApplicationUserActivityCountIndexActivityCount
 }
 
 // SaasCustomerGroupTypeIndexWithResponse request returning *SaasCustomerGroupTypeIndexResponse
+//
+// # SaasCustomerGroupTypeIndexWithResponse List customer group types
+//
+// OpenAPI documentation:
+//
+// Retrieves a collection of customer group types.
 func (c *ClientWithResponses) SaasCustomerGroupTypeIndexWithResponse(ctx context.Context, orgId int, params *SaasCustomerGroupTypeIndexParams, reqEditors ...RequestEditorFn) (*SaasCustomerGroupTypeIndexResponse, error) {
 	rsp, err := c.SaasCustomerGroupTypeIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -2161,6 +2475,12 @@ func (c *ClientWithResponses) SaasCustomerGroupTypeIndexWithResponse(ctx context
 }
 
 // SaasCustomerGroupTypeShowWithResponse request returning *SaasCustomerGroupTypeShowResponse
+//
+// # SaasCustomerGroupTypeShowWithResponse Show customer group type
+//
+// OpenAPI documentation:
+//
+// Retrieves a customer group type identified by a type Id.
 func (c *ClientWithResponses) SaasCustomerGroupTypeShowWithResponse(ctx context.Context, orgId int, customerGroupTypeId string, reqEditors ...RequestEditorFn) (*SaasCustomerGroupTypeShowResponse, error) {
 	rsp, err := c.SaasCustomerGroupTypeShow(ctx, orgId, customerGroupTypeId, reqEditors...)
 	if err != nil {
@@ -2170,6 +2490,12 @@ func (c *ClientWithResponses) SaasCustomerGroupTypeShowWithResponse(ctx context.
 }
 
 // SaasCustomerGroupTypeSummaryWithResponse request returning *SaasCustomerGroupTypeSummaryResponse
+//
+// SaasCustomerGroupTypeSummaryWithResponse Retrieve summary of customer groups for a given group type.
+//
+// OpenAPI documentation:
+//
+// Retrieves user counts and total cost for all customer groups within a given group type.
 func (c *ClientWithResponses) SaasCustomerGroupTypeSummaryWithResponse(ctx context.Context, orgId int, customerGroupTypeId string, params *SaasCustomerGroupTypeSummaryParams, reqEditors ...RequestEditorFn) (*SaasCustomerGroupTypeSummaryResponse, error) {
 	rsp, err := c.SaasCustomerGroupTypeSummary(ctx, orgId, customerGroupTypeId, params, reqEditors...)
 	if err != nil {
@@ -2179,6 +2505,12 @@ func (c *ClientWithResponses) SaasCustomerGroupTypeSummaryWithResponse(ctx conte
 }
 
 // SaasCustomerGroupIndexWithResponse request returning *SaasCustomerGroupIndexResponse
+//
+// # SaasCustomerGroupIndexWithResponse List customer groups
+//
+// OpenAPI documentation:
+//
+// Retrieves a collection of customer groups.
 func (c *ClientWithResponses) SaasCustomerGroupIndexWithResponse(ctx context.Context, orgId int, params *SaasCustomerGroupIndexParams, reqEditors ...RequestEditorFn) (*SaasCustomerGroupIndexResponse, error) {
 	rsp, err := c.SaasCustomerGroupIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -2188,6 +2520,12 @@ func (c *ClientWithResponses) SaasCustomerGroupIndexWithResponse(ctx context.Con
 }
 
 // SaasCustomerGroupShowWithResponse request returning *SaasCustomerGroupShowResponse
+//
+// # SaasCustomerGroupShowWithResponse Show customer group
+//
+// OpenAPI documentation:
+//
+// Retrieves a customer group identified by a group id.
 func (c *ClientWithResponses) SaasCustomerGroupShowWithResponse(ctx context.Context, orgId int, customerGroupId string, reqEditors ...RequestEditorFn) (*SaasCustomerGroupShowResponse, error) {
 	rsp, err := c.SaasCustomerGroupShow(ctx, orgId, customerGroupId, reqEditors...)
 	if err != nil {
@@ -2197,6 +2535,12 @@ func (c *ClientWithResponses) SaasCustomerGroupShowWithResponse(ctx context.Cont
 }
 
 // SaasDiscoveredApplicationUsageWithResponse request returning *SaasDiscoveredApplicationUsageResponse
+//
+// SaasDiscoveredApplicationUsageWithResponse Retrieve summarized data around discovered application usage.
+//
+// OpenAPI documentation:
+//
+// Retrieve summarized data around discovered application usage.
 func (c *ClientWithResponses) SaasDiscoveredApplicationUsageWithResponse(ctx context.Context, orgId int, params *SaasDiscoveredApplicationUsageParams, reqEditors ...RequestEditorFn) (*SaasDiscoveredApplicationUsageResponse, error) {
 	rsp, err := c.SaasDiscoveredApplicationUsage(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -2206,6 +2550,12 @@ func (c *ClientWithResponses) SaasDiscoveredApplicationUsageWithResponse(ctx con
 }
 
 // SaasImportJobIndexWithResponse request returning *SaasImportJobIndexResponse
+//
+// # SaasImportJobIndexWithResponse List import jobs
+//
+// OpenAPI documentation:
+//
+// This endpoint retrieves a list of import jobs. The import jobs may be filtered or ordered by their status.
 func (c *ClientWithResponses) SaasImportJobIndexWithResponse(ctx context.Context, orgId int, params *SaasImportJobIndexParams, reqEditors ...RequestEditorFn) (*SaasImportJobIndexResponse, error) {
 	rsp, err := c.SaasImportJobIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -2215,6 +2565,12 @@ func (c *ClientWithResponses) SaasImportJobIndexWithResponse(ctx context.Context
 }
 
 // SaasImportJobCreateManagedAppImportJobWithBodyWithResponse request with arbitrary body returning *SaasImportJobCreateManagedAppImportJobResponse
+//
+// # SaasImportJobCreateManagedAppImportJobWithBodyWithResponse Create import job
+//
+// OpenAPI documentation:
+//
+// This resource creates an import job for loading data into the managed application. SaaS data objects must be first created before an import job can be submitted.
 func (c *ClientWithResponses) SaasImportJobCreateManagedAppImportJobWithBodyWithResponse(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SaasImportJobCreateManagedAppImportJobResponse, error) {
 	rsp, err := c.SaasImportJobCreateManagedAppImportJobWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2223,6 +2579,11 @@ func (c *ClientWithResponses) SaasImportJobCreateManagedAppImportJobWithBodyWith
 	return ParseSaasImportJobCreateManagedAppImportJobResponse(rsp)
 }
 
+// SaasImportJobCreateManagedAppImportJobWithResponse Create import job
+//
+// OpenAPI documentation:
+//
+// This resource creates an import job for loading data into the managed application. SaaS data objects must be first created before an import job can be submitted.
 func (c *ClientWithResponses) SaasImportJobCreateManagedAppImportJobWithResponse(ctx context.Context, orgId int, body SaasImportJobCreateManagedAppImportJobJSONRequestBody, reqEditors ...RequestEditorFn) (*SaasImportJobCreateManagedAppImportJobResponse, error) {
 	rsp, err := c.SaasImportJobCreateManagedAppImportJob(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -2232,6 +2593,12 @@ func (c *ClientWithResponses) SaasImportJobCreateManagedAppImportJobWithResponse
 }
 
 // SaasImportJobShowWithResponse request returning *SaasImportJobShowResponse
+//
+// # SaasImportJobShowWithResponse Show import job
+//
+// OpenAPI documentation:
+//
+// Retrieves import job identified by ID.
 func (c *ClientWithResponses) SaasImportJobShowWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*SaasImportJobShowResponse, error) {
 	rsp, err := c.SaasImportJobShow(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -2241,6 +2608,12 @@ func (c *ClientWithResponses) SaasImportJobShowWithResponse(ctx context.Context,
 }
 
 // SaasLicenseIndexWithResponse request returning *SaasLicenseIndexResponse
+//
+// # SaasLicenseIndexWithResponse List licenses
+//
+// OpenAPI documentation:
+//
+// Retrieves a collection of licenses.
 func (c *ClientWithResponses) SaasLicenseIndexWithResponse(ctx context.Context, orgId int, params *SaasLicenseIndexParams, reqEditors ...RequestEditorFn) (*SaasLicenseIndexResponse, error) {
 	rsp, err := c.SaasLicenseIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -2250,6 +2623,12 @@ func (c *ClientWithResponses) SaasLicenseIndexWithResponse(ctx context.Context, 
 }
 
 // SaasLicenseCreateWithBodyWithResponse request with arbitrary body returning *SaasLicenseCreateResponse
+//
+// # SaasLicenseCreateWithBodyWithResponse Create license
+//
+// OpenAPI documentation:
+//
+// Creates a license agreement.
 func (c *ClientWithResponses) SaasLicenseCreateWithBodyWithResponse(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SaasLicenseCreateResponse, error) {
 	rsp, err := c.SaasLicenseCreateWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2258,6 +2637,11 @@ func (c *ClientWithResponses) SaasLicenseCreateWithBodyWithResponse(ctx context.
 	return ParseSaasLicenseCreateResponse(rsp)
 }
 
+// SaasLicenseCreateWithResponse Create license
+//
+// OpenAPI documentation:
+//
+// Creates a license agreement.
 func (c *ClientWithResponses) SaasLicenseCreateWithResponse(ctx context.Context, orgId int, body SaasLicenseCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*SaasLicenseCreateResponse, error) {
 	rsp, err := c.SaasLicenseCreate(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -2267,6 +2651,12 @@ func (c *ClientWithResponses) SaasLicenseCreateWithResponse(ctx context.Context,
 }
 
 // SaasLicenseDeleteWithResponse request returning *SaasLicenseDeleteResponse
+//
+// # SaasLicenseDeleteWithResponse Delete license
+//
+// OpenAPI documentation:
+//
+// Deletes a license agreement.
 func (c *ClientWithResponses) SaasLicenseDeleteWithResponse(ctx context.Context, orgId int, licenseId string, reqEditors ...RequestEditorFn) (*SaasLicenseDeleteResponse, error) {
 	rsp, err := c.SaasLicenseDelete(ctx, orgId, licenseId, reqEditors...)
 	if err != nil {
@@ -2276,6 +2666,12 @@ func (c *ClientWithResponses) SaasLicenseDeleteWithResponse(ctx context.Context,
 }
 
 // SaasLicenseShowWithResponse request returning *SaasLicenseShowResponse
+//
+// # SaasLicenseShowWithResponse Show license
+//
+// OpenAPI documentation:
+//
+// Retrieves a license identified by ID.
 func (c *ClientWithResponses) SaasLicenseShowWithResponse(ctx context.Context, orgId int, licenseId string, reqEditors ...RequestEditorFn) (*SaasLicenseShowResponse, error) {
 	rsp, err := c.SaasLicenseShow(ctx, orgId, licenseId, reqEditors...)
 	if err != nil {
@@ -2285,6 +2681,12 @@ func (c *ClientWithResponses) SaasLicenseShowWithResponse(ctx context.Context, o
 }
 
 // SaasLicenseUpdateWithBodyWithResponse request with arbitrary body returning *SaasLicenseUpdateResponse
+//
+// # SaasLicenseUpdateWithBodyWithResponse Update license
+//
+// OpenAPI documentation:
+//
+// Updates a license agreement.
 func (c *ClientWithResponses) SaasLicenseUpdateWithBodyWithResponse(ctx context.Context, orgId int, licenseId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SaasLicenseUpdateResponse, error) {
 	rsp, err := c.SaasLicenseUpdateWithBody(ctx, orgId, licenseId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2293,6 +2695,11 @@ func (c *ClientWithResponses) SaasLicenseUpdateWithBodyWithResponse(ctx context.
 	return ParseSaasLicenseUpdateResponse(rsp)
 }
 
+// SaasLicenseUpdateWithResponse Update license
+//
+// OpenAPI documentation:
+//
+// Updates a license agreement.
 func (c *ClientWithResponses) SaasLicenseUpdateWithResponse(ctx context.Context, orgId int, licenseId string, body SaasLicenseUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*SaasLicenseUpdateResponse, error) {
 	rsp, err := c.SaasLicenseUpdate(ctx, orgId, licenseId, body, reqEditors...)
 	if err != nil {
@@ -2302,6 +2709,12 @@ func (c *ClientWithResponses) SaasLicenseUpdateWithResponse(ctx context.Context,
 }
 
 // SaasLicenseFeeIndexWithResponse request returning *SaasLicenseFeeIndexResponse
+//
+// # SaasLicenseFeeIndexWithResponse List license agreement fees
+//
+// OpenAPI documentation:
+//
+// Retrieves a collection of license agreement fees
 func (c *ClientWithResponses) SaasLicenseFeeIndexWithResponse(ctx context.Context, orgId int, licenseId string, params *SaasLicenseFeeIndexParams, reqEditors ...RequestEditorFn) (*SaasLicenseFeeIndexResponse, error) {
 	rsp, err := c.SaasLicenseFeeIndex(ctx, orgId, licenseId, params, reqEditors...)
 	if err != nil {
@@ -2311,6 +2724,12 @@ func (c *ClientWithResponses) SaasLicenseFeeIndexWithResponse(ctx context.Contex
 }
 
 // SaasLicenseFeeCreateWithBodyWithResponse request with arbitrary body returning *SaasLicenseFeeCreateResponse
+//
+// # SaasLicenseFeeCreateWithBodyWithResponse Create license agreement fee
+//
+// OpenAPI documentation:
+//
+// Creates a license fee associated with license agreement.
 func (c *ClientWithResponses) SaasLicenseFeeCreateWithBodyWithResponse(ctx context.Context, orgId int, licenseId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SaasLicenseFeeCreateResponse, error) {
 	rsp, err := c.SaasLicenseFeeCreateWithBody(ctx, orgId, licenseId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2319,6 +2738,11 @@ func (c *ClientWithResponses) SaasLicenseFeeCreateWithBodyWithResponse(ctx conte
 	return ParseSaasLicenseFeeCreateResponse(rsp)
 }
 
+// SaasLicenseFeeCreateWithResponse Create license agreement fee
+//
+// OpenAPI documentation:
+//
+// Creates a license fee associated with license agreement.
 func (c *ClientWithResponses) SaasLicenseFeeCreateWithResponse(ctx context.Context, orgId int, licenseId string, body SaasLicenseFeeCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*SaasLicenseFeeCreateResponse, error) {
 	rsp, err := c.SaasLicenseFeeCreate(ctx, orgId, licenseId, body, reqEditors...)
 	if err != nil {
@@ -2328,6 +2752,12 @@ func (c *ClientWithResponses) SaasLicenseFeeCreateWithResponse(ctx context.Conte
 }
 
 // SaasLicenseFeeDeleteWithResponse request returning *SaasLicenseFeeDeleteResponse
+//
+// # SaasLicenseFeeDeleteWithResponse Delete license agreement fee
+//
+// OpenAPI documentation:
+//
+// Deletes a license fee associated with license agreement.
 func (c *ClientWithResponses) SaasLicenseFeeDeleteWithResponse(ctx context.Context, orgId int, licenseId string, feeId string, reqEditors ...RequestEditorFn) (*SaasLicenseFeeDeleteResponse, error) {
 	rsp, err := c.SaasLicenseFeeDelete(ctx, orgId, licenseId, feeId, reqEditors...)
 	if err != nil {
@@ -2337,6 +2767,12 @@ func (c *ClientWithResponses) SaasLicenseFeeDeleteWithResponse(ctx context.Conte
 }
 
 // SaasLicenseFeeShowWithResponse request returning *SaasLicenseFeeShowResponse
+//
+// # SaasLicenseFeeShowWithResponse Show license agreement fees
+//
+// OpenAPI documentation:
+//
+// Retrieves a license agreement fee identified by ID
 func (c *ClientWithResponses) SaasLicenseFeeShowWithResponse(ctx context.Context, orgId int, licenseId string, feeId string, reqEditors ...RequestEditorFn) (*SaasLicenseFeeShowResponse, error) {
 	rsp, err := c.SaasLicenseFeeShow(ctx, orgId, licenseId, feeId, reqEditors...)
 	if err != nil {
@@ -2346,6 +2782,12 @@ func (c *ClientWithResponses) SaasLicenseFeeShowWithResponse(ctx context.Context
 }
 
 // SaasLicenseFeeUpdateWithBodyWithResponse request with arbitrary body returning *SaasLicenseFeeUpdateResponse
+//
+// # SaasLicenseFeeUpdateWithBodyWithResponse Update license agreement fee
+//
+// OpenAPI documentation:
+//
+// Updates a license fee associated with license agreement.
 func (c *ClientWithResponses) SaasLicenseFeeUpdateWithBodyWithResponse(ctx context.Context, orgId int, licenseId string, feeId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SaasLicenseFeeUpdateResponse, error) {
 	rsp, err := c.SaasLicenseFeeUpdateWithBody(ctx, orgId, licenseId, feeId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2354,6 +2796,11 @@ func (c *ClientWithResponses) SaasLicenseFeeUpdateWithBodyWithResponse(ctx conte
 	return ParseSaasLicenseFeeUpdateResponse(rsp)
 }
 
+// SaasLicenseFeeUpdateWithResponse Update license agreement fee
+//
+// OpenAPI documentation:
+//
+// Updates a license fee associated with license agreement.
 func (c *ClientWithResponses) SaasLicenseFeeUpdateWithResponse(ctx context.Context, orgId int, licenseId string, feeId string, body SaasLicenseFeeUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*SaasLicenseFeeUpdateResponse, error) {
 	rsp, err := c.SaasLicenseFeeUpdate(ctx, orgId, licenseId, feeId, body, reqEditors...)
 	if err != nil {
@@ -2363,6 +2810,12 @@ func (c *ClientWithResponses) SaasLicenseFeeUpdateWithResponse(ctx context.Conte
 }
 
 // SaasLicenseNoteIndexWithResponse request returning *SaasLicenseNoteIndexResponse
+//
+// # SaasLicenseNoteIndexWithResponse List notes
+//
+// OpenAPI documentation:
+//
+// Retrieves list of notes.
 func (c *ClientWithResponses) SaasLicenseNoteIndexWithResponse(ctx context.Context, orgId int, licenseId string, params *SaasLicenseNoteIndexParams, reqEditors ...RequestEditorFn) (*SaasLicenseNoteIndexResponse, error) {
 	rsp, err := c.SaasLicenseNoteIndex(ctx, orgId, licenseId, params, reqEditors...)
 	if err != nil {
@@ -2372,6 +2825,12 @@ func (c *ClientWithResponses) SaasLicenseNoteIndexWithResponse(ctx context.Conte
 }
 
 // SaasLicenseNoteCreateWithBodyWithResponse request with arbitrary body returning *SaasLicenseNoteCreateResponse
+//
+// # SaasLicenseNoteCreateWithBodyWithResponse Create note
+//
+// OpenAPI documentation:
+//
+// Creates a note associated to license.
 func (c *ClientWithResponses) SaasLicenseNoteCreateWithBodyWithResponse(ctx context.Context, orgId int, licenseId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SaasLicenseNoteCreateResponse, error) {
 	rsp, err := c.SaasLicenseNoteCreateWithBody(ctx, orgId, licenseId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2380,6 +2839,11 @@ func (c *ClientWithResponses) SaasLicenseNoteCreateWithBodyWithResponse(ctx cont
 	return ParseSaasLicenseNoteCreateResponse(rsp)
 }
 
+// SaasLicenseNoteCreateWithResponse Create note
+//
+// OpenAPI documentation:
+//
+// Creates a note associated to license.
 func (c *ClientWithResponses) SaasLicenseNoteCreateWithResponse(ctx context.Context, orgId int, licenseId string, body SaasLicenseNoteCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*SaasLicenseNoteCreateResponse, error) {
 	rsp, err := c.SaasLicenseNoteCreate(ctx, orgId, licenseId, body, reqEditors...)
 	if err != nil {
@@ -2389,6 +2853,12 @@ func (c *ClientWithResponses) SaasLicenseNoteCreateWithResponse(ctx context.Cont
 }
 
 // SaasLicenseNoteDeleteWithResponse request returning *SaasLicenseNoteDeleteResponse
+//
+// # SaasLicenseNoteDeleteWithResponse Delete note
+//
+// OpenAPI documentation:
+//
+// Deletes a note associated to resource.
 func (c *ClientWithResponses) SaasLicenseNoteDeleteWithResponse(ctx context.Context, orgId int, licenseId string, id string, reqEditors ...RequestEditorFn) (*SaasLicenseNoteDeleteResponse, error) {
 	rsp, err := c.SaasLicenseNoteDelete(ctx, orgId, licenseId, id, reqEditors...)
 	if err != nil {
@@ -2398,6 +2868,12 @@ func (c *ClientWithResponses) SaasLicenseNoteDeleteWithResponse(ctx context.Cont
 }
 
 // SaasLicenseNoteShowWithResponse request returning *SaasLicenseNoteShowResponse
+//
+// # SaasLicenseNoteShowWithResponse Show note
+//
+// OpenAPI documentation:
+//
+// Retrieves a notes for given identifier.
 func (c *ClientWithResponses) SaasLicenseNoteShowWithResponse(ctx context.Context, orgId int, licenseId string, id string, reqEditors ...RequestEditorFn) (*SaasLicenseNoteShowResponse, error) {
 	rsp, err := c.SaasLicenseNoteShow(ctx, orgId, licenseId, id, reqEditors...)
 	if err != nil {
@@ -2407,6 +2883,12 @@ func (c *ClientWithResponses) SaasLicenseNoteShowWithResponse(ctx context.Contex
 }
 
 // SaasLicenseNoteUpdateWithBodyWithResponse request with arbitrary body returning *SaasLicenseNoteUpdateResponse
+//
+// # SaasLicenseNoteUpdateWithBodyWithResponse Update note
+//
+// OpenAPI documentation:
+//
+// Update the details of a note associated to resource.
 func (c *ClientWithResponses) SaasLicenseNoteUpdateWithBodyWithResponse(ctx context.Context, orgId int, licenseId string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SaasLicenseNoteUpdateResponse, error) {
 	rsp, err := c.SaasLicenseNoteUpdateWithBody(ctx, orgId, licenseId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -2415,6 +2897,11 @@ func (c *ClientWithResponses) SaasLicenseNoteUpdateWithBodyWithResponse(ctx cont
 	return ParseSaasLicenseNoteUpdateResponse(rsp)
 }
 
+// SaasLicenseNoteUpdateWithResponse Update note
+//
+// OpenAPI documentation:
+//
+// Update the details of a note associated to resource.
 func (c *ClientWithResponses) SaasLicenseNoteUpdateWithResponse(ctx context.Context, orgId int, licenseId string, id string, body SaasLicenseNoteUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*SaasLicenseNoteUpdateResponse, error) {
 	rsp, err := c.SaasLicenseNoteUpdate(ctx, orgId, licenseId, id, body, reqEditors...)
 	if err != nil {
@@ -2424,6 +2911,12 @@ func (c *ClientWithResponses) SaasLicenseNoteUpdateWithResponse(ctx context.Cont
 }
 
 // SaasLicenseTermIndexWithResponse request returning *SaasLicenseTermIndexResponse
+//
+// # SaasLicenseTermIndexWithResponse List license terms
+//
+// OpenAPI documentation:
+//
+// Retrieves a collection of license term details.
 func (c *ClientWithResponses) SaasLicenseTermIndexWithResponse(ctx context.Context, orgId int, licenseId string, params *SaasLicenseTermIndexParams, reqEditors ...RequestEditorFn) (*SaasLicenseTermIndexResponse, error) {
 	rsp, err := c.SaasLicenseTermIndex(ctx, orgId, licenseId, params, reqEditors...)
 	if err != nil {
@@ -2433,6 +2926,12 @@ func (c *ClientWithResponses) SaasLicenseTermIndexWithResponse(ctx context.Conte
 }
 
 // SaasLicenseTermCreateWithBodyWithResponse request with arbitrary body returning *SaasLicenseTermCreateResponse
+//
+// # SaasLicenseTermCreateWithBodyWithResponse Create license term
+//
+// OpenAPI documentation:
+//
+// Creates a license term associated with license agreement.
 func (c *ClientWithResponses) SaasLicenseTermCreateWithBodyWithResponse(ctx context.Context, orgId int, licenseId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SaasLicenseTermCreateResponse, error) {
 	rsp, err := c.SaasLicenseTermCreateWithBody(ctx, orgId, licenseId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2441,6 +2940,11 @@ func (c *ClientWithResponses) SaasLicenseTermCreateWithBodyWithResponse(ctx cont
 	return ParseSaasLicenseTermCreateResponse(rsp)
 }
 
+// SaasLicenseTermCreateWithResponse Create license term
+//
+// OpenAPI documentation:
+//
+// Creates a license term associated with license agreement.
 func (c *ClientWithResponses) SaasLicenseTermCreateWithResponse(ctx context.Context, orgId int, licenseId string, body SaasLicenseTermCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*SaasLicenseTermCreateResponse, error) {
 	rsp, err := c.SaasLicenseTermCreate(ctx, orgId, licenseId, body, reqEditors...)
 	if err != nil {
@@ -2450,6 +2954,12 @@ func (c *ClientWithResponses) SaasLicenseTermCreateWithResponse(ctx context.Cont
 }
 
 // SaasLicenseTermDeleteWithResponse request returning *SaasLicenseTermDeleteResponse
+//
+// # SaasLicenseTermDeleteWithResponse Delete license term
+//
+// OpenAPI documentation:
+//
+// Deletes a license term associated with license agreement.
 func (c *ClientWithResponses) SaasLicenseTermDeleteWithResponse(ctx context.Context, orgId int, licenseId string, termId string, reqEditors ...RequestEditorFn) (*SaasLicenseTermDeleteResponse, error) {
 	rsp, err := c.SaasLicenseTermDelete(ctx, orgId, licenseId, termId, reqEditors...)
 	if err != nil {
@@ -2459,6 +2969,12 @@ func (c *ClientWithResponses) SaasLicenseTermDeleteWithResponse(ctx context.Cont
 }
 
 // SaasLicenseTermShowWithResponse request returning *SaasLicenseTermShowResponse
+//
+// # SaasLicenseTermShowWithResponse Show license term
+//
+// OpenAPI documentation:
+//
+// Retrieves a license term identified by ID
 func (c *ClientWithResponses) SaasLicenseTermShowWithResponse(ctx context.Context, orgId int, licenseId string, termId string, reqEditors ...RequestEditorFn) (*SaasLicenseTermShowResponse, error) {
 	rsp, err := c.SaasLicenseTermShow(ctx, orgId, licenseId, termId, reqEditors...)
 	if err != nil {
@@ -2468,6 +2984,12 @@ func (c *ClientWithResponses) SaasLicenseTermShowWithResponse(ctx context.Contex
 }
 
 // SaasLicenseTermUpdateWithBodyWithResponse request with arbitrary body returning *SaasLicenseTermUpdateResponse
+//
+// # SaasLicenseTermUpdateWithBodyWithResponse Update license term
+//
+// OpenAPI documentation:
+//
+// Updates a license term associated with license agreement.
 func (c *ClientWithResponses) SaasLicenseTermUpdateWithBodyWithResponse(ctx context.Context, orgId int, licenseId string, termId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SaasLicenseTermUpdateResponse, error) {
 	rsp, err := c.SaasLicenseTermUpdateWithBody(ctx, orgId, licenseId, termId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2476,6 +2998,11 @@ func (c *ClientWithResponses) SaasLicenseTermUpdateWithBodyWithResponse(ctx cont
 	return ParseSaasLicenseTermUpdateResponse(rsp)
 }
 
+// SaasLicenseTermUpdateWithResponse Update license term
+//
+// OpenAPI documentation:
+//
+// Updates a license term associated with license agreement.
 func (c *ClientWithResponses) SaasLicenseTermUpdateWithResponse(ctx context.Context, orgId int, licenseId string, termId string, body SaasLicenseTermUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*SaasLicenseTermUpdateResponse, error) {
 	rsp, err := c.SaasLicenseTermUpdate(ctx, orgId, licenseId, termId, body, reqEditors...)
 	if err != nil {
@@ -2485,6 +3012,12 @@ func (c *ClientWithResponses) SaasLicenseTermUpdateWithResponse(ctx context.Cont
 }
 
 // SaasLicensePurchaseIndexWithResponse request returning *SaasLicensePurchaseIndexResponse
+//
+// # SaasLicensePurchaseIndexWithResponse List purchases
+//
+// OpenAPI documentation:
+//
+// Retrieves a collection of purchases associated on the license term.
 func (c *ClientWithResponses) SaasLicensePurchaseIndexWithResponse(ctx context.Context, orgId int, licenseId string, termId string, reqEditors ...RequestEditorFn) (*SaasLicensePurchaseIndexResponse, error) {
 	rsp, err := c.SaasLicensePurchaseIndex(ctx, orgId, licenseId, termId, reqEditors...)
 	if err != nil {
@@ -2494,6 +3027,12 @@ func (c *ClientWithResponses) SaasLicensePurchaseIndexWithResponse(ctx context.C
 }
 
 // SaasLicensePurchaseCreateWithBodyWithResponse request with arbitrary body returning *SaasLicensePurchaseCreateResponse
+//
+// # SaasLicensePurchaseCreateWithBodyWithResponse Create purchase
+//
+// OpenAPI documentation:
+//
+// Creates a purchase associated with license term.
 func (c *ClientWithResponses) SaasLicensePurchaseCreateWithBodyWithResponse(ctx context.Context, orgId int, licenseId string, termId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SaasLicensePurchaseCreateResponse, error) {
 	rsp, err := c.SaasLicensePurchaseCreateWithBody(ctx, orgId, licenseId, termId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2502,6 +3041,11 @@ func (c *ClientWithResponses) SaasLicensePurchaseCreateWithBodyWithResponse(ctx 
 	return ParseSaasLicensePurchaseCreateResponse(rsp)
 }
 
+// SaasLicensePurchaseCreateWithResponse Create purchase
+//
+// OpenAPI documentation:
+//
+// Creates a purchase associated with license term.
 func (c *ClientWithResponses) SaasLicensePurchaseCreateWithResponse(ctx context.Context, orgId int, licenseId string, termId string, body SaasLicensePurchaseCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*SaasLicensePurchaseCreateResponse, error) {
 	rsp, err := c.SaasLicensePurchaseCreate(ctx, orgId, licenseId, termId, body, reqEditors...)
 	if err != nil {
@@ -2511,6 +3055,12 @@ func (c *ClientWithResponses) SaasLicensePurchaseCreateWithResponse(ctx context.
 }
 
 // SaasLicensePurchaseDeleteWithResponse request returning *SaasLicensePurchaseDeleteResponse
+//
+// # SaasLicensePurchaseDeleteWithResponse Delete purchase
+//
+// OpenAPI documentation:
+//
+// Deletes a purchase associated with license term.
 func (c *ClientWithResponses) SaasLicensePurchaseDeleteWithResponse(ctx context.Context, orgId int, licenseId string, termId string, id string, reqEditors ...RequestEditorFn) (*SaasLicensePurchaseDeleteResponse, error) {
 	rsp, err := c.SaasLicensePurchaseDelete(ctx, orgId, licenseId, termId, id, reqEditors...)
 	if err != nil {
@@ -2520,6 +3070,12 @@ func (c *ClientWithResponses) SaasLicensePurchaseDeleteWithResponse(ctx context.
 }
 
 // SaasLicensePurchaseShowWithResponse request returning *SaasLicensePurchaseShowResponse
+//
+// # SaasLicensePurchaseShowWithResponse Show purchase
+//
+// OpenAPI documentation:
+//
+// Retrieves a purchase identified by ID
 func (c *ClientWithResponses) SaasLicensePurchaseShowWithResponse(ctx context.Context, orgId int, licenseId string, termId string, id string, reqEditors ...RequestEditorFn) (*SaasLicensePurchaseShowResponse, error) {
 	rsp, err := c.SaasLicensePurchaseShow(ctx, orgId, licenseId, termId, id, reqEditors...)
 	if err != nil {
@@ -2529,6 +3085,12 @@ func (c *ClientWithResponses) SaasLicensePurchaseShowWithResponse(ctx context.Co
 }
 
 // SaasLicensePurchaseUpdateWithBodyWithResponse request with arbitrary body returning *SaasLicensePurchaseUpdateResponse
+//
+// # SaasLicensePurchaseUpdateWithBodyWithResponse Update purchase
+//
+// OpenAPI documentation:
+//
+// Updates a purchase for given purchase ID.
 func (c *ClientWithResponses) SaasLicensePurchaseUpdateWithBodyWithResponse(ctx context.Context, orgId int, licenseId string, termId string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SaasLicensePurchaseUpdateResponse, error) {
 	rsp, err := c.SaasLicensePurchaseUpdateWithBody(ctx, orgId, licenseId, termId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -2537,6 +3099,11 @@ func (c *ClientWithResponses) SaasLicensePurchaseUpdateWithBodyWithResponse(ctx 
 	return ParseSaasLicensePurchaseUpdateResponse(rsp)
 }
 
+// SaasLicensePurchaseUpdateWithResponse Update purchase
+//
+// OpenAPI documentation:
+//
+// Updates a purchase for given purchase ID.
 func (c *ClientWithResponses) SaasLicensePurchaseUpdateWithResponse(ctx context.Context, orgId int, licenseId string, termId string, id string, body SaasLicensePurchaseUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*SaasLicensePurchaseUpdateResponse, error) {
 	rsp, err := c.SaasLicensePurchaseUpdate(ctx, orgId, licenseId, termId, id, body, reqEditors...)
 	if err != nil {
@@ -2546,6 +3113,12 @@ func (c *ClientWithResponses) SaasLicensePurchaseUpdateWithResponse(ctx context.
 }
 
 // SaasLicenseAllocationIndexWithResponse request returning *SaasLicenseAllocationIndexResponse
+//
+// # SaasLicenseAllocationIndexWithResponse List allocations
+//
+// OpenAPI documentation:
+//
+// Retrieves a list of allocations
 func (c *ClientWithResponses) SaasLicenseAllocationIndexWithResponse(ctx context.Context, orgId int, licenseId string, termId string, purchaseId string, reqEditors ...RequestEditorFn) (*SaasLicenseAllocationIndexResponse, error) {
 	rsp, err := c.SaasLicenseAllocationIndex(ctx, orgId, licenseId, termId, purchaseId, reqEditors...)
 	if err != nil {
@@ -2555,6 +3128,12 @@ func (c *ClientWithResponses) SaasLicenseAllocationIndexWithResponse(ctx context
 }
 
 // SaasLicenseAllocationCreateWithBodyWithResponse request with arbitrary body returning *SaasLicenseAllocationCreateResponse
+//
+// # SaasLicenseAllocationCreateWithBodyWithResponse Create allocation
+//
+// OpenAPI documentation:
+//
+// Creates a new allocation
 func (c *ClientWithResponses) SaasLicenseAllocationCreateWithBodyWithResponse(ctx context.Context, orgId int, licenseId string, termId string, purchaseId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SaasLicenseAllocationCreateResponse, error) {
 	rsp, err := c.SaasLicenseAllocationCreateWithBody(ctx, orgId, licenseId, termId, purchaseId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2563,6 +3142,11 @@ func (c *ClientWithResponses) SaasLicenseAllocationCreateWithBodyWithResponse(ct
 	return ParseSaasLicenseAllocationCreateResponse(rsp)
 }
 
+// SaasLicenseAllocationCreateWithResponse Create allocation
+//
+// OpenAPI documentation:
+//
+// Creates a new allocation
 func (c *ClientWithResponses) SaasLicenseAllocationCreateWithResponse(ctx context.Context, orgId int, licenseId string, termId string, purchaseId string, body SaasLicenseAllocationCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*SaasLicenseAllocationCreateResponse, error) {
 	rsp, err := c.SaasLicenseAllocationCreate(ctx, orgId, licenseId, termId, purchaseId, body, reqEditors...)
 	if err != nil {
@@ -2572,6 +3156,12 @@ func (c *ClientWithResponses) SaasLicenseAllocationCreateWithResponse(ctx contex
 }
 
 // SaasLicenseAllocationDeleteWithResponse request returning *SaasLicenseAllocationDeleteResponse
+//
+// # SaasLicenseAllocationDeleteWithResponse Delete allocation
+//
+// OpenAPI documentation:
+//
+// Delete an existing allocation.
 func (c *ClientWithResponses) SaasLicenseAllocationDeleteWithResponse(ctx context.Context, orgId int, licenseId string, termId string, purchaseId string, id string, reqEditors ...RequestEditorFn) (*SaasLicenseAllocationDeleteResponse, error) {
 	rsp, err := c.SaasLicenseAllocationDelete(ctx, orgId, licenseId, termId, purchaseId, id, reqEditors...)
 	if err != nil {
@@ -2581,6 +3171,12 @@ func (c *ClientWithResponses) SaasLicenseAllocationDeleteWithResponse(ctx contex
 }
 
 // SaasLicenseAllocationUpdateWithBodyWithResponse request with arbitrary body returning *SaasLicenseAllocationUpdateResponse
+//
+// # SaasLicenseAllocationUpdateWithBodyWithResponse Update allocation
+//
+// OpenAPI documentation:
+//
+// Update an existing allocation.
 func (c *ClientWithResponses) SaasLicenseAllocationUpdateWithBodyWithResponse(ctx context.Context, orgId int, licenseId string, termId string, purchaseId string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SaasLicenseAllocationUpdateResponse, error) {
 	rsp, err := c.SaasLicenseAllocationUpdateWithBody(ctx, orgId, licenseId, termId, purchaseId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -2589,6 +3185,11 @@ func (c *ClientWithResponses) SaasLicenseAllocationUpdateWithBodyWithResponse(ct
 	return ParseSaasLicenseAllocationUpdateResponse(rsp)
 }
 
+// SaasLicenseAllocationUpdateWithResponse Update allocation
+//
+// OpenAPI documentation:
+//
+// Update an existing allocation.
 func (c *ClientWithResponses) SaasLicenseAllocationUpdateWithResponse(ctx context.Context, orgId int, licenseId string, termId string, purchaseId string, id string, body SaasLicenseAllocationUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*SaasLicenseAllocationUpdateResponse, error) {
 	rsp, err := c.SaasLicenseAllocationUpdate(ctx, orgId, licenseId, termId, purchaseId, id, body, reqEditors...)
 	if err != nil {
@@ -2598,6 +3199,12 @@ func (c *ClientWithResponses) SaasLicenseAllocationUpdateWithResponse(ctx contex
 }
 
 // SaasManagedApplicationIndexWithResponse request returning *SaasManagedApplicationIndexResponse
+//
+// # SaasManagedApplicationIndexWithResponse List managed applications
+//
+// OpenAPI documentation:
+//
+// Retrieves a collection of managed applications.
 func (c *ClientWithResponses) SaasManagedApplicationIndexWithResponse(ctx context.Context, orgId int, params *SaasManagedApplicationIndexParams, reqEditors ...RequestEditorFn) (*SaasManagedApplicationIndexResponse, error) {
 	rsp, err := c.SaasManagedApplicationIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -2607,6 +3214,12 @@ func (c *ClientWithResponses) SaasManagedApplicationIndexWithResponse(ctx contex
 }
 
 // SaasManagedApplicationDeleteWithResponse request returning *SaasManagedApplicationDeleteResponse
+//
+// # SaasManagedApplicationDeleteWithResponse Delete managed application
+//
+// OpenAPI documentation:
+//
+// Deletes a managed application identified by ID.
 func (c *ClientWithResponses) SaasManagedApplicationDeleteWithResponse(ctx context.Context, orgId int, managedAppId string, reqEditors ...RequestEditorFn) (*SaasManagedApplicationDeleteResponse, error) {
 	rsp, err := c.SaasManagedApplicationDelete(ctx, orgId, managedAppId, reqEditors...)
 	if err != nil {
@@ -2616,6 +3229,12 @@ func (c *ClientWithResponses) SaasManagedApplicationDeleteWithResponse(ctx conte
 }
 
 // SaasManagedApplicationShowWithResponse request returning *SaasManagedApplicationShowResponse
+//
+// # SaasManagedApplicationShowWithResponse Show managed application
+//
+// OpenAPI documentation:
+//
+// Retrieves a managed application identified by ID.
 func (c *ClientWithResponses) SaasManagedApplicationShowWithResponse(ctx context.Context, orgId int, managedAppId string, params *SaasManagedApplicationShowParams, reqEditors ...RequestEditorFn) (*SaasManagedApplicationShowResponse, error) {
 	rsp, err := c.SaasManagedApplicationShow(ctx, orgId, managedAppId, params, reqEditors...)
 	if err != nil {
@@ -2625,6 +3244,12 @@ func (c *ClientWithResponses) SaasManagedApplicationShowWithResponse(ctx context
 }
 
 // SaasManagedApplicationUpdateWithBodyWithResponse request with arbitrary body returning *SaasManagedApplicationUpdateResponse
+//
+// # SaasManagedApplicationUpdateWithBodyWithResponse Update managed application
+//
+// OpenAPI documentation:
+//
+// Updates a managed application identified by ID.
 func (c *ClientWithResponses) SaasManagedApplicationUpdateWithBodyWithResponse(ctx context.Context, orgId int, managedAppId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SaasManagedApplicationUpdateResponse, error) {
 	rsp, err := c.SaasManagedApplicationUpdateWithBody(ctx, orgId, managedAppId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2633,6 +3258,11 @@ func (c *ClientWithResponses) SaasManagedApplicationUpdateWithBodyWithResponse(c
 	return ParseSaasManagedApplicationUpdateResponse(rsp)
 }
 
+// SaasManagedApplicationUpdateWithResponse Update managed application
+//
+// OpenAPI documentation:
+//
+// Updates a managed application identified by ID.
 func (c *ClientWithResponses) SaasManagedApplicationUpdateWithResponse(ctx context.Context, orgId int, managedAppId string, body SaasManagedApplicationUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*SaasManagedApplicationUpdateResponse, error) {
 	rsp, err := c.SaasManagedApplicationUpdate(ctx, orgId, managedAppId, body, reqEditors...)
 	if err != nil {
@@ -2642,6 +3272,12 @@ func (c *ClientWithResponses) SaasManagedApplicationUpdateWithResponse(ctx conte
 }
 
 // SaasManagedApplicationIndexEventsWithResponse request returning *SaasManagedApplicationIndexEventsResponse
+//
+// # SaasManagedApplicationIndexEventsWithResponse List managed application's events
+//
+// OpenAPI documentation:
+//
+// Retrieves a managed application's events identified by managed application Id.
 func (c *ClientWithResponses) SaasManagedApplicationIndexEventsWithResponse(ctx context.Context, orgId int, managedAppId string, params *SaasManagedApplicationIndexEventsParams, reqEditors ...RequestEditorFn) (*SaasManagedApplicationIndexEventsResponse, error) {
 	rsp, err := c.SaasManagedApplicationIndexEvents(ctx, orgId, managedAppId, params, reqEditors...)
 	if err != nil {
@@ -2651,6 +3287,12 @@ func (c *ClientWithResponses) SaasManagedApplicationIndexEventsWithResponse(ctx 
 }
 
 // SaasManagedApplicationIndexUsersWithResponse request returning *SaasManagedApplicationIndexUsersResponse
+//
+// # SaasManagedApplicationIndexUsersWithResponse List managed application's users
+//
+// OpenAPI documentation:
+//
+// Retrieves a managed application's users identified by managed application Id.
 func (c *ClientWithResponses) SaasManagedApplicationIndexUsersWithResponse(ctx context.Context, orgId int, managedAppId string, params *SaasManagedApplicationIndexUsersParams, reqEditors ...RequestEditorFn) (*SaasManagedApplicationIndexUsersResponse, error) {
 	rsp, err := c.SaasManagedApplicationIndexUsers(ctx, orgId, managedAppId, params, reqEditors...)
 	if err != nil {
@@ -2660,6 +3302,12 @@ func (c *ClientWithResponses) SaasManagedApplicationIndexUsersWithResponse(ctx c
 }
 
 // SaasObjectDefinitionIndexWithResponse request returning *SaasObjectDefinitionIndexResponse
+//
+// # SaasObjectDefinitionIndexWithResponse List Object Definitions
+//
+// OpenAPI documentation:
+//
+// This endpoint retrieves a list of object definitions.
 func (c *ClientWithResponses) SaasObjectDefinitionIndexWithResponse(ctx context.Context, orgId int, params *SaasObjectDefinitionIndexParams, reqEditors ...RequestEditorFn) (*SaasObjectDefinitionIndexResponse, error) {
 	rsp, err := c.SaasObjectDefinitionIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -2669,6 +3317,12 @@ func (c *ClientWithResponses) SaasObjectDefinitionIndexWithResponse(ctx context.
 }
 
 // SaasObjectDefinitionShowWithResponse request returning *SaasObjectDefinitionShowResponse
+//
+// # SaasObjectDefinitionShowWithResponse Show an object definition
+//
+// OpenAPI documentation:
+//
+// This endpoint retrieves a single object definition.
 func (c *ClientWithResponses) SaasObjectDefinitionShowWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*SaasObjectDefinitionShowResponse, error) {
 	rsp, err := c.SaasObjectDefinitionShow(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -2678,6 +3332,12 @@ func (c *ClientWithResponses) SaasObjectDefinitionShowWithResponse(ctx context.C
 }
 
 // SaasSaaSDataIndexWithResponse request returning *SaasSaaSDataIndexResponse
+//
+// # SaasSaaSDataIndexWithResponse List SaaS data
+//
+// OpenAPI documentation:
+//
+// This endpoint retrieves a list of saas data.
 func (c *ClientWithResponses) SaasSaaSDataIndexWithResponse(ctx context.Context, orgId int, params *SaasSaaSDataIndexParams, reqEditors ...RequestEditorFn) (*SaasSaaSDataIndexResponse, error) {
 	rsp, err := c.SaasSaaSDataIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -2687,6 +3347,12 @@ func (c *ClientWithResponses) SaasSaaSDataIndexWithResponse(ctx context.Context,
 }
 
 // SaasSaaSDataCreateWithBodyWithResponse request with arbitrary body returning *SaasSaaSDataCreateResponse
+//
+// # SaasSaaSDataCreateWithBodyWithResponse Create SaaS data entry
+//
+// OpenAPI documentation:
+//
+// Resource to create a SaaS data entry in order to load data files.
 func (c *ClientWithResponses) SaasSaaSDataCreateWithBodyWithResponse(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SaasSaaSDataCreateResponse, error) {
 	rsp, err := c.SaasSaaSDataCreateWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2695,6 +3361,11 @@ func (c *ClientWithResponses) SaasSaaSDataCreateWithBodyWithResponse(ctx context
 	return ParseSaasSaaSDataCreateResponse(rsp)
 }
 
+// SaasSaaSDataCreateWithResponse Create SaaS data entry
+//
+// OpenAPI documentation:
+//
+// Resource to create a SaaS data entry in order to load data files.
 func (c *ClientWithResponses) SaasSaaSDataCreateWithResponse(ctx context.Context, orgId int, body SaasSaaSDataCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*SaasSaaSDataCreateResponse, error) {
 	rsp, err := c.SaasSaaSDataCreate(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -2704,6 +3375,12 @@ func (c *ClientWithResponses) SaasSaaSDataCreateWithResponse(ctx context.Context
 }
 
 // SaasSaaSDataShowWithResponse request returning *SaasSaaSDataShowResponse
+//
+// # SaasSaaSDataShowWithResponse Show SaaS data
+//
+// OpenAPI documentation:
+//
+// This endpoint retrieves a single SaaS data entry.
 func (c *ClientWithResponses) SaasSaaSDataShowWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*SaasSaaSDataShowResponse, error) {
 	rsp, err := c.SaasSaaSDataShow(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -2713,6 +3390,12 @@ func (c *ClientWithResponses) SaasSaaSDataShowWithResponse(ctx context.Context, 
 }
 
 // SaasSaaSDataUploadWithBodyWithResponse request with arbitrary body returning *SaasSaaSDataUploadResponse
+//
+// # SaasSaaSDataUploadWithBodyWithResponse Upload data
+//
+// OpenAPI documentation:
+//
+// The upload action into a SaaS data entry. Once data is upload to the entity, this endpoint will not allow you to call this action again.
 func (c *ClientWithResponses) SaasSaaSDataUploadWithBodyWithResponse(ctx context.Context, orgId int, id string, params *SaasSaaSDataUploadParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SaasSaaSDataUploadResponse, error) {
 	rsp, err := c.SaasSaaSDataUploadWithBody(ctx, orgId, id, params, contentType, body, reqEditors...)
 	if err != nil {
@@ -2721,6 +3404,11 @@ func (c *ClientWithResponses) SaasSaaSDataUploadWithBodyWithResponse(ctx context
 	return ParseSaasSaaSDataUploadResponse(rsp)
 }
 
+// SaasSaaSDataUploadWithResponse Upload data
+//
+// OpenAPI documentation:
+//
+// The upload action into a SaaS data entry. Once data is upload to the entity, this endpoint will not allow you to call this action again.
 func (c *ClientWithResponses) SaasSaaSDataUploadWithResponse(ctx context.Context, orgId int, id string, params *SaasSaaSDataUploadParams, body SaasSaaSDataUploadJSONRequestBody, reqEditors ...RequestEditorFn) (*SaasSaaSDataUploadResponse, error) {
 	rsp, err := c.SaasSaaSDataUpload(ctx, orgId, id, params, body, reqEditors...)
 	if err != nil {
@@ -2730,6 +3418,12 @@ func (c *ClientWithResponses) SaasSaaSDataUploadWithResponse(ctx context.Context
 }
 
 // SaasMetricQueryEventCountsByTypeWithResponse request returning *SaasMetricQueryEventCountsByTypeResponse
+//
+// # SaasMetricQueryEventCountsByTypeWithResponse Event counts by type
+//
+// OpenAPI documentation:
+//
+// Retrieves the summarized total event counts for each action type in a sub application for a given managed application.
 func (c *ClientWithResponses) SaasMetricQueryEventCountsByTypeWithResponse(ctx context.Context, orgId int, params *SaasMetricQueryEventCountsByTypeParams, reqEditors ...RequestEditorFn) (*SaasMetricQueryEventCountsByTypeResponse, error) {
 	rsp, err := c.SaasMetricQueryEventCountsByType(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -2739,6 +3433,12 @@ func (c *ClientWithResponses) SaasMetricQueryEventCountsByTypeWithResponse(ctx c
 }
 
 // SaasMetricQueryTotalEventCountsWithResponse request returning *SaasMetricQueryTotalEventCountsResponse
+//
+// # SaasMetricQueryTotalEventCountsWithResponse Total event counts
+//
+// OpenAPI documentation:
+//
+// Retrieves the event counts across all users and all action types for each sub application associated with a managed application.
 func (c *ClientWithResponses) SaasMetricQueryTotalEventCountsWithResponse(ctx context.Context, orgId int, params *SaasMetricQueryTotalEventCountsParams, reqEditors ...RequestEditorFn) (*SaasMetricQueryTotalEventCountsResponse, error) {
 	rsp, err := c.SaasMetricQueryTotalEventCounts(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -2748,6 +3448,12 @@ func (c *ClientWithResponses) SaasMetricQueryTotalEventCountsWithResponse(ctx co
 }
 
 // SaasMetricQueryUserCountsByEventsPerformedWithResponse request returning *SaasMetricQueryUserCountsByEventsPerformedResponse
+//
+// # SaasMetricQueryUserCountsByEventsPerformedWithResponse User counts by events performed
+//
+// OpenAPI documentation:
+//
+// Retrieves the counts of users grouped into ranges by the number of events of each type they have performed against a given sub application on a managed application.
 func (c *ClientWithResponses) SaasMetricQueryUserCountsByEventsPerformedWithResponse(ctx context.Context, orgId int, params *SaasMetricQueryUserCountsByEventsPerformedParams, reqEditors ...RequestEditorFn) (*SaasMetricQueryUserCountsByEventsPerformedResponse, error) {
 	rsp, err := c.SaasMetricQueryUserCountsByEventsPerformed(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -2757,6 +3463,64 @@ func (c *ClientWithResponses) SaasMetricQueryUserCountsByEventsPerformedWithResp
 }
 
 // SaasMetricQueryQueryWithBodyWithResponse request with arbitrary body returning *SaasMetricQueryQueryResponse
+//
+// # SaasMetricQueryQueryWithBodyWithResponse Query metrics service
+//
+// OpenAPI documentation:
+//
+// The query endpoint takes in a metric query request, pulls the relevant raw data from the
+//
+//	metrics service and, marshals the result into a query result.
+//
+// ## Stored Queries
+//
+// Here is a description of each default stored query available.
+// | queryName                        | Description                                                                                                                            |
+// |---------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
+// | departmentSpend                  | The amount spent per department within the scope of the managed application. This query requires organizational data to be available.  |
+// | applicationUsage                 | The number of active/inactive/never active app users within the activity threshold.                                                    |
+// | applicationUsageOverTime         | The number of active/inactive/never active app users over a given time period.                                                         |
+// | daysSinceActiveRange             | The number of active/inactive/never application users within the given time range.                                                     |
+// | licenseUsage                     | The number of active/inactive/never application users per managed application per license.                                             |
+// | licenseUsageOverTime             | The number of active/inactive/never application users per managed application per license over a given time period .                   |
+// | totalNumberOfUsers             | The number of total app users within the activity threshold.                                                                           |
+// | totalNumberOfUsersOverTime        | The number of total app users over a given time period.                                                                                |
+// | orgInfo                          | The estimated amount spent, number of active managed apps, licenses and total inactive, never active users for entire org are returned.|
+// | orgGroupSpend                    | The amount spent per department for each department in the org, sorted by amount desc                                                  |
+// | orgApplicationUsage              | The number of active/inactive/never active app users within the activity threshold for all apps in the org, sorted by total users desc.|
+//
+// ## Dimensions
+// Dimensions that the query can be split upon.
+// | Dimensions     | Description                                                                                                                                                             |
+// |----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+// | resourceType   | If there is more than one resourceType can be a value such as appUser. If there are more resourceTypes available, they show up in the resourceType dimension construct. |
+// | group          | The groups as defined by the organizational data. For example, if department is available, the data will be split by department.                                        |
+// | resourceStatus | If the resource, such as AppUser has a status of active, never active, or inactive, the result will be split along those lines.                                            |
+//
+// ## Granularity
+// | Granularity  | Description                                                                  |
+// |--------------|------------------------------------------------------------------------------|
+// | day          | Each data point represents 24 hours in UTC.                                  |
+// | month        | Each data point represents an entire calendar month of data.                 |
+// | firstOfMonth | Each data point represents the first of the month of each month of the year. |
+//
+// ## Metrics
+// | Granularity  | Description                                                                  |
+// |--------------|------------------------------------------------------------------------------|
+// | day          | Each data point represents 24 hours in UTC.                                  |
+// | month        | Each data point represents an entire calendar month of data.                 |
+// | firstOfMonth | Each data point represents the first of the month of each month of the year. |
+//
+// ## Filter
+// | Filter       | Description                                                       |
+// |--------------|-------------------------------------------------------------------|
+// | managedAppId | The managed application id                                        |
+// | date         | A date in the format YYYY-MM-DD                                   |
+// | sku          | This value allows the filtering down to a particular license sku. |
+//
+// ## Currency
+//
+// The currency (default is USD) can be set globally in Administration -> SaaS Settings -> General within app.flexera.com.
 func (c *ClientWithResponses) SaasMetricQueryQueryWithBodyWithResponse(ctx context.Context, orgId string, queryName SaasMetricQueryQueryParamsQueryName, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SaasMetricQueryQueryResponse, error) {
 	rsp, err := c.SaasMetricQueryQueryWithBody(ctx, orgId, queryName, contentType, body, reqEditors...)
 	if err != nil {
@@ -2765,6 +3529,63 @@ func (c *ClientWithResponses) SaasMetricQueryQueryWithBodyWithResponse(ctx conte
 	return ParseSaasMetricQueryQueryResponse(rsp)
 }
 
+// SaasMetricQueryQueryWithResponse Query metrics service
+//
+// OpenAPI documentation:
+//
+// The query endpoint takes in a metric query request, pulls the relevant raw data from the
+//
+//	metrics service and, marshals the result into a query result.
+//
+// ## Stored Queries
+//
+// Here is a description of each default stored query available.
+// | queryName                        | Description                                                                                                                            |
+// |---------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
+// | departmentSpend                  | The amount spent per department within the scope of the managed application. This query requires organizational data to be available.  |
+// | applicationUsage                 | The number of active/inactive/never active app users within the activity threshold.                                                    |
+// | applicationUsageOverTime         | The number of active/inactive/never active app users over a given time period.                                                         |
+// | daysSinceActiveRange             | The number of active/inactive/never application users within the given time range.                                                     |
+// | licenseUsage                     | The number of active/inactive/never application users per managed application per license.                                             |
+// | licenseUsageOverTime             | The number of active/inactive/never application users per managed application per license over a given time period .                   |
+// | totalNumberOfUsers             | The number of total app users within the activity threshold.                                                                           |
+// | totalNumberOfUsersOverTime        | The number of total app users over a given time period.                                                                                |
+// | orgInfo                          | The estimated amount spent, number of active managed apps, licenses and total inactive, never active users for entire org are returned.|
+// | orgGroupSpend                    | The amount spent per department for each department in the org, sorted by amount desc                                                  |
+// | orgApplicationUsage              | The number of active/inactive/never active app users within the activity threshold for all apps in the org, sorted by total users desc.|
+//
+// ## Dimensions
+// Dimensions that the query can be split upon.
+// | Dimensions     | Description                                                                                                                                                             |
+// |----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+// | resourceType   | If there is more than one resourceType can be a value such as appUser. If there are more resourceTypes available, they show up in the resourceType dimension construct. |
+// | group          | The groups as defined by the organizational data. For example, if department is available, the data will be split by department.                                        |
+// | resourceStatus | If the resource, such as AppUser has a status of active, never active, or inactive, the result will be split along those lines.                                            |
+//
+// ## Granularity
+// | Granularity  | Description                                                                  |
+// |--------------|------------------------------------------------------------------------------|
+// | day          | Each data point represents 24 hours in UTC.                                  |
+// | month        | Each data point represents an entire calendar month of data.                 |
+// | firstOfMonth | Each data point represents the first of the month of each month of the year. |
+//
+// ## Metrics
+// | Granularity  | Description                                                                  |
+// |--------------|------------------------------------------------------------------------------|
+// | day          | Each data point represents 24 hours in UTC.                                  |
+// | month        | Each data point represents an entire calendar month of data.                 |
+// | firstOfMonth | Each data point represents the first of the month of each month of the year. |
+//
+// ## Filter
+// | Filter       | Description                                                       |
+// |--------------|-------------------------------------------------------------------|
+// | managedAppId | The managed application id                                        |
+// | date         | A date in the format YYYY-MM-DD                                   |
+// | sku          | This value allows the filtering down to a particular license sku. |
+//
+// ## Currency
+//
+// The currency (default is USD) can be set globally in Administration -> SaaS Settings -> General within app.flexera.com.
 func (c *ClientWithResponses) SaasMetricQueryQueryWithResponse(ctx context.Context, orgId string, queryName SaasMetricQueryQueryParamsQueryName, body SaasMetricQueryQueryJSONRequestBody, reqEditors ...RequestEditorFn) (*SaasMetricQueryQueryResponse, error) {
 	rsp, err := c.SaasMetricQueryQuery(ctx, orgId, queryName, body, reqEditors...)
 	if err != nil {
@@ -2774,6 +3595,12 @@ func (c *ClientWithResponses) SaasMetricQueryQueryWithResponse(ctx context.Conte
 }
 
 // SaasUsageGroupIndexWithResponse request returning *SaasUsageGroupIndexResponse
+//
+// # SaasUsageGroupIndexWithResponse Retrieves a collection of usage groups
+//
+// OpenAPI documentation:
+//
+// Retrieves a collection of usage groups.
 func (c *ClientWithResponses) SaasUsageGroupIndexWithResponse(ctx context.Context, orgId int, params *SaasUsageGroupIndexParams, reqEditors ...RequestEditorFn) (*SaasUsageGroupIndexResponse, error) {
 	rsp, err := c.SaasUsageGroupIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {
@@ -2783,6 +3610,12 @@ func (c *ClientWithResponses) SaasUsageGroupIndexWithResponse(ctx context.Contex
 }
 
 // SaasUsageGroupCreateWithBodyWithResponse request with arbitrary body returning *SaasUsageGroupCreateResponse
+//
+// # SaasUsageGroupCreateWithBodyWithResponse Create Usage group for the specified SaaS object
+//
+// OpenAPI documentation:
+//
+// Resource to Create a usage group for the specified SaaS object
 func (c *ClientWithResponses) SaasUsageGroupCreateWithBodyWithResponse(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SaasUsageGroupCreateResponse, error) {
 	rsp, err := c.SaasUsageGroupCreateWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2791,6 +3624,11 @@ func (c *ClientWithResponses) SaasUsageGroupCreateWithBodyWithResponse(ctx conte
 	return ParseSaasUsageGroupCreateResponse(rsp)
 }
 
+// SaasUsageGroupCreateWithResponse Create Usage group for the specified SaaS object
+//
+// OpenAPI documentation:
+//
+// Resource to Create a usage group for the specified SaaS object
 func (c *ClientWithResponses) SaasUsageGroupCreateWithResponse(ctx context.Context, orgId int, body SaasUsageGroupCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*SaasUsageGroupCreateResponse, error) {
 	rsp, err := c.SaasUsageGroupCreate(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -2800,6 +3638,12 @@ func (c *ClientWithResponses) SaasUsageGroupCreateWithResponse(ctx context.Conte
 }
 
 // SaasUsageGroupDeleteWithResponse request returning *SaasUsageGroupDeleteResponse
+//
+// # SaasUsageGroupDeleteWithResponse Delete an existing usage group for the specified SaaS object
+//
+// OpenAPI documentation:
+//
+// Delete an existing usage group for the specified SaaS object by ID.
 func (c *ClientWithResponses) SaasUsageGroupDeleteWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*SaasUsageGroupDeleteResponse, error) {
 	rsp, err := c.SaasUsageGroupDelete(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -2809,6 +3653,12 @@ func (c *ClientWithResponses) SaasUsageGroupDeleteWithResponse(ctx context.Conte
 }
 
 // SaasUsageGroupShowWithResponse request returning *SaasUsageGroupShowResponse
+//
+// # SaasUsageGroupShowWithResponse Show an existing usage group for the specified SaaS object
+//
+// OpenAPI documentation:
+//
+// Retrieves a existing usage group for the specified SaaS object by ID.
 func (c *ClientWithResponses) SaasUsageGroupShowWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*SaasUsageGroupShowResponse, error) {
 	rsp, err := c.SaasUsageGroupShow(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -2818,6 +3668,12 @@ func (c *ClientWithResponses) SaasUsageGroupShowWithResponse(ctx context.Context
 }
 
 // SaasUsageGroupUpdateWithBodyWithResponse request with arbitrary body returning *SaasUsageGroupUpdateResponse
+//
+// # SaasUsageGroupUpdateWithBodyWithResponse Update an existing usage group for the specified SaaS object
+//
+// OpenAPI documentation:
+//
+// Update an existing usage group for the specified SaaS object.
 func (c *ClientWithResponses) SaasUsageGroupUpdateWithBodyWithResponse(ctx context.Context, orgId int, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SaasUsageGroupUpdateResponse, error) {
 	rsp, err := c.SaasUsageGroupUpdateWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -2826,6 +3682,11 @@ func (c *ClientWithResponses) SaasUsageGroupUpdateWithBodyWithResponse(ctx conte
 	return ParseSaasUsageGroupUpdateResponse(rsp)
 }
 
+// SaasUsageGroupUpdateWithResponse Update an existing usage group for the specified SaaS object
+//
+// OpenAPI documentation:
+//
+// Update an existing usage group for the specified SaaS object.
 func (c *ClientWithResponses) SaasUsageGroupUpdateWithResponse(ctx context.Context, orgId int, id string, body SaasUsageGroupUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*SaasUsageGroupUpdateResponse, error) {
 	rsp, err := c.SaasUsageGroupUpdate(ctx, orgId, id, body, reqEditors...)
 	if err != nil {
@@ -2835,6 +3696,12 @@ func (c *ClientWithResponses) SaasUsageGroupUpdateWithResponse(ctx context.Conte
 }
 
 // SaasUsageGroupCreateCostWithBodyWithResponse request with arbitrary body returning *SaasUsageGroupCreateCostResponse
+//
+// # SaasUsageGroupCreateCostWithBodyWithResponse Create a usage cost for the specified usage group
+//
+// OpenAPI documentation:
+//
+// Create a usage cost for the specified Usage Group
 func (c *ClientWithResponses) SaasUsageGroupCreateCostWithBodyWithResponse(ctx context.Context, orgId int, usageGroupID string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SaasUsageGroupCreateCostResponse, error) {
 	rsp, err := c.SaasUsageGroupCreateCostWithBody(ctx, orgId, usageGroupID, contentType, body, reqEditors...)
 	if err != nil {
@@ -2843,6 +3710,11 @@ func (c *ClientWithResponses) SaasUsageGroupCreateCostWithBodyWithResponse(ctx c
 	return ParseSaasUsageGroupCreateCostResponse(rsp)
 }
 
+// SaasUsageGroupCreateCostWithResponse Create a usage cost for the specified usage group
+//
+// OpenAPI documentation:
+//
+// Create a usage cost for the specified Usage Group
 func (c *ClientWithResponses) SaasUsageGroupCreateCostWithResponse(ctx context.Context, orgId int, usageGroupID string, body SaasUsageGroupCreateCostJSONRequestBody, reqEditors ...RequestEditorFn) (*SaasUsageGroupCreateCostResponse, error) {
 	rsp, err := c.SaasUsageGroupCreateCost(ctx, orgId, usageGroupID, body, reqEditors...)
 	if err != nil {
@@ -2852,6 +3724,12 @@ func (c *ClientWithResponses) SaasUsageGroupCreateCostWithResponse(ctx context.C
 }
 
 // SaasUsageGroupDeleteCostWithResponse request returning *SaasUsageGroupDeleteCostResponse
+//
+// # SaasUsageGroupDeleteCostWithResponse Delete an existing usage cost for the specified Usage Cost object
+//
+// OpenAPI documentation:
+//
+// Delete an existing usage cost for the specified Usage Cost object
 func (c *ClientWithResponses) SaasUsageGroupDeleteCostWithResponse(ctx context.Context, orgId int, usageGroupID string, costId string, reqEditors ...RequestEditorFn) (*SaasUsageGroupDeleteCostResponse, error) {
 	rsp, err := c.SaasUsageGroupDeleteCost(ctx, orgId, usageGroupID, costId, reqEditors...)
 	if err != nil {
@@ -2861,6 +3739,12 @@ func (c *ClientWithResponses) SaasUsageGroupDeleteCostWithResponse(ctx context.C
 }
 
 // SaasUsageGroupShowCostWithResponse request returning *SaasUsageGroupShowCostResponse
+//
+// # SaasUsageGroupShowCostWithResponse Show an existing usage cost for the specified Usage group object
+//
+// OpenAPI documentation:
+//
+// Show an existing cost details for the specified Usage group object
 func (c *ClientWithResponses) SaasUsageGroupShowCostWithResponse(ctx context.Context, orgId int, usageGroupID string, costId string, reqEditors ...RequestEditorFn) (*SaasUsageGroupShowCostResponse, error) {
 	rsp, err := c.SaasUsageGroupShowCost(ctx, orgId, usageGroupID, costId, reqEditors...)
 	if err != nil {
@@ -2870,6 +3754,12 @@ func (c *ClientWithResponses) SaasUsageGroupShowCostWithResponse(ctx context.Con
 }
 
 // SaasUsageGroupUpdateCostWithBodyWithResponse request with arbitrary body returning *SaasUsageGroupUpdateCostResponse
+//
+// # SaasUsageGroupUpdateCostWithBodyWithResponse Update an existing cost for the specified usage group
+//
+// OpenAPI documentation:
+//
+// Update an existing cost object for the specified Usage group object
 func (c *ClientWithResponses) SaasUsageGroupUpdateCostWithBodyWithResponse(ctx context.Context, orgId int, usageGroupID string, costId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SaasUsageGroupUpdateCostResponse, error) {
 	rsp, err := c.SaasUsageGroupUpdateCostWithBody(ctx, orgId, usageGroupID, costId, contentType, body, reqEditors...)
 	if err != nil {
@@ -2878,6 +3768,11 @@ func (c *ClientWithResponses) SaasUsageGroupUpdateCostWithBodyWithResponse(ctx c
 	return ParseSaasUsageGroupUpdateCostResponse(rsp)
 }
 
+// SaasUsageGroupUpdateCostWithResponse Update an existing cost for the specified usage group
+//
+// OpenAPI documentation:
+//
+// Update an existing cost object for the specified Usage group object
 func (c *ClientWithResponses) SaasUsageGroupUpdateCostWithResponse(ctx context.Context, orgId int, usageGroupID string, costId string, body SaasUsageGroupUpdateCostJSONRequestBody, reqEditors ...RequestEditorFn) (*SaasUsageGroupUpdateCostResponse, error) {
 	rsp, err := c.SaasUsageGroupUpdateCost(ctx, orgId, usageGroupID, costId, body, reqEditors...)
 	if err != nil {
@@ -2887,6 +3782,12 @@ func (c *ClientWithResponses) SaasUsageGroupUpdateCostWithResponse(ctx context.C
 }
 
 // SaasUsageMessageQueryIndexWithResponse request returning *SaasUsageMessageQueryIndexResponse
+//
+// SaasUsageMessageQueryIndexWithResponse Retrieve usage for the given period of time and for given usage group.
+//
+// OpenAPI documentation:
+//
+// Retrieves usage for the given period of time and usage group.
 func (c *ClientWithResponses) SaasUsageMessageQueryIndexWithResponse(ctx context.Context, orgId int, params *SaasUsageMessageQueryIndexParams, reqEditors ...RequestEditorFn) (*SaasUsageMessageQueryIndexResponse, error) {
 	rsp, err := c.SaasUsageMessageQueryIndex(ctx, orgId, params, reqEditors...)
 	if err != nil {

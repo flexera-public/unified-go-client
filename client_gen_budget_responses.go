@@ -10,10 +10,14 @@ import (
 	"strings"
 )
 
+// BudgetBudgetIndexResponse contains the HTTP response and any decoded response body for BudgetBudgetIndex.
 type BudgetBudgetIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BudgetBudgetList
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BudgetBudgetList
 }
 
 // Status returns HTTPResponse.Status
@@ -40,10 +44,14 @@ func (r BudgetBudgetIndexResponse) ContentType() string {
 	return ""
 }
 
+// BudgetBudgetCreateResponse contains the HTTP response and any decoded response body for BudgetBudgetCreate.
 type BudgetBudgetCreateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON201      *BudgetBudget
+	// JSON201 contains the decoded response for the matching status and content type.
+	JSON201 *BudgetBudget
 }
 
 // Status returns HTTPResponse.Status
@@ -70,8 +78,11 @@ func (r BudgetBudgetCreateResponse) ContentType() string {
 	return ""
 }
 
+// BudgetBudgetDeleteResponse contains the HTTP response and any decoded response body for BudgetBudgetDelete.
 type BudgetBudgetDeleteResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -99,10 +110,14 @@ func (r BudgetBudgetDeleteResponse) ContentType() string {
 	return ""
 }
 
+// BudgetBudgetShowResponse contains the HTTP response and any decoded response body for BudgetBudgetShow.
 type BudgetBudgetShowResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BudgetBudget
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BudgetBudget
 }
 
 // Status returns HTTPResponse.Status
@@ -129,8 +144,11 @@ func (r BudgetBudgetShowResponse) ContentType() string {
 	return ""
 }
 
+// BudgetBudgetUpdateResponse contains the HTTP response and any decoded response body for BudgetBudgetUpdate.
 type BudgetBudgetUpdateResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
 }
 
@@ -158,10 +176,14 @@ func (r BudgetBudgetUpdateResponse) ContentType() string {
 	return ""
 }
 
+// BudgetBudgetReportResponse contains the HTTP response and any decoded response body for BudgetBudgetReport.
 type BudgetBudgetReportResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BudgetBudgetReportRowList
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BudgetBudgetReportRowList
 }
 
 // Status returns HTTPResponse.Status
@@ -188,10 +210,14 @@ func (r BudgetBudgetReportResponse) ContentType() string {
 	return ""
 }
 
+// BudgetCloudVendorAccountIndexResponse contains the HTTP response and any decoded response body for BudgetCloudVendorAccountIndex.
 type BudgetCloudVendorAccountIndexResponse struct {
-	Body         []byte
+	// Body contains the raw response body.
+	Body []byte
+	// HTTPResponse contains the original HTTP response.
 	HTTPResponse *http.Response
-	JSON200      *BudgetCloudVendorAccountsList
+	// JSON200 contains the decoded response for the matching status and content type.
+	JSON200 *BudgetCloudVendorAccountsList
 }
 
 // Status returns HTTPResponse.Status
@@ -219,6 +245,12 @@ func (r BudgetCloudVendorAccountIndexResponse) ContentType() string {
 }
 
 // BudgetBudgetIndexWithResponse request returning *BudgetBudgetIndexResponse
+//
+// # BudgetBudgetIndexWithResponse Index budgets
+//
+// OpenAPI documentation:
+//
+// Lists all budgets for the given organization.
 func (c *ClientWithResponses) BudgetBudgetIndexWithResponse(ctx context.Context, orgId int, reqEditors ...RequestEditorFn) (*BudgetBudgetIndexResponse, error) {
 	rsp, err := c.BudgetBudgetIndex(ctx, orgId, reqEditors...)
 	if err != nil {
@@ -228,6 +260,12 @@ func (c *ClientWithResponses) BudgetBudgetIndexWithResponse(ctx context.Context,
 }
 
 // BudgetBudgetCreateWithBodyWithResponse request with arbitrary body returning *BudgetBudgetCreateResponse
+//
+// # BudgetBudgetCreateWithBodyWithResponse Creates a budget
+//
+// OpenAPI documentation:
+//
+// Creates a budget for the given organization.
 func (c *ClientWithResponses) BudgetBudgetCreateWithBodyWithResponse(ctx context.Context, orgId int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*BudgetBudgetCreateResponse, error) {
 	rsp, err := c.BudgetBudgetCreateWithBody(ctx, orgId, contentType, body, reqEditors...)
 	if err != nil {
@@ -236,6 +274,11 @@ func (c *ClientWithResponses) BudgetBudgetCreateWithBodyWithResponse(ctx context
 	return ParseBudgetBudgetCreateResponse(rsp)
 }
 
+// BudgetBudgetCreateWithResponse Creates a budget
+//
+// OpenAPI documentation:
+//
+// Creates a budget for the given organization.
 func (c *ClientWithResponses) BudgetBudgetCreateWithResponse(ctx context.Context, orgId int, body BudgetBudgetCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*BudgetBudgetCreateResponse, error) {
 	rsp, err := c.BudgetBudgetCreate(ctx, orgId, body, reqEditors...)
 	if err != nil {
@@ -245,6 +288,12 @@ func (c *ClientWithResponses) BudgetBudgetCreateWithResponse(ctx context.Context
 }
 
 // BudgetBudgetDeleteWithResponse request returning *BudgetBudgetDeleteResponse
+//
+// # BudgetBudgetDeleteWithResponse Deletes a budget
+//
+// OpenAPI documentation:
+//
+// Deletes a budget for the given organization and budget ID.
 func (c *ClientWithResponses) BudgetBudgetDeleteWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*BudgetBudgetDeleteResponse, error) {
 	rsp, err := c.BudgetBudgetDelete(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -254,6 +303,12 @@ func (c *ClientWithResponses) BudgetBudgetDeleteWithResponse(ctx context.Context
 }
 
 // BudgetBudgetShowWithResponse request returning *BudgetBudgetShowResponse
+//
+// # BudgetBudgetShowWithResponse Shows individual budget
+//
+// OpenAPI documentation:
+//
+// Shows a budget for the given organization and budget ID.
 func (c *ClientWithResponses) BudgetBudgetShowWithResponse(ctx context.Context, orgId int, id string, reqEditors ...RequestEditorFn) (*BudgetBudgetShowResponse, error) {
 	rsp, err := c.BudgetBudgetShow(ctx, orgId, id, reqEditors...)
 	if err != nil {
@@ -263,6 +318,12 @@ func (c *ClientWithResponses) BudgetBudgetShowWithResponse(ctx context.Context, 
 }
 
 // BudgetBudgetUpdateWithBodyWithResponse request with arbitrary body returning *BudgetBudgetUpdateResponse
+//
+// # BudgetBudgetUpdateWithBodyWithResponse Updates a budget
+//
+// OpenAPI documentation:
+//
+// Replaces a specific budget for the given organization and budget ID.
 func (c *ClientWithResponses) BudgetBudgetUpdateWithBodyWithResponse(ctx context.Context, orgId int, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*BudgetBudgetUpdateResponse, error) {
 	rsp, err := c.BudgetBudgetUpdateWithBody(ctx, orgId, id, contentType, body, reqEditors...)
 	if err != nil {
@@ -271,6 +332,11 @@ func (c *ClientWithResponses) BudgetBudgetUpdateWithBodyWithResponse(ctx context
 	return ParseBudgetBudgetUpdateResponse(rsp)
 }
 
+// BudgetBudgetUpdateWithResponse Updates a budget
+//
+// OpenAPI documentation:
+//
+// Replaces a specific budget for the given organization and budget ID.
 func (c *ClientWithResponses) BudgetBudgetUpdateWithResponse(ctx context.Context, orgId int, id string, body BudgetBudgetUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*BudgetBudgetUpdateResponse, error) {
 	rsp, err := c.BudgetBudgetUpdate(ctx, orgId, id, body, reqEditors...)
 	if err != nil {
@@ -280,6 +346,62 @@ func (c *ClientWithResponses) BudgetBudgetUpdateWithResponse(ctx context.Context
 }
 
 // BudgetBudgetReportWithResponse request returning *BudgetBudgetReportResponse
+//
+// # BudgetBudgetReportWithResponse Provides a report comparing budget with actual spend
+//
+// OpenAPI documentation:
+//
+// Returns a report comparing the budget and forecast to the actual spend.
+//
+// The response is similar to the rows returned by the `costs/aggregated` API.
+//
+// Each row represents a specific combination of dimension values and timestamp, and includes the corresponding budget amount, forecast amount, actual spend amount and variance (between forecast and actual).
+//
+// The API also expects the user to have cost access to the segments in the report. If the budget uses billing center level dimensions, access to each row/segment
+// is determined by the user's access to costs on the billing center. If the budget doesn't use billing center level dimensions, then the user is expected to have
+// cost access at the org level.
+//
+// By default, the report contains one row for each combination of budget segment and year-month.
+// For example, for a budget with 10 budget segments covering 12 months,
+// the report would return 120 rows (i.e., 10 segments * 12 months).
+//
+// ### Budgeted and Unbudgeted spend
+// All rows include a `budgeted` dimension with a boolean value.
+// It is `false` only if the row contains new dimension values from the cost data that were not described by the budget segments.
+//
+// For example, if a budget defines segments for 2 specific account values, for those rows the `budgeted` dimension will be `true`.
+//
+// If a 3rd account appears in the billing data, its row will be returned with the `budgeted` dimension set to `false`.
+//
+// This allows you to identify the unbudgeted spend from the 3rd account. You may then wish to either:
+// - update the budget segments to cover the new account,
+// - or modify the budget's filter expression to exclude the account.
+//
+// ### Filtering
+// To narrow the report to a specific range of year-months, specify the start and end dates in the filter query parameter.
+//
+// By default, the budget report returns all the budgeted and unbudgeted rows.
+// - Set the `budgeted` parameter to `true` to return only budgeted rows.
+// - Set the `budgeted` parameter to `false` to return only unbudgeted rows.
+//
+// ### Aggregation across budget segments
+// The report API can sum up results based on the requested `dimensions`.
+//
+// For example, consider a budget broken down by two dimensions: Vendor and Account.
+//
+// - If the `dimensions` list includes both Vendor and Account, the report will display the full budget details, with rows for potentially dozens of accounts.
+// - If the `dimensions` list includes only Vendor, the report will return fewer rows, providing a summary of the budget, forecast, actual spend and variance for each vendor.
+// - If the `dimensions` list is empty, the report will return just one row for each year-month, summarizing the total budget, forecast, actual spend and variance across all budget segments.
+//
+// ### Aggregation across year-months
+//
+// The report API can also sum up results across year-months.
+//
+// By default, it returns one row for each budget segment and year-month combination.
+//
+// However, by setting the `summarized` parameter to `true`,
+// the report will return only one row per budget segment,
+// representing its total budget, forecast, spend and variance across all the selected year-months.
 func (c *ClientWithResponses) BudgetBudgetReportWithResponse(ctx context.Context, orgId int, id string, params *BudgetBudgetReportParams, reqEditors ...RequestEditorFn) (*BudgetBudgetReportResponse, error) {
 	rsp, err := c.BudgetBudgetReport(ctx, orgId, id, params, reqEditors...)
 	if err != nil {
@@ -289,6 +411,12 @@ func (c *ClientWithResponses) BudgetBudgetReportWithResponse(ctx context.Context
 }
 
 // BudgetCloudVendorAccountIndexWithResponse request returning *BudgetCloudVendorAccountIndexResponse
+//
+// # BudgetCloudVendorAccountIndexWithResponse List all cloud vendor accounts
+//
+// OpenAPI documentation:
+//
+// Lists all cloud vendor accounts, including account tag information.
 func (c *ClientWithResponses) BudgetCloudVendorAccountIndexWithResponse(ctx context.Context, orgId int, reqEditors ...RequestEditorFn) (*BudgetCloudVendorAccountIndexResponse, error) {
 	rsp, err := c.BudgetCloudVendorAccountIndex(ctx, orgId, reqEditors...)
 	if err != nil {
